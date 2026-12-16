@@ -1,8 +1,8 @@
 // Uygulama dosyalarını önbellekte tutar: internet yokken de açılır.
 // Dosyalardan birini değiştirince VERSION'ı artır, telefonlar yeni sürümü alsın.
-const VERSION = "kartlar-v2";
+const VERSION = "kartlar-v3";
 const SB = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js";
-const FILES = ["./", "index.html", "config.js", "words.json", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png", SB];
+const FILES = ["./", "index.html", "app.js", "sched.js", "config.js", "data/index.json", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png", SB];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
@@ -10,7 +10,8 @@ self.addEventListener("install", e => {
 self.addEventListener("activate", e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim()));
 });
-// Önce önbellek, arkadan ağdan tazele. Supabase API isteklerine dokunmaz.
+// Önce önbellek, arkadan ağdan tazele. Seviye dosyaları (data/*.json) ilk açılışta önbelleğe girer.
+// Supabase API isteklerine dokunmaz.
 self.addEventListener("fetch", e => {
   const r = e.request, u = new URL(r.url);
   if (r.method !== "GET" || (u.origin !== location.origin && r.url !== SB)) return;
