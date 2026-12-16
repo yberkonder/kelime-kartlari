@@ -59,7 +59,7 @@ async function sync(){
     S.lastSync=Date.now();save();purgeOld();
   }catch(e){syncErr=e.message||String(e)}
   finally{syncing=false}
-  if(!['study','edit','opts','login'].includes(v.name))render();
+  if(!['study','edit','opts','login','quiz','lesson'].includes(v.name))render();
 }
 addEventListener('online',sync);
 document.addEventListener('visibilitychange',()=>document.visibilityState==='visible'&&sync());
@@ -81,7 +81,7 @@ let v={name:'home'},toastT,undo=null,shown=0;
 const toast=m=>{document.querySelector('.toast')?.remove();const d=document.createElement('div');d.className='toast';d.textContent=m;document.body.append(d);clearTimeout(toastT);toastT=setTimeout(()=>d.remove(),3500)};
 const wordHTML=w=>(w.art?`<span class="${esc(w.art)}">${esc(w.art)}</span> `:'')+esc(w.de);
 const cnt=c=>`<span class="cn n">${c.neu}</span><span class="cn l">${c.learn}</span><span class="cn r">${c.rev}</span>`;
-const nav=tab=>`<nav class="tabs">${[['home','Kartlar'],['drills','Alıştırmalar'],['exams','Sınavlar']].map(([k,n])=>`<button data-go="${k}" class="${tab===k?'on':''}">${n}</button>`).join('')}</nav>`;
+const nav=tab=>`<nav class="tabs">${[['home','Kartlar'],['lessons','Konu anlatımı'],['drills','Alıştırmalar'],['exams','Sınavlar']].map(([k,n])=>`<button data-go="${k}" class="${tab===k?'on':''}">${n}</button>`).join('')}</nav>`;
 const ago=ms=>{const m=Math.round((Date.now()-ms)/6e4);return m<1?'az önce':m<60?m+' dk önce':m<1440?Math.round(m/60)+' sa önce':Math.round(m/1440)+' gün önce'};
 function syncLine(){
   if(!sb)return`<div class="sync"><span class="muted">Eşitleme kapalı: kartlar sadece bu cihazda.</span></div>`;
@@ -90,7 +90,7 @@ function syncLine(){
   const st=syncing?'Eşitleniyor…':syncErr?'Eşitlenemedi: '+syncErr:!navigator.onLine?`Çevrimdışı${pend?` · ${pend} değişiklik bekliyor`:''}`:S.lastSync?'Eşitlendi, '+ago(S.lastSync):'Henüz eşitlenmedi';
   return`<div class="sync"><span class="muted">${esc(st)}</span><button data-go="login">Hesap</button></div>`;
 }
-function render(){({home,overview,study,browse,edit,login,opts,drills,exams}[v.name]||home)()}
+function render(){({home,overview,study,browse,edit,login,opts,drills,exams,lessons,lesson,quiz}[v.name]||home)()}
 
 function deckRow(id,extra=''){
   const cards=deckCards(id),c=counts(cards,prog,Date.now(),conf(),doneToday(cards,dayOf(Date.now(),conf())));
@@ -99,7 +99,7 @@ function deckRow(id,extra=''){
 function home(){
   v={name:'home'};
   const lv=LEVELS.map(l=>WORDS[l]?deckRow('lvl-'+l):`<div class="deck off"><span class="name"><b>Almanca ${LNAME[l]}</b><span class="muted">Hazırlanıyor</span></span></div>`).join('');
-  app.innerHTML=`<header><h1>Kelime kartları</h1></header>${nav('home')}
+  app.innerHTML=`<h1>Kelime kartları</h1>${nav('home')}
   <p class="legend"><span class="cn n">Yeni</span><span class="cn l">Öğreniliyor</span><span class="cn r">Tekrar</span></p>
   <h3>Seviyeler</h3>${lv}
   <h3>Karışık</h3>${Object.keys(WORDS).length?deckRow('mix',mixLevels().map(l=>LNAME[l]).join(' + ')||'Seviye seç'):'<p class="muted">Seviyeler hazır olunca burada karışık çalışabilirsin.</p>'}
@@ -209,10 +209,57 @@ function login(){
   <button class="main big">${up?'Hesabımı oluştur':'Giriş yap'}</button></form>
   <p class="muted">${up?'Zaten hesabın var mı? <button class="link" data-auth="in">Giriş yap</button>':'Hesabın yok mu? <button class="link" data-auth="up">Hesap oluştur</button>'}</p></div>`;
 }
-const soonList=(title,items)=>`<header><h1>${title}</h1></header>${nav(title==='Alıştırmalar'?'drills':'exams')}
-  ${items.map(([n,d])=>`<div class="deck off"><span class="name"><b>${n}</b><span class="muted">${d}</span></span><span class="soon">Yakında</span></div>`).join('')}`;
-function drills(){v={name:'drills'};app.innerHTML=soonList('Alıştırmalar',[['Boşluk doldurma','Cümlede eksik kelimeyi bul'],['Metin eşleştirme','Kısa metinleri doğru başlık ya da cevapla eşleştir']])}
-function exams(){v={name:'exams'};app.innerHTML=soonList('Sınavlar',[['Goethe-Zertifikat','Lesen, Hören, Schreiben, Sprechen soru tipleri'],['ÖSD','Österreichisches Sprachdiplom soru tipleri'],['TOEFL','Reading, Listening soru tipleri']])}
+const soonList=(items)=>items.map(([n,d])=>`<div class="deck off"><span class="name"><b>${n}</b><span class="muted">${d}</span></span><span class="soon">Yakında</span></div>`).join('');
+
+// --- Konu anlatımı ve alıştırmalar (lessons/*.json)
+const LESSONS=[['trennbar','Ayrılabilen fiiller','aufstehen → Ich stehe um 7 Uhr auf.'],['konjunktionen','Bağlaçlar','und, aber, weil, dass, deshalb…']];
+const LES={};
+async function getLesson(id){if(!LES[id]){const r=await fetch('lessons/'+id+'.json');if(!r.ok)throw new Error('HTTP '+r.status);LES[id]=await r.json()}return LES[id]}
+const fmt=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+const best=id=>conf().drills?.[id];
+function lessons(){v={name:'lessons'};app.innerHTML=`<h1>Konu anlatımı</h1>${nav('lessons')}
+  ${LESSONS.map(([id,t,d])=>`<button class="deck" data-lesson="${id}"><span class="name"><b>${t}</b><span class="muted">${esc(d)}</span></span><span class="muted">Oku ›</span></button>`).join('')}`}
+function drills(){v={name:'drills'};app.innerHTML=`<h1>Alıştırmalar</h1>${nav('drills')}
+  ${LESSONS.map(([id,t])=>{const b=best(id);return`<button class="deck" data-quiz="${id}"><span class="name"><b>${t}</b><span class="muted">10 soru${b?` · en iyi: ${b.best}/10`:''}</span></span><span class="muted">Başla ›</span></button>`}).join('')}
+  ${soonList([['Boşluk doldurma','Cümlede eksik kelimeyi bul'],['Metin eşleştirme','Kısa metinleri doğru başlık ya da cevapla eşleştir']])}`}
+function exams(){v={name:'exams'};app.innerHTML=`<h1>Sınavlar</h1>${nav('exams')}${soonList([['Goethe-Zertifikat','Lesen, Hören, Schreiben, Sprechen soru tipleri'],['ÖSD','Österreichisches Sprachdiplom soru tipleri'],['TOEFL','Reading, Listening soru tipleri']])}`}
+async function lesson(){
+  const id=v.lesson;let L;
+  try{L=await getLesson(id)}catch(e){app.innerHTML=`<div class="bar"><button data-go="lessons">‹ Konular</button></div><p>Konu yüklenemedi: ${esc(e.message)}</p>`;return}
+  const tbl=t=>`<div class="scroll"><table class="gt"><thead><tr>${t[0].map(c=>`<th>${fmt(c)}</th>`).join('')}</tr></thead><tbody>${t.slice(1).map(r=>`<tr>${r.map(c=>`<td>${fmt(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  const exs=x=>`<ul class="exl">${x.map(([de,tr])=>`<li><button class="say sm" data-say="${esc(de)}" aria-label="Dinle">Dinle</button> <span>${fmt(de)}<br><span class="muted">${fmt(tr)}</span></span></li>`).join('')}</ul>`;
+  const items=id==='trennbar'
+    ?`<table class="list"><tbody>${L.items.map(i=>`<tr><td><b>${esc(i.prefix)}</b>${esc(i.de.slice(i.prefix.length))}<br><span class="muted">${esc(i.tr)}</span></td><td>${esc(i.praes)}<br><span class="muted">${esc(i.exTr)} · ${esc(i.perf)}</span></td></tr>`).join('')}</tbody></table>`
+    :`<table class="list"><tbody>${L.items.map(i=>`<tr><td><b>${esc(i.de)}</b><br><span class="muted">${esc(i.tr)}</span></td><td><span class="tag">${esc(i.type)}</span><br>${esc(i.ex)}<br><span class="muted">${esc(i.exTr)}</span></td></tr>`).join('')}</tbody></table>`;
+  if(v.name!=='lesson'||v.lesson!==id)return;
+  app.innerHTML=`<div class="bar"><button data-go="lessons">‹ Konular</button><button class="main" data-quiz="${id}">Alıştırma</button></div>
+  <h2>${esc(L.title)}</h2><p class="sub">${esc(L.level)} · ${fmt(L.intro)}</p>
+  <nav class="toc">${L.sections.map((s,i)=>`<a href="#s${i}">${esc(s.h)}</a>`).join('')}<a href="#liste">Liste</a></nav>
+  ${L.sections.map((s,i)=>`<section id="s${i}"><h3>${esc(s.h)}</h3>${(s.p||[]).map(x=>`<p>${fmt(x)}</p>`).join('')}${s.table?tbl(s.table):''}${s.ex?exs(s.ex):''}</section>`).join('')}
+  <section id="liste"><h3>${id==='trennbar'?'En sık kullanılan ayrılabilen fiiller':'En sık kullanılan bağlaçlar'}</h3>${items}</section>
+  <button class="main big" data-quiz="${id}">Alıştırmaya başla (10 soru)</button>`;
+}
+async function quiz(){
+  const Q=v.qz;let L;
+  try{L=await getLesson(Q.id)}catch(e){app.innerHTML=`<div class="bar"><button data-go="drills">‹ Alıştırmalar</button></div><p>Sorular yüklenemedi: ${esc(e.message)}</p>`;return}
+  if(!Q.qs){const pool=Q.only||L.exercises.map((_,i)=>i);Q.qs=shuffle(pool,Date.now()%2147483646+1).slice(0,10);Q.i=0;Q.score=0;Q.wrong=[]}
+  const back=`<div class="bar"><button data-go="${Q.from||'drills'}">‹ ${Q.from==='lesson'?'Konu':'Alıştırmalar'}</button><span class="muted">${Math.min(Q.i+1,Q.qs.length)} / ${Q.qs.length}</span></div>`;
+  if(Q.i>=Q.qs.length){
+    const d={...(conf().drills||{})},prev=d[Q.id]?.best||0;
+    if(!Q.saved&&!Q.only){d[Q.id]={best:Math.max(prev,Q.score),last:Q.score};put('cfg','cfg',{...(S.items.cfg?.data||{}),drills:d});Q.saved=1}
+    app.innerHTML=back+`<div class="card"><div class="word">${Q.score} / ${Q.qs.length}</div><p>${Q.score===Q.qs.length?'Hepsi doğru, harika!':Q.score>=7?'Çok iyi. Yanlışlarına bir kez daha bak.':'Konu anlatımına göz atıp tekrar dene.'}</p>
+      <div class="row">${Q.wrong.length?'<button class="main" id="qwrong">Yanlışları tekrar et</button>':''}<button id="qagain">Yeni 10 soru</button><button data-lesson="${Q.id}">Konu anlatımı</button></div></div>`;
+    return;
+  }
+  const e=L.exercises[Q.qs[Q.i]],order=Q.order||(Q.order=shuffle([0,1,2,3],Q.qs[Q.i]+Q.i*7+1)),picked=Q.picked;
+  app.innerHTML=back+`<div class="qcard"><p class="q">${fmt(e.q).replace(/___/g,'<span class="blank">___</span>')}</p>
+  <div class="opts">${order.map(k=>`<button data-opt="${k}" class="${picked==null?'':k===e.a?'ok':k===picked?'bad':'dim'}" ${picked==null?'':'disabled'}>${fmt(e.opts[k])}</button>`).join('')}</div>
+  ${picked!=null?`<div class="why ${picked===e.a?'ok':'bad'}"><b>${picked===e.a?'Doğru!':'Yanlış.'}</b> ${e.tr?`<span class="muted">${fmt(e.tr)}</span><br>`:''}${fmt(e.why)}</div><button class="main big" id="qnext">Devam</button>`:''}</div>`;
+}
+function pick(k){
+  const Q=v.qz,e=LES[Q.id].exercises[Q.qs[Q.i]];if(Q.picked!=null)return;
+  Q.picked=k;if(k===e.a)Q.score++;else Q.wrong.push(Q.qs[Q.i]);quiz();
+}
 
 // Almanca sesli okuma (cihazın kendi sesi)
 function say(t){try{const u=new SpeechSynthesisUtterance(t);u.lang='de-DE';const de=speechSynthesis.getVoices().find(x=>x.lang?.startsWith('de'));if(de)u.voice=de;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){toast('Bu cihazda sesli okuma yok.')}}
@@ -220,8 +267,14 @@ function say(t){try{const u=new SpeechSynthesisUtterance(t);u.lang='de-DE';const
 app.addEventListener('click',async e=>{
   const b=e.target.closest('button');if(!b)return;const ds=b.dataset;
   if(ds.say!=null){say(ds.say);return}
+  if(ds.lesson){v={name:'lesson',lesson:ds.lesson};window.scrollTo(0,0);lesson();return}
+  if(ds.quiz){v={name:'quiz',qz:{id:ds.quiz,from:v.name==='lesson'?'lesson':'drills'},lesson:ds.quiz};window.scrollTo(0,0);quiz();return}
+  if(ds.opt!=null){pick(+ds.opt);return}
+  if(b.id==='qnext'){const Q=v.qz;Q.i++;Q.picked=null;Q.order=null;window.scrollTo(0,0);quiz();return}
+  if(b.id==='qwrong'){v.qz={id:v.qz.id,from:v.qz.from,only:v.qz.wrong};quiz();return}
+  if(b.id==='qagain'){v.qz={id:v.qz.id,from:v.qz.from};quiz();return}
   if(ds.auth){v={name:'login',mode:ds.auth,deck:v.deck};login();return}
-  if(ds.go){const keep={deck:v.deck,q:v.q};v={name:ds.go,...(['overview','study','browse','opts','login'].includes(ds.go)?keep:{})};if(ds.go==='study'){v.cards=null;v.cur=null;shown=0;undo=null}render()}
+  if(ds.go){const keep={deck:v.deck,q:v.q,lesson:v.lesson};v={name:ds.go,...(['overview','study','browse','opts','login','lesson'].includes(ds.go)?keep:{})};if(ds.go==='study'){v.cards=null;v.cur=null;shown=0;undo=null}render()}
   else if(ds.open){v={name:'overview',deck:ds.open};render()}
   else if(ds.add){v={name:'edit',deck:v.deck};render()}
   else if(ds.edit){v={name:'edit',deck:v.deck,card:ds.edit};render()}
