@@ -1,0 +1,22 @@
+// Uygulama dosyalarını önbellekte tutar: internet yokken de açılır.
+// Dosyalardan birini değiştirince VERSION'ı artır, telefonlar yeni sürümü alsın.
+const VERSION = "kartlar-v1";
+const SB = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js";
+const FILES = ["./", "index.html", "config.js", "words.json", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png", SB];
+
+self.addEventListener("install", e => {
+  e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
+});
+self.addEventListener("activate", e => {
+  e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim()));
+});
+// Önce önbellek, arkadan ağdan tazele. Supabase API isteklerine dokunmaz.
+self.addEventListener("fetch", e => {
+  const r = e.request, u = new URL(r.url);
+  if (r.method !== "GET" || (u.origin !== location.origin && r.url !== SB)) return;
+  e.respondWith(caches.open(VERSION).then(async c => {
+    const hit = await c.match(r, { ignoreSearch: true });
+    const net = fetch(r).then(res => { if (res.ok) c.put(r, res.clone()); return res; }).catch(() => hit);
+    return hit || net;
+  }));
+});

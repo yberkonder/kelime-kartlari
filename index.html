@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kelime Kartları</title>
+<meta name="theme-color" content="#121316">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Kartlar">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--well:light-dark(#f3f4f6,#1c1e22);--line:light-dark(#e3e5e9,#2b2e34);--ink:light-dark(#121316,#f2f3f5);--gray:light-dark(#5d626b,#a3a8b2);--der:light-dark(#1f4fb8,#8fb0ff);--die:light-dark(#b8323a,#ff8a8f);--das:light-dark(#1e7b4f,#6fd9a3)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+button,input,select{font:inherit;color:inherit}
+button{min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);padding:0 16px;font-weight:600;cursor:pointer}
+button.main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:disabled{opacity:.4;cursor:default}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--der);outline-offset:2px}
+input,select{font-size:16px;min-height:44px;border:1px solid var(--line);border-radius:10px;padding:0 12px;background:var(--bg);width:100%}
+.der{color:var(--der)}.die{color:var(--die)}.das{color:var(--das)}.muted{color:var(--gray)}
+main{max-width:720px;margin:0 auto;padding:calc(20px + env(safe-area-inset-top)) calc(16px + env(safe-area-inset-right)) calc(40px + env(safe-area-inset-bottom)) calc(16px + env(safe-area-inset-left))}
+header{margin-bottom:16px}
+h1{font-size:36px;line-height:1.05;margin:0;font-weight:700}
+h2{font-size:24px;margin:0 0 4px}
+.sub{color:var(--gray);margin:4px 0 0}
+.deck{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid var(--line)}
+.deck .name{flex:1 1 200px}.deck .name b{display:block;font-size:20px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.card{background:var(--well);border-radius:24px;min-height:min(52vh,460px);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:32px 20px;gap:12px}
+.word{font-size:clamp(34px,9vw,52px);line-height:1.1;font-weight:700;overflow-wrap:anywhere}
+.mean{font-size:26px;font-weight:600}
+.ex{max-width:520px;margin:0}
+.rate{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:16px}
+.rate button{display:flex;flex-direction:column;justify-content:center;padding:6px 4px;min-height:60px;line-height:1.2}
+.rate small{font-weight:400;opacity:.75}
+.bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:8px}
+.list{width:100%;border-collapse:collapse}
+.list td{padding:10px 8px 10px 0;border-bottom:1px solid var(--line);vertical-align:middle}
+.list td:last-child{text-align:right;padding-right:0}
+form{display:grid;gap:12px}
+label{display:grid;gap:4px;font-weight:600;font-size:15px}
+.note{font-size:13px;color:var(--gray);margin-top:24px}
+.seed{background:var(--well);border-radius:24px;padding:24px;margin-top:16px}
+.sync{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:24px;padding-top:16px;border-top:1px solid var(--line);font-size:15px}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:15px;max-width:90vw}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main id="app"><header><h1>Kelime kartları</h1><p class="sub">Yükleniyor…</p></header></main>
+<script src="config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script>
+{
+const app=document.getElementById('app');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const today=()=>{const d=new Date();return Math.floor((d-d.getTimezoneOffset()*6e4)/864e5)};
+const rid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+const NEW_PER_DAY=10, LK='kelime-kartlari-v2';
+
+// SM-2 (Anki'ye yakın). r: 0 Tekrar, 1 Zor, 2 İyi, 3 Kolay. t: bugünün gün numarası.
+function schedule(c,r,t){
+  c={...c,ease:c.ease||2.5,ivl:c.ivl||0,reps:c.reps||0};
+  if(c.seen==null)c.seen=t;
+  if(r===0){c.reps=0;c.lapses=(c.lapses||0)+1;c.ease=Math.max(1.3,c.ease-.2);c.ivl=0;c.due=t;return c}
+  let ivl;
+  if(r===1){ivl=Math.max(1,Math.round(c.ivl*1.2));c.ease=Math.max(1.3,c.ease-.15)}
+  else if(r===2)ivl=c.reps===0?1:c.reps===1?3:Math.max(c.ivl+1,Math.round(c.ivl*c.ease));
+  else{ivl=c.reps===0?4:Math.max(c.ivl+2,Math.round(Math.max(c.ivl,1)*c.ease*1.3));c.ease+=.15}
+  c.ivl=ivl;c.reps++;c.due=t+ivl;return c;
+}
+const span=d=>d<1?'<1 g':d<30?d+' g':d<365?(d/30).toFixed(1).replace('.0','')+' ay':(d/365).toFixed(1).replace('.0','')+' yıl';
+
+// İki kopyadan hangisi kalır: yerelde gönderilmemiş değişiklik daha yeniyse o, değilse sunucudaki.
+function merge(local,remote){return !local||remote.upd>local.upd||(!local.dirty&&remote.upd>=local.upd)}
+
+// --- Yerel depo: her şey önce bu cihaza yazılır (internetsiz çalışır), sonra eşitlenir.
+// shortcut: localStorage ~5 MB; birkaç bin karttan sonra IndexedDB'ye geç.
+let S={items:{},lastSrv:null,email:null,lastSync:null};
+try{const s=JSON.parse(localStorage.getItem(LK)||'null');if(s)S={...S,...s}}catch(e){}
+const save=()=>{try{localStorage.setItem(LK,JSON.stringify(S))}catch(e){toast('Cihaza kaydedilemedi: '+e.message)}};
+const all=kind=>Object.values(S.items).filter(i=>i.kind===kind&&!i.del).map(i=>i.data);
+let decks=[],cards=[];
+const refresh=()=>{decks=all('deck');cards=all('card')};
+function put(kind,o,upd=Date.now()){S.items[o.id]={id:o.id,kind,data:o,upd,del:false,dirty:true};save();refresh();soon()}
+function del(id){const i=S.items[id];if(!i)return;S.items[id]={...i,upd:Date.now(),del:true,dirty:true};save();refresh();soon()}
+
+// --- Supabase eşitleme
+const CFG=window.KARTLAR_CONFIG||{};
+const sb=CFG.supabaseUrl&&CFG.supabaseAnonKey&&window.supabase?window.supabase.createClient(CFG.supabaseUrl,CFG.supabaseAnonKey):null;
+let user=null,syncing=false,syncErr=null,timer;
+const soon=()=>{clearTimeout(timer);timer=setTimeout(sync,1500)};
+async function sync(){
+  if(!sb||!user||syncing||!navigator.onLine)return;syncing=true;syncErr=null;
+  try{
+    const dirty=Object.values(S.items).filter(i=>i.dirty);
+    for(let k=0;k<dirty.length;k+=500){
+      const part=dirty.slice(k,k+500);
+      const{error}=await sb.from('items').upsert(part.map(i=>({user_id:user.id,id:i.id,kind:i.kind,data:i.data,upd:i.upd,del:i.del})),{onConflict:'user_id,id'});
+      if(error)throw error;
+      for(const i of part)if(S.items[i.id]?.upd===i.upd)S.items[i.id].dirty=false;
+      save();
+    }
+    for(;;){
+      let q=sb.from('items').select('id,kind,data,upd,del,srv');
+      if(S.lastSrv)q=q.gt('srv',S.lastSrv);
+      const{data,error}=await q.order('srv').limit(1000);if(error)throw error;
+      for(const r of data){if(merge(S.items[r.id],r))S.items[r.id]={id:r.id,kind:r.kind,data:r.data,upd:r.upd,del:r.del,dirty:false};S.lastSrv=r.srv}
+      if(data.length<1000)break;
+    }
+    S.lastSync=Date.now();save();refresh();
+  }catch(e){syncErr=e.message||String(e)}
+  finally{syncing=false}
+  if(v.name!=='study'&&v.name!=='edit')render();
+}
+addEventListener('online',sync);
+document.addEventListener('visibilitychange',()=>document.visibilityState==='visible'&&sync());
+
+// --- Ekranlar
+let v={name:'home'},toastT;
+const toast=m=>{document.querySelector('.toast')?.remove();const d=document.createElement('div');d.className='toast';d.textContent=m;document.body.append(d);clearTimeout(toastT);toastT=setTimeout(()=>d.remove(),3500)};
+const inDeck=d=>cards.filter(c=>c.deck===d);
+function counts(d,t=today()){
+  const cs=inDeck(d),rev=cs.filter(c=>c.seen!=null&&c.due<=t).length,unseen=cs.filter(c=>c.seen==null).length;
+  const started=cs.filter(c=>c.seen===t).length;   // seen = ilk görüldüğü gün
+  return{rev,neu:Math.max(0,Math.min(unseen,NEW_PER_DAY-started)),total:cs.length};
+}
+const wordHTML=c=>(c.art?`<span class="${esc(c.art)}">${esc(c.art)}</span> `:'')+esc(c.front);
+const ago=ms=>{const m=Math.round((Date.now()-ms)/6e4);return m<1?'az önce':m<60?m+' dk önce':m<1440?Math.round(m/60)+' sa önce':Math.round(m/1440)+' gün önce'};
+function syncLine(){
+  if(!sb)return`<div class="sync"><span class="muted">Eşitleme kapalı: kartlar sadece bu cihazda.</span></div>`;
+  if(!user)return`<div class="sync"><span class="muted">Kartlar sadece bu cihazda.</span><button data-go="login">Giriş yap</button></div>`;
+  const pend=Object.values(S.items).filter(i=>i.dirty).length;
+  const st=syncing?'Eşitleniyor…':syncErr?'Eşitlenemedi: '+syncErr:!navigator.onLine?`Çevrimdışı${pend?` · ${pend} değişiklik bekliyor`:''}`:S.lastSync?'Eşitlendi, '+ago(S.lastSync):'Henüz eşitlenmedi';
+  return`<div class="sync"><span class="muted">${esc(st)}</span><button data-go="login">Hesap</button></div>`;
+}
+function render(){({home,study,deck,edit,login}[v.name]||home)()}
+function home(){
+  v={name:'home'};const t=today(),tot=decks.reduce((s,d)=>{const c=counts(d.id,t);return s+c.rev+c.neu},0);
+  app.innerHTML=`<header><h1>Kelime kartları</h1><p class="sub">${decks.length?`Bugün ${tot} kart seni bekliyor`:'Henüz deste yok'}</p></header>
+  ${decks.map(d=>{const c=counts(d.id,t);return`<div class="deck"><div class="name"><b>${esc(d.name)}</b><span class="muted">${c.rev} tekrar · ${c.neu} yeni · ${c.total} kart</span></div>
+    <div class="row"><button class="main" data-study="${esc(d.id)}" ${c.rev+c.neu?'':'disabled'}>Çalış</button><button data-deck="${esc(d.id)}">Kartlar</button></div></div>`}).join('')}
+  ${!decks.some(d=>d.id==='de-start')?`<div class="seed"><h2>Hazır deste</h2><p class="muted">Artikelli 60 Almanca kelime ve örnek cümleler. ${sb&&!user?'Telefon ve bilgisayarda aynı ilerleme için önce giriş yap.':''}</p><button class="main" id="seed">Almanca destesini ekle</button></div>`:''}
+  <form id="newdeck" class="row" style="margin-top:20px;display:flex"><input id="deckname" placeholder="Yeni deste adı" style="flex:1 1 200px" required><button>Deste ekle</button></form>
+  ${syncLine()}
+  <p class="note">Günde en fazla ${NEW_PER_DAY} yeni kart gelir.</p>`;
+}
+async function seedDeck(){
+  const words=await (await fetch('words.json')).json();
+  // Sabit kimlikler ve upd 0: iki cihazda eklense de tek deste olur, öbür cihazdaki ilerleme ezilmez.
+  if(!S.items['de-start'])put('deck',{id:'de-start',name:'Almanca başlangıç'},0);
+  words.forEach((w,i)=>{const id='de-start-'+i;if(!S.items[id])put('card',{id,deck:'de-start',n:i,...w,due:null,seen:null},0)});
+  home();
+}
+function deck(){
+  const d=decks.find(x=>x.id===v.deck);if(!d)return home();const t=today();
+  const cs=inDeck(d.id).sort((a,b)=>(a.n??0)-(b.n??0));
+  app.innerHTML=`<div class="bar"><button data-go="home">‹ Desteler</button><button class="main" data-add="1">Kart ekle</button></div>
+  <h2>${esc(d.name)}</h2><p class="sub">${cs.length} kart</p>
+  <table class="list"><tbody>${cs.map(c=>`<tr><td><b>${wordHTML(c)}</b><br><span class="muted">${esc(c.back)}</span></td><td class="muted">${c.seen==null?'yeni':c.due<=t?'bugün':span(c.due-t)+' sonra'}</td><td><button data-edit="${esc(c.id)}">Düzenle</button></td></tr>`).join('')}</tbody></table>
+  <div class="row" style="margin-top:24px"><button id="deldeck">Desteyi sil</button></div>`;
+}
+function edit(){
+  const c=cards.find(x=>x.id===v.card)||{art:'',front:'',back:'',ex:'',exTr:''},isNew=!v.card;
+  app.innerHTML=`<div class="bar"><button data-go="deck">‹ Geri</button></div><h2>${isNew?'Yeni kart':'Kartı düzenle'}</h2>
+  <form id="cardform"><label>Artikel<select id="f-art">${['','der','die','das'].map(a=>`<option value="${a}" ${c.art===a?'selected':''}>${a||'yok (fiil, sıfat…)'}</option>`).join('')}</select></label>
+  <label>Ön yüz (Almanca)<input id="f-front" required value="${esc(c.front)}" autocapitalize="off"></label>
+  <label>Arka yüz (Türkçe)<input id="f-back" required value="${esc(c.back)}"></label>
+  <label>Örnek cümle<input id="f-ex" value="${esc(c.ex)}"></label>
+  <label>Cümlenin çevirisi<input id="f-extr" value="${esc(c.exTr)}"></label>
+  <div class="row"><button class="main">Kaydet</button>${isNew?'':'<button type="button" id="delcard">Kartı sil</button>'}</div></form>`;
+}
+function login(){
+  v={name:'login',step:v.step,email:v.email};
+  if(!sb){home();return}
+  if(user){app.innerHTML=`<div class="bar"><button data-go="home">‹ Desteler</button></div><h2>Hesap</h2><p class="sub">${esc(user.email)}</p>
+    <p>${esc(syncErr?'Son eşitleme hatası: '+syncErr:S.lastSync?'Son eşitleme '+ago(S.lastSync):'Henüz eşitlenmedi')}</p>
+    <div class="row"><button class="main" id="syncnow">Şimdi eşitle</button><button id="logout">Çıkış yap</button></div>
+    <p class="note">Çıkış yapınca kartlar bu cihazda kalır.</p>`;return}
+  app.innerHTML=`<div class="bar"><button data-go="home">‹ Desteler</button></div><h2>Giriş yap</h2>
+  <p class="sub">E-posta adresine 6 haneli bir kod gelecek. Şifre yok.</p>
+  ${v.step==='code'?`<form id="codeform"><label>Kod (${esc(v.email)})<input id="otp" inputmode="numeric" autocomplete="one-time-code" required></label><div class="row"><button class="main">Giriş</button><button type="button" data-go="login" id="again">Başka e-posta</button></div></form>`
+  :`<form id="mailform"><label>E-posta<input id="email" type="email" autocomplete="email" required value="${esc(S.email||'')}"></label><button class="main">Kod gönder</button></form>`}`;
+}
+function study(){
+  const s=v.s;if(!s){
+    const t=today(),cs=inDeck(v.deck),c=counts(v.deck,t);
+    const rev=cs.filter(x=>x.seen!=null&&x.due<=t).sort((a,b)=>a.due-b.due);
+    const neu=cs.filter(x=>x.seen==null).sort((a,b)=>(a.n??0)-(b.n??0)).slice(0,c.neu);
+    v.s={q:[...rev,...neu].map(x=>x.id),shown:false,done:0};return study();
+  }
+  const d=decks.find(x=>x.id===v.deck),card=cards.find(x=>x.id===s.q[0]);
+  if(!card){app.innerHTML=`<div class="bar"><button data-go="home">‹ Desteler</button></div><div class="card"><div class="word">Bugünlük bitti</div><p class="muted">${s.done} kart çalıştın. Sıradaki kartlar tarihleri gelince burada.</p><button class="main" data-go="home">Destelere dön</button></div>`;return}
+  const t=today(),pv=[0,1,2,3].map(r=>span(schedule(card,r,t).ivl));
+  app.innerHTML=`<div class="bar"><button data-go="home">‹ ${esc(d?.name)}</button><span class="muted">${s.q.length} kaldı</span></div>
+  <div class="card"><div class="word">${wordHTML(card)}</div>
+  ${s.shown?`<div class="mean">${esc(card.back)}</div>${card.ex?`<p class="ex">${esc(card.ex)}<br><span class="muted">${esc(card.exTr)}</span></p>`:''}`:''}</div>
+  ${s.shown?`<div class="rate">${['Tekrar','Zor','İyi','Kolay'].map((n,r)=>`<button data-rate="${r}" ${r===2?'class="main"':''}>${n}<small>${pv[r]}</small></button>`).join('')}</div>`
+  :`<div class="rate" style="grid-template-columns:1fr"><button class="main" id="show">Cevabı göster</button></div>`}`;
+}
+function rate(r){
+  const s=v.s,id=s.q.shift(),c=cards.find(x=>x.id===id);if(!c)return;
+  const n=schedule(c,r,today());s.done++;s.shown=false;
+  if(r===0)s.q.push(n.id);
+  put('card',n);study();
+}
+
+app.addEventListener('click',async e=>{
+  const b=e.target.closest('button');if(!b)return;const ds=b.dataset;
+  if(ds.go){if(ds.go==='deck'&&v.deck)v={name:'deck',deck:v.deck};else v={name:ds.go};render()}
+  else if(ds.study){v={name:'study',deck:ds.study};render()}
+  else if(ds.deck){v={name:'deck',deck:ds.deck};render()}
+  else if(ds.add){v={name:'edit',deck:v.deck};render()}
+  else if(ds.edit){v={name:'edit',deck:v.deck,card:ds.edit};render()}
+  else if(ds.rate)rate(+ds.rate);
+  else if(b.id==='show'){v.s.shown=true;study()}
+  else if(b.id==='seed'){b.disabled=true;b.textContent='Ekleniyor…';try{await seedDeck()}catch(err){toast('Deste yüklenemedi: '+err.message);home()}}
+  else if(b.id==='delcard'){if(ds.sure){del(v.card);v={name:'deck',deck:v.deck};render()}else{ds.sure=1;b.textContent='Emin misin? Sil'}}
+  else if(b.id==='deldeck'){if(ds.sure){const id=v.deck;inDeck(id).forEach(c=>del(c.id));del(id);v={name:'home'};render()}else{ds.sure=1;b.textContent='Tüm kartlarıyla silinsin mi? Sil'}}
+  else if(b.id==='syncnow'){await sync();login()}
+  else if(b.id==='logout'){await sb.auth.signOut();user=null;home()}
+});
+app.addEventListener('submit',async e=>{
+  e.preventDefault();const g=i=>document.getElementById(i).value.trim();
+  if(e.target.id==='newdeck'){const n=g('deckname');if(n){put('deck',{id:rid(),name:n});home()}}
+  if(e.target.id==='cardform'){
+    const old=cards.find(x=>x.id===v.card);
+    put('card',{...(old||{id:rid(),deck:v.deck,n:inDeck(v.deck).length,due:null,seen:null}),art:g('f-art'),front:g('f-front'),back:g('f-back'),ex:g('f-ex'),exTr:g('f-extr')});
+    v={name:'deck',deck:v.deck};render();
+  }
+  if(e.target.id==='mailform'){
+    const email=g('email'),btn=e.target.querySelector('button');btn.disabled=true;
+    const{error}=await sb.auth.signInWithOtp({email,options:{shouldCreateUser:true}});
+    if(error){toast('Kod gönderilemedi: '+error.message);btn.disabled=false;return}
+    S.email=email;save();v={name:'login',step:'code',email};login();
+  }
+  if(e.target.id==='codeform'){
+    const{data,error}=await sb.auth.verifyOtp({email:v.email,token:g('otp'),type:'email'});
+    if(error){toast('Kod kabul edilmedi: '+error.message);return}
+    if(S.uid!==data.user.id){S.lastSrv=null;S.uid=data.user.id;save()}   // başka hesap: baştan çek
+    user=data.user;v={name:'home'};home();sync();
+  }
+});
+addEventListener('keydown',e=>{
+  if(v.name!=='study'||e.target.closest('input,select'))return;
+  if(!v.s?.shown&&(e.key===' '||e.key==='Enter')&&document.getElementById('show')){e.preventDefault();v.s.shown=true;study()}
+  else if(v.s?.shown&&['1','2','3','4'].includes(e.key))rate(+e.key-1);
+});
+
+refresh();home();
+if(sb)sb.auth.getSession().then(({data})=>{user=data.session?.user||null;if(user)sync();else if(v.name==='home')home()});
+if('serviceWorker' in navigator&&isSecureContext)navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+</body>
+</html>
