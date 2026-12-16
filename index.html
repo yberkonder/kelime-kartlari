@@ -182,9 +182,10 @@ function login(){
     <div class="row"><button class="main" id="syncnow">Şimdi eşitle</button><button id="logout">Çıkış yap</button></div>
     <p class="note">Çıkış yapınca kartlar bu cihazda kalır.</p>`;return}
   app.innerHTML=`<div class="bar"><button data-go="home">‹ Desteler</button></div><h2>Giriş yap</h2>
-  <p class="sub">E-posta adresine 6 haneli bir kod gelecek. Şifre yok.</p>
-  ${v.step==='code'?`<form id="codeform"><label>Kod (${esc(v.email)})<input id="otp" inputmode="numeric" autocomplete="one-time-code" required></label><div class="row"><button class="main">Giriş</button><button type="button" data-go="login" id="again">Başka e-posta</button></div></form>`
-  :`<form id="mailform"><label>E-posta<input id="email" type="email" autocomplete="email" required value="${esc(S.email||'')}"></label><button class="main">Kod gönder</button></form>`}`;
+  <p class="sub">${v.step==='sent'?'E-postana bir onay bağlantısı gönderildi. Bağlantıya dokun (hangi tarayıcıda açıldığı önemli değil), sonra buradan giriş yap.':'İlk kez mi? E-posta ve yeni bir şifre yazıp "Hesap oluştur"a dokun.'}</p>
+  <form id="authform"><label>E-posta<input id="email" type="email" autocomplete="email" autocapitalize="off" required value="${esc(S.email||'')}"></label>
+  <label>Şifre<input id="pw" type="password" autocomplete="current-password" minlength="6" required></label>
+  <div class="row"><button class="main" name="in">Giriş yap</button><button name="up">Hesap oluştur</button></div></form>`;
 }
 function study(){
   const s=v.s;if(!s){
@@ -232,15 +233,14 @@ app.addEventListener('submit',async e=>{
     put('card',{...(old||{id:rid(),deck:v.deck,n:inDeck(v.deck).length,due:null,seen:null}),art:g('f-art'),front:g('f-front'),back:g('f-back'),ex:g('f-ex'),exTr:g('f-extr')});
     v={name:'deck',deck:v.deck};render();
   }
-  if(e.target.id==='mailform'){
-    const email=g('email'),btn=e.target.querySelector('button');btn.disabled=true;
-    const{error}=await sb.auth.signInWithOtp({email,options:{shouldCreateUser:true}});
-    if(error){toast('Kod gönderilemedi: '+error.message);btn.disabled=false;return}
-    S.email=email;save();v={name:'login',step:'code',email};login();
-  }
-  if(e.target.id==='codeform'){
-    const{data,error}=await sb.auth.verifyOtp({email:v.email,token:g('otp'),type:'email'});
-    if(error){toast('Kod kabul edilmedi: '+error.message);return}
+  if(e.target.id==='authform'){
+    const email=g('email'),password=document.getElementById('pw').value,up=e.submitter?.name==='up';
+    S.email=email;save();
+    e.target.querySelectorAll('button').forEach(x=>x.disabled=true);
+    const{data,error}=up?await sb.auth.signUp({email,password,options:{emailRedirectTo:location.origin+location.pathname}}):await sb.auth.signInWithPassword({email,password});
+    e.target.querySelectorAll('button').forEach(x=>x.disabled=false);
+    if(error){toast(/confirm/i.test(error.message)?'Önce e-postadaki onay bağlantısına dokun.':/invalid/i.test(error.message)?'E-posta ya da şifre yanlış.':error.message);return}
+    if(!data.session){v={name:'login',step:'sent'};login();return}
     if(S.uid!==data.user.id){S.lastSrv=null;S.uid=data.user.id;save()}   // başka hesap: baştan çek
     user=data.user;v={name:'home'};home();sync();
   }
