@@ -139,7 +139,7 @@ function study(){
     ${w.ex?`<p class="ex"><button class="say sm" data-say="${esc(w.ex)}" aria-label="Cümleyi dinle">Dinle</button> ${esc(w.ex)}<br><span class="muted">${esc(w.exTr)}</span></p>`:''}
     ${w.tip?`<p class="tip">${esc(w.tip)}</p>`:''}${p?.leech?'<p class="tip">Bu kart çok unutuldu (sülük). Örnek cümleyi yüksek sesle oku, kendi cümleni kur.</p>':''}`:''}
   </div>
-  ${open?`<div class="rate">${[['Bilmiyorum',0],['Biliyorum',2]].map(([n,r])=>`<button data-rate="${r}" class="r${r}">${n}<small>${labs[r]}</small></button>`).join('')}</div>`
+  ${open?`<div class="rate">${[['Yeniden',0],['Kısmen',1],['Tamam',2]].map(([n,r])=>`<button data-rate="${r}" class="r${r}">${n}<small>${labs[r]}</small></button>`).join('')}</div>`
   :`<div class="rate one"><button class="main" id="show">Cevabı göster</button></div>`}`;
 }
 function rate(r){
@@ -405,7 +405,8 @@ addEventListener('keydown',e=>{
   if(!v.cur.open&&(e.key===' '||e.key==='Enter')){e.preventDefault();v.cur.open=true;study()}
   else if(v.cur.open&&(e.key===' '||e.key==='Enter')){e.preventDefault();rate(2)}
   else if(v.cur.open&&e.key==='1')rate(0);
-  else if(v.cur.open&&e.key==='2')rate(2);
+  else if(v.cur.open&&e.key==='2')rate(1);
+  else if(v.cur.open&&e.key==='3')rate(2);
   else if(e.key==='z'&&(e.ctrlKey||e.metaKey))doUndo();
 });
 
