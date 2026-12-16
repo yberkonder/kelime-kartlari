@@ -213,15 +213,30 @@ const soonList=(items)=>items.map(([n,d])=>`<div class="deck off"><span class="n
 
 // --- Konu anlatımı ve alıştırmalar (lessons/*.json)
 const LESSONS=[['trennbar','Ayrılabilen fiiller','aufstehen → Ich stehe um 7 Uhr auf.'],['konjunktionen','Bağlaçlar','und, aber, weil, dass, deshalb…']];
+const SOON_LESSONS=[
+  ['Artikel ve İsmin Halleri','Nominativ, Akkusativ, Dativ, Genitiv ve artikel değişimleri'],
+  ['Geçmiş Zamanlar (Perfekt & Präteritum)','haben / sein + Partizip II, war / hatte ve anlatım geçmişi'],
+  ['Modal Fiiller (Modalverben)','können, müssen, dürfen, sollen, wollen, möchten'],
+  ['Edatlar (Präpositionen)','Akkusativ, Dativ ve Wechselpräpositionen (in, an, auf…)'],
+  ['Dönüşlü Fiiller (Reflexive Verben)','sich freuen, sich interessieren für, sich erinnern an'],
+  ['Sıfat Çekimi (Adjektivdeklination)','Belirli, belirsiz ve artikelsiz sıfat son ekleri'],
+  ['İlgi Cümleleri (Relativsätze)','der, die, das, denen… ile isim niteleme'],
+  ['Edilgen Çatı (Passiv)','werden + Partizip II (Präsens ve Präteritum)'],
+  ['Konjunktiv II (Dilek ve Kibarlık)','würde, hätte, wäre, könnte ile kibar ricalar ve koşullar'],
+  ['zu + Infinitiv ve um…zu / ohne…zu','Mastar yapıları ve amaç cümleleri'],
+  ['Sıfat Karşılaştırma','Komparativ & Superlativ (schneller als, am schnellsten)'],
+  ['Sabit Edatlı Fiiller','warten auf, denken an, sich freuen über / auf']
+];
 const LES={};
 async function getLesson(id){if(!LES[id]){const r=await fetch('lessons/'+id+'.json');if(!r.ok)throw new Error('HTTP '+r.status);LES[id]=await r.json()}return LES[id]}
 const fmt=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
 const best=id=>conf().drills?.[id];
 function lessons(){v={name:'lessons'};app.innerHTML=`<h1>Konu anlatımı</h1>${nav('lessons')}
-  ${LESSONS.map(([id,t,d])=>`<button class="deck" data-lesson="${id}"><span class="name"><b>${t}</b><span class="muted">${esc(d)}</span></span><span class="muted">Oku ›</span></button>`).join('')}`}
+  ${LESSONS.map(([id,t,d])=>`<button class="deck" data-lesson="${id}"><span class="name"><b>${t}</b><span class="muted">${esc(d)}</span></span><span class="muted">Oku ›</span></button>`).join('')}
+  ${soonList(SOON_LESSONS)}`}
 function drills(){v={name:'drills'};app.innerHTML=`<h1>Alıştırmalar</h1>${nav('drills')}
   ${LESSONS.map(([id,t])=>{const b=best(id);return`<button class="deck" data-quiz="${id}"><span class="name"><b>${t}</b><span class="muted">10 soru${b?` · en iyi: ${b.best}/10`:''}</span></span><span class="muted">Başla ›</span></button>`}).join('')}
-  ${soonList([['Boşluk doldurma','Cümlede eksik kelimeyi bul'],['Metin eşleştirme','Kısa metinleri doğru başlık ya da cevapla eşleştir']])}`}
+  ${soonList([['Boşluk doldurma','Cümlede eksik kelimeyi bul'],['Metin eşleştirme','Kısa metinleri doğru başlık ya da cevapla eşleştir'],...SOON_LESSONS])}`}
 function exams(){v={name:'exams'};app.innerHTML=`<h1>Sınavlar</h1>${nav('exams')}${soonList([['Goethe-Zertifikat','Lesen, Hören, Schreiben, Sprechen soru tipleri'],['ÖSD','Österreichisches Sprachdiplom soru tipleri'],['TOEFL','Reading, Listening soru tipleri']])}`}
 async function lesson(){
   const id=v.lesson;let L;
