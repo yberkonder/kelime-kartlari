@@ -12,6 +12,7 @@ try{const s=JSON.parse(localStorage.getItem(LK)||'null');if(s)S={...S,...s}}catc
 const save=()=>{try{localStorage.setItem(LK,JSON.stringify(S))}catch(e){toast('Cihaza kaydedilemedi: '+e.message)}};
 const live=kind=>Object.values(S.items).filter(i=>i.kind===kind&&!i.del).map(i=>i.data);
 const prog=id=>{const i=S.items['p:'+id];return i&&!i.del?i.data:null};
+const lastRating=p=>!p?null:(p.lastR===0||p.lastR===1||p.lastR===2)?p.lastR:(p.t==='review'?2:p.step>0?1:0);
 // Günlük yeni kart ve tekrar sınırı yok: isteyen istediği kadar çalışır.
 const conf=()=>({...DEFAULTS,...(S.items.cfg&&!S.items.cfg.del?S.items.cfg.data:{}),newPerDay:Infinity,revPerDay:Infinity});
 function put(kind,id,data,upd=Date.now()){S.items[id]={id,kind,data,upd,del:false,dirty:true};save();soon()}
@@ -110,10 +111,16 @@ function home(){
 function overview(){
   const id=v.deck,cards=deckCards(id),t=dayOf(Date.now(),conf()),c=counts(cards,prog,Date.now(),conf(),doneToday(cards,t));
   const seen=cards.filter(x=>prog(x.id)).length,mature=cards.filter(x=>(prog(x.id)?.ivl||0)>=21).length;
+  const rc=[0,0,0];for(const x of cards){const r=lastRating(prog(x.id));if(r!=null)rc[r]++}
   const mix=id==='mix'?`<div class="pick"><p class="muted">Hangi seviyeler karışsın?</p><div class="row">${LEVELS.map(l=>`<label class="chk ${WORDS[l]?'':'off'}"><input type="checkbox" data-mix="${l}" ${mixLevels().includes(l)?'checked':''} ${WORDS[l]?'':'disabled'}> ${LNAME[l]}${WORDS[l]?'':' (yakında)'}</label>`).join('')}</div></div>`:'';
   app.innerHTML=`<div class="bar"><button data-go="home">‹ Desteler</button><button data-go="opts">Ayarlar</button></div>
   <h2>${esc(deckName(id))}</h2>${mix}
   <div class="ov"><div><b class="n">${c.neu}</b><span>Yeni</span></div><div><b class="l">${c.learn}</b><span>Öğreniliyor</span></div><div><b class="r">${c.rev}</b><span>Tekrar</span></div></div>
+  <div class="ov">
+    <button class="ovbtn r0" data-filter="0"><b>${rc[0]}</b><span>Yeniden</span></button>
+    <button class="ovbtn r1" data-filter="1"><b>${rc[1]}</b><span>Kısmen</span></button>
+    <button class="ovbtn r2" data-filter="2"><b>${rc[2]}</b><span>Tamam</span></button>
+  </div>
   <button class="main big" data-go="study" ${c.neu+c.learn+c.rev?'':'disabled'}>${c.neu+c.learn+c.rev?'Çalış':'Bugünlük bitti'}</button>
   <p class="muted">${cards.length} kart · ${seen} görüldü · ${mature} kalıcı (21+ gün)</p>
   <div class="row"><button data-go="browse">Kartlara göz at</button>${id.startsWith('lvl-')||id==='mix'?'':'<button data-add="1">Kart ekle</button><button id="deldeck">Desteyi sil</button>'}</div>`;
@@ -147,6 +154,7 @@ function rate(r){
   const now=Date.now(),C=conf(),before=prog(w.id),was=v.cur.q;
   const n=answer(before,r,now,C,Math.random);
   if(before?.t==='review'||was==='review')n.rv=dayOf(now,C);
+  n.lastR=r;
   undo={id:w.id,before,item:S.items['p:'+w.id]?{...S.items['p:'+w.id]}:null};
   put('prog','p:'+w.id,n);shown++;v.cur={done:true};study();
 }
@@ -157,13 +165,18 @@ function doUndo(){
   v.cur={card:w,q:prog(w.id)?.t==='review'?'review':prog(w.id)?'learn':'new',open:true};study();
 }
 function browse(){
-  const cards=deckCards(v.deck),qq=(v.q||'').toLowerCase(),t=dayOf(Date.now(),conf());
-  const list=(qq?cards.filter(c=>(c.de+' '+c.tr).toLowerCase().includes(qq)):cards).slice(0,200);
+  const cards=deckCards(v.deck),qq=(v.q||'').toLowerCase(),t=dayOf(Date.now(),conf()),f=v.filter;
+  const rc=[0,0,0];for(const x of cards){const r=lastRating(prog(x.id));if(r!=null)rc[r]++}
+  const base=f==null?cards:cards.filter(c=>lastRating(prog(c.id))===f);
+  const filtered=qq?base.filter(c=>(c.de+' '+c.tr).toLowerCase().includes(qq)):base;
+  const list=filtered.slice(0,200);
   const due=c=>{const p=prog(c.id);if(!p)return'yeni';if(p.t!=='review')return'öğreniliyor';return p.due<=t?'bugün':(p.due-t)+' g sonra'};
+  const pills=[['all','Tümü'],['0',`Yeniden (${rc[0]})`],['1',`Kısmen (${rc[1]})`],['2',`Tamam (${rc[2]})`]].map(([k,lbl])=>`<button data-bfilter="${k}" class="${(f==null&&k==='all')||(f!=null&&String(f)===k)?'on':''}">${lbl}</button>`).join('');
   app.innerHTML=`<div class="bar"><button data-go="overview">‹ ${esc(deckName(v.deck))}</button></div>
   <input id="q" placeholder="Ara (Almanca ya da Türkçe)" value="${esc(v.q||'')}" autocapitalize="off">
-  <p class="muted">${qq?list.length+' sonuç':cards.length+' kart'}${list.length===200?' (ilk 200 gösteriliyor)':''}</p>
-  <table class="list"><tbody>${list.map(c=>`<tr><td><b>${wordHTML(c)}</b><br><span class="muted">${esc(c.tr)}</span></td><td class="muted">${due(c)}</td>${c.custom?`<td><button data-edit="${esc(c.id)}">Düzenle</button></td>`:''}</tr>`).join('')}</tbody></table>`;
+  <div class="fpills">${pills}</div>
+  <p class="muted">${filtered.length} kart${filtered.length>200?' (ilk 200 gösteriliyor)':''}</p>
+  ${list.length?`<table class="list"><tbody>${list.map(c=>`<tr><td><b>${wordHTML(c)}</b><br><span class="muted">${esc(c.tr)}</span></td><td class="muted">${due(c)}</td>${c.custom?`<td><button data-edit="${esc(c.id)}">Düzenle</button></td>`:''}</tr>`).join('')}</tbody></table>`:'<p class="muted">Bu grupta henüz kart yok.</p>'}`;
 }
 function edit(){
   const c=live('card').find(x=>x.id===v.card)||{art:'',front:'',back:'',ex:'',exTr:''},isNew=!v.card;
@@ -354,6 +367,8 @@ app.addEventListener('click',async e=>{
   if(b.id==='qwrong'){v.qz={id:v.qz.id,from:v.qz.from,only:v.qz.wrong};quiz();return}
   if(b.id==='qagain'){v.qz={id:v.qz.id,from:v.qz.from};quiz();return}
   if(ds.auth){v={name:'login',mode:ds.auth,deck:v.deck};login();return}
+  if(ds.filter!=null){v={name:'browse',deck:v.deck,filter:+ds.filter,q:''};window.scrollTo(0,0);browse();return}
+  if(ds.bfilter!=null){v.filter=ds.bfilter==='all'?null:+ds.bfilter;browse();return}
   if(ds.go){const keep={deck:v.deck,q:v.q,lesson:v.lesson};v={name:ds.go,...(['overview','study','browse','opts','login','lesson'].includes(ds.go)?keep:{})};if(ds.go==='study'){v.cards=null;v.cur=null;shown=0;undo=null}render()}
   else if(ds.open){v={name:'overview',deck:ds.open};render()}
   else if(ds.add){v={name:'edit',deck:v.deck};render()}
