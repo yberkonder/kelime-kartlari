@@ -81,7 +81,7 @@ let v={name:'home'},toastT,undo=null,shown=0;
 const toast=m=>{document.querySelector('.toast')?.remove();const d=document.createElement('div');d.className='toast';d.textContent=m;document.body.append(d);clearTimeout(toastT);toastT=setTimeout(()=>d.remove(),3500)};
 const wordHTML=w=>(w.art?`<span class="${esc(w.art)}">${esc(w.art)}</span> `:'')+esc(w.de);
 const cnt=c=>`<span class="cn n">${c.neu}</span><span class="cn l">${c.learn}</span><span class="cn r">${c.rev}</span>`;
-const nav=tab=>`<nav class="tabs">${[['home','Kartlar'],['lessons','Konu anlatımı'],['drills','Alıştırmalar'],['exams','Sınavlar']].map(([k,n])=>`<button data-go="${k}" class="${tab===k?'on':''}">${n}</button>`).join('')}</nav>`;
+const nav=tab=>`<nav class="tabs">${[['home','Kartlar'],['lessons','Konu anlatımı'],['drills','Alıştırmalar'],['themes','Temalar'],['exams','Sınavlar']].map(([k,n])=>`<button data-go="${k}" class="${tab===k?'on':''}">${n}</button>`).join('')}</nav>`;
 const ago=ms=>{const m=Math.round((Date.now()-ms)/6e4);return m<1?'az önce':m<60?m+' dk önce':m<1440?Math.round(m/60)+' sa önce':Math.round(m/1440)+' gün önce'};
 function syncLine(){
   if(!sb)return`<div class="sync"><span class="muted">Eşitleme kapalı: kartlar sadece bu cihazda.</span></div>`;
@@ -90,7 +90,7 @@ function syncLine(){
   const st=syncing?'Eşitleniyor…':syncErr?'Eşitlenemedi: '+syncErr:!navigator.onLine?`Çevrimdışı${pend?` · ${pend} değişiklik bekliyor`:''}`:S.lastSync?'Eşitlendi, '+ago(S.lastSync):'Henüz eşitlenmedi';
   return`<div class="sync"><span class="muted">${esc(st)}</span><button data-go="login">Hesap</button></div>`;
 }
-function render(){({home,overview,study,browse,edit,login,opts,drills,exams,lessons,lesson,quiz}[v.name]||home)()}
+function render(){({home,overview,study,browse,edit,login,opts,drills,themes,exams,lessons,lesson,quiz}[v.name]||home)()}
 
 function deckRow(id,extra=''){
   const cards=deckCards(id),c=counts(cards,prog,Date.now(),conf(),doneToday(cards,dayOf(Date.now(),conf())));
@@ -211,32 +211,97 @@ function login(){
 }
 const soonList=(items)=>items.map(([n,d])=>`<div class="deck off"><span class="name"><b>${n}</b><span class="muted">${d}</span></span><span class="soon">Yakında</span></div>`).join('');
 
-// --- Konu anlatımı ve alıştırmalar (lessons/*.json)
+// --- Konu anlatımı, alıştırmalar ve temalar (A1 / A2 / B1)
 const LESSONS=[['trennbar','Ayrılabilen fiiller','aufstehen → Ich stehe um 7 Uhr auf.'],['konjunktionen','Bağlaçlar','und, aber, weil, dass, deshalb…']];
-const SOON_LESSONS=[
-  ['Artikel ve İsmin Halleri','Nominativ, Akkusativ, Dativ, Genitiv ve artikel değişimleri'],
-  ['Geçmiş Zamanlar (Perfekt & Präteritum)','haben / sein + Partizip II, war / hatte ve anlatım geçmişi'],
-  ['Modal Fiiller (Modalverben)','können, müssen, dürfen, sollen, wollen, möchten'],
-  ['Edatlar (Präpositionen)','Akkusativ, Dativ ve Wechselpräpositionen (in, an, auf…)'],
-  ['Dönüşlü Fiiller (Reflexive Verben)','sich freuen, sich interessieren für, sich erinnern an'],
-  ['Sıfat Çekimi (Adjektivdeklination)','Belirli, belirsiz ve artikelsiz sıfat son ekleri'],
-  ['İlgi Cümleleri (Relativsätze)','der, die, das, denen… ile isim niteleme'],
-  ['Edilgen Çatı (Passiv)','werden + Partizip II (Präsens ve Präteritum)'],
-  ['Konjunktiv II (Dilek ve Kibarlık)','würde, hätte, wäre, könnte ile kibar ricalar ve koşullar'],
-  ['zu + Infinitiv ve um…zu / ohne…zu','Mastar yapıları ve amaç cümleleri'],
-  ['Sıfat Karşılaştırma','Komparativ & Superlativ (schneller als, am schnellsten)'],
-  ['Sabit Edatlı Fiiller','warten auf, denken an, sich freuen über / auf']
-];
+const LVL_SUB={a1:'A1 — Grundstufe',a2:'A2 — Grundstufe',b1:'B1 — Mittelstufe'};
+const GRAMMAR_BY_LEVEL={
+  a1:{
+    active:[['trennbar','Ayrılabilen fiiller','aufstehen → Ich stehe um 7 Uhr auf.']],
+    soon:[
+      ['Satzbau (Cümle Yapısı)','Aussagesatz, Negation (nicht / kein), Ja/Nein ve W-Fragen'],
+      ['Verben & Zeiten (Fiiller ve Zamanlar)','Präsens, sein/haben, ünlü değişimli fiiller, Modalverben'],
+      ['Nomen & Artikel (İsimler ve Artikeller)','der/die/das, ein/eine, kein/keine, çoğul ve büyük harf'],
+      ['Kasus (İsmin Halleri)','Nominativ, Akkusativ ve Dativ (kişi zamirleri dahil)'],
+      ['Präpositionen (Edatlar)','Akkusativ (für, ohne, um…) ve Dativ (mit, bei, seit, zu…)'],
+      ['Zeit & Uhrzeit (Zaman ve Saatler)','Saatler, günler, aylar, mevsimler, wann / wie lange'],
+      ['Possessivartikel & Imperativ','mein, dein, sein… iyelik artikelleri ve emir kipi (du, ihr, Sie)'],
+      ['Vergangenheit – Einstieg (Geçmişe Giriş)','Präteritum (war, hatte) ve Perfekt temelleri']
+    ]
+  },
+  a2:{
+    active:[['konjunktionen','Bağlaçlar','und, aber, weil, dass, deshalb…']],
+    soon:[
+      ['Vergangenheitsformen (Geçmiş Zamanlar)','Perfekt (haben/sein) ve Präteritum (sein, haben, werden, modal)'],
+      ['Wechselpräpositionen (Çift Yönlü Edatlar)','an, auf, in, neben, über, unter, vor, zwischen (wo? / wohin?)'],
+      ['Adjektive & Steigerung (Sıfatlar ve Karşılaştırma)','Sıfat çekimi temelleri, Komparativ ve Superlativ'],
+      ['Pronomen & Indefinitpronomen','man, es, etwas/nichts, jemand/niemand, welcher, dieser'],
+      ['Zukunft & Höflichkeit (Gelecek ve Kibarlık)','werden ile gelecek, Konjunktiv II giriş (könntest, würde)'],
+      ['Orts- und Zeitangaben (Yer ve Zaman)','in, an, auf, bei, zu, nach, aus (şehir, ülke, kurum, adres)']
+    ]
+  },
+  b1:{
+    active:[],
+    soon:[
+      ['Komplexe Satzstrukturen (Karmaşık Cümleler)','dass, weil, obwohl, während, bevor, nachdem, seitdem, sodass, um…zu'],
+      ['Relativsätze (İlgi Cümleleri)','der, die, das tüm hallerde ve edatlı ilgi cümleleri (mit dem, in der)'],
+      ['Passiv (Edilgen Çatı)','Vorgangspassiv (werden + Partizip II) ve Zustandspassiv (sein)'],
+      ['Konjunktiv II','Kibar ricalar, tavsiyeler (sollte, müsste, könnte) ve koşul cümleleri'],
+      ['Adjektivdeklination (Tam Sıfat Çekimi)','Belirli, belirsiz ve artikelsiz çekim (Nom., Akk., Dat.)'],
+      ['Genitiv & Genitivpräpositionen','Genitiv kullanımı ve wegen, trotz, während, statt edatları'],
+      ['Indirekte Fragen & Temporalsätze','ob ve W- dolaylı soruları; als, wenn, wann ayrımı'],
+      ['Verben mit Präpositionen & wo-/da-','warten auf, sich freuen über/auf, denken an; worauf / darauf']
+    ]
+  }
+};
+const THEMES_BY_LEVEL={
+  a1:[
+    ['Sich vorstellen, Begrüßung, Alphabet & Buchstabieren','Kendini tanıtma, selamlaşma, alfabe ve kodlama'],
+    ['Zahlen, Preise und Einkaufen','Sayılar, fiyatlar ve alışveriş (süpermarket, giyim, bütçe)'],
+    ['Familie, Familienstand und Bekannte','Aile, medeni hal ve tanıdıklar'],
+    ['Berufe, Arbeitsplätze und Arbeitszeiten','Meslekler, iş yerleri ve çalışma saatleri'],
+    ['Wohnung, Zimmer, Möbel und Wohnen','Ev, odalar, mobilyalar ve yaşam'],
+    ['Essen, Trinken und Restaurant','Yeme içme, restoranda sipariş ve öğünler'],
+    ['Tagesablauf, Wochenende und Freizeit','Günlük rutin, hafta sonu ve boş zaman'],
+    ['Verkehrsmittel, Fahrkarten und Mobilität','Ulaşım, bilet alma ve yol tarifi'],
+    ['Gesundheit (Grundlagen)','Vücut bölümleri ve doktorda basit şikayetler'],
+    ['Urlaub, Reisepläne und Wetter','Tatil, seyahat planları ve hava durumu']
+  ],
+  a2:[
+    ['Biografie und vergangene Erlebnisse','Özgeçmiş, geçmiş deneyimler, eski seyahatler ve çocukluk'],
+    ['Bildung, Schule/Studium und Beruf','Eğitim, okul/üniversite, kurslar ve kariyer'],
+    ['Einkaufen, Vergleiche und Reklamation','Karşılaştırma, iade/değişim ve tüketici hakları'],
+    ['Ernährung, Sport und Fitness','Beslenme, sağlıklı yaşam, spor ve fitness'],
+    ['Wohnungssuche, Nachbarschaft und Umzug','Ev arama, bina kuralları, komşuluk ve taşınma'],
+    ['Reiseorganisation und Hotelbuchung','Seyahat planı, otel rezervasyonu, bagaj ve sorunlar'],
+    ['Medien, Internet und soziale Netzwerke','Medya, internet, sosyal ağlar ve ilgi alanları'],
+    ['Gefühle, Meinung, Bitten und Vorschläge','Duygular, fikir belirtme, rica ve öneriler'],
+    ['Wetter, Umweltbewusstsein und Natur','Hava durumu, çevre bilinci ve doğa'],
+    ['Bank, Post und formelle Kommunikation','Banka, postane, randevu ve resmi/yarı resmi iletişim']
+  ],
+  b1:[
+    ['Arbeitswelt, Bewerbung und Karriere','İş dünyası, başvuru, mülakat ve iş iletişimi'],
+    ['Bildungssysteme, Sprachen und Lernstrategien','Eğitim sistemleri, yabancı dil, sınav ve öğrenme stratejileri'],
+    ['Konsum, Werbung und Nachhaltigkeit','Tüketim, markalar/reklam, sürdürülebilirlik ve çevre'],
+    ['Beziehungen, Freundschaft und Generationen','İlişkiler, arkadaşlık, kuşak farkları ve birlikte yaşam'],
+    ['Kultur, Kunst, Literatur und Film/Theater','Kültür, sanat, edebiyat, film/tiyatro ve eleştiriler'],
+    ['Wissenschaft, Technik und Digitalisierung','Bilim, teknoloji, dijitalleşme ve günlük hayata etkisi'],
+    ['Mobilität, Migration und Interkulturalität','Hareketlilik, göç, kültürlerarası deneyim ve yurt dışı yaşam'],
+    ['Gesundheitssystem, Stress und Prävention','Sağlık sistemi, stres yönetimi, ruh sağlığı ve korunma'],
+    ['Argumentieren und Diskutieren','Artı-eksi tartma, itiraz etme ve uzlaşma']
+  ]
+};
+const folder=(title,sub,body,open=false)=>`<details class="folder"${open?' open':''}><summary><span>${esc(title)} <span class="muted">${esc(sub)}</span></span></summary><div class="folder-body">${body}</div></details>`;
 const LES={};
 async function getLesson(id){if(!LES[id]){const r=await fetch('lessons/'+id+'.json');if(!r.ok)throw new Error('HTTP '+r.status);LES[id]=await r.json()}return LES[id]}
 const fmt=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
 const best=id=>conf().drills?.[id];
 function lessons(){v={name:'lessons'};app.innerHTML=`<h1>Konu anlatımı</h1>${nav('lessons')}
-  ${LESSONS.map(([id,t,d])=>`<button class="deck" data-lesson="${id}"><span class="name"><b>${t}</b><span class="muted">${esc(d)}</span></span><span class="muted">Oku ›</span></button>`).join('')}
-  ${soonList(SOON_LESSONS)}`}
+  ${['a1','a2','b1'].map((l,i)=>{const g=GRAMMAR_BY_LEVEL[l];const body=g.active.map(([id,t,d])=>`<button class="deck" data-lesson="${id}"><span class="name"><b>${t}</b><span class="muted">${esc(d)}</span></span><span class="muted">Oku ›</span></button>`).join('')+soonList(g.soon);return folder(LNAME[l],LVL_SUB[l].split(' — ')[1]+' · '+(g.active.length+g.soon.length)+' konu',body,i===0)}).join('')}`}
 function drills(){v={name:'drills'};app.innerHTML=`<h1>Alıştırmalar</h1>${nav('drills')}
-  ${LESSONS.map(([id,t])=>{const b=best(id);return`<button class="deck" data-quiz="${id}"><span class="name"><b>${t}</b><span class="muted">10 soru${b?` · en iyi: ${b.best}/10`:''}</span></span><span class="muted">Başla ›</span></button>`}).join('')}
-  ${soonList([['Boşluk doldurma','Cümlede eksik kelimeyi bul'],['Metin eşleştirme','Kısa metinleri doğru başlık ya da cevapla eşleştir'],...SOON_LESSONS])}`}
+  ${['a1','a2','b1'].map((l,i)=>{const g=GRAMMAR_BY_LEVEL[l];const body=g.active.map(([id,t])=>{const b=best(id);return`<button class="deck" data-quiz="${id}"><span class="name"><b>${t}</b><span class="muted">10 soru${b?` · en iyi: ${b.best}/10`:''}</span></span><span class="muted">Başla ›</span></button>`}).join('')+soonList(g.soon);return folder(LNAME[l],LVL_SUB[l].split(' — ')[1]+' · '+(g.active.length+g.soon.length)+' konu',body,i===0)}).join('')}
+  <h3>Genel alıştırmalar</h3>${soonList([['Boşluk doldurma','Cümlede eksik kelimeyi bul'],['Metin eşleştirme','Kısa metinleri doğru başlık ya da cevapla eşleştir']])}`}
+function themes(){v={name:'themes'};app.innerHTML=`<h1>Temalar</h1>${nav('themes')}
+  ${['a1','a2','b1'].map((l,i)=>folder(LNAME[l],LVL_SUB[l].split(' — ')[1]+' · '+THEMES_BY_LEVEL[l].length+' tema',soonList(THEMES_BY_LEVEL[l]),i===0)).join('')}`}
 function exams(){v={name:'exams'};app.innerHTML=`<h1>Sınavlar</h1>${nav('exams')}${soonList([['Goethe-Zertifikat','Lesen, Hören, Schreiben, Sprechen soru tipleri'],['ÖSD','Österreichisches Sprachdiplom soru tipleri'],['TOEFL','Reading, Listening soru tipleri']])}`}
 async function lesson(){
   const id=v.lesson;let L;
@@ -345,5 +410,9 @@ addEventListener('keydown',e=>{
 
 save();purgeOld();
 loadData().then(()=>{render();if(sb)sb.auth.getSession().then(({data})=>{user=data.session?.user||null;if(user)sync();else if(v.name==='home')home()})});
-if('serviceWorker' in navigator&&isSecureContext)navigator.serviceWorker.register('sw.js').catch(()=>{});
+if('serviceWorker' in navigator&&isSecureContext){
+  let reloaded=false;
+  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!reloaded){reloaded=true;location.reload()}});
+  navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
 }
