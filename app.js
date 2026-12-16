@@ -126,6 +126,27 @@ function overview(){
   <div class="row"><button data-go="browse">Kartlara göz at</button>${id.startsWith('lvl-')||id==='mix'?'':'<button data-add="1">Kart ekle</button><button id="deldeck">Desteyi sil</button>'}</div>`;
 }
 function study(){
+  if(v.queue!=null){
+    const lbl=['Yeniden','Kısmen','Tamam'][v.studyFilter];
+    const top=`<div class="bar"><button data-filter="${v.studyFilter}">‹ ${lbl}</button><span class="muted">${Math.min(v.qi+1,v.queue.length)} / ${v.queue.length}</span><button id="undo" ${undo?'':'disabled'}>Geri al</button></div>`;
+    if(v.qi>=v.queue.length){
+      app.innerHTML=top+`<div class="card"><div class="word">Grup tamamlandı</div><p class="muted">Bu gruptaki ${v.queue.length} kartı çalıştın.</p><div class="row"><button class="main" data-filter="${v.studyFilter}">Listeye dön</button><button data-go="overview">Desteye dön</button></div></div>`;
+      return;
+    }
+    if(!v.cur||v.cur.done)v.cur={card:v.queue[v.qi],q:'custom',open:false};
+    const w=v.cur.card,now=Date.now(),C=conf(),p=prog(w.id),labs=label(p,now,C),open=v.cur.open;
+    app.innerHTML=top+`<div class="card ${p?.leech?'leech':''}">
+      <div class="word">${wordHTML(w)}</div>
+      ${w.pos?`<div class="muted pos">${esc(w.pos)}${open&&w.pl&&w.pl!=='-'?' · çoğul: die '+esc(w.pl):''}</div>`:''}
+      <button class="say" data-say="${esc((w.art?w.art+' ':'')+w.de)}" aria-label="Kelimeyi dinle">Dinle</button>
+      ${open?`<hr><div class="mean">${esc(w.tr)}</div>
+      ${w.ex?`<p class="ex"><button class="say sm" data-say="${esc(w.ex)}" aria-label="Cümleyi dinle">Dinle</button> ${esc(w.ex)}<br><span class="muted">${esc(w.exTr)}</span></p>`:''}
+      ${w.tip?`<p class="tip">${esc(w.tip)}</p>`:''}${p?.leech?'<p class="tip">Bu kart çok unutuldu (sülük). Örnek cümleyi yüksek sesle oku, kendi cümleni kur.</p>':''}`:''}
+    </div>
+    ${open?`<div class="rate">${[['Yeniden',0],['Kısmen',1],['Tamam',2]].map(([n,r])=>`<button data-rate="${r}" class="r${r}">${n}<small>${labs[r]}</small></button>`).join('')}</div>`
+    :`<div class="rate one"><button class="main" id="show">Cevabı göster</button></div>`}`;
+    return;
+  }
   const cards=v.cards||(v.cards=deckCards(v.deck)),now=Date.now(),C=conf(),done=doneToday(cards,dayOf(now,C));
   if(!v.cur||v.cur.done){const n=next(cards,prog,now,C,done,shown);v.cur=n.card?{card:n.card,q:n.q,open:false}:{wait:n.wait}}
   const c=counts(cards,prog,now,C,done),q=v.cur.q;
@@ -155,12 +176,14 @@ function rate(r){
   const n=answer(before,r,now,C,Math.random);
   if(before?.t==='review'||was==='review')n.rv=dayOf(now,C);
   n.lastR=r;
-  undo={id:w.id,before,item:S.items['p:'+w.id]?{...S.items['p:'+w.id]}:null};
+  undo={id:w.id,before,item:S.items['p:'+w.id]?{...S.items['p:'+w.id]}:null,qi:v.queue!=null?v.qi:null};
+  if(v.queue!=null)v.qi++;
   put('prog','p:'+w.id,n);shown++;v.cur={done:true};study();
 }
 function doUndo(){
   if(!undo)return;
   if(undo.before)put('prog','p:'+undo.id,undo.before);else del('p:'+undo.id);
+  if(v.queue!=null&&undo.qi!=null){v.qi=undo.qi;const w=v.queue[v.qi];undo=null;shown=Math.max(0,shown-1);v.cur={card:w,q:'custom',open:true};study();return}
   const w=v.cards.find(c=>c.id===undo.id);undo=null;shown=Math.max(0,shown-1);
   v.cur={card:w,q:prog(w.id)?.t==='review'?'review':prog(w.id)?'learn':'new',open:true};study();
 }
@@ -175,6 +198,7 @@ function browse(){
   app.innerHTML=`<div class="bar"><button data-go="overview">‹ ${esc(deckName(v.deck))}</button></div>
   <input id="q" placeholder="Ara (Almanca ya da Türkçe)" value="${esc(v.q||'')}" autocapitalize="off">
   <div class="fpills">${pills}</div>
+  ${f!=null&&base.length?`<button class="main big" data-studyf="${f}">${['Yeniden','Kısmen','Tamam'][f]} kartlarını çalış (${base.length})</button>`:''}
   <p class="muted">${filtered.length} kart${filtered.length>200?' (ilk 200 gösteriliyor)':''}</p>
   ${list.length?`<table class="list"><tbody>${list.map(c=>`<tr><td><b>${wordHTML(c)}</b><br><span class="muted">${esc(c.tr)}</span></td><td class="muted">${due(c)}</td>${c.custom?`<td><button data-edit="${esc(c.id)}">Düzenle</button></td>`:''}</tr>`).join('')}</tbody></table>`:'<p class="muted">Bu grupta henüz kart yok.</p>'}`;
 }
@@ -369,6 +393,7 @@ app.addEventListener('click',async e=>{
   if(ds.auth){v={name:'login',mode:ds.auth,deck:v.deck};login();return}
   if(ds.filter!=null){v={name:'browse',deck:v.deck,filter:+ds.filter,q:''};window.scrollTo(0,0);browse();return}
   if(ds.bfilter!=null){v.filter=ds.bfilter==='all'?null:+ds.bfilter;browse();return}
+  if(ds.studyf!=null){const f=+ds.studyf,queue=deckCards(v.deck).filter(c=>lastRating(prog(c.id))===f);if(!queue.length){toast('Bu grupta kart yok.');return}undo=null;v={name:'study',deck:v.deck,studyFilter:f,queue,qi:0,cur:null};window.scrollTo(0,0);study();return}
   if(ds.go){const keep={deck:v.deck,q:v.q,lesson:v.lesson};v={name:ds.go,...(['overview','study','browse','opts','login','lesson'].includes(ds.go)?keep:{})};if(ds.go==='study'){v.cards=null;v.cur=null;shown=0;undo=null}render()}
   else if(ds.open){v={name:'overview',deck:ds.open};render()}
   else if(ds.add){v={name:'edit',deck:v.deck};render()}
