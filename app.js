@@ -12,13 +12,17 @@ try{const s=JSON.parse(localStorage.getItem(LK)||'null');if(s)S={...S,...s}}catc
 const save=()=>{try{localStorage.setItem(LK,JSON.stringify(S))}catch(e){toast('Cihaza kaydedilemedi: '+e.message)}};
 const live=kind=>Object.values(S.items).filter(i=>i.kind===kind&&!i.del).map(i=>i.data);
 const prog=id=>{const i=S.items['p:'+id];return i&&!i.del?i.data:null};
-const conf=()=>({...DEFAULTS,...(S.items.cfg&&!S.items.cfg.del?S.items.cfg.data:{})});
+// Günlük yeni kart ve tekrar sınırı yok: isteyen istediği kadar çalışır.
+const conf=()=>({...DEFAULTS,...(S.items.cfg&&!S.items.cfg.del?S.items.cfg.data:{}),newPerDay:Infinity,revPerDay:Infinity});
 function put(kind,id,data,upd=Date.now()){S.items[id]={id,kind,data,upd,del:false,dirty:true};save();soon()}
 function del(id){const i=S.items[id];if(!i)return;S.items[id]={...i,upd:Date.now(),del:true,dirty:true};save();soon()}
 
 // Eski sürümdeki kartların ilerlemesini yeni biçime taşı (bir kez).
 for(const c of live('card'))if(c.seen!=null&&!S.items['p:'+c.id])
   S.items['p:'+c.id]={id:'p:'+c.id,kind:'prog',data:{t:'review',ivl:c.ivl||1,ease:c.ease||2.5,due:c.due??dayOf(Date.now()),reps:c.reps||1,lapses:c.lapses||0,first:c.seen},upd:1,del:false,dirty:true};
+
+// Eski 60 kelimelik "Almanca başlangıç" destesi A1'e dahil oldu; kullanıcının isteğiyle siliniyor (tüm cihazlarda).
+function purgeOld(){const d=S.items['de-start'];if(!d||d.del)return;for(const c of live('card'))if(c.deck==='de-start'){del(c.id);if(S.items['p:'+c.id])del('p:'+c.id)}del('de-start')}
 
 // --- Kelime verisi (data/*.json, telefonda önbellekte)
 let INDEX={},WORDS={};
@@ -52,7 +56,7 @@ async function sync(){
       for(const r of data){if(merge(S.items[r.id],r))S.items[r.id]={id:r.id,kind:r.kind,data:r.data,upd:r.upd,del:r.del,dirty:false};S.lastSrv=r.srv}
       if(data.length<1000)break;
     }
-    S.lastSync=Date.now();save();
+    S.lastSync=Date.now();save();purgeOld();
   }catch(e){syncErr=e.message||String(e)}
   finally{syncing=false}
   if(!['study','edit','opts','login'].includes(v.name))render();
@@ -81,7 +85,7 @@ const nav=tab=>`<nav class="tabs">${[['home','Kartlar'],['drills','Alıştırmal
 const ago=ms=>{const m=Math.round((Date.now()-ms)/6e4);return m<1?'az önce':m<60?m+' dk önce':m<1440?Math.round(m/60)+' sa önce':Math.round(m/1440)+' gün önce'};
 function syncLine(){
   if(!sb)return`<div class="sync"><span class="muted">Eşitleme kapalı: kartlar sadece bu cihazda.</span></div>`;
-  if(!user)return`<div class="sync"><span class="muted">İlerleme sadece bu cihazda.</span><button data-go="login">Giriş yap</button></div>`;
+  if(!user)return`<div class="sync"><span class="muted">İlerleme sadece bu cihazda.</span><span class="row"><button data-auth="in">Giriş yap</button><button class="main" data-auth="up">Hesap oluştur</button></span></div>`;
   const pend=Object.values(S.items).filter(i=>i.dirty).length;
   const st=syncing?'Eşitleniyor…':syncErr?'Eşitlenemedi: '+syncErr:!navigator.onLine?`Çevrimdışı${pend?` · ${pend} değişiklik bekliyor`:''}`:S.lastSync?'Eşitlendi, '+ago(S.lastSync):'Henüz eşitlenmedi';
   return`<div class="sync"><span class="muted">${esc(st)}</span><button data-go="login">Hesap</button></div>`;
@@ -174,10 +178,8 @@ function edit(){
 function opts(){
   const C=conf();
   app.innerHTML=`<div class="bar"><button data-go="${v.deck?'overview':'home'}">‹ Geri</button></div><h2>Çalışma ayarları</h2>
-  <p class="sub">Anki'nin varsayılan ayarları. Tüm destelerde geçerli.</p>
+  <p class="sub">Anki'nin varsayılan ayarları, tüm destelerde geçerli. Günlük kart sınırı yok.</p>
   <form id="optsform">
-  <label>Günlük yeni kart<input id="o-new" type="number" min="0" max="9999" value="${C.newPerDay}"></label>
-  <label>Günlük en fazla tekrar<input id="o-rev" type="number" min="0" max="9999" value="${C.revPerDay}"></label>
   <label>Öğrenme adımları (dakika, boşlukla)<input id="o-learn" value="${C.learn.join(' ')}"></label>
   <label>Yeniden öğrenme adımları (dakika)<input id="o-relearn" value="${C.relearn.join(' ')}"></label>
   <label>Mezuniyet aralığı (gün)<input id="o-grad" type="number" min="1" value="${C.gradIvl}"></label>
@@ -185,17 +187,27 @@ function opts(){
   <div class="row"><button class="main">Kaydet</button><button type="button" id="reset">Anki varsayılanlarına dön</button></div></form>`;
 }
 function login(){
-  v={name:'login',step:v.step,deck:v.deck};
+  v={name:'login',mode:v.mode||'in',step:v.step,deck:v.deck};
   if(!sb){home();return}
   if(user){app.innerHTML=`<div class="bar"><button data-go="home">‹ Desteler</button></div><h2>Hesap</h2><p class="sub">${esc(user.email)}</p>
     <p>${esc(syncErr?'Son eşitleme hatası: '+syncErr:S.lastSync?'Son eşitleme '+ago(S.lastSync):'Henüz eşitlenmedi')}</p>
     <div class="row"><button class="main" id="syncnow">Şimdi eşitle</button><button id="logout">Çıkış yap</button></div>
     <p class="note">Çıkış yapınca kartlar bu cihazda kalır.</p>`;return}
-  app.innerHTML=`<div class="bar"><button data-go="home">‹ Desteler</button></div><h2>Giriş yap</h2>
-  <p class="sub">${v.step==='sent'?'E-postana bir onay bağlantısı gönderildi. Bağlantıya dokun (hangi tarayıcıda açıldığı önemli değil), sonra buradan giriş yap.':'İlk kez mi? E-posta ve yeni bir şifre yazıp "Hesap oluştur"a dokun.'}</p>
-  <form id="authform"><label>E-posta<input id="email" type="email" autocomplete="email" autocapitalize="off" required value="${esc(S.email||'')}"></label>
-  <label>Şifre<input id="pw" type="password" autocomplete="current-password" minlength="6" required></label>
-  <div class="row"><button class="main" name="in">Giriş yap</button><button name="up">Hesap oluştur</button></div></form>`;
+  const up=v.mode==='up',tabs=`<div class="seg"><button data-auth="in" class="${up?'':'on'}">Giriş yap</button><button data-auth="up" class="${up?'on':''}">Hesap oluştur</button></div>`;
+  if(v.step==='sent'){app.innerHTML=`<div class="bar"><button data-go="home">‹ Desteler</button></div>
+    <div class="authbox up done"><h2>Hesabın oluşturuldu</h2><p><b>${esc(S.email)}</b> adresine bir onay e-postası gönderdik.</p>
+    <ol><li>E-postadaki <b>Confirm your mail</b> bağlantısına dokun (Safari'de açılması sorun değil).</li><li>Sonra buraya dön ve aynı e-posta ve şifreyle giriş yap.</li></ol>
+    <p class="muted">E-posta birkaç dakikada gelmezse spam klasörüne bak.</p>
+    <button class="main big" data-auth="in">Giriş yap</button></div>`;return}
+  app.innerHTML=`<div class="bar"><button data-go="home">‹ Desteler</button></div>${tabs}
+  <div class="authbox ${up?'up':'in'}">
+  <h2>${up?'Yeni hesap oluştur':'Tekrar hoş geldin'}</h2>
+  <p class="sub">${up?'Kartların ve ilerlemen bu hesapta saklanır; telefonda, iPad\'de ve bilgisayarda aynı olur.':'Hesabınla giriş yap, ilerlemen bütün cihazlarında aynı olsun.'}</p>
+  <form id="authform" data-mode="${up?'up':'in'}"><label>E-posta<input id="email" type="email" autocomplete="email" autocapitalize="off" required value="${esc(S.email||'')}"></label>
+  <label>${up?'Yeni şifre (en az 6 karakter)':'Şifre'}<input id="pw" type="password" autocomplete="${up?'new-password':'current-password'}" minlength="6" required></label>
+  ${up?'<label>Yeni şifre (tekrar)<input id="pw2" type="password" autocomplete="new-password" minlength="6" required></label>':''}
+  <button class="main big">${up?'Hesabımı oluştur':'Giriş yap'}</button></form>
+  <p class="muted">${up?'Zaten hesabın var mı? <button class="link" data-auth="in">Giriş yap</button>':'Hesabın yok mu? <button class="link" data-auth="up">Hesap oluştur</button>'}</p></div>`;
 }
 const soonList=(title,items)=>`<header><h1>${title}</h1></header>${nav(title==='Alıştırmalar'?'drills':'exams')}
   ${items.map(([n,d])=>`<div class="deck off"><span class="name"><b>${n}</b><span class="muted">${d}</span></span><span class="soon">Yakında</span></div>`).join('')}`;
@@ -208,6 +220,7 @@ function say(t){try{const u=new SpeechSynthesisUtterance(t);u.lang='de-DE';const
 app.addEventListener('click',async e=>{
   const b=e.target.closest('button');if(!b)return;const ds=b.dataset;
   if(ds.say!=null){say(ds.say);return}
+  if(ds.auth){v={name:'login',mode:ds.auth,deck:v.deck};login();return}
   if(ds.go){const keep={deck:v.deck,q:v.q};v={name:ds.go,...(['overview','study','browse','opts','login'].includes(ds.go)?keep:{})};if(ds.go==='study'){v.cards=null;v.cur=null;shown=0;undo=null}render()}
   else if(ds.open){v={name:'overview',deck:ds.open};render()}
   else if(ds.add){v={name:'edit',deck:v.deck};render()}
@@ -238,19 +251,19 @@ app.addEventListener('submit',async e=>{
   if(e.target.id==='optsform'){
     const num=(i,d)=>{const x=parseInt(g(i),10);return x>=0?x:d},steps=(i,d)=>{const a=g(i).split(/[\s,]+/).map(Number).filter(x=>x>0);return a.length?a:d};
     const D=DEFAULTS;
-    put('cfg','cfg',{...(S.items.cfg?.data||{}),newPerDay:num('o-new',D.newPerDay),revPerDay:num('o-rev',D.revPerDay),learn:steps('o-learn',D.learn),relearn:g('o-relearn')?steps('o-relearn',D.relearn):[],gradIvl:Math.max(1,num('o-grad',D.gradIvl)),easyIvl:Math.max(1,num('o-easy',D.easyIvl))});
+    put('cfg','cfg',{...(S.items.cfg?.data||{}),learn:steps('o-learn',D.learn),relearn:g('o-relearn')?steps('o-relearn',D.relearn):[],gradIvl:Math.max(1,num('o-grad',D.gradIvl)),easyIvl:Math.max(1,num('o-easy',D.easyIvl))});
     toast('Kaydedildi.');v={name:v.deck?'overview':'home',deck:v.deck};render();
   }
   if(e.target.id==='authform'){
-    const email=g('email'),password=document.getElementById('pw').value,up=e.submitter?.name==='up';
+    const email=g('email'),password=document.getElementById('pw').value,up=e.target.dataset.mode==='up';
+    if(up&&password!==document.getElementById('pw2').value){toast('Şifreler aynı değil.');return}
     S.email=email;save();
-    e.target.querySelectorAll('button').forEach(x=>x.disabled=true);
+    const btn=e.target.querySelector('button.main');btn.disabled=true;btn.textContent=up?'Oluşturuluyor…':'Giriş yapılıyor…';
     const{data,error}=up?await sb.auth.signUp({email,password,options:{emailRedirectTo:location.origin+location.pathname}}):await sb.auth.signInWithPassword({email,password});
-    e.target.querySelectorAll('button').forEach(x=>x.disabled=false);
-    if(error){toast(/confirm/i.test(error.message)?'Önce e-postadaki onay bağlantısına dokun.':/invalid/i.test(error.message)?'E-posta ya da şifre yanlış.':error.message);return}
+    if(error){btn.disabled=false;btn.textContent=up?'Hesabımı oluştur':'Giriş yap';toast(/confirm/i.test(error.message)?'Önce e-postadaki onay bağlantısına dokun.':/invalid/i.test(error.message)?'E-posta ya da şifre yanlış.':/already/i.test(error.message)?'Bu e-postayla zaten bir hesap var. Giriş yap.':error.message);return}
     if(!data.session){v={name:'login',step:'sent'};login();return}
     if(S.uid!==data.user.id){S.lastSrv=null;S.uid=data.user.id;save()}   // başka hesap: baştan çek
-    user=data.user;v={name:'home'};home();sync();
+    user=data.user;v={name:'home'};home();sync();toast(up?'Hesabın oluşturuldu, giriş yapıldı.':'Giriş yapıldı.');
   }
 });
 addEventListener('keydown',e=>{
@@ -262,7 +275,7 @@ addEventListener('keydown',e=>{
   else if(e.key==='z'&&(e.ctrlKey||e.metaKey))doUndo();
 });
 
-save();
+save();purgeOld();
 loadData().then(()=>{render();if(sb)sb.auth.getSession().then(({data})=>{user=data.session?.user||null;if(user)sync();else if(v.name==='home')home()})});
 if('serviceWorker' in navigator&&isSecureContext)navigator.serviceWorker.register('sw.js').catch(()=>{});
 }

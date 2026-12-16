@@ -66,6 +66,13 @@ form{display:grid;gap:12px}
 label{display:grid;gap:4px;font-weight:600;font-size:15px}
 .note{font-size:13px;color:var(--gray);margin-top:24px}
 .sync{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:24px;padding-top:16px;border-top:1px solid var(--line);font-size:15px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:var(--well);border-radius:14px;padding:4px;margin-bottom:12px}
+.seg button{border:0;background:none}.seg .on{background:var(--bg);box-shadow:0 1px 3px #0002}
+.authbox{border-radius:20px;padding:20px;border:1px solid var(--line)}
+.authbox.up{border:2px solid var(--new);background:light-dark(#f2f6ff,#141b2b)}
+.authbox.up h2{color:var(--new)}.authbox.done{border-color:var(--rev);background:light-dark(#effaf4,#122019)}.authbox.done h2{color:var(--rev)}
+.authbox ol{padding-left:20px}
+.link{border:0;background:none;padding:0 4px;min-height:auto;color:var(--new);text-decoration:underline}
 .toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:15px;max-width:90vw}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>

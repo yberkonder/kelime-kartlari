@@ -3,7 +3,7 @@
 (function (root) {
   const MIN = 60000, DAY = 86400000;
   const DEFAULTS = {
-    newPerDay: 20, revPerDay: 200,
+    newPerDay: Infinity, revPerDay: Infinity,   // günlük sınır yok (Anki'de 20 / 200)
     learn: [1, 10], relearn: [10],          // dakika
     gradIvl: 1, easyIvl: 4,                  // gün
     startEase: 2.5, easyBonus: 1.3, hardFactor: 1.2, ivlMod: 1, lapseMult: 0,
