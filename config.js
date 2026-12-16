@@ -4,5 +4,5 @@
 // service_role (secret) key'i ASLA buraya yazma.
 window.KARTLAR_CONFIG = {
   supabaseUrl: "https://tcinocwcqiuoilqpextc.supabase.co",
-  supabaseAnonKey: ""
+  supabaseAnonKey: "sb_publishable_wgOb2euRHmXHF0AjYvE_2Q_1l5DjkRj"
 };
