@@ -1,7 +1,7 @@
 // Uygulama dosyalarını önbellekte tutar: internet yokken de açılır.
 // Dosyalardan birini değiştirince VERSION'ı artır, telefonlar yeni sürümü alsın.
-const VERSION = "kartlar-v1";
-const SB = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js";
+const VERSION = "kartlar-v2";
+const SB = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js";
 const FILES = ["./", "index.html", "config.js", "words.json", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png", SB];
 
 self.addEventListener("install", e => {
