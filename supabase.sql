@@ -3,7 +3,7 @@
 create table if not exists public.items (
   user_id uuid not null default auth.uid() references auth.users (id) on delete cascade,
   id      text not null,
-  kind    text not null check (kind in ('deck', 'card')),
+  kind    text not null check (kind in ('deck', 'card', 'prog', 'cfg')),
   data    jsonb not null,
   upd     bigint not null,          -- değişikliğin cihazdaki zamanı (ms)
   del     boolean not null default false,
