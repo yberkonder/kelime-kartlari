@@ -125,6 +125,20 @@ function overview(){
   <p class="muted">${cards.length} kart · ${seen} görüldü · ${mature} kalıcı (21+ gün)</p>
   <div class="row"><button data-go="browse">Kartlara göz at</button>${id.startsWith('lvl-')||id==='mix'?'':'<button data-add="1">Kart ekle</button><button id="deldeck">Desteyi sil</button>'}</div>`;
 }
+function studyBody(top,w,now,C,open){
+  const p=prog(w.id),labs=label(p,now,C);
+  app.innerHTML=top+`<div class="card ${p?.leech?'leech':''} ${open?'swipeable':''}">
+    <div class="sbadge" aria-hidden="true"></div>
+    <div class="word">${wordHTML(w)}</div>
+    ${w.pos?`<div class="muted pos">${esc(w.pos)}${open&&w.pl&&w.pl!=='-'?' · çoğul: die '+esc(w.pl):''}</div>`:''}
+    <button class="say" data-say="${esc((w.art?w.art+' ':'')+w.de)}" aria-label="Kelimeyi dinle">Dinle</button>
+    ${open?`<hr><div class="mean">${esc(w.tr)}</div>
+    ${w.ex?`<p class="ex"><button class="say sm" data-say="${esc(w.ex)}" aria-label="Cümleyi dinle">Dinle</button> ${esc(w.ex)}<br><span class="muted">${esc(w.exTr)}</span></p>`:''}
+    ${w.tip?`<p class="tip">${esc(w.tip)}</p>`:''}${p?.leech?'<p class="tip">Bu kart çok unutuldu (sülük). Örnek cümleyi yüksek sesle oku, kendi cümleni kur.</p>':''}`:''}
+  </div>
+  ${open?`<div class="rate">${[['Yeniden',0],['Kısmen',1],['Tamam',2]].map(([n,r])=>`<button data-rate="${r}" class="r${r}">${n}<small>${labs[r]}</small></button>`).join('')}</div><p class="muted sw-hint">← Yeniden · ↑ Kısmen · Tamam →</p>`
+  :`<div class="rate one"><button class="main" id="show">Cevabı göster</button></div>`}`;
+}
 function study(){
   if(v.queue!=null){
     const lbl=['Yeniden','Kısmen','Tamam'][v.studyFilter];
@@ -134,17 +148,7 @@ function study(){
       return;
     }
     if(!v.cur||v.cur.done)v.cur={card:v.queue[v.qi],q:'custom',open:false};
-    const w=v.cur.card,now=Date.now(),C=conf(),p=prog(w.id),labs=label(p,now,C),open=v.cur.open;
-    app.innerHTML=top+`<div class="card ${p?.leech?'leech':''}">
-      <div class="word">${wordHTML(w)}</div>
-      ${w.pos?`<div class="muted pos">${esc(w.pos)}${open&&w.pl&&w.pl!=='-'?' · çoğul: die '+esc(w.pl):''}</div>`:''}
-      <button class="say" data-say="${esc((w.art?w.art+' ':'')+w.de)}" aria-label="Kelimeyi dinle">Dinle</button>
-      ${open?`<hr><div class="mean">${esc(w.tr)}</div>
-      ${w.ex?`<p class="ex"><button class="say sm" data-say="${esc(w.ex)}" aria-label="Cümleyi dinle">Dinle</button> ${esc(w.ex)}<br><span class="muted">${esc(w.exTr)}</span></p>`:''}
-      ${w.tip?`<p class="tip">${esc(w.tip)}</p>`:''}${p?.leech?'<p class="tip">Bu kart çok unutuldu (sülük). Örnek cümleyi yüksek sesle oku, kendi cümleni kur.</p>':''}`:''}
-    </div>
-    ${open?`<div class="rate">${[['Yeniden',0],['Kısmen',1],['Tamam',2]].map(([n,r])=>`<button data-rate="${r}" class="r${r}">${n}<small>${labs[r]}</small></button>`).join('')}</div>`
-    :`<div class="rate one"><button class="main" id="show">Cevabı göster</button></div>`}`;
+    studyBody(top,v.cur.card,Date.now(),conf(),v.cur.open);
     return;
   }
   const cards=v.cards||(v.cards=deckCards(v.deck)),now=Date.now(),C=conf(),done=doneToday(cards,dayOf(now,C));
@@ -158,17 +162,7 @@ function study(){
     if(m)clearTimeout(v.wt),v.wt=setTimeout(()=>{if(v.name==='study'){v.cur=null;study()}},Math.min(v.cur.wait-now+500,60000));
     return;
   }
-  const p=prog(w.id),labs=label(p,now,C),open=v.cur.open;
-  app.innerHTML=top+`<div class="card ${p?.leech?'leech':''}">
-    <div class="word">${wordHTML(w)}</div>
-    ${w.pos?`<div class="muted pos">${esc(w.pos)}${open&&w.pl&&w.pl!=='-'?' · çoğul: die '+esc(w.pl):''}</div>`:''}
-    <button class="say" data-say="${esc((w.art?w.art+' ':'')+w.de)}" aria-label="Kelimeyi dinle">Dinle</button>
-    ${open?`<hr><div class="mean">${esc(w.tr)}</div>
-    ${w.ex?`<p class="ex"><button class="say sm" data-say="${esc(w.ex)}" aria-label="Cümleyi dinle">Dinle</button> ${esc(w.ex)}<br><span class="muted">${esc(w.exTr)}</span></p>`:''}
-    ${w.tip?`<p class="tip">${esc(w.tip)}</p>`:''}${p?.leech?'<p class="tip">Bu kart çok unutuldu (sülük). Örnek cümleyi yüksek sesle oku, kendi cümleni kur.</p>':''}`:''}
-  </div>
-  ${open?`<div class="rate">${[['Yeniden',0],['Kısmen',1],['Tamam',2]].map(([n,r])=>`<button data-rate="${r}" class="r${r}">${n}<small>${labs[r]}</small></button>`).join('')}</div>`
-  :`<div class="rate one"><button class="main" id="show">Cevabı göster</button></div>`}`;
+  studyBody(top,w,now,C,v.cur.open);
 }
 function rate(r){
   const w=v.cur?.card;if(!w||!v.cur.open)return;
@@ -449,6 +443,47 @@ addEventListener('keydown',e=>{
   else if(v.cur.open&&e.key==='3')rate(2);
   else if(e.key==='z'&&(e.ctrlKey||e.metaKey))doUndo();
 });
+
+let sw=null;
+const swReset=s=>{s.el.style.transition='transform .2s ease-out';s.el.style.transform='';s.el.classList.remove('dragging','sw-r','sw-l','sw-u');s.badge.textContent='';};
+app.addEventListener('pointerdown',e=>{
+  if(sw||v.name!=='study'||!v.cur?.open||e.target.closest('button'))return;
+  const el=e.target.closest('.card.swipeable');if(!el)return;
+  sw={el,badge:el.querySelector('.sbadge'),id:e.pointerId,x0:e.clientX,y0:e.clientY,dx:0,dy:0,locked:false};
+  el.style.transition='none';el.classList.add('dragging');
+  el.setPointerCapture?.(e.pointerId);
+});
+app.addEventListener('pointermove',e=>{
+  if(!sw||sw.locked||e.pointerId!==sw.id)return;
+  const dx=e.clientX-sw.x0,rawY=e.clientY-sw.y0,dy=rawY>0?rawY*0.25:rawY;
+  sw.dx=dx;sw.dy=dy;
+  sw.el.style.transform=`translate3d(${dx}px,${dy}px,0) rotate(${(dx*0.04).toFixed(2)}deg)`;
+  sw.el.classList.remove('sw-r','sw-l','sw-u');
+  if(Math.hypot(dx,dy)>25){
+    if(Math.abs(dx)>=Math.abs(dy)){
+      if(dx>0){sw.el.classList.add('sw-r');sw.badge.textContent='Tamam'}
+      else{sw.el.classList.add('sw-l');sw.badge.textContent='Yeniden'}
+    }else if(dy<0){sw.el.classList.add('sw-u');sw.badge.textContent='Kısmen'}
+    else sw.badge.textContent='';
+  }else sw.badge.textContent='';
+});
+app.addEventListener('pointerup',e=>{
+  if(!sw||sw.locked||e.pointerId!==sw.id)return;
+  const s=sw,{dx,dy}=s;
+  let r=null,fly='';
+  if(Math.abs(dx)>=Math.abs(dy)){
+    if(dx>=75){r=2;fly='translate3d(120vw,0,0) rotate(12deg)'}
+    else if(dx<=-75){r=0;fly='translate3d(-120vw,0,0) rotate(-12deg)'}
+  }else if(dy<=-70){r=1;fly='translate3d(0,-90vh,0)'}
+  if(r!=null){
+    s.locked=true;sw=null;
+    s.el.classList.remove('dragging');
+    s.el.style.transition='transform .16s ease-out, opacity .16s ease-out';
+    s.el.style.transform=fly;s.el.style.opacity='0';
+    setTimeout(()=>rate(r),150);
+  }else{swReset(s);sw=null}
+});
+app.addEventListener('pointercancel',e=>{if(!sw||e.pointerId!==sw.id)return;swReset(sw);sw=null;});
 
 save();purgeOld();
 loadData().then(()=>{render();if(sb)sb.auth.getSession().then(({data})=>{user=data.session?.user||null;if(user)sync();else if(v.name==='home')home()})});
