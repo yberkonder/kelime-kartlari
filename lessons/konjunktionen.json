@@ -1,0 +1,1075 @@
+{
+  "id": "konjunktionen",
+  "title": "Bağlaçlar",
+  "level": "A1–B1",
+  "intro": "Almancada bağlaçlar cümleleri birbirine bağlar, ama asıl zorluk anlamda değil kelime sırasındadır: bazı bağlaçlar sırayı değiştirmez, bazıları fiili cümle sonuna atar, bazıları da fiili hemen kendi arkasına çeker. Bu derste bağlaçları kelime sırasına göre 4 gruba ayırıp öğreniyoruz; böylece her bağlacı gördüğünde fiilin nereye gideceğini bileceksin.",
+  "sections": [
+    {
+      "h": "Büyük resim: fiil nerede?",
+      "p": [
+        "Bir bağlaç gördüğünde önce şunu sor: **fiil nereye gidecek?** Dört grup var:",
+        "1) **Bağlama bağlaçları** (und, aber, oder, denn, sondern): sıra değişmez. Bağlaç 'sıfırıncı yer'dedir, sayılmaz.",
+        "2) **Yan cümle bağlaçları** (weil, dass, wenn, ob...): fiil **cümlenin sonuna** gider.",
+        "3) **Bağlaç gibi kullanılan zarflar** (deshalb, trotzdem, dann...): 1. yerde durur, fiil hemen **arkasından** gelir (devrik cümle).",
+        "4) **İki parçalı bağlaçlar** (entweder … oder, weder … noch...): iki parça birlikte çalışır."
+      ],
+      "table": [
+        [
+          "Grup",
+          "Örnek bağlaçlar",
+          "Fiil nerede?"
+        ],
+        [
+          "Bağlama",
+          "und, aber, oder, denn, sondern",
+          "Normal sıra (özne + fiil)"
+        ],
+        [
+          "Yan cümle",
+          "weil, dass, wenn, ob, als, obwohl...",
+          "Cümlenin SONUNDA"
+        ],
+        [
+          "Zarf",
+          "deshalb, trotzdem, dann, außerdem...",
+          "Bağlacın hemen ARKASINDA"
+        ],
+        [
+          "İki parçalı",
+          "entweder … oder, je … desto...",
+          "Parçaya göre değişir"
+        ]
+      ]
+    },
+    {
+      "h": "1) Bağlama bağlaçları: ADUSO",
+      "p": [
+        "**ADUSO** kısaltmasını ezberle: **A**ber, **D**enn, **U**nd, **S**ondern, **O**der. Bu bağlaçlar iki ana cümleyi bağlar ve **kelime sırasını değiştirmez**: ikinci cümlede de önce özne, sonra fiil gelir. Bağlaçtan önce genelde virgül konur (und ve oder ile çoğu zaman gerekmez).",
+        "**aber** = ama, **sondern** = aksine / -değil, ...: **sondern** sadece olumsuz bir cümleden sonra gelir (nicht ..., sondern ...). **denn** = çünkü (sırayı değiştirmez!)."
+      ],
+      "ex": [
+        [
+          "Ich lerne Deutsch, und mein Bruder lernt Englisch.",
+          "Ben Almanca öğreniyorum ve kardeşim İngilizce öğreniyor."
+        ],
+        [
+          "Ich möchte kommen, aber ich habe keine Zeit.",
+          "Gelmek istiyorum ama zamanım yok."
+        ],
+        [
+          "Trinkst du Tee oder trinkst du Kaffee?",
+          "Çay mı içiyorsun kahve mi?"
+        ],
+        [
+          "Er bleibt zu Hause, denn er ist krank.",
+          "Evde kalıyor, çünkü hasta."
+        ],
+        [
+          "Das ist nicht mein Auto, sondern das Auto meiner Schwester.",
+          "Bu benim arabam değil, kız kardeşimin arabası."
+        ]
+      ],
+      "table": [
+        [
+          "Bağlaç",
+          "Anlam",
+          "Örnek"
+        ],
+        [
+          "und",
+          "ve",
+          "Ich koche, und er putzt."
+        ],
+        [
+          "aber",
+          "ama",
+          "Ich bin müde, aber ich arbeite."
+        ],
+        [
+          "oder",
+          "veya, ya da",
+          "Gehst du, oder bleibst du?"
+        ],
+        [
+          "denn",
+          "çünkü",
+          "Ich gehe, denn es ist spät."
+        ],
+        [
+          "sondern",
+          "aksine",
+          "Nicht heute, sondern morgen."
+        ]
+      ]
+    },
+    {
+      "h": "2) Yan cümle bağlaçları: fiil sona",
+      "p": [
+        "Bu bağlaçlardan sonra gelen cümle **yan cümledir** ve **çekimli fiil en sona** gider. Yan cümleyi ana cümleden her zaman **virgülle** ayır.",
+        "Başlıca yan cümle bağlaçları: **weil** (çünkü), **dass** (-diğini), **wenn** (-ince / eğer), **ob** (-ip -mediğini), **als** (-dığında, geçmişte tek sefer), **obwohl** (-e rağmen), **damit** (-sin diye), **bevor** (-meden önce), **nachdem** (-dıktan sonra), **während** (-ken), **bis** (-e kadar), **seit / seitdem** (-dığından beri), **sobald** (-r -mez), **falls** (-ması durumunda), **sodass** (öyle ki).",
+        "Soru sözcükleri (**wo, wann, warum, wie, was, wer...**) dolaylı soruda da yan cümle bağlacı gibi çalışır: fiil sona gider. 'Ich weiß nicht, **wann** er **kommt**.' Evet/hayır sorularında bağlaç **ob** olur."
+      ],
+      "ex": [
+        [
+          "Ich bleibe zu Hause, weil ich krank bin.",
+          "Hasta olduğum için evde kalıyorum."
+        ],
+        [
+          "Ich glaube, dass er morgen kommt.",
+          "Onun yarın geleceğini düşünüyorum."
+        ],
+        [
+          "Ich weiß nicht, warum sie nicht anruft.",
+          "Neden aramadığını bilmiyorum."
+        ],
+        [
+          "Er sagt, dass er gestern nach Hause gegangen ist.",
+          "Dün eve gittiğini söylüyor."
+        ]
+      ]
+    },
+    {
+      "h": "Yan cümlede ayrılabilen fiil, modal fiil ve Perfekt",
+      "p": [
+        "**Ayrılabilen fiiller** yan cümlede **ayrılmaz**, tek parça halinde en sonda durur: 'Er steht früh **auf**.' → 'Ich weiß, dass er früh **aufsteht**.'",
+        "**Modal fiil** varsa çekimli modal **en sonda** olur, ana fiil (mastar) ondan hemen önce gelir: 'Ich muss arbeiten.' → 'Ich bleibe nicht, weil ich arbeiten **muss**.'",
+        "**Perfekt** yan cümlede de iki parça kullanır; ama sıra tersine döner: **partizip + yardımcı fiil** ('..., dass er gegangen **ist**'). Çekimli olan yardımcı fiil (haben/sein) en sona gider.",
+        "Modal + ayrılabilen fiil: '..., ob du morgen **mitkommen kannst**.' Mastar önce, çekimli modal en son."
+      ],
+      "ex": [
+        [
+          "Ich weiß, dass er jeden Tag um sechs aufsteht.",
+          "Onun her gün altıda kalktığını biliyorum."
+        ],
+        [
+          "Ich komme nicht, weil ich arbeiten muss.",
+          "Çalışmam gerektiği için gelmiyorum."
+        ],
+        [
+          "Ich möchte wissen, ob du morgen mitkommen kannst.",
+          "Yarın bizimle gelip gelemeyeceğini bilmek istiyorum."
+        ],
+        [
+          "Sie sagt, dass sie das Buch gelesen hat.",
+          "Kitabı okuduğunu söylüyor."
+        ]
+      ],
+      "table": [
+        [
+          "Ana cümle",
+          "Yan cümle (fiil sonda)"
+        ],
+        [
+          "Er steht früh auf.",
+          "..., dass er früh aufsteht."
+        ],
+        [
+          "Ich muss arbeiten.",
+          "..., weil ich arbeiten muss."
+        ],
+        [
+          "Er ist gegangen.",
+          "..., dass er gegangen ist."
+        ],
+        [
+          "Du kannst mitkommen.",
+          "..., ob du mitkommen kannst."
+        ]
+      ]
+    },
+    {
+      "h": "Yan cümle başta gelirse: Fiil, Fiil",
+      "p": [
+        "Yan cümle cümlenin **başına** geçerse, bütün yan cümle ana cümlenin **1. yerini** doldurur. Bu yüzden ana cümle **fiille başlar**. Sonuç: iki fiil yan yana durur, virgülün iki yanında: **Fiil, Fiil**.",
+        "Kalıp: **Weil ich krank bin, bleibe ich zu Hause.** (bin, bleibe: virgülün iki yanında fiil.)",
+        "Sık yapılan hata: 'Weil ich krank bin, ich bleibe zu Hause.' Bu **yanlış**. Ana cümlede fiil 2. yerde olmak zorundadır; yan cümle 1. yer olduğu için fiil hemen gelir."
+      ],
+      "ex": [
+        [
+          "Weil ich krank bin, bleibe ich zu Hause.",
+          "Hasta olduğum için evde kalıyorum."
+        ],
+        [
+          "Wenn es regnet, gehen wir nicht spazieren.",
+          "Yağmur yağarsa yürüyüşe çıkmıyoruz."
+        ],
+        [
+          "Obwohl er müde ist, arbeitet er weiter.",
+          "Yorgun olmasına rağmen çalışmaya devam ediyor."
+        ],
+        [
+          "Nachdem wir gegessen hatten, sind wir spazieren gegangen.",
+          "Yemek yedikten sonra yürüyüşe çıktık."
+        ]
+      ]
+    },
+    {
+      "h": "3) Bağlaç gibi zarflar: fiil hemen arkasından",
+      "p": [
+        "**deshalb, deswegen, trotzdem, dann, danach, außerdem, sonst, also** gerçek bağlaç değildir, **zarftır**. Cümlede **1. yeri** doldururlar; bu yüzden fiil **2. yerde**, yani hemen arkalarında gelir. Özne fiilden sonra gelir (devrik cümle).",
+        "Genelde önceki cümleden **nokta ya da virgül** ile ayrılır: 'Es regnet. **Deshalb bleiben wir** zu Hause.'",
+        "Anlamları: **deshalb / deswegen** = bu yüzden; **trotzdem** = buna rağmen; **dann** = sonra, o zaman; **danach** = ondan sonra; **außerdem** = ayrıca; **sonst** = yoksa; **also** = o halde, demek ki."
+      ],
+      "ex": [
+        [
+          "Ich habe kein Geld, deshalb kaufe ich das Auto nicht.",
+          "Param yok, bu yüzden arabayı almıyorum."
+        ],
+        [
+          "Er ist krank. Trotzdem geht er zur Arbeit.",
+          "Hasta. Buna rağmen işe gidiyor."
+        ],
+        [
+          "Zuerst essen wir, danach gehen wir spazieren.",
+          "Önce yemek yiyoruz, sonra yürüyüşe çıkıyoruz."
+        ],
+        [
+          "Ich muss lernen, sonst bestehe ich die Prüfung nicht.",
+          "Çalışmalıyım, yoksa sınavı geçemem."
+        ]
+      ]
+    },
+    {
+      "h": "4) İki parçalı bağlaçlar",
+      "p": [
+        "İki parçalı bağlaçlar iki öğeyi birlikte bağlar: **entweder … oder** (ya ... ya da), **weder … noch** (ne ... ne de), **sowohl … als auch** (hem ... hem de), **nicht nur … sondern auch** (sadece ... değil, aynı zamanda), **je … desto** (ne kadar ... o kadar).",
+        "**weder … noch** kendi başına olumsuzdur, ayrıca **nicht** koymazsın. **je … desto** ile kullanılan iki cümlede: **je**'li cümlede fiil sonda, **desto**'lu cümlede fiil 2. yerde: 'Je mehr ich lerne, **desto besser verstehe** ich.'"
+      ],
+      "ex": [
+        [
+          "Ich trinke weder Kaffee noch Tee.",
+          "Ne kahve ne de çay içiyorum."
+        ],
+        [
+          "Sie spricht sowohl Deutsch als auch Englisch.",
+          "Hem Almanca hem İngilizce konuşuyor."
+        ],
+        [
+          "Er ist nicht nur klug, sondern auch freundlich.",
+          "Sadece zeki değil, aynı zamanda arkadaş canlısı."
+        ],
+        [
+          "Je mehr ich lerne, desto besser verstehe ich.",
+          "Ne kadar çok çalışırsam o kadar iyi anlıyorum."
+        ]
+      ]
+    },
+    {
+      "h": "weil / denn / deshalb: aynı anlam, üç sıra",
+      "p": [
+        "Üçü de nedeni anlatır. Anlam aynı, ama kelime sırası farklı. Bu karşılaştırma sınavlarda çok çıkar."
+      ],
+      "table": [
+        [
+          "Bağlaç",
+          "Grup",
+          "Fiil",
+          "Örnek"
+        ],
+        [
+          "weil",
+          "yan cümle",
+          "SONDA",
+          "Ich bleibe zu Hause, weil ich krank bin."
+        ],
+        [
+          "denn",
+          "bağlama",
+          "2. yerde (normal)",
+          "Ich bleibe zu Hause, denn ich bin krank."
+        ],
+        [
+          "deshalb",
+          "zarf",
+          "bağlacın hemen arkasında",
+          "Ich bin krank, deshalb bleibe ich zu Hause."
+        ]
+      ],
+      "ex": [
+        [
+          "Er lernt viel, weil er die Prüfung bestehen möchte.",
+          "Sınavı geçmek istediği için çok çalışıyor."
+        ],
+        [
+          "Er lernt viel, denn er möchte die Prüfung bestehen.",
+          "Çok çalışıyor, çünkü sınavı geçmek istiyor."
+        ],
+        [
+          "Er möchte die Prüfung bestehen, deshalb lernt er viel.",
+          "Sınavı geçmek istiyor, bu yüzden çok çalışıyor."
+        ]
+      ]
+    },
+    {
+      "h": "wenn / als / ob",
+      "p": [
+        "Türkçede üçü de 'eğer / -dığında / -ip -mediği' gibi karışabilir, ama Almancada işlevleri ayrıdır; üçünde de fiil sondadır.",
+        "**wenn**: şimdiki zaman ve gelecek ('Wenn ich Zeit habe...'), **tekrar eden** olaylar ('Immer wenn...') ve **koşul** (eğer).",
+        "**als**: geçmişte **tek seferlik** olay ('Als ich ein Kind war...').",
+        "**ob**: dolaylı **evet/hayır sorusu**; 'olup olmadığı' anlamı ('Ich weiß nicht, ob er kommt.')."
+      ],
+      "table": [
+        [
+          "Bağlaç",
+          "Ne zaman?",
+          "Örnek"
+        ],
+        [
+          "wenn",
+          "şimdi, gelecek, tekrar, koşul",
+          "Wenn ich Zeit habe, rufe ich dich an."
+        ],
+        [
+          "als",
+          "geçmişte tek sefer",
+          "Als ich in Berlin war, habe ich Anna getroffen."
+        ],
+        [
+          "ob",
+          "dolaylı evet/hayır sorusu",
+          "Ich frage, ob du kommst."
+        ]
+      ]
+    },
+    {
+      "h": "Sık yapılan hatalar",
+      "p": [
+        "**Sık yapılan hata 1:** 'Ich bleibe zu Hause, weil ich bin krank.' Doğrusu: **weil ich krank bin** (fiil sona).",
+        "**Sık yapılan hata 2:** 'Ich bin krank, deshalb ich bleibe zu Hause.' Doğrusu: **deshalb bleibe ich** (fiil hemen deshalb'den sonra).",
+        "**Sık yapılan hata 3:** 'Weil ich krank bin, ich bleibe zu Hause.' Doğrusu: **bleibe ich** (Fiil, Fiil kalıbı).",
+        "**Sık yapılan hata 4:** 'Ich weiß, dass er steht früh auf.' Doğrusu: **dass er früh aufsteht** (ayrılabilen fiil birleşir, sona gider).",
+        "**Sık yapılan hata 5:** 'Ich bleibe, denn ich krank bin.' **denn** sırayı değiştirmez: **denn ich bin krank**.",
+        "**Sık yapılan hata 6:** Yan cümleden önce virgül unutmak. Almancada yan cümle her zaman virgülle ayrılır."
+      ]
+    }
+  ],
+  "items": [
+    {
+      "de": "und",
+      "tr": "ve",
+      "type": "bağlama: sıra değişmez",
+      "ex": "Ich lerne Deutsch, und er lernt Englisch.",
+      "exTr": "Ben Almanca öğreniyorum ve o İngilizce öğreniyor."
+    },
+    {
+      "de": "aber",
+      "tr": "ama, fakat",
+      "type": "bağlama: sıra değişmez",
+      "ex": "Ich bin müde, aber ich arbeite weiter.",
+      "exTr": "Yorgunum ama çalışmaya devam ediyorum."
+    },
+    {
+      "de": "oder",
+      "tr": "veya, ya da",
+      "type": "bağlama: sıra değişmez",
+      "ex": "Möchtest du Tee oder Kaffee?",
+      "exTr": "Çay mı kahve mi istersin?"
+    },
+    {
+      "de": "denn",
+      "tr": "çünkü",
+      "type": "bağlama: sıra değişmez",
+      "ex": "Ich gehe nach Hause, denn es ist spät.",
+      "exTr": "Eve gidiyorum, çünkü geç oldu."
+    },
+    {
+      "de": "sondern",
+      "tr": "aksine, -değil ...",
+      "type": "bağlama: sıra değişmez",
+      "ex": "Er kommt nicht heute, sondern morgen.",
+      "exTr": "Bugün değil, yarın geliyor."
+    },
+    {
+      "de": "weil",
+      "tr": "çünkü, -dığı için",
+      "type": "yan cümle: fiil sona",
+      "ex": "Ich bleibe zu Hause, weil ich krank bin.",
+      "exTr": "Hasta olduğum için evde kalıyorum."
+    },
+    {
+      "de": "dass",
+      "tr": "-diğini, -ması",
+      "type": "yan cümle: fiil sona",
+      "ex": "Ich glaube, dass er morgen kommt.",
+      "exTr": "Onun yarın geleceğini düşünüyorum."
+    },
+    {
+      "de": "wenn",
+      "tr": "-ince, eğer, her -dığında",
+      "type": "yan cümle: fiil sona",
+      "ex": "Wenn ich Zeit habe, rufe ich dich an.",
+      "exTr": "Zamanım olduğunda seni arıyorum."
+    },
+    {
+      "de": "ob",
+      "tr": "-ip -mediğini",
+      "type": "yan cümle: fiil sona",
+      "ex": "Ich weiß nicht, ob er heute kommt.",
+      "exTr": "Bugün gelip gelmeyeceğini bilmiyorum."
+    },
+    {
+      "de": "als",
+      "tr": "-dığında (geçmişte tek sefer)",
+      "type": "yan cümle: fiil sona",
+      "ex": "Als ich ein Kind war, habe ich viel gespielt.",
+      "exTr": "Çocukken çok oynardım."
+    },
+    {
+      "de": "obwohl",
+      "tr": "-e rağmen, -diği halde",
+      "type": "yan cümle: fiil sona",
+      "ex": "Obwohl er müde ist, arbeitet er weiter.",
+      "exTr": "Yorgun olmasına rağmen çalışmaya devam ediyor."
+    },
+    {
+      "de": "damit",
+      "tr": "-sin diye, amacıyla",
+      "type": "yan cümle: fiil sona",
+      "ex": "Ich lerne viel, damit ich die Prüfung bestehe.",
+      "exTr": "Sınavı geçeyim diye çok çalışıyorum."
+    },
+    {
+      "de": "bevor",
+      "tr": "-meden önce",
+      "type": "yan cümle: fiil sona",
+      "ex": "Ich putze mir die Zähne,bevor ich ins Bett gehe.",
+      "exTr": "Yatmadan önce dişlerimi fırçalıyorum."
+    },
+    {
+      "de": "nachdem",
+      "tr": "-dıktan sonra",
+      "type": "yan cümle: fiil sona",
+      "ex": "Nachdem ich gegessen hatte, bin ich spazieren gegangen.",
+      "exTr": "Yemek yedikten sonra yürüyüşe çıktım."
+    },
+    {
+      "de": "während",
+      "tr": "-ken, -dığı sırada",
+      "type": "yan cümle: fiil sona",
+      "ex": "Während ich koche, hört mein Mann Musik.",
+      "exTr": "Ben yemek yaparken kocam müzik dinliyor."
+    },
+    {
+      "de": "bis",
+      "tr": "-e kadar",
+      "type": "yan cümle: fiil sona",
+      "ex": "Warte hier, bis ich zurückkomme.",
+      "exTr": "Ben dönene kadar burada bekle."
+    },
+    {
+      "de": "seit / seitdem",
+      "tr": "-dığından beri",
+      "type": "yan cümle: fiil sona",
+      "ex": "Ich lerne Deutsch, seit ich in Berlin wohne.",
+      "exTr": "Berlin'de yaşadığımdan beri Almanca öğreniyorum."
+    },
+    {
+      "de": "sobald",
+      "tr": "-r -maz, -ir -mez",
+      "type": "yan cümle: fiil sona",
+      "ex": "Ich rufe dich an, sobald ich zu Hause bin.",
+      "exTr": "Eve varır varmaz seni arıyorum."
+    },
+    {
+      "de": "falls",
+      "tr": "-ması durumunda, -rse",
+      "type": "yan cümle: fiil sona",
+      "ex": "Falls du Hilfe brauchst, ruf mich an.",
+      "exTr": "Yardıma ihtiyacın olursa beni ara."
+    },
+    {
+      "de": "sodass",
+      "tr": "öyle ki, bu yüzden",
+      "type": "yan cümle: fiil sona",
+      "ex": "Er sprach laut, sodass alle ihn verstehen konnten.",
+      "exTr": "Yüksek sesle konuştu, öyle ki herkes onu anlayabildi."
+    },
+    {
+      "de": "warum",
+      "tr": "neden (dolaylı soruda)",
+      "type": "yan cümle: fiil sona",
+      "ex": "Ich weiß nicht, warum sie nicht anruft.",
+      "exTr": "Neden aramadığını bilmiyorum."
+    },
+    {
+      "de": "wann",
+      "tr": "ne zaman (dolaylı soruda)",
+      "type": "yan cümle: fiil sona",
+      "ex": "Weißt du, wann der Zug ankommt?",
+      "exTr": "Trenin ne zaman geldiğini biliyor musun?"
+    },
+    {
+      "de": "deshalb",
+      "tr": "bu yüzden",
+      "type": "zarf: fiil hemen arkasından",
+      "ex": "Ich bin krank, deshalb bleibe ich zu Hause.",
+      "exTr": "Hastayım, bu yüzden evde kalıyorum."
+    },
+    {
+      "de": "deswegen",
+      "tr": "bu nedenle",
+      "type": "zarf: fiil hemen arkasından",
+      "ex": "Es regnet, deswegen nehme ich einen Schirm mit.",
+      "exTr": "Yağmur yağıyor, bu nedenle şemsiye alıyorum."
+    },
+    {
+      "de": "trotzdem",
+      "tr": "buna rağmen, yine de",
+      "type": "zarf: fiil hemen arkasından",
+      "ex": "Er ist krank, trotzdem geht er zur Arbeit.",
+      "exTr": "Hasta, buna rağmen işe gidiyor."
+    },
+    {
+      "de": "dann",
+      "tr": "sonra, o zaman",
+      "type": "zarf: fiil hemen arkasından",
+      "ex": "Zuerst esse ich, dann lerne ich.",
+      "exTr": "Önce yemek yiyorum, sonra çalışıyorum."
+    },
+    {
+      "de": "danach",
+      "tr": "ondan sonra",
+      "type": "zarf: fiil hemen arkasından",
+      "ex": "Wir essen, danach gehen wir spazieren.",
+      "exTr": "Yemek yiyoruz, sonra yürüyüşe çıkıyoruz."
+    },
+    {
+      "de": "außerdem",
+      "tr": "ayrıca, bunun dışında",
+      "type": "zarf: fiil hemen arkasından",
+      "ex": "Das Hotel ist billig, außerdem liegt es zentral.",
+      "exTr": "Otel ucuz, ayrıca merkezi bir yerde."
+    },
+    {
+      "de": "sonst",
+      "tr": "yoksa, aksi halde",
+      "type": "zarf: fiil hemen arkasından",
+      "ex": "Ich muss lernen, sonst bestehe ich nicht.",
+      "exTr": "Çalışmalıyım, yoksa geçemem."
+    },
+    {
+      "de": "also",
+      "tr": "o halde, demek ki",
+      "type": "zarf: fiil hemen arkasından",
+      "ex": "Du hast keine Zeit, also gehe ich allein.",
+      "exTr": "Zamanın yok, o halde ben tek başıma gidiyorum."
+    },
+    {
+      "de": "entweder … oder",
+      "tr": "ya ... ya da",
+      "type": "iki parçalı",
+      "ex": "Wir gehen entweder ins Kino oder ins Theater.",
+      "exTr": "Ya sinemaya ya da tiyatroya gidiyoruz."
+    },
+    {
+      "de": "weder … noch",
+      "tr": "ne ... ne de",
+      "type": "iki parçalı",
+      "ex": "Ich habe weder Zeit noch Lust.",
+      "exTr": "Ne zamanım ne de isteğim var."
+    },
+    {
+      "de": "sowohl … als auch",
+      "tr": "hem ... hem de",
+      "type": "iki parçalı",
+      "ex": "Sie spricht sowohl Deutsch als auch Englisch.",
+      "exTr": "Hem Almanca hem İngilizce konuşuyor."
+    },
+    {
+      "de": "nicht nur … sondern auch",
+      "tr": "sadece ... değil, aynı zamanda",
+      "type": "iki parçalı",
+      "ex": "Er ist nicht nur klug, sondern auch freundlich.",
+      "exTr": "Sadece zeki değil, aynı zamanda arkadaş canlısı."
+    },
+    {
+      "de": "je … desto",
+      "tr": "ne kadar ... o kadar",
+      "type": "iki parçalı",
+      "ex": "Je mehr ich lerne, desto besser verstehe ich.",
+      "exTr": "Ne kadar çok çalışırsam o kadar iyi anlıyorum."
+    }
+  ],
+  "exercises": [
+    {
+      "q": "Ich möchte Kaffee, ___ ich habe keine Zeit.",
+      "tr": "Kahve istiyorum ama zamanım yok.",
+      "opts": [
+        "oder",
+        "aber",
+        "denn",
+        "sondern"
+      ],
+      "a": 1,
+      "why": "'Ama' anlamı için aber gerekir. oder seçenek sunar, denn 'çünkü', sondern ise olumsuzdan sonra gelir."
+    },
+    {
+      "q": "Mein Name ist nicht Peter, ___ Paul.",
+      "tr": "Benim adım Peter değil, Paul.",
+      "opts": [
+        "aber",
+        "und",
+        "sondern",
+        "denn"
+      ],
+      "a": 2,
+      "why": "Olumsuz bir şeyi düzeltip yerine doğrusunu söylerken sondern kullanılır (nicht ..., sondern ...). aber burada olmaz, çünkü Paul, Peter'in yerine geçiyor; ikisi birden doğru değil."
+    },
+    {
+      "q": "Möchtest du Tee ___ Kaffee?",
+      "tr": "Çay mı kahve mi istersin?",
+      "opts": [
+        "oder",
+        "denn",
+        "dass",
+        "weil"
+      ],
+      "a": 0,
+      "why": "İki seçenek arasında seçim için oder (veya) kullanılır."
+    },
+    {
+      "q": "Ich bleibe zu Hause, ___ ich krank bin.",
+      "tr": "Hasta olduğum için evde kalıyorum.",
+      "opts": [
+        "denn",
+        "aber",
+        "sondern",
+        "weil"
+      ],
+      "a": 3,
+      "why": "Fiil (bin) sonda olduğu için yan cümle bağlacı weil gerekir. denn kullanılsaydı 'denn ich bin krank' denirdi."
+    },
+    {
+      "q": "Es regnet. ___ bleiben wir zu Hause.",
+      "tr": "Yağmur yağıyor. Bu yüzden evde kalıyoruz.",
+      "opts": [
+        "Weil",
+        "Denn",
+        "Dass",
+        "Deshalb"
+      ],
+      "a": 3,
+      "why": "Fiil (bleiben) hemen bağlacın arkasında geldiği için zarf olan Deshalb gerekir. Weil fiili sona atardı."
+    },
+    {
+      "q": "Welcher Satz ist richtig?",
+      "tr": "Bir araba alıyorum, çünkü ona ihtiyacım var.",
+      "opts": [
+        "Ich kaufe ein Auto, weil ich brauche es.",
+        "Ich kaufe ein Auto, weil ich es brauche.",
+        "Ich kaufe ein Auto, weil brauche ich es.",
+        "Ich kaufe ein Auto, weil es ich brauche."
+      ],
+      "a": 1,
+      "why": "weil yan cümle başlatır, fiil (brauche) en sona gider: weil ich es brauche."
+    },
+    {
+      "q": "Ich bleibe zu Hause, denn ___.",
+      "tr": "Evde kalıyorum, çünkü hastayım.",
+      "opts": [
+        "ich krank bin",
+        "bin ich krank",
+        "ich bin krank",
+        "krank ich bin"
+      ],
+      "a": 2,
+      "why": "denn bağlama bağlacıdır ve sırayı değiştirmez: özne + fiil (ich bin krank)."
+    },
+    {
+      "q": "Sie ist müde, ___ geht sie früh ins Bett.",
+      "tr": "Yorgun, bu yüzden erken yatıyor.",
+      "opts": [
+        "weil",
+        "deshalb",
+        "dass",
+        "obwohl"
+      ],
+      "a": 1,
+      "why": "Fiil (geht) bağlacın hemen arkasında olduğu için zarf deshalb gerekir. weil, dass ve obwohl fiili sona atardı."
+    },
+    {
+      "q": "___ ich ein Kind war, habe ich viel gespielt.",
+      "tr": "Çocukken çok oynadım.",
+      "opts": [
+        "Wenn",
+        "Als",
+        "Ob",
+        "Dass"
+      ],
+      "a": 1,
+      "why": "Geçmişte tek seferlik bir dönem/olay için als kullanılır."
+    },
+    {
+      "q": "Ich weiß nicht, ___ er heute kommt.",
+      "tr": "Bugün gelip gelmeyeceğini bilmiyorum.",
+      "opts": [
+        "dass",
+        "wenn",
+        "als",
+        "ob"
+      ],
+      "a": 3,
+      "why": "Dolaylı evet/hayır sorusu 'olup olmadığı' anlamında ob ile kurulur."
+    },
+    {
+      "q": "___ ich Zeit habe, rufe ich dich an.",
+      "tr": "Zamanım olduğunda seni ararım.",
+      "opts": [
+        "Als",
+        "Ob",
+        "Wenn",
+        "Dass"
+      ],
+      "a": 2,
+      "why": "Şimdiki zaman/gelecek ve koşul için wenn kullanılır; als sadece geçmişteki tek olay için."
+    },
+    {
+      "q": "Immer ___ ich Zeit hatte, bin ich ins Kino gegangen.",
+      "tr": "Ne zaman vaktim olsa sinemaya giderdim.",
+      "opts": [
+        "als",
+        "ob",
+        "dass",
+        "wenn"
+      ],
+      "a": 3,
+      "why": "Geçmişte bile olsa tekrar eden olaylarda (immer wenn) wenn kullanılır; als sadece tek seferlik olay içindir."
+    },
+    {
+      "q": "Ich glaube, ___ das Wetter morgen schön wird.",
+      "tr": "Yarın havanın güzel olacağını düşünüyorum.",
+      "opts": [
+        "ob",
+        "weil",
+        "wenn",
+        "dass"
+      ],
+      "a": 3,
+      "why": "'-diğini düşünmek' gibi bir bilgiyi aktaran yan cümle dass ile başlar."
+    },
+    {
+      "q": "Ich glaube, dass er gestern nach Hause ___.",
+      "tr": "Onun dün eve gittiğini düşünüyorum.",
+      "opts": [
+        "gegangen ist",
+        "ist gegangen",
+        "gegangen hat",
+        "gehen ist"
+      ],
+      "a": 0,
+      "why": "Yan cümlede Perfekt'in sonu: partizip + çekimli yardımcı fiil. gehen sein ile kurulur: gegangen ist."
+    },
+    {
+      "q": "Weil ich krank bin, ___ zu Hause.",
+      "tr": "Hasta olduğum için evde kalıyorum.",
+      "opts": [
+        "ich bleibe",
+        "bleibe ich",
+        "ich bleiben",
+        "bleiben ich"
+      ],
+      "a": 1,
+      "why": "Yan cümle başta ise ana cümle fiille başlar: Weil ich krank bin, bleibe ich (Fiil, Fiil)."
+    },
+    {
+      "q": "Welcher Satz ist richtig?",
+      "tr": "Yağmur yağarsa yürüyüşe çıkmıyoruz.",
+      "opts": [
+        "Wenn es regnet, wir gehen nicht spazieren.",
+        "Wenn es regnet, gehen wir nicht spazieren.",
+        "Wenn es regnet, wir nicht gehen spazieren.",
+        "Wenn regnet es, gehen wir nicht spazieren."
+      ],
+      "a": 1,
+      "why": "Yan cümle ilk yerdeyse ana cümle fiille başlar (gehen wir). Yan cümlenin kendisinde ise fiil sonda: Wenn es regnet."
+    },
+    {
+      "q": "Ich weiß nicht, wann der Zug ___.",
+      "tr": "Trenin ne zaman geldiğini bilmiyorum.",
+      "opts": [
+        "kommt an",
+        "an kommt",
+        "ankommt",
+        "ankommen"
+      ],
+      "a": 2,
+      "why": "Ayrılabilen fiil yan cümlede ayrılmaz, birleşik halde sonda durur: ankommt."
+    },
+    {
+      "q": "Ich weiß, dass er jeden Tag um sechs ___.",
+      "tr": "Onun her gün altıda kalktığını biliyorum.",
+      "opts": [
+        "steht auf",
+        "auf steht",
+        "aufstehen",
+        "aufsteht"
+      ],
+      "a": 3,
+      "why": "dass'tan sonra fiil sona gider ve ayrılabilen fiil birleşir: aufsteht."
+    },
+    {
+      "q": "Welcher Satz ist richtig?",
+      "tr": "Çalışmam gerektiği için gelmiyorum.",
+      "opts": [
+        "Ich komme nicht, weil ich muss arbeiten.",
+        "Ich komme nicht, weil ich arbeiten muss.",
+        "Ich komme nicht, weil muss ich arbeiten.",
+        "Ich komme nicht, weil ich arbeiten kann muss."
+      ],
+      "a": 1,
+      "why": "Yan cümlede çekimli modal fiil en sonda olur, mastar ondan önce gelir: arbeiten muss."
+    },
+    {
+      "q": "Ich möchte wissen, ___",
+      "tr": "Yarın bizimle gelip gelemeyeceğini bilmek istiyorum.",
+      "opts": [
+        "ob du morgen mitkommen kannst.",
+        "ob du kannst morgen mitkommen.",
+        "ob du morgen kannst mitkommen.",
+        "ob kannst du morgen mitkommen."
+      ],
+      "a": 0,
+      "why": "Yan cümlede modal en sonda, mastar (mitkommen) bölünmeden önünde: ob du morgen mitkommen kannst."
+    },
+    {
+      "q": "Er ist krank, ___ kommt er zur Arbeit.",
+      "tr": "Hasta, buna rağmen işe geliyor.",
+      "opts": [
+        "obwohl",
+        "trotzdem",
+        "weil",
+        "dass"
+      ],
+      "a": 1,
+      "why": "'Buna rağmen' zarfı trotzdem'dir ve fiili hemen arkasına alır (kommt er). obwohl fiili sona atardı."
+    },
+    {
+      "q": "Ich habe kein Geld, ___ kann ich das Auto nicht kaufen.",
+      "tr": "Param yok, bu yüzden arabayı alamıyorum.",
+      "opts": [
+        "weil",
+        "denn",
+        "deswegen",
+        "obwohl"
+      ],
+      "a": 2,
+      "why": "Sonuç bildirir ve fiil hemen arkasında (kann ich) olduğu için zarf deswegen gerekir."
+    },
+    {
+      "q": "Obwohl er krank ist, ___ zur Arbeit.",
+      "tr": "Hasta olmasına rağmen işe gidiyor.",
+      "opts": [
+        "er geht",
+        "gehen er",
+        "er gehen",
+        "geht er"
+      ],
+      "a": 3,
+      "why": "Yan cümle başta olduğu için ana cümle fiille başlar: Obwohl er krank ist, geht er."
+    },
+    {
+      "q": "Zuerst machen wir Hausaufgaben, ___ spielen wir.",
+      "tr": "Önce ödev yapıyoruz, sonra oynuyoruz.",
+      "opts": [
+        "nachdem",
+        "bevor",
+        "danach",
+        "während"
+      ],
+      "a": 2,
+      "why": "Fiil bağlacın hemen arkasında (spielen wir), yani zarf gerekir: danach. Diğerleri yan cümle bağlacı, fiil sona giderdi."
+    },
+    {
+      "q": "Ich muss lernen, ___ bestehe ich die Prüfung nicht.",
+      "tr": "Çalışmalıyım, yoksa sınavı geçemem.",
+      "opts": [
+        "weil",
+        "dass",
+        "damit",
+        "sonst"
+      ],
+      "a": 3,
+      "why": "'Yoksa' anlamı için sonst kullanılır; fiil arkasından gelir (bestehe ich). Diğerleri yan cümle bağlacıdır."
+    },
+    {
+      "q": "Ich lerne viel, ___ ich die Prüfung bestehe.",
+      "tr": "Sınavı geçeyim diye çok çalışıyorum.",
+      "opts": [
+        "sonst",
+        "deshalb",
+        "sondern",
+        "damit"
+      ],
+      "a": 3,
+      "why": "'-sin diye' amaç bildiren yan cümle damit ile kurulur ve fiil sondadır (bestehe)."
+    },
+    {
+      "q": "___ ich gegessen hatte, bin ich spazieren gegangen.",
+      "tr": "Yemek yedikten sonra yürüyüşe çıktım.",
+      "opts": [
+        "Bevor",
+        "Nachdem",
+        "Während",
+        "Bis"
+      ],
+      "a": 1,
+      "why": "Önce olan eylem (gegessen hatte) ve 'sonra' anlamı için nachdem kullanılır."
+    },
+    {
+      "q": "Ich putze mir die Zähne,___ ich ins Bett gehe.",
+      "tr": "Yatmadan önce dişlerimi fırçalıyorum.",
+      "opts": [
+        "nachdem",
+        "seit",
+        "bevor",
+        "obwohl"
+      ],
+      "a": 2,
+      "why": "'-meden önce' anlamı bevor ile verilir; fiil sonda (gehe)."
+    },
+    {
+      "q": "___ ich koche, hört mein Mann Musik.",
+      "tr": "Ben yemek yaparken kocam müzik dinliyor.",
+      "opts": [
+        "Während",
+        "Bis",
+        "Falls",
+        "Sodass"
+      ],
+      "a": 0,
+      "why": "İki eylemin aynı anda gerçekleşmesi 'während' ile anlatılır. Başta olduğu için ana cümle fiille başlar (hört mein Mann)."
+    },
+    {
+      "q": "Warte hier, ___ ich zurückkomme.",
+      "tr": "Ben dönene kadar burada bekle.",
+      "opts": [
+        "seit",
+        "bis",
+        "obwohl",
+        "damit"
+      ],
+      "a": 1,
+      "why": "Bir zamana kadar süren durum için bis kullanılır. Ayrılabilen fiil yan cümlede birleşir: zurückkomme."
+    },
+    {
+      "q": "Ich lerne Deutsch, ___ ich in Berlin wohne.",
+      "tr": "Berlin'de yaşadığımdan beri Almanca öğreniyorum.",
+      "opts": [
+        "bis",
+        "seit",
+        "bevor",
+        "falls"
+      ],
+      "a": 1,
+      "why": "Geçmişte başlayıp süren bir durum için seit (-dığından beri) kullanılır."
+    },
+    {
+      "q": "___ du Hilfe brauchst, ruf mich an.",
+      "tr": "Yardıma ihtiyacın olursa beni ara.",
+      "opts": [
+        "Als",
+        "Ob",
+        "Weil",
+        "Falls"
+      ],
+      "a": 3,
+      "why": "'Olması durumunda' anlamı falls ile verilir; yan cümle başta olduğu için ana cümle fiille başlar (ruf)."
+    },
+    {
+      "q": "Er hat laut gesprochen, ___ alle ihn verstehen konnten.",
+      "tr": "Yüksek sesle konuştu, öyle ki herkes onu anlayabildi.",
+      "opts": [
+        "sondern",
+        "obwohl",
+        "bevor",
+        "sodass"
+      ],
+      "a": 3,
+      "why": "Bir eylemin sonucunu bildiren bağlaç sodass'tır; fiil sonda (konnten)."
+    },
+    {
+      "q": "___ du kommst jetzt mit, ___ ich gehe allein.",
+      "tr": "Ya şimdi benimle gelirsin ya da ben tek başıma giderim.",
+      "opts": [
+        "Weder … noch",
+        "Sowohl … als auch",
+        "Entweder … oder",
+        "Je … desto"
+      ],
+      "a": 2,
+      "why": "İki olasılıktan biri için entweder … oder kullanılır (ya ... ya da)."
+    },
+    {
+      "q": "Ich trinke ___ Kaffee ___ Tee.",
+      "tr": "Ne kahve ne de çay içiyorum.",
+      "opts": [
+        "entweder … oder",
+        "sowohl … als auch",
+        "weder … noch",
+        "je … desto"
+      ],
+      "a": 2,
+      "why": "'Ne ... ne de' için weder … noch kullanılır; ayrıca nicht gerekmez."
+    },
+    {
+      "q": "Ich mag sowohl Katzen ___ Hunde.",
+      "tr": "Hem kedileri hem köpekleri severim.",
+      "opts": [
+        "noch",
+        "als auch",
+        "oder",
+        "sondern"
+      ],
+      "a": 1,
+      "why": "sowohl daima als auch ile birlikte kullanılır (hem ... hem de)."
+    },
+    {
+      "q": "Er ist nicht nur klug, ___ auch freundlich.",
+      "tr": "Sadece zeki değil, aynı zamanda arkadaş canlısı.",
+      "opts": [
+        "aber",
+        "und",
+        "sondern",
+        "denn"
+      ],
+      "a": 2,
+      "why": "nicht nur ... sondern auch kalıbı sabittir."
+    },
+    {
+      "q": "Je mehr ich lerne, ___ besser verstehe ich.",
+      "tr": "Ne kadar çok çalışırsam o kadar iyi anlıyorum.",
+      "opts": [
+        "dann",
+        "aber",
+        "desto",
+        "weil"
+      ],
+      "a": 2,
+      "why": "je ile birlikte desto (ya da umso) kullanılır. desto'lu cümlede fiil 2. yerdedir (verstehe)."
+    },
+    {
+      "q": "Welcher Satz ist richtig?",
+      "tr": "Karnım aç, çünkü hiçbir şey yemedim.",
+      "opts": [
+        "Ich habe Hunger, denn ich nichts gegessen habe.",
+        "Ich habe Hunger, weil ich habe nichts gegessen.",
+        "Ich habe Hunger, deshalb ich habe nichts gegessen.",
+        "Ich habe Hunger, weil ich nichts gegessen habe."
+      ],
+      "a": 3,
+      "why": "weil fiili sona atar; Perfekt'te çekimli yardımcı fiil sonda: gegessen habe. denn'den sonra fiil sona gitmez, deshalb ise nedeni değil sonucu anlatır."
+    },
+    {
+      "q": "Welcher Satz ist richtig?",
+      "tr": "Yarın erken kalkması gerektiğini düşünüyorum.",
+      "opts": [
+        "Ich glaube, dass er morgen früh muss aufstehen.",
+        "Ich glaube, dass er muss morgen früh aufstehen.",
+        "Ich glaube, dass er morgen früh aufsteht muss.",
+        "Ich glaube, dass er morgen früh aufstehen muss."
+      ],
+      "a": 3,
+      "why": "Yan cümlede mastar (aufstehen) bölünmez ve çekimli modal (muss) en sona gelir."
+    }
+  ]
+}

@@ -1,0 +1,1196 @@
+{
+ "id": "trennbar",
+ "title": "Ayrılabilen fiiller",
+ "level": "A1–B1",
+ "intro": "Ayrılabilen fiiller (trennbare Verben), bir ön ek ile ana fiilden oluşan ve cümlede ikiye ayrılan fiillerdir: Ich stehe um 7 Uhr auf. Günlük hayatta çok sık kullanılırlar; kelime sırasını ve Perfekt biçimini doğru kurmak için bu kuralları bilmek gerekir.",
+ "sections": [
+  {
+   "h": "Ayrılabilen fiil nedir?",
+   "p": [
+    "Almancada bazı fiiller **ön ek + ana fiil** şeklinde oluşur: **auf** + stehen = **aufstehen** (kalkmak). Bu fiillerde ön ek cümlede fiilden **ayrılır** ve cümlenin sonuna gider. Türkçede buna benzer bir durum yoktur, bu yüzden dikkat etmek gerekir.",
+    "Vurgu her zaman **ön ek üzerindedir**: **AUF**stehen, **AN**rufen, **EIN**kaufen. Bu, ayrılabilen fiili tanımanın en kolay yoludur.",
+    "Sözlükte fiil bütün hâlinde yazılır (aufstehen), ama cümlede çekimli parça ikinci sırada, ön ek ise sonda durur."
+   ],
+   "ex": [
+    [
+     "Ich stehe um 7 Uhr auf.",
+     "Saat 7'de kalkarım."
+    ],
+    [
+     "Er ruft mich an.",
+     "O beni arar."
+    ],
+    [
+     "Wir kaufen heute ein.",
+     "Bugün alışveriş yapıyoruz."
+    ]
+   ]
+  },
+  {
+   "h": "Ayrılabilen ön ekler",
+   "p": [
+    "En sık kullanılan ayrılabilen ön ekler: **ab, an, auf, aus, ein, mit, nach, vor, zu, zurück, weg, fern, statt, los, teil, um, her, hin**.",
+    "**her-** ve **hin-** ile başlayan fiiller de ayrılır (herkommen, hingehen). **her** konuşana doğru, **hin** konuşandan uzağa doğru hareketi anlatır.",
+    "Ön ek fiilin anlamını değiştirir: **fahren** (gitmek, araçla) → **abfahren** (hareket etmek), **losfahren** (yola çıkmak)."
+   ],
+   "table": [
+    [
+     "Ön ek",
+     "Örnek fiil",
+     "Anlam"
+    ],
+    [
+     "ab",
+     "abfahren",
+     "hareket etmek"
+    ],
+    [
+     "an",
+     "anrufen",
+     "aramak"
+    ],
+    [
+     "auf",
+     "aufstehen",
+     "kalkmak"
+    ],
+    [
+     "aus",
+     "aussteigen",
+     "inmek"
+    ],
+    [
+     "ein",
+     "einkaufen",
+     "alışveriş yapmak"
+    ],
+    [
+     "mit",
+     "mitkommen",
+     "birlikte gelmek"
+    ],
+    [
+     "nach",
+     "nachschlagen",
+     "(sözlükte) bakmak"
+    ],
+    [
+     "vor",
+     "vorbereiten",
+     "hazırlamak"
+    ],
+    [
+     "zu",
+     "zuhören",
+     "dinlemek"
+    ],
+    [
+     "zurück",
+     "zurückkommen",
+     "geri gelmek"
+    ],
+    [
+     "weg",
+     "weggehen",
+     "gitmek"
+    ],
+    [
+     "fern",
+     "fernsehen",
+     "TV izlemek"
+    ],
+    [
+     "statt",
+     "stattfinden",
+     "gerçekleşmek"
+    ],
+    [
+     "los",
+     "losfahren",
+     "yola çıkmak"
+    ]
+   ]
+  },
+  {
+   "h": "Ayrılmayan ön ekler ve karşılaştırma",
+   "p": [
+    "**be-, ge-, er-, ver-, zer-, ent-, emp-, miss-** ön ekleri **asla ayrılmaz**. Bu ön eklerde vurgu ön ekte değil, **fiil gövdesindedir**: beKOMmen, verSTEhen.",
+    "Kural: Vurgu ön ekteyse ayrılır, değilse ayrılmaz. Benzer görünen iki fiile bakın: **ankommen** (varmak, ayrılır) ve **bekommen** (almak, ayrılmaz)."
+   ],
+   "ex": [
+    [
+     "Der Zug kommt an.",
+     "Tren varır. (ayrılır)"
+    ],
+    [
+     "Ich bekomme ein Geschenk.",
+     "Bir hediye alırım. (ayrılmaz)"
+    ],
+    [
+     "Ich verstehe dich nicht.",
+     "Seni anlamıyorum. (ayrılmaz)"
+    ]
+   ],
+   "table": [
+    [
+     "Ayrılabilen",
+     "Ayrılmayan"
+    ],
+    [
+     "ANkommen: Er kommt an.",
+     "beKOMmen: Er bekommt Geld."
+    ],
+    [
+     "AUFstehen: Ich stehe auf.",
+     "verSTEhen: Ich verstehe."
+    ],
+    [
+     "EINladen: Ich lade dich ein.",
+     "erLAUben: Ich erlaube es."
+    ],
+    [
+     "ABholen: Ich hole dich ab.",
+     "entSCHEIden: Ich entscheide mich."
+    ],
+    [
+     "MITnehmen: Ich nehme es mit.",
+     "emPFEHlen: Ich empfehle das Buch."
+    ]
+   ]
+  },
+  {
+   "h": "Präsens: Cümle çerçevesi (Satzklammer)",
+   "p": [
+    "Şimdiki zamanda (Präsens) çekimli fiil **2. sırada**, ön ek ise **cümlenin sonunda** durur. Fiil ile ön ek arasında cümlenin geri kalanı yer alır; buna **Satzklammer** (cümle çerçevesi/parantezi) denir.",
+    "Soru cümlesinde de ön ek sonda kalır: **Stehst du früh auf?** Sorgu sözcüklü cümlede: **Wann stehst du auf?**",
+    "**Sık yapılan hata:** Ön eki fiilin yanında bırakmak: ✗ *Ich aufstehe um 7 Uhr.* ✓ *Ich stehe um 7 Uhr auf.*"
+   ],
+   "ex": [
+    [
+     "Ich rufe dich morgen an.",
+     "Seni yarın ararım."
+    ],
+    [
+     "Wann kommt der Zug an?",
+     "Tren ne zaman varır?"
+    ],
+    [
+     "Holst du mich ab?",
+     "Beni almaya gelir misin?"
+    ]
+   ],
+   "table": [
+    [
+     "1. sıra",
+     "2. sıra (fiil)",
+     "Orta",
+     "Son (ön ek)"
+    ],
+    [
+     "Ich",
+     "stehe",
+     "um 7 Uhr",
+     "auf."
+    ],
+    [
+     "Er",
+     "ruft",
+     "mich heute",
+     "an."
+    ],
+    [
+     "Wir",
+     "kaufen",
+     "im Supermarkt",
+     "ein."
+    ],
+    [
+     "Der Zug",
+     "fährt",
+     "um 9 Uhr",
+     "ab."
+    ]
+   ]
+  },
+  {
+   "h": "Modalverb ile kullanım",
+   "p": [
+    "Cümlede **können, müssen, wollen, dürfen, sollen, mögen** gibi bir modal fiil varsa, modal fiil çekimlenir ve 2. sırada durur. Ana fiil **bütün hâlinde, mastar olarak sonda** gelir. Yani ön ek **ayrılmaz**.",
+    "Aynı kural yardımcı fiil olan **werden** için de geçerlidir.",
+    "**Sık yapılan hata:** ✗ *Ich muss früh auf stehen.* ✓ *Ich muss früh aufstehen.*"
+   ],
+   "ex": [
+    [
+     "Ich muss früh aufstehen.",
+     "Erken kalkmam gerekiyor."
+    ],
+    [
+     "Kannst du mich morgen anrufen?",
+     "Beni yarın arayabilir misin?"
+    ],
+    [
+     "Wir wollen am Samstag ausgehen.",
+     "Cumartesi dışarı çıkmak istiyoruz."
+    ]
+   ]
+  },
+  {
+   "h": "Perfekt: ge ortada",
+   "p": [
+    "Ayrılabilen fiillerde Partizip II (participle) oluşturulurken **ge-** ön ekle fiil gövdesinin **arasına** girer: **auf + ge + standen = aufgestanden**, **ein + ge + kauft = eingekauft**.",
+    "Yardımcı fiil: Çoğu fiil **haben** ile kurulur (angerufen, eingekauft). Hareket ve durum değişikliği bildiren fiiller **sein** ile kurulur (aufgestanden, angekommen, abgefahren, eingeschlafen).",
+    "Perfekt cümlesinde yardımcı fiil 2. sırada, Partizip II sonda durur. Ön ek artık ayrılmaz çünkü fiil tek parça hâlindedir.",
+    "Ayrılmayan fiillerde **ge- yoktur**: bekommen → **bekommen**, verstehen → **verstanden**, erklären → **erklärt**."
+   ],
+   "ex": [
+    [
+     "Ich bin heute früh aufgestanden.",
+     "Bugün erken kalktım."
+    ],
+    [
+     "Sie hat mich gestern angerufen.",
+     "O dün beni aradı."
+    ],
+    [
+     "Wir sind um 9 Uhr angekommen.",
+     "Saat 9'da vardık."
+    ],
+    [
+     "Er hat einen Brief bekommen.",
+     "O bir mektup aldı."
+    ]
+   ],
+   "table": [
+    [
+     "Mastar",
+     "Partizip II",
+     "Yardımcı fiil"
+    ],
+    [
+     "aufstehen",
+     "aufgestanden",
+     "sein"
+    ],
+    [
+     "ankommen",
+     "angekommen",
+     "sein"
+    ],
+    [
+     "einkaufen",
+     "eingekauft",
+     "haben"
+    ],
+    [
+     "anrufen",
+     "angerufen",
+     "haben"
+    ],
+    [
+     "mitbringen",
+     "mitgebracht",
+     "haben"
+    ],
+    [
+     "bekommen (ayrılmaz)",
+     "bekommen",
+     "haben"
+    ],
+    [
+     "verstehen (ayrılmaz)",
+     "verstanden",
+     "haben"
+    ]
+   ]
+  },
+  {
+   "h": "Yan cümlede (Nebensatz)",
+   "p": [
+    "**weil, dass, ob, wenn** gibi bağlaçlarla kurulan yan cümlede çekimli fiil **en sona** gider. Ayrılabilen fiillerde bu durumda ön ek **tekrar fiille birleşir** ve fiil tek parça olarak sonda durur.",
+    "Perfekt'te sıra: Partizip II + yardımcı fiil (weil ich früh aufgestanden bin).",
+    "**Sık yapılan hata:** ✗ *..., weil ich stehe früh auf.* ✓ *..., weil ich früh aufstehe.*"
+   ],
+   "ex": [
+    [
+     "Ich bin müde, weil ich jeden Tag früh aufstehe.",
+     "Her gün erken kalktığım için yorgunum."
+    ],
+    [
+     "Ich weiß, dass der Zug um 8 Uhr ankommt.",
+     "Trenin saat 8'de vardığını biliyorum."
+    ],
+    [
+     "Ruf mich an, wenn du ankommst.",
+     "Varınca beni ara."
+    ],
+    [
+     "Ich weiß nicht, ob er schon abgefahren ist.",
+     "Onun çoktan hareket edip etmediğini bilmiyorum."
+    ]
+   ]
+  },
+  {
+   "h": "Emir kipi (Imperativ)",
+   "p": [
+    "Emir cümlesinde fiil başta, **ön ek yine sonda** durur: **Steh auf!** (sen), **Steht auf!** (siz, ihr), **Stehen Sie auf!** (nezaket biçimi).",
+    "Emirde ayrılan ön ek cümle sonuna gider; arada tamamlayıcılar olabilir."
+   ],
+   "ex": [
+    [
+     "Steh auf!",
+     "Kalk!"
+    ],
+    [
+     "Ruf mich später an!",
+     "Beni sonra ara!"
+    ],
+    [
+     "Macht bitte das Fenster zu!",
+     "Lütfen pencereyi kapatın!"
+    ],
+    [
+     "Steigen Sie in Köln um!",
+     "Köln'de aktarma yapın!"
+    ]
+   ]
+  },
+  {
+   "h": "zu + mastar (zu-Infinitiv)",
+   "p": [
+    "**zu**, ayrılabilen fiillerde ön ek ile fiilin **arasına** girer ve her şey **tek kelime** olur: **an + zu + rufen = anzurufen**, **auf + zu + stehen = aufzustehen**, **ein + zu + kaufen = einzukaufen**.",
+    "**Sık yapılan hata:** ✗ *zu anrufen* ✓ *anzurufen*"
+   ],
+   "ex": [
+    [
+     "Ich habe keine Zeit, dich anzurufen.",
+     "Seni aramaya vaktim yok."
+    ],
+    [
+     "Es ist wichtig, früh aufzustehen.",
+     "Erken kalkmak önemlidir."
+    ],
+    [
+     "Vergiss nicht, das Licht auszumachen!",
+     "Işığı kapatmayı unutma!"
+    ]
+   ]
+  },
+  {
+   "h": "Sık yapılan hatalar",
+   "p": [
+    "**1. Ön eki unutmak:** ✗ *Ich rufe dich morgen.* ✓ *Ich rufe dich morgen an.* Ön ek anlamı değiştirir; unutulursa cümle eksik kalır.",
+    "**2. Ön eki fiille birlikte bırakmak (Präsens):** ✗ *Ich aufstehe.* ✓ *Ich stehe auf.*",
+    "**3. Modal fiille ayırmak:** ✗ *Ich muss auf stehen.* ✓ *Ich muss aufstehen.*",
+    "**4. Perfekt'te yanlış ge-:** ✗ *geaufgestanden, geangerufen* ✓ *aufgestanden, angerufen.* ge- ön ekin ardına girer.",
+    "**5. zu'yu yanlış yerleştirmek:** ✗ *zu anrufen* ✓ *anzurufen.*",
+    "**6. Yan cümlede ayırmak:** ✗ *weil ich stehe früh auf* ✓ *weil ich früh aufstehe.*",
+    "**7. Ayrılmayan fiili ayırmak:** ✗ *Ich komme ein Geschenk be.* ✓ *Ich bekomme ein Geschenk.*",
+    "**İpucu:** Sözlükte ve kelime listesinde ayrılabilen fiilleri hep ön ekle birlikte öğrenin ve Perfekt biçimini (ist aufgestanden) de ekleyin."
+   ]
+  }
+ ],
+ "items": [
+  {
+   "de": "aufstehen",
+   "prefix": "auf",
+   "tr": "kalkmak (yataktan)",
+   "praes": "Ich stehe um 7 Uhr auf.",
+   "perf": "ist aufgestanden",
+   "exTr": "Saat 7'de kalkarım."
+  },
+  {
+   "de": "aufwachen",
+   "prefix": "auf",
+   "tr": "uyanmak",
+   "praes": "Ich wache um 6 Uhr auf.",
+   "perf": "ist aufgewacht",
+   "exTr": "Saat 6'da uyanırım."
+  },
+  {
+   "de": "einschlafen",
+   "prefix": "ein",
+   "tr": "uykuya dalmak",
+   "praes": "Das Kind schläft schnell ein.",
+   "perf": "ist eingeschlafen",
+   "exTr": "Çocuk çabuk uykuya dalar."
+  },
+  {
+   "de": "anrufen",
+   "prefix": "an",
+   "tr": "telefon etmek, aramak",
+   "praes": "Ich rufe dich morgen an.",
+   "perf": "hat angerufen",
+   "exTr": "Seni yarın ararım."
+  },
+  {
+   "de": "einkaufen",
+   "prefix": "ein",
+   "tr": "alışveriş yapmak",
+   "praes": "Wir kaufen am Samstag ein.",
+   "perf": "hat eingekauft",
+   "exTr": "Cumartesi günü alışveriş yaparız."
+  },
+  {
+   "de": "ankommen",
+   "prefix": "an",
+   "tr": "varmak, gelmek",
+   "praes": "Der Zug kommt um 8 Uhr an.",
+   "perf": "ist angekommen",
+   "exTr": "Tren saat 8'de varır."
+  },
+  {
+   "de": "abfahren",
+   "prefix": "ab",
+   "tr": "hareket etmek (araç)",
+   "praes": "Der Bus fährt um 9 Uhr ab.",
+   "perf": "ist abgefahren",
+   "exTr": "Otobüs saat 9'da hareket eder."
+  },
+  {
+   "de": "losfahren",
+   "prefix": "los",
+   "tr": "yola çıkmak",
+   "praes": "Wir fahren um 6 Uhr los.",
+   "perf": "ist losgefahren",
+   "exTr": "Saat 6'da yola çıkarız."
+  },
+  {
+   "de": "aussteigen",
+   "prefix": "aus",
+   "tr": "inmek (araçtan)",
+   "praes": "Ich steige am Bahnhof aus.",
+   "perf": "ist ausgestiegen",
+   "exTr": "Garda inerim."
+  },
+  {
+   "de": "einsteigen",
+   "prefix": "ein",
+   "tr": "binmek (araca)",
+   "praes": "Sie steigt in den Bus ein.",
+   "perf": "ist eingestiegen",
+   "exTr": "O otobüse biner."
+  },
+  {
+   "de": "umsteigen",
+   "prefix": "um",
+   "tr": "aktarma yapmak",
+   "praes": "Wir steigen in Berlin um.",
+   "perf": "ist umgestiegen",
+   "exTr": "Berlin'de aktarma yaparız."
+  },
+  {
+   "de": "mitkommen",
+   "prefix": "mit",
+   "tr": "birlikte gelmek",
+   "praes": "Kommst du heute Abend mit?",
+   "perf": "ist mitgekommen",
+   "exTr": "Bu akşam sen de geliyor musun?"
+  },
+  {
+   "de": "mitbringen",
+   "prefix": "mit",
+   "tr": "yanında getirmek",
+   "praes": "Ich bringe einen Kuchen mit.",
+   "perf": "hat mitgebracht",
+   "exTr": "Yanımda bir pasta getiririm."
+  },
+  {
+   "de": "mitnehmen",
+   "prefix": "mit",
+   "tr": "yanında götürmek",
+   "praes": "Ich nehme den Regenschirm mit.",
+   "perf": "hat mitgenommen",
+   "exTr": "Şemsiyeyi yanımda götürürüm."
+  },
+  {
+   "de": "mitmachen",
+   "prefix": "mit",
+   "tr": "katılmak, birlikte yapmak",
+   "praes": "Machst du bei dem Spiel mit?",
+   "perf": "hat mitgemacht",
+   "exTr": "Oyuna sen de katılıyor musun?"
+  },
+  {
+   "de": "teilnehmen",
+   "prefix": "teil",
+   "tr": "katılmak",
+   "praes": "Ich nehme am Kurs teil.",
+   "perf": "hat teilgenommen",
+   "exTr": "Kursa katılıyorum."
+  },
+  {
+   "de": "anfangen",
+   "prefix": "an",
+   "tr": "başlamak",
+   "praes": "Der Unterricht fängt um 9 Uhr an.",
+   "perf": "hat angefangen",
+   "exTr": "Ders saat 9'da başlar."
+  },
+  {
+   "de": "aufhören",
+   "prefix": "auf",
+   "tr": "bitmek, durmak, bırakmak",
+   "praes": "Der Regen hört bald auf.",
+   "perf": "hat aufgehört",
+   "exTr": "Yağmur yakında diner."
+  },
+  {
+   "de": "aufmachen",
+   "prefix": "auf",
+   "tr": "açmak",
+   "praes": "Ich mache die Tür auf.",
+   "perf": "hat aufgemacht",
+   "exTr": "Kapıyı açarım."
+  },
+  {
+   "de": "zumachen",
+   "prefix": "zu",
+   "tr": "kapatmak",
+   "praes": "Er macht das Fenster zu.",
+   "perf": "hat zugemacht",
+   "exTr": "O pencereyi kapatır."
+  },
+  {
+   "de": "anmachen",
+   "prefix": "an",
+   "tr": "açmak (ışık, cihaz)",
+   "praes": "Sie macht das Licht an.",
+   "perf": "hat angemacht",
+   "exTr": "O ışığı açar."
+  },
+  {
+   "de": "ausmachen",
+   "prefix": "aus",
+   "tr": "kapatmak (ışık, cihaz)",
+   "praes": "Ich mache den Fernseher aus.",
+   "perf": "hat ausgemacht",
+   "exTr": "Televizyonu kapatırım."
+  },
+  {
+   "de": "fernsehen",
+   "prefix": "fern",
+   "tr": "televizyon izlemek",
+   "praes": "Abends sehen wir fern.",
+   "perf": "hat ferngesehen",
+   "exTr": "Akşamları televizyon izleriz."
+  },
+  {
+   "de": "anziehen",
+   "prefix": "an",
+   "tr": "giymek",
+   "praes": "Er zieht die Jacke an.",
+   "perf": "hat angezogen",
+   "exTr": "O ceketi giyer."
+  },
+  {
+   "de": "ausziehen",
+   "prefix": "aus",
+   "tr": "(giysiyi) çıkarmak",
+   "praes": "Sie zieht die Schuhe aus.",
+   "perf": "hat ausgezogen",
+   "exTr": "O ayakkabılarını çıkarır."
+  },
+  {
+   "de": "aufräumen",
+   "prefix": "auf",
+   "tr": "toplamak, düzenlemek",
+   "praes": "Ich räume mein Zimmer auf.",
+   "perf": "hat aufgeräumt",
+   "exTr": "Odamı toplarım."
+  },
+  {
+   "de": "abholen",
+   "prefix": "ab",
+   "tr": "almaya gitmek",
+   "praes": "Ich hole dich am Bahnhof ab.",
+   "perf": "hat abgeholt",
+   "exTr": "Seni garda karşılarım."
+  },
+  {
+   "de": "anbieten",
+   "prefix": "an",
+   "tr": "teklif etmek, ikram etmek",
+   "praes": "Er bietet mir einen Kaffee an.",
+   "perf": "hat angeboten",
+   "exTr": "O bana kahve ikram eder."
+  },
+  {
+   "de": "einladen",
+   "prefix": "ein",
+   "tr": "davet etmek",
+   "praes": "Ich lade dich zur Party ein.",
+   "perf": "hat eingeladen",
+   "exTr": "Seni partiye davet ederim."
+  },
+  {
+   "de": "vorbereiten",
+   "prefix": "vor",
+   "tr": "hazırlamak",
+   "praes": "Sie bereitet das Essen vor.",
+   "perf": "hat vorbereitet",
+   "exTr": "O yemeği hazırlar."
+  },
+  {
+   "de": "vorschlagen",
+   "prefix": "vor",
+   "tr": "önermek",
+   "praes": "Ich schlage ein Treffen vor.",
+   "perf": "hat vorgeschlagen",
+   "exTr": "Bir buluşma öneriyorum."
+  },
+  {
+   "de": "nachschlagen",
+   "prefix": "nach",
+   "tr": "(sözlükte) bakmak",
+   "praes": "Ich schlage das Wort im Wörterbuch nach.",
+   "perf": "hat nachgeschlagen",
+   "exTr": "Kelimeye sözlükte bakarım."
+  },
+  {
+   "de": "zuhören",
+   "prefix": "zu",
+   "tr": "dinlemek",
+   "praes": "Er hört dem Lehrer zu.",
+   "perf": "hat zugehört",
+   "exTr": "O öğretmeni dinler."
+  },
+  {
+   "de": "aussehen",
+   "prefix": "aus",
+   "tr": "görünmek",
+   "praes": "Du siehst müde aus.",
+   "perf": "hat ausgesehen",
+   "exTr": "Yorgun görünüyorsun."
+  },
+  {
+   "de": "zurückkommen",
+   "prefix": "zurück",
+   "tr": "geri gelmek",
+   "praes": "Er kommt um 18 Uhr zurück.",
+   "perf": "ist zurückgekommen",
+   "exTr": "O saat 18'de geri gelir."
+  },
+  {
+   "de": "weggehen",
+   "prefix": "weg",
+   "tr": "gitmek, uzaklaşmak",
+   "praes": "Sie geht jeden Tag früh weg.",
+   "perf": "ist weggegangen",
+   "exTr": "O her gün erkenden çıkıp gider."
+  },
+  {
+   "de": "ausgehen",
+   "prefix": "aus",
+   "tr": "dışarı çıkmak (eğlenmeye)",
+   "praes": "Am Samstag gehen wir aus.",
+   "perf": "ist ausgegangen",
+   "exTr": "Cumartesi günü dışarı çıkarız."
+  },
+  {
+   "de": "stattfinden",
+   "prefix": "statt",
+   "tr": "gerçekleşmek, yapılmak",
+   "praes": "Das Konzert findet am Freitag statt.",
+   "perf": "hat stattgefunden",
+   "exTr": "Konser cuma günü yapılır."
+  },
+  {
+   "de": "ausfüllen",
+   "prefix": "aus",
+   "tr": "(formu) doldurmak",
+   "praes": "Ich fülle das Formular aus.",
+   "perf": "hat ausgefüllt",
+   "exTr": "Formu doldururum."
+  },
+  {
+   "de": "abnehmen",
+   "prefix": "ab",
+   "tr": "kilo vermek",
+   "praes": "Er nimmt langsam ab.",
+   "perf": "hat abgenommen",
+   "exTr": "O yavaş yavaş kilo veriyor."
+  }
+ ],
+ "exercises": [
+  {
+   "q": "Ich ___ um 7 Uhr ___. (aufstehen)",
+   "tr": "Saat 7'de kalkarım.",
+   "opts": [
+    "stehe … auf",
+    "auf … stehe",
+    "stehen … auf",
+    "stehe … ab"
+   ],
+   "a": 0,
+   "why": "Çekimli fiil 2. sırada, ön ek **auf** sonda durur. Özne ich olduğu için stehe."
+  },
+  {
+   "q": "Ich ___ dich morgen ___. (anrufen)",
+   "tr": "Seni yarın ararım.",
+   "opts": [
+    "rufen … an",
+    "rufe … an",
+    "rufe … auf",
+    "anrufe … rufe"
+   ],
+   "a": 1,
+   "why": "Ön ek **an** cümle sonuna gider, fiil ich ile rufe olur."
+  },
+  {
+   "q": "Wir ___ im Supermarkt ___. (einkaufen)",
+   "tr": "Süpermarkette alışveriş yaparız.",
+   "opts": [
+    "kaufen … an",
+    "kaufe … ein",
+    "kaufen … ein",
+    "einkaufen … kaufen"
+   ],
+   "a": 2,
+   "why": "wir ile fiil kaufen olur; ön ek **ein** sonda durur."
+  },
+  {
+   "q": "**aufmachen** Türkçede ne demek?",
+   "tr": "",
+   "opts": [
+    "kapatmak",
+    "uyanmak",
+    "aramak",
+    "açmak"
+   ],
+   "a": 3,
+   "why": "auf-machen: açmak. Karşıtı zumachen (kapatmak)."
+  },
+  {
+   "q": "Welcher Satz ist richtig?",
+   "tr": "Tren saat 8'de varır.",
+   "opts": [
+    "Der Zug kommt um 8 Uhr an.",
+    "Der Zug ankommt um 8 Uhr.",
+    "Der Zug an kommt um 8 Uhr.",
+    "Der Zug kommt an 8 Uhr um."
+   ],
+   "a": 0,
+   "why": "Fiil 2. sırada, ön ek sonda. Ön ek fiille birleşik kalamaz ya da başka yere gidemez."
+  },
+  {
+   "q": "Bei welchem Verb liegt die Betonung auf der Vorsilbe (= trennbar)?",
+   "tr": "",
+   "opts": [
+    "bekommen",
+    "ankommen",
+    "verstehen",
+    "erlauben"
+   ],
+   "a": 1,
+   "why": "Vurgu ön ekteyse (ANkommen) fiil ayrılır. be-, ver-, er- ayrılmaz."
+  },
+  {
+   "q": "___ du heute Abend ___? (mitkommen)",
+   "tr": "Bu akşam sen de geliyor musun?",
+   "opts": [
+    "Kommen … mit",
+    "Kommst … an",
+    "Kommst … mit",
+    "Mitkommst … kommst"
+   ],
+   "a": 2,
+   "why": "Evet/hayır sorusunda çekimli fiil başa gelir; du ile Kommst olur, ön ek **mit** sonda kalır."
+  },
+  {
+   "q": "Ich muss früh ___. (aufstehen)",
+   "tr": "Erken kalkmam gerekiyor.",
+   "opts": [
+    "stehen auf",
+    "aufzustehen",
+    "aufgestanden",
+    "aufstehen"
+   ],
+   "a": 3,
+   "why": "Modal fiille ana fiil bütün hâlde, mastar olarak sonda gelir. zu kullanılmaz."
+  },
+  {
+   "q": "Er will morgen ___. (einkaufen)",
+   "tr": "O yarın alışveriş yapmak istiyor.",
+   "opts": [
+    "einkaufen",
+    "kauft ein",
+    "einzukaufen",
+    "eingekauft"
+   ],
+   "a": 0,
+   "why": "wollen + mastar: ön ek ayrılmaz, fiil tek parça sonda."
+  },
+  {
+   "q": "Welcher Satz ist richtig?",
+   "tr": "Beni yarın arayabilir misin?",
+   "opts": [
+    "Kannst du anrufen mich morgen?",
+    "Kannst du mich morgen anrufen?",
+    "Kannst du mich morgen rufen an?",
+    "Kannst anrufen du mich morgen?"
+   ],
+   "a": 1,
+   "why": "Modal fiil (kannst) 2. sırada, anrufen mastar olarak en sonda."
+  },
+  {
+   "q": "Er hat gestern ___. (einkaufen, Partizip II)",
+   "tr": "O dün alışveriş yaptı.",
+   "opts": [
+    "einkauft",
+    "geeinkauft",
+    "eingekauft",
+    "gekauft ein"
+   ],
+   "a": 2,
+   "why": "ge- ön ekle gövde arasına girer: ein + ge + kauft."
+  },
+  {
+   "q": "Ich ___ heute früh ___. (aufstehen, Perfekt)",
+   "tr": "Bugün erken kalktım.",
+   "opts": [
+    "habe … aufstehen",
+    "habe … aufgestanden",
+    "bin … geaufgestanden",
+    "bin … aufgestanden"
+   ],
+   "a": 3,
+   "why": "aufstehen bir durum değişikliği olduğu için sein ile Perfekt kurar: ist aufgestanden."
+  },
+  {
+   "q": "Sie ___ mich gestern ___. (anrufen, Perfekt)",
+   "tr": "O dün beni aradı.",
+   "opts": [
+    "hat … angerufen",
+    "ist … angerufen",
+    "hat … geanrufen",
+    "hat … anrufen"
+   ],
+   "a": 0,
+   "why": "anrufen haben ile kurulur; Partizip II: an + ge + rufen = angerufen."
+  },
+  {
+   "q": "Wir ___ um 9 Uhr ___. (ankommen, Perfekt)",
+   "tr": "Saat 9'da vardık.",
+   "opts": [
+    "haben … angekommen",
+    "sind … angekommen",
+    "sind … geankommen",
+    "haben … angekommt"
+   ],
+   "a": 1,
+   "why": "ankommen hareket bildirir, sein kullanılır: angekommen."
+  },
+  {
+   "q": "Ich bin müde, weil ich jeden Tag früh ___. (aufstehen)",
+   "tr": "Her gün erken kalktığım için yorgunum.",
+   "opts": [
+    "stehe auf",
+    "stehe",
+    "aufstehe",
+    "auf stehe"
+   ],
+   "a": 2,
+   "why": "Yan cümlede fiil en sonda ve ön ekle birleşik durur."
+  },
+  {
+   "q": "Ich weiß nicht, ob er heute ___. (mitkommen)",
+   "tr": "Onun bugün bizimle gelip gelmeyeceğini bilmiyorum.",
+   "opts": [
+    "kommt mit",
+    "mit kommt",
+    "mitkomme",
+    "mitkommt"
+   ],
+   "a": 3,
+   "why": "ob ile kurulan yan cümlede fiil sonda ve tek parçadır; özne er olduğu için mitkommt."
+  },
+  {
+   "q": "___ bitte um 7 Uhr ___! (du, aufstehen)",
+   "tr": "Lütfen saat 7'de kalk!",
+   "opts": [
+    "Steh … auf",
+    "Stehst … auf",
+    "Auf … steh",
+    "Steh … an"
+   ],
+   "a": 0,
+   "why": "du emir biçiminde fiil kökü (Steh) başta, ön ek sonda gelir."
+  },
+  {
+   "q": "___ mich später ___! (du, anrufen)",
+   "tr": "Beni sonra ara!",
+   "opts": [
+    "Rufst … an",
+    "Ruf … an",
+    "Anruf … ruf",
+    "Ruf … auf"
+   ],
+   "a": 1,
+   "why": "Emirde fiil kökü Ruf başta, ön ek an sonda."
+  },
+  {
+   "q": "___ bitte das Fenster ___! (ihr, zumachen)",
+   "tr": "Lütfen pencereyi kapatın!",
+   "opts": [
+    "Mach … zu",
+    "Zumacht … zu",
+    "Macht … zu",
+    "Machen … zu"
+   ],
+   "a": 2,
+   "why": "ihr emir biçimi -t ile biter: Macht; ön ek zu sonda."
+  },
+  {
+   "q": "Ich habe keine Zeit, dich ___. (anrufen)",
+   "tr": "Seni aramaya vaktim yok.",
+   "opts": [
+    "zu anrufen",
+    "an zu rufen",
+    "anrufen zu",
+    "anzurufen"
+   ],
+   "a": 3,
+   "why": "zu, ön ek ve fiil arasına girer ve tek kelime olur: an-zu-rufen."
+  },
+  {
+   "q": "Es ist wichtig, früh ___. (aufstehen)",
+   "tr": "Erken kalkmak önemlidir.",
+   "opts": [
+    "aufzustehen",
+    "zu aufstehen",
+    "aufstehen zu",
+    "auf zu stehen"
+   ],
+   "a": 0,
+   "why": "zu-Infinitiv: auf + zu + stehen = aufzustehen (bitişik)."
+  },
+  {
+   "q": "Welches Verb ist trennbar?",
+   "tr": "",
+   "opts": [
+    "bekommen",
+    "ankommen",
+    "verstehen",
+    "entscheiden"
+   ],
+   "a": 1,
+   "why": "an- ayrılabilen ön ektir; be-, ver-, ent- ayrılmaz."
+  },
+  {
+   "q": "Ich ___ morgen ein Geschenk. (bekommen)",
+   "tr": "Yarın bir hediye alacağım.",
+   "opts": [
+    "komme … be",
+    "bekomme … an",
+    "bekomme",
+    "kommen … be"
+   ],
+   "a": 2,
+   "why": "bekommen ayrılmaz bir fiildir, ön ek cümle sonuna gitmez."
+  },
+  {
+   "q": "Ich habe dich nicht ___. (verstehen, Partizip II)",
+   "tr": "Seni anlamadım.",
+   "opts": [
+    "geverstanden",
+    "verstehen",
+    "gestanden ver",
+    "verstanden"
+   ],
+   "a": 3,
+   "why": "ver- ayrılmaz ön ektir; Partizip II'de ge- eklenmez."
+  },
+  {
+   "q": "Er hat einen Brief ___. (bekommen, Partizip II)",
+   "tr": "O bir mektup aldı.",
+   "opts": [
+    "bekommen",
+    "gebekommen",
+    "begekommen",
+    "bekommt"
+   ],
+   "a": 0,
+   "why": "be- ayrılmaz, ge- eklenmez; Partizip II mastarla aynıdır."
+  },
+  {
+   "q": "Der Film ___ um 20 Uhr ___.",
+   "tr": "Film saat 20'de başlar.",
+   "opts": [
+    "hört … zu",
+    "fängt … an",
+    "macht … aus",
+    "zieht … an"
+   ],
+   "a": 1,
+   "why": "Anlama göre anfangen (başlamak) uyar. zuhören dinlemek, ausmachen kapatmak, anziehen giymek demektir."
+  },
+  {
+   "q": "Es ist dunkel. Mach bitte das Licht ___!",
+   "tr": "Hava karanlık. Lütfen ışığı aç!",
+   "opts": [
+    "ab",
+    "zu",
+    "an",
+    "aus"
+   ],
+   "a": 2,
+   "why": "Işığı açmak: das Licht anmachen. aus kapatmak anlamına gelir."
+  },
+  {
+   "q": "Wir ___ in Köln ___, weil der Zug nicht direkt nach Bonn fährt. (umsteigen)",
+   "tr": "Köln'de aktarma yapıyoruz çünkü tren Bonn'a doğrudan gitmiyor.",
+   "opts": [
+    "steigen … aus",
+    "umsteigen … steigen",
+    "steigen … ein",
+    "steigen … um"
+   ],
+   "a": 3,
+   "why": "Ana cümlede ön ek **um** sona gider: steigen … um."
+  },
+  {
+   "q": "Welcher Satz ist richtig?",
+   "tr": "O pencereyi kapattı.",
+   "opts": [
+    "Er hat das Fenster zugemacht.",
+    "Er hat das Fenster gezumacht.",
+    "Er hat zumacht das Fenster.",
+    "Er hat das Fenster zu gemacht."
+   ],
+   "a": 0,
+   "why": "Perfekt'te Partizip II sonda ve bitişiktir: zugemacht (zu + ge + macht)."
+  },
+  {
+   "q": "Welcher Satz ist richtig?",
+   "tr": "Cumartesi dışarı çıkmak istiyoruz.",
+   "opts": [
+    "Wir wollen am Samstag gehen aus.",
+    "Wir wollen am Samstag ausgehen.",
+    "Wir gehen wollen am Samstag aus.",
+    "Wir wollen aus am Samstag gehen."
+   ],
+   "a": 1,
+   "why": "Modal fiil 2. sırada, ausgehen mastar olarak sonda ve ayrılmaz."
+  },
+  {
+   "q": "Welcher Satz ist richtig?",
+   "tr": "Onun yarın yola çıkacağını biliyorum.",
+   "opts": [
+    "Ich weiß, dass sie fährt morgen ab.",
+    "Ich weiß, dass sie morgen fährt ab.",
+    "Ich weiß, dass sie morgen abfährt.",
+    "Ich weiß, sie dass morgen abfährt."
+   ],
+   "a": 2,
+   "why": "dass yan cümlesinde fiil sonda ve ön ekle birleşik durur."
+  },
+  {
+   "q": "Sie ___ schon ___. (weggehen, Perfekt)",
+   "tr": "O çoktan gitti.",
+   "opts": [
+    "hat … weggegangen",
+    "ist … geweggangen",
+    "hat … weggehen",
+    "ist … weggegangen"
+   ],
+   "a": 3,
+   "why": "weggehen bir yer değiştirme fiilidir, sein ile kurulur; Partizip II: weggegangen."
+  },
+  {
+   "q": "Gestern haben wir lange ___. (fernsehen, Partizip II)",
+   "tr": "Dün uzun süre televizyon izledik.",
+   "opts": [
+    "ferngesehen",
+    "gefernsehen",
+    "fernsehen",
+    "ferngeseht"
+   ],
+   "a": 0,
+   "why": "fern + ge + sehen: sehen düzensiz olduğu için gesehen olur; haben ile kurulur."
+  },
+  {
+   "q": "Ich ___ einen Kuchen ___. (mitbringen, Perfekt)",
+   "tr": "Yanımda bir pasta getirdim.",
+   "opts": [
+    "bin … mitgebracht",
+    "habe … mitgebracht",
+    "habe … mitbringt",
+    "habe … gemitbracht"
+   ],
+   "a": 1,
+   "why": "mitbringen haben ile kurulur; bringen düzensizdir: mit + ge + bracht."
+  },
+  {
+   "q": "Ich hoffe, dass der Kurs bald ___. (anfangen)",
+   "tr": "Kursun yakında başlamasını umuyorum.",
+   "opts": [
+    "fängt an",
+    "anfangt",
+    "anfängt",
+    "anfange"
+   ],
+   "a": 2,
+   "why": "dass yan cümlesinde fiil sonda ve bitişik. anfangen düzensizdir: er fängt an."
+  },
+  {
+   "q": "Ruf mich an, wenn du ___. (ankommen)",
+   "tr": "Vardığında beni ara.",
+   "opts": [
+    "kommst an",
+    "ankommt",
+    "ankomme",
+    "ankommst"
+   ],
+   "a": 3,
+   "why": "wenn yan cümlesinde fiil sonda ve ön ekle birleşiktir; du ile ankommst."
+  },
+  {
+   "q": "Ich weiß nicht, ob er schon ___. (abfahren, Perfekt)",
+   "tr": "Onun çoktan hareket edip etmediğini bilmiyorum.",
+   "opts": [
+    "abgefahren ist",
+    "ist abgefahren",
+    "ist gefahren ab",
+    "abgefahren hat"
+   ],
+   "a": 0,
+   "why": "Yan cümlede sıra Partizip II + yardımcı fiildir: abgefahren ist. abfahren sein ile kurulur."
+  },
+  {
+   "q": "Wann ___ der Kurs ___? (stattfinden)",
+   "tr": "Kurs ne zaman yapılıyor?",
+   "opts": [
+    "findet … an",
+    "findet … statt",
+    "finden … statt",
+    "stattfindet … findet"
+   ],
+   "a": 1,
+   "why": "Soru cümlesinde fiil 2. sırada, ön ek **statt** sonda."
+  },
+  {
+   "q": "Welcher Satz ist FALSCH?",
+   "tr": "",
+   "opts": [
+    "Ich rufe dich heute Abend an.",
+    "Sie hat den Kurs angefangen.",
+    "Er ist früh aufgestehen.",
+    "Wir sind in Hamburg angekommen."
+   ],
+   "a": 2,
+   "why": "Doğrusu: Er ist früh aufgestanden. Partizip II düzensizdir: aufgestanden."
+  },
+  {
+   "q": "Ich ___ morgen um 6 Uhr ___, weil ich früh ___ muss. (aufstehen / losfahren)",
+   "tr": "Yarın saat 6'da kalkacağım çünkü erkenden yola çıkmam gerekiyor.",
+   "opts": [
+    "aufstehe / losfahren / –",
+    "stehe / auf / fahre los",
+    "stehe / an / losfahren",
+    "stehe / auf / losfahren"
+   ],
+   "a": 3,
+   "why": "Ana cümlede stehe … auf ayrılır; weil'li yan cümlede çekimli muss en sona gider, losfahren mastar olarak ondan önce ve bitişik durur."
+  }
+ ]
+}
