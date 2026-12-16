@@ -212,11 +212,11 @@ function login(){
 const soonList=(items)=>items.map(([n,d])=>`<div class="deck off"><span class="name"><b>${n}</b><span class="muted">${d}</span></span><span class="soon">Yakında</span></div>`).join('');
 
 // --- Konu anlatımı, alıştırmalar ve temalar (A1 / A2 / B1)
-const LESSONS=[['trennbar','Ayrılabilen fiiller','aufstehen → Ich stehe um 7 Uhr auf.'],['konjunktionen','Bağlaçlar','und, aber, weil, dass, deshalb…']];
+const LESSONS=[['trennbar','Trennbare Verben (Ayrılabilen Fiiller)','aufstehen → Ich stehe um 7 Uhr auf.'],['konjunktionen','Konnektoren (Bağlaçlar)','und, aber, weil, dass, deshalb…']];
 const LVL_SUB={a1:'A1 — Grundstufe',a2:'A2 — Grundstufe',b1:'B1 — Mittelstufe'};
 const GRAMMAR_BY_LEVEL={
   a1:{
-    active:[['trennbar','Ayrılabilen fiiller','aufstehen → Ich stehe um 7 Uhr auf.']],
+    active:[['trennbar','Trennbare Verben (Ayrılabilen Fiiller)','aufstehen → Ich stehe um 7 Uhr auf.']],
     soon:[
       ['Satzbau (Cümle Yapısı)','Aussagesatz, Negation (nicht / kein), Ja/Nein ve W-Fragen'],
       ['Verben & Zeiten (Fiiller ve Zamanlar)','Präsens, sein/haben, ünlü değişimli fiiller, Modalverben'],
@@ -229,7 +229,7 @@ const GRAMMAR_BY_LEVEL={
     ]
   },
   a2:{
-    active:[['konjunktionen','Bağlaçlar','und, aber, weil, dass, deshalb…']],
+    active:[['konjunktionen','Konnektoren (Bağlaçlar)','und, aber, weil, dass, deshalb…']],
     soon:[
       ['Vergangenheitsformen (Geçmiş Zamanlar)','Perfekt (haben/sein) ve Präteritum (sein, haben, werden, modal)'],
       ['Wechselpräpositionen (Çift Yönlü Edatlar)','an, auf, in, neben, über, unter, vor, zwischen (wo? / wohin?)'],
