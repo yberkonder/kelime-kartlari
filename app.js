@@ -70,9 +70,13 @@ const LNAME={a1:'A1',a2:'A2',b1:'B1',b2:'B2',c1:'C1',c2:'C2'};
 const shuffle=(a,seed)=>{a=a.slice();let s=seed||1;for(let i=a.length-1;i>0;i--){s=(s*16807)%2147483647;const j=s%(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
 const mixUp=a=>shuffle(a,1+Math.floor(Math.random()*2147483646));   // her çalışmada farklı sıra
 const mixLevels=()=>(conf().mix||['a1']).filter(l=>WORDS[l]);
+// Tür filtresi: kapatılan türler saklanır, böylece yeni bir tür varsayılan olarak seçili gelir.
+const posOff=()=>new Set(conf().posOff||[]);
+const allWords=id=>id==='mix'?mixLevels().flatMap(l=>WORDS[l]):WORDS[id.slice(4)]||[];
+const byPos=a=>{const off=posOff();return a.filter(w=>!off.has(w.pos))};
 function deckCards(id){
-  if(id.startsWith('lvl-'))return WORDS[id.slice(4)]||[];
-  if(id==='mix')return shuffle(mixLevels().flatMap(l=>WORDS[l]),7);   // yeni kartlar seviyeler karışık gelir
+  if(id.startsWith('lvl-'))return byPos(allWords(id));
+  if(id==='mix')return shuffle(byPos(allWords(id)),7);   // yeni kartlar seviyeler karışık gelir
   return live('card').filter(c=>c.deck===id).sort((a,b)=>(a.n??0)-(b.n??0)).map(c=>({id:c.id,de:c.front,art:c.art,pl:'',tr:c.back,ex:c.ex,exTr:c.exTr,tip:'',custom:1}));
 }
 function doneToday(cards,t){let n=0,r=0;for(const c of cards){const p=prog(c.id);if(p){if(p.first===t)n++;if(p.rv===t)r++}}return{n,r}}
@@ -114,15 +118,19 @@ function overview(){
   const seen=cards.filter(x=>prog(x.id)).length,mature=cards.filter(x=>(prog(x.id)?.ivl||0)>=21).length;
   const rc=[0,0,0];for(const x of cards){const r=lastRating(prog(x.id));if(r!=null)rc[r]++}
   const mix=id==='mix'?`<div class="pick"><p class="muted">Hangi seviyeler karışsın?</p><div class="row">${LEVELS.map(l=>`<label class="chk ${WORDS[l]?'':'off'}"><input type="checkbox" data-mix="${l}" ${mixLevels().includes(l)?'checked':''} ${WORDS[l]?'':'disabled'}> ${LNAME[l]}${WORDS[l]?'':' (yakında)'}</label>`).join('')}</div></div>`:'';
+  const nPos={},off=posOff();
+  if(id==='mix'||id.startsWith('lvl-'))for(const w of allWords(id))nPos[w.pos]=(nPos[w.pos]||0)+1;
+  const types=Object.keys(nPos).sort((a,b)=>nPos[b]-nPos[a]),chk=(attr,on,label)=>`<label class="chk"><input type="checkbox" ${attr} ${on?'checked':''}> ${label}</label>`;
+  const posPick=types.length?`<div class="pick"><p class="muted">Hangi türler gelsin?</p><div class="row">${chk('data-posall',types.every(p=>!off.has(p)),'Tümü')}${types.map(p=>chk(`data-pos="${esc(p)}"`,!off.has(p),`${esc(p[0].toLocaleUpperCase('tr')+p.slice(1))} <span class="muted">${nPos[p]}</span>`)).join('')}</div></div>`:'';
   app.innerHTML=`<div class="bar"><button data-go="home">‹ Desteler</button><button data-go="opts">Ayarlar</button></div>
-  <h2>${esc(deckName(id))}</h2>${mix}
+  <h2>${esc(deckName(id))}</h2>${mix}${posPick}
   <div class="ov"><div><b class="n">${c.neu}</b><span>Yeni</span></div><div><b class="l">${c.learn}</b><span>Öğreniliyor</span></div><div><b class="r">${c.rev}</b><span>Tekrar</span></div></div>
   <div class="ov">
     <button class="ovbtn r0" data-filter="0"><b>${rc[0]}</b><span>Yeniden</span></button>
     <button class="ovbtn r1" data-filter="1"><b>${rc[1]}</b><span>Kısmen</span></button>
     <button class="ovbtn r2" data-filter="2"><b>${rc[2]}</b><span>Tamam</span></button>
   </div>
-  <button class="main big" data-go="study" ${c.neu+c.learn+c.rev?'':'disabled'}>${c.neu+c.learn+c.rev?'Çalış':'Bugünlük bitti'}</button>
+  <button class="main big" data-go="study" ${c.neu+c.learn+c.rev?'':'disabled'}>${c.neu+c.learn+c.rev?'Çalış':types.length&&!cards.length?'En az bir tür seç':'Bugünlük bitti'}</button>
   <p class="muted">${cards.length} kart · ${seen} görüldü · ${mature} kalıcı (21+ gün)</p>
   <div class="row"><button data-go="browse">Kartlara göz at</button>${id.startsWith('lvl-')||id==='mix'?'':'<button data-add="1">Kart ekle</button><button id="deldeck">Desteyi sil</button>'}</div>`;
 }
@@ -403,7 +411,13 @@ app.addEventListener('click',async e=>{
   else if(b.id==='logout'){await sb.auth.signOut();user=null;home()}
 });
 app.addEventListener('change',e=>{
-  const l=e.target.dataset?.mix;if(!l)return;
+  const d=e.target.dataset||{};
+  if(d.pos!=null||d.posall!=null){
+    const off=posOff(),on=e.target.checked;
+    for(const p of d.posall!=null?new Set(allWords(v.deck).map(w=>w.pos)):[d.pos])on?off.delete(p):off.add(p);
+    put('cfg','cfg',{...(S.items.cfg?.data||{}),posOff:[...off]});overview();return;
+  }
+  const l=d.mix;if(!l)return;
   const set=new Set(mixLevels());e.target.checked?set.add(l):set.delete(l);
   put('cfg','cfg',{...(S.items.cfg?.data||{}),mix:LEVELS.filter(x=>set.has(x))});overview();
 });
