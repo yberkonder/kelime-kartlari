@@ -127,6 +127,8 @@
     revs = revs.sort((a, b) => a[0] - b[0]).slice(0, c.rev).map(x => x[1]);
     // Yeni kartlar tekrarların arasına eşit dağıtılır (Anki: "tekrarlarla karıştır").
     if (news.length && revs.length) {
+      // Yeni kart çoksa (günlük sınır yok) tekrarlar aç kalmasın: 3 yeni, 1 tekrar.
+      if (news.length > revs.length) return shown % 4 === 3 ? { card: revs[0], q: 'review' } : { card: news[0], q: 'new' };
       const every = Math.floor(revs.length / news.length) + 1;
       return shown % every === every - 1 ? { card: news[0], q: 'new' } : { card: revs[0], q: 'review' };
     }
