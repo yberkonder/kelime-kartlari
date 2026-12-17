@@ -1,154 +1,397 @@
 {
-"title": "Passiv Präsens und Präteritum",
-"level": "B1",
-"summary": "Passiv'de işi yapan değil, yapılan iş önemlidir: werden + Partizip II.",
-"blocks": [
-{
-"t": "key",
-"items": [
-"[[v|werden]] + [[e|Partizip II]] (sonda)",
-"Aktif cümlenin **Akkusativ** nesnesi → pasifin **öznesi**",
-"İşi yapan söylenecekse: **von** + Dativ"
-]
-},
-{
-"t": "formula",
-"label": "Pasif yapı",
-"parts": [
-[
-"Özne",
-"s"
-],
-[
-"werden",
-"v"
-],
-[
-"…",
-"x"
-],
-[
-"Partizip II",
-"e"
-]
-],
-"ex": [
-"[[s|Das Haus]] [[v|wird]] heute [[e|geputzt]].",
-"Ev bugün temizleniyor."
-]
-},
-{
-"t": "img",
-"desc": "İki kare: solda 'Der Mechaniker repariert das Auto' (tamirci ön planda), sağda 'Das Auto wird repariert' (araba ön planda, tamirci silik)."
-},
-{
-"t": "h",
-"text": "werden çekimi"
-},
-{
-"t": "table",
-"head": [
-"Kişi",
-"Präsens",
-"Präteritum"
-],
-"rows": [
-[
-"ich",
-"[[v|werde]]",
-"[[v|wurde]]"
-],
-[
-"du",
-"[[v|wirst]]",
-"[[v|wurdest]]"
-],
-[
-"er/sie/es",
-"[[v|wird]]",
-"[[v|wurde]]"
-],
-[
-"wir",
-"[[v|werden]]",
-"[[v|wurden]]"
-],
-[
-"ihr",
-"[[v|werdet]]",
-"[[v|wurdet]]"
-],
-[
-"sie/Sie",
-"[[v|werden]]",
-"[[v|wurden]]"
-]
-],
-"caption": "+ Partizip II: gefragt, abgeholt, operiert …"
-},
-{
-"t": "h",
-"text": "Aktiften pasife"
-},
-{
-"t": "table",
-"head": [
-"",
-"Cümle"
-],
-"rows": [
-[
-"Aktif",
-"[[s|Der Koch]] [[v|kocht]] [[o|den Reis]]."
-],
-[
-"Pasif",
-"[[s|Der Reis]] [[v|wird]] (vom Koch) [[e|gekocht]]."
-],
-[
-"Aktif (geçmiş)",
-"[[s|Man]] [[v|baute]] [[o|die Brücke]] 1990."
-],
-[
-"Pasif (geçmiş)",
-"[[s|Die Brücke]] [[v|wurde]] 1990 [[e|gebaut]]."
-]
-]
-},
-{
-"t": "tip",
-"text": "**man** pasifte kaybolur; **von man** denmez."
-},
-{
-"t": "warn",
-"text": "**Dativ** Dativ kalır: Man hilft **mir**. → **Mir** wird geholfen."
-},
-{
-"t": "h",
-"text": "Sık yapılan hata"
-},
-{
-"t": "compare",
-"bad": "Das Auto ist gerade repariert.",
-"good": "Das Auto [[v|wird]] gerade [[e|repariert]].",
-"why": "Süren eylem için werden; sein + Partizip bitmiş durumu anlatır."
-},
-{
-"t": "ex",
-"items": [
-[
-"Hier [[v|wird]] Deutsch [[e|gesprochen]].",
-"Burada Almanca konuşulur."
-],
-[
-"Der Patient [[v|wurde]] gestern [[e|operiert]].",
-"Hasta dün ameliyat edildi."
-],
-[
-"Ich [[v|werde]] von meinem Bruder [[e|abgeholt]].",
-"Beni kardeşim alıyor."
-]
-]
-}
-]
+ "title": "Passiv Präsens und Präteritum",
+ "level": "B1",
+ "summary": "Passiv'de işi yapan değil, yapılan iş önemlidir: werden + Partizip II.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "[[v|werden]] + [[e|Partizip II]] (sonda)",
+    "Aktif cümlenin **Akkusativ** nesnesi → pasifin **öznesi**",
+    "İşi yapan söylenecekse: **von** + Dativ"
+   ]
+  },
+  {
+   "t": "formula",
+   "label": "Pasif yapı",
+   "parts": [
+    [
+     "Özne",
+     "s"
+    ],
+    [
+     "werden",
+     "v"
+    ],
+    [
+     "…",
+     "x"
+    ],
+    [
+     "Partizip II",
+     "e"
+    ]
+   ],
+   "ex": [
+    "[[s|Das Haus]] [[v|wird]] heute [[e|geputzt]].",
+    "Ev bugün temizleniyor."
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "İki kare: solda 'Der Mechaniker repariert das Auto' (tamirci ön planda), sağda 'Das Auto wird repariert' (araba ön planda, tamirci silik)."
+  },
+  {
+   "t": "h",
+   "text": "werden çekimi"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Kişi",
+    "Präsens",
+    "Präteritum"
+   ],
+   "rows": [
+    [
+     "ich",
+     "[[v|werde]]",
+     "[[v|wurde]]"
+    ],
+    [
+     "du",
+     "[[v|wirst]]",
+     "[[v|wurdest]]"
+    ],
+    [
+     "er/sie/es",
+     "[[v|wird]]",
+     "[[v|wurde]]"
+    ],
+    [
+     "wir",
+     "[[v|werden]]",
+     "[[v|wurden]]"
+    ],
+    [
+     "ihr",
+     "[[v|werdet]]",
+     "[[v|wurdet]]"
+    ],
+    [
+     "sie/Sie",
+     "[[v|werden]]",
+     "[[v|wurden]]"
+    ]
+   ],
+   "caption": "+ Partizip II: gefragt, abgeholt, operiert …"
+  },
+  {
+   "t": "h",
+   "text": "Aktiften pasife"
+  },
+  {
+   "t": "table",
+   "head": [
+    "",
+    "Cümle"
+   ],
+   "rows": [
+    [
+     "Aktif",
+     "[[s|Der Koch]] [[v|kocht]] [[o|den Reis]]."
+    ],
+    [
+     "Pasif",
+     "[[s|Der Reis]] [[v|wird]] (vom Koch) [[e|gekocht]]."
+    ],
+    [
+     "Aktif (geçmiş)",
+     "[[s|Man]] [[v|baute]] [[o|die Brücke]] 1990."
+    ],
+    [
+     "Pasif (geçmiş)",
+     "[[s|Die Brücke]] [[v|wurde]] 1990 [[e|gebaut]]."
+    ]
+   ]
+  },
+  {
+   "t": "tip",
+   "text": "**man** pasifte kaybolur; **von man** denmez."
+  },
+  {
+   "t": "warn",
+   "text": "**Dativ** Dativ kalır: Man hilft **mir**. → **Mir** wird geholfen."
+  },
+  {
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Das Auto ist gerade repariert.",
+   "good": "Das Auto [[v|wird]] gerade [[e|repariert]].",
+   "why": "Süren eylem için werden; sein + Partizip bitmiş durumu anlatır."
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "Hier [[v|wird]] Deutsch [[e|gesprochen]].",
+     "Burada Almanca konuşulur."
+    ],
+    [
+     "Der Patient [[v|wurde]] gestern [[e|operiert]].",
+     "Hasta dün ameliyat edildi."
+    ],
+    [
+     "Ich [[v|werde]] von meinem Bruder [[e|abgeholt]].",
+     "Beni kardeşim alıyor."
+    ]
+   ]
+  }
+ ],
+ "id": "b1-03",
+ "exercises": [
+  {
+   "q": "Das Haus ___ heute geputzt. (Passiv Präsens)",
+   "opts": [
+    "werde",
+    "wirst",
+    "werden",
+    "wird"
+   ],
+   "a": 3,
+   "tr": "Ev bugün temizleniyor.",
+   "why": "Pasif **werden** ile kurulur; das Haus için wird."
+  },
+  {
+   "q": "Die Fenster ___ heute geputzt. (Passiv Präsens)",
+   "opts": [
+    "wird",
+    "werdet",
+    "werden",
+    "wirst"
+   ],
+   "a": 2,
+   "tr": "Pencereler bugün temizleniyor.",
+   "why": "Çoğul özne: **werden**."
+  },
+  {
+   "q": "Ich ___ von meinem Bruder abgeholt. (Passiv Präsens)",
+   "opts": [
+    "wird",
+    "werde",
+    "wirst",
+    "werden"
+   ],
+   "a": 1,
+   "tr": "Beni kardeşim alıyor.",
+   "why": "ich için **werde**."
+  },
+  {
+   "q": "Du ___ morgen operiert. (Passiv Präsens)",
+   "opts": [
+    "wirst",
+    "werde",
+    "wird",
+    "werdet"
+   ],
+   "a": 0,
+   "tr": "Yarın ameliyat ediliyorsun.",
+   "why": "du için **wirst**."
+  },
+  {
+   "q": "Ihr ___ später gefragt. (Passiv Präsens)",
+   "opts": [
+    "wird",
+    "wirst",
+    "werde",
+    "werdet"
+   ],
+   "a": 3,
+   "tr": "Size sonra sorulacak.",
+   "why": "ihr için **werdet**."
+  },
+  {
+   "q": "Hier wird Deutsch ___. (sprechen)",
+   "opts": [
+    "sprechen",
+    "gesprecht",
+    "gesprochen",
+    "sprach"
+   ],
+   "a": 2,
+   "tr": "Burada Almanca konuşulur.",
+   "why": "Pasifte sonda **Partizip II** olur."
+  },
+  {
+   "q": "Der Patient ___ gestern operiert. (Passiv Präteritum)",
+   "opts": [
+    "wurdest",
+    "wurde",
+    "wurden",
+    "worden"
+   ],
+   "a": 1,
+   "tr": "Hasta dün ameliyat edildi.",
+   "why": "Präteritum pasif: **wurde** + Partizip II."
+  },
+  {
+   "q": "Die Häuser ___ 1990 gebaut. (Passiv Präteritum)",
+   "opts": [
+    "wurden",
+    "wurde",
+    "wurdet",
+    "worden"
+   ],
+   "a": 0,
+   "tr": "Evler 1990'da yapıldı.",
+   "why": "Çoğul özne: **wurden**."
+  },
+  {
+   "q": "Die Brücke wurde 1990 ___. (bauen)",
+   "opts": [
+    "bauen",
+    "baute",
+    "gebauen",
+    "gebaut"
+   ],
+   "a": 3,
+   "tr": "Köprü 1990'da yapıldı.",
+   "why": "bauen'in Partizip II biçimi **gebaut**."
+  },
+  {
+   "q": "Der Reis wird ___ Koch gekocht.",
+   "opts": [
+    "von",
+    "am",
+    "vom",
+    "im"
+   ],
+   "a": 2,
+   "tr": "Pilav aşçı tarafından pişiriliyor.",
+   "why": "İşi yapan **von** + Dativ: von dem = vom."
+  },
+  {
+   "q": "Das Auto wird von ___ Mechaniker repariert. (der)",
+   "opts": [
+    "den",
+    "dem",
+    "der",
+    "des"
+   ],
+   "a": 1,
+   "tr": "Araba tamirci tarafından tamir ediliyor.",
+   "why": "von **Dativ** ister: dem."
+  },
+  {
+   "q": "Aktif: Der Koch kocht den Reis. Pasif: ___ Reis wird gekocht.",
+   "opts": [
+    "Der",
+    "Den",
+    "Dem",
+    "Des"
+   ],
+   "a": 0,
+   "tr": "Pilav pişiriliyor.",
+   "why": "Aktifin Akkusativ nesnesi pasifte **özne** (Nominativ) olur."
+  },
+  {
+   "q": "Aktif: Man öffnet die Tür. Pasif: Die Tür ___ geöffnet. (Präsens)",
+   "opts": [
+    "werden",
+    "hat",
+    "wirst",
+    "wird"
+   ],
+   "a": 3,
+   "tr": "Kapı açılıyor.",
+   "why": "Pasifte man kaybolur, **wird** + Partizip II gelir."
+  },
+  {
+   "q": "Aktif: Man baute die Schule. Pasif: Die Schule ___ gebaut. (Präteritum)",
+   "opts": [
+    "wurden",
+    "hatte",
+    "wurde",
+    "wurdest"
+   ],
+   "a": 2,
+   "tr": "Okul inşa edildi.",
+   "why": "Geçmiş pasifte **wurde** kullanılır."
+  },
+  {
+   "q": "Man hilft mir. Pasif: ___ wird geholfen.",
+   "opts": [
+    "Ich",
+    "Mir",
+    "Mich",
+    "Mein"
+   ],
+   "a": 1,
+   "tr": "Bana yardım ediliyor.",
+   "why": "**Dativ** pasifte de Dativ kalır."
+  },
+  {
+   "q": "Das Auto ___ gerade repariert. (süren eylem)",
+   "opts": [
+    "wird",
+    "hat",
+    "werden",
+    "worden"
+   ],
+   "a": 0,
+   "tr": "Araba şu an tamir ediliyor.",
+   "why": "Süren eylem pasifi **werden** ile kurulur."
+  },
+  {
+   "q": "Wir ___ gestern zur Party eingeladen. (Passiv Präteritum)",
+   "opts": [
+    "wurde",
+    "haben",
+    "worden",
+    "wurden"
+   ],
+   "a": 3,
+   "tr": "Dün partiye davet edildik.",
+   "why": "wir için **wurden**."
+  },
+  {
+   "q": "Du ___ gestern von der Polizei gefragt. (Passiv Präteritum)",
+   "opts": [
+    "wurde",
+    "wurdet",
+    "wurdest",
+    "wurden"
+   ],
+   "a": 2,
+   "tr": "Dün polis tarafından sana soru soruldu.",
+   "why": "du için **wurdest**."
+  },
+  {
+   "q": "Am Sonntag wird nicht ___. (arbeiten)",
+   "opts": [
+    "arbeiten",
+    "gearbeitet",
+    "gearbeiten",
+    "arbeitete"
+   ],
+   "a": 1,
+   "tr": "Pazar günü çalışılmaz.",
+   "why": "Pasif: wird + **Partizip II**."
+  },
+  {
+   "q": "Aktif: Der Lehrer fragt den Schüler. Pasif: Der Schüler wird ___ Lehrer gefragt.",
+   "opts": [
+    "vom",
+    "von",
+    "am",
+    "ins"
+   ],
+   "a": 0,
+   "tr": "Öğrenciye öğretmen soru soruyor.",
+   "why": "İşi yapan **von** + Dativ ile söylenir: vom."
+  }
+ ]
 }

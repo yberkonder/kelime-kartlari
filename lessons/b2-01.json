@@ -1,17 +1,419 @@
-{"title":"Passiv mit Modalverben","level":"B2","summary":"Modal fiilli edilgende modal çekilir, sona Partizip II + werden gelir.",
-"blocks":[
-{"t":"key","items":["Yapı: [[v|modal]] + … + [[e|Partizip II + werden]]","Sondaki **werden** hiç çekilmez","Aktif cümlenin Akkusativ nesnesi → edilgende [[s|özne]]"]},
-{"t":"formula","label":"Ana cümle","parts":[["Özne","s"],["Modal","v"],["…","x"],["Partizip II + werden","e"]],"ex":["[[s|Das Auto]] [[v|muss]] heute [[e|repariert werden]].","Araba bugün tamir edilmeli."]},
-{"t":"img","desc":"Bir tamirhanede kaldırılmış araba; üstünde 'muss repariert werden' yazan büyük bir iş emri etiketi."},
-{"t":"h","text":"Zamanlar"},
-{"t":"table","head":["Zaman","Örnek","Türkçe"],"rows":[["Präsens","Es [[v|kann]] [[e|gelöst werden]].","Çözülebilir."],["Präteritum","Es [[v|konnte]] [[e|gelöst werden]].","Çözülebildi."],["Perfekt","Es [[v|hat]] [[e|gelöst werden können]].","Çözülebildi."],["Konjunktiv II","Es [[v|könnte]] [[e|gelöst werden]].","Çözülebilir (belki)."]]},
-{"t":"tip","text":"Perfekt'te **gekonnt** değil, mastar kullanılır: **hat … werden können**. Günlük dilde Präteritum daha yaygındır."},
-{"t":"h","text":"Yan cümle"},
-{"t":"formula","label":"Modal en sonda","parts":[["…, weil","x"],["das Auto","s"],["repariert werden","e"],["muss","v"]],"ex":["Er ist sauer, weil [[s|das Auto]] [[e|repariert werden]] [[v|muss]].","Araba tamir edilmesi gerektiği için kızgın."]},
-{"t":"h","text":"Anlamlar"},
-{"t":"table","head":["Modal","Anlam","Örnek"],"rows":[["müssen","zorunluluk","Die Rechnung [[v|muss]] [[e|bezahlt werden]]."],["können","imkân","Das [[v|kann]] online [[e|erledigt werden]]."],["dürfen","izin / yasak","Hier [[v|darf]] nicht [[e|geraucht werden]]."],["sollen","beklenti","Der Brief [[v|soll]] heute [[e|verschickt werden]]."]]},
-{"t":"h","text":"Sık yapılan hata"},
-{"t":"compare","bad":"Das Formular muss ausgefüllt.","good":"Das Formular [[v|muss]] [[e|ausgefüllt werden]].","why":"Modal edilgende sonda werden şart."},
-{"t":"compare","bad":"Die Fenster muss geputzt werden.","good":"[[s|Die Fenster]] [[v|müssen]] [[e|geputzt werden]].","why":"Modal özneye göre çekilir: çoğul → müssen."},
-{"t":"ex","items":[["Dem Mann [[v|muss]] sofort [[e|geholfen werden]].","Adama hemen yardım edilmeli."],["[[s|Die Tür]] [[v|durfte]] nicht [[e|geöffnet werden]].","Kapının açılmasına izin yoktu."]]}
-]}
+{
+ "title": "Passiv mit Modalverben",
+ "level": "B2",
+ "summary": "Modal fiilli edilgende modal çekilir, sona Partizip II + werden gelir.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "Yapı: [[v|modal]] + … + [[e|Partizip II + werden]]",
+    "Sondaki **werden** hiç çekilmez",
+    "Aktif cümlenin Akkusativ nesnesi → edilgende [[s|özne]]"
+   ]
+  },
+  {
+   "t": "formula",
+   "label": "Ana cümle",
+   "parts": [
+    [
+     "Özne",
+     "s"
+    ],
+    [
+     "Modal",
+     "v"
+    ],
+    [
+     "…",
+     "x"
+    ],
+    [
+     "Partizip II + werden",
+     "e"
+    ]
+   ],
+   "ex": [
+    "[[s|Das Auto]] [[v|muss]] heute [[e|repariert werden]].",
+    "Araba bugün tamir edilmeli."
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "Bir tamirhanede kaldırılmış araba; üstünde 'muss repariert werden' yazan büyük bir iş emri etiketi."
+  },
+  {
+   "t": "h",
+   "text": "Zamanlar"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Zaman",
+    "Örnek",
+    "Türkçe"
+   ],
+   "rows": [
+    [
+     "Präsens",
+     "Es [[v|kann]] [[e|gelöst werden]].",
+     "Çözülebilir."
+    ],
+    [
+     "Präteritum",
+     "Es [[v|konnte]] [[e|gelöst werden]].",
+     "Çözülebildi."
+    ],
+    [
+     "Perfekt",
+     "Es [[v|hat]] [[e|gelöst werden können]].",
+     "Çözülebildi."
+    ],
+    [
+     "Konjunktiv II",
+     "Es [[v|könnte]] [[e|gelöst werden]].",
+     "Çözülebilir (belki)."
+    ]
+   ]
+  },
+  {
+   "t": "tip",
+   "text": "Perfekt'te **gekonnt** değil, mastar kullanılır: **hat … werden können**. Günlük dilde Präteritum daha yaygındır."
+  },
+  {
+   "t": "h",
+   "text": "Yan cümle"
+  },
+  {
+   "t": "formula",
+   "label": "Modal en sonda",
+   "parts": [
+    [
+     "…, weil",
+     "x"
+    ],
+    [
+     "das Auto",
+     "s"
+    ],
+    [
+     "repariert werden",
+     "e"
+    ],
+    [
+     "muss",
+     "v"
+    ]
+   ],
+   "ex": [
+    "Er ist sauer, weil [[s|das Auto]] [[e|repariert werden]] [[v|muss]].",
+    "Araba tamir edilmesi gerektiği için kızgın."
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Anlamlar"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Modal",
+    "Anlam",
+    "Örnek"
+   ],
+   "rows": [
+    [
+     "müssen",
+     "zorunluluk",
+     "Die Rechnung [[v|muss]] [[e|bezahlt werden]]."
+    ],
+    [
+     "können",
+     "imkân",
+     "Das [[v|kann]] online [[e|erledigt werden]]."
+    ],
+    [
+     "dürfen",
+     "izin / yasak",
+     "Hier [[v|darf]] nicht [[e|geraucht werden]]."
+    ],
+    [
+     "sollen",
+     "beklenti",
+     "Der Brief [[v|soll]] heute [[e|verschickt werden]]."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Das Formular muss ausgefüllt.",
+   "good": "Das Formular [[v|muss]] [[e|ausgefüllt werden]].",
+   "why": "Modal edilgende sonda werden şart."
+  },
+  {
+   "t": "compare",
+   "bad": "Die Fenster muss geputzt werden.",
+   "good": "[[s|Die Fenster]] [[v|müssen]] [[e|geputzt werden]].",
+   "why": "Modal özneye göre çekilir: çoğul → müssen."
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "Dem Mann [[v|muss]] sofort [[e|geholfen werden]].",
+     "Adama hemen yardım edilmeli."
+    ],
+    [
+     "[[s|Die Tür]] [[v|durfte]] nicht [[e|geöffnet werden]].",
+     "Kapının açılmasına izin yoktu."
+    ]
+   ]
+  }
+ ],
+ "id": "b2-01",
+ "exercises": [
+  {
+   "q": "Das Auto muss repariert ___.",
+   "opts": [
+    "worden",
+    "werden",
+    "wird",
+    "geworden"
+   ],
+   "a": 1,
+   "tr": "Araba tamir edilmeli.",
+   "why": "Modal edilgende sonda çekimsiz **werden** durur."
+  },
+  {
+   "q": "Hier darf nicht ___ werden. (rauchen)",
+   "opts": [
+    "rauchen",
+    "rauchte",
+    "raucht",
+    "geraucht"
+   ],
+   "a": 3,
+   "tr": "Burada sigara içilemez.",
+   "why": "Edilgende werden'den önce **Partizip II** gelir."
+  },
+  {
+   "q": "Die Fenster ___ geputzt werden. (müssen)",
+   "opts": [
+    "muss",
+    "musst",
+    "müsst",
+    "müssen"
+   ],
+   "a": 3,
+   "tr": "Pencereler silinmeli.",
+   "why": "Özne çoğul olduğu için **müssen**."
+  },
+  {
+   "q": "Die Rechnung ___ heute bezahlt werden. (müssen)",
+   "opts": [
+    "muss",
+    "müssen",
+    "musst",
+    "müsst"
+   ],
+   "a": 0,
+   "tr": "Fatura bugün ödenmeli.",
+   "why": "Tekil özne **muss** alır."
+  },
+  {
+   "q": "Das Problem kann ___ werden. (lösen)",
+   "opts": [
+    "lösen",
+    "löst",
+    "gelöst",
+    "löste"
+   ],
+   "a": 2,
+   "tr": "Sorun çözülebilir.",
+   "why": "Yapı: modal + **Partizip II + werden**."
+  },
+  {
+   "q": "Die Formulare können online ___. (ausfüllen)",
+   "opts": [
+    "ausgefüllt wird",
+    "ausfüllen werden",
+    "ausgefüllt werden",
+    "ausgefüllt geworden"
+   ],
+   "a": 2,
+   "tr": "Formlar internetten doldurulabilir.",
+   "why": "Sonda **Partizip II + werden** gelir."
+  },
+  {
+   "q": "Der Brief ___ heute verschickt werden. (beklenti: sollen)",
+   "opts": [
+    "soll",
+    "sollen",
+    "sollst",
+    "sollt"
+   ],
+   "a": 0,
+   "tr": "Mektubun bugün gönderilmesi gerekiyor.",
+   "why": "Tekil özne **soll** alır."
+  },
+  {
+   "q": "Die Tür ___ gestern nicht geöffnet werden. (izin yoktu)",
+   "opts": [
+    "darf",
+    "durfte",
+    "durften",
+    "dürfen"
+   ],
+   "a": 1,
+   "tr": "Dün kapının açılmasına izin yoktu.",
+   "why": "Geçmiş ve tekil: **durfte**."
+  },
+  {
+   "q": "Der Fehler ___ gestern nicht gefunden werden. (können, Präteritum)",
+   "opts": [
+    "konnte",
+    "kann",
+    "konnten",
+    "gekonnt"
+   ],
+   "a": 0,
+   "tr": "Hata dün bulunamadı.",
+   "why": "Präteritum tekil: **konnte**."
+  },
+  {
+   "q": "Dem Mann muss sofort ___ werden. (helfen)",
+   "opts": [
+    "geholfen",
+    "helfen",
+    "half",
+    "hilft"
+   ],
+   "a": 0,
+   "tr": "Adama hemen yardım edilmeli.",
+   "why": "helfen'in Partizip II biçimi **geholfen**."
+  },
+  {
+   "q": "Er ist sauer, weil das Auto repariert werden ___.",
+   "opts": [
+    "müssen",
+    "werden",
+    "muss",
+    "musst"
+   ],
+   "a": 2,
+   "tr": "Araba tamir edilmesi gerektiği için kızgın.",
+   "why": "Yan cümlede çekimli **modal en sonda** durur."
+  },
+  {
+   "q": "Die Ärzte sagen, dass die Patientin operiert werden ___. (müssen)",
+   "opts": [
+    "müssen",
+    "musst",
+    "gemusst",
+    "muss"
+   ],
+   "a": 3,
+   "tr": "Doktorlar hastanın ameliyat edilmesi gerektiğini söylüyor.",
+   "why": "Yan cümlede modal sonda ve özneye göre: **muss**."
+  },
+  {
+   "q": "Die Termine ___ früher abgesagt werden. (können, Präteritum)",
+   "opts": [
+    "konnten",
+    "konnte",
+    "konntet",
+    "gekonnt"
+   ],
+   "a": 0,
+   "tr": "Randevular daha erken iptal edilebiliyordu.",
+   "why": "Çoğul Präteritum: **konnten**."
+  },
+  {
+   "q": "Die Waren müssen morgen ___. (liefern)",
+   "opts": [
+    "geliefert worden",
+    "liefern werden",
+    "geliefert werden",
+    "geliefert wird"
+   ],
+   "a": 2,
+   "tr": "Mallar yarın teslim edilmeli.",
+   "why": "Modaldan sonra sonda **geliefert werden** gelir."
+  },
+  {
+   "q": "Aktif: Man muss den Vertrag unterschreiben. Passiv: ___ muss unterschrieben werden.",
+   "opts": [
+    "Den Vertrag",
+    "Dem Vertrag",
+    "Des Vertrags",
+    "Der Vertrag"
+   ],
+   "a": 3,
+   "tr": "Sözleşme imzalanmalı.",
+   "why": "Aktifteki Akkusativ nesne edilgende **özne** (Nominativ) olur."
+  },
+  {
+   "q": "Das Problem hat gelöst werden ___. (Perfekt: können)",
+   "opts": [
+    "gekonnt",
+    "können",
+    "konnte",
+    "kann"
+   ],
+   "a": 1,
+   "tr": "Sorun çözülebildi.",
+   "why": "Perfekt'te modal **mastar** halinde kalır."
+  },
+  {
+   "q": "Die Brücke ___ nicht repariert werden können. (Perfekt)",
+   "opts": [
+    "ist",
+    "hat",
+    "haben",
+    "wurde"
+   ],
+   "a": 1,
+   "tr": "Köprü tamir edilemedi.",
+   "why": "Modal edilgenin Perfekt'i **haben** ile kurulur."
+  },
+  {
+   "q": "Die Arbeit ___ in einer Stunde erledigt werden. (Konjunktiv II: belki, mümkün)",
+   "opts": [
+    "könnten",
+    "könnte",
+    "gekonnt",
+    "könntest"
+   ],
+   "a": 1,
+   "tr": "İş bir saatte halledilebilir.",
+   "why": "Tekil Konjunktiv II: **könnte**."
+  },
+  {
+   "q": "Die Kinder mussten vom Arzt ___ werden. (untersuchen)",
+   "opts": [
+    "untersuchen",
+    "untersuchten",
+    "geuntersucht",
+    "untersucht"
+   ],
+   "a": 3,
+   "tr": "Çocukların doktor tarafından muayene edilmesi gerekti.",
+   "why": "**unter-** ayrılmaz; Partizip II ge- almaz."
+  },
+  {
+   "q": "Das Paket hat nicht zugestellt ___ können. (Perfekt)",
+   "opts": [
+    "worden",
+    "geworden",
+    "werden",
+    "wurde"
+   ],
+   "a": 2,
+   "tr": "Paket teslim edilemedi.",
+   "why": "Sonda her zaman **werden … können** dizilir."
+  }
+ ]
+}

@@ -1,157 +1,400 @@
 {
-"title": "Relativsätze",
-"level": "B1",
-"summary": "İlgi cümlesi bir ismi açıklar: Türkçedeki -en / -dığı yapısı.",
-"blocks": [
-{
-"t": "key",
-"items": [
-"Zamirin **cinsiyeti ve sayısı** → açıkladığı isimden",
-"Zamirin **hali** → yan cümledeki görevinden",
-"Fiil **en sona**, virgül zorunlu"
-]
-},
-{
-"t": "formula",
-"label": "Yapı",
-"parts": [
-[
-"İsim",
-"x"
-],
-[
-"der / die / das",
-"e"
-],
-[
-"…",
-"x"
-],
-[
-"fiil",
-"v"
-]
-],
-"ex": [
-"Der Mann, [[e|der]] dort [[v|steht]], ist mein Lehrer.",
-"Orada duran adam benim öğretmenim."
-]
-},
-{
-"t": "img",
-"desc": "Üç adam yan yana; biri şapkalı. Ok şapkalı olanı gösteriyor: 'der Mann, der einen Hut trägt'."
-},
-{
-"t": "h",
-"text": "İlgi zamirleri"
-},
-{
-"t": "table",
-"head": [
-"Hal",
-"[[der|eril]]",
-"[[die|dişil]]",
-"[[das|nötr]]",
-"çoğul"
-],
-"rows": [
-[
-"Nom.",
-"der",
-"die",
-"das",
-"die"
-],
-[
-"Akk.",
-"[[e|den]]",
-"die",
-"das",
-"die"
-],
-[
-"Dat.",
-"dem",
-"der",
-"dem",
-"[[e|denen]]"
-],
-[
-"Gen.",
-"[[e|dessen]]",
-"[[e|deren]]",
-"[[e|dessen]]",
-"[[e|deren]]"
-]
-],
-"caption": "Renkliler artikelden farklı ya da dikkat isteyen biçimler"
-},
-{
-"t": "h",
-"text": "Hali nasıl bulurum?"
-},
-{
-"t": "table",
-"head": [
-"Görev",
-"Örnek",
-"Türkçe"
-],
-"rows": [
-[
-"özne",
-"der Freund, [[s|der]] mich besucht",
-"beni ziyaret eden arkadaş"
-],
-[
-"nesne",
-"der Freund, [[o|den]] ich besuche",
-"ziyaret ettiğim arkadaş"
-],
-[
-"Dativ",
-"der Freund, [[e|dem]] ich helfe",
-"yardım ettiğim arkadaş"
-],
-[
-"edatla",
-"der Freund, [[e|mit dem]] ich lerne",
-"birlikte çalıştığım arkadaş"
-]
-]
-},
-{
-"t": "tip",
-"text": "Edat zamirin **önüne** gelir: **mit dem, für die, in dem**."
-},
-{
-"t": "h",
-"text": "Sık yapılan hata"
-},
-{
-"t": "compare",
-"bad": "Das ist der Film, den ich habe gesehen.",
-"good": "Das ist der Film, [[o|den]] ich [[e|gesehen]] [[v|habe]].",
-"why": "Yan cümlede çekimli fiil en sonda durur."
-},
-{
-"t": "compare",
-"bad": "Die Leute, die ich helfe, sind nett.",
-"good": "Die Leute, [[e|denen]] ich helfe, sind nett.",
-"why": "helfen Dativ ister; çoğul Dativ: denen."
-},
-{
-"t": "ex",
-"items": [
-[
-"Die Frau, [[e|deren]] Auto kaputt ist, wartet.",
-"Arabası bozulan kadın bekliyor."
-],
-[
-"Das Kind, [[s|das]] dort spielt, ist meine Nichte.",
-"Orada oynayan çocuk yeğenim."
-]
-]
-}
-]
+ "title": "Relativsätze",
+ "level": "B1",
+ "summary": "İlgi cümlesi bir ismi açıklar: Türkçedeki -en / -dığı yapısı.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "Zamirin **cinsiyeti ve sayısı** → açıkladığı isimden",
+    "Zamirin **hali** → yan cümledeki görevinden",
+    "Fiil **en sona**, virgül zorunlu"
+   ]
+  },
+  {
+   "t": "formula",
+   "label": "Yapı",
+   "parts": [
+    [
+     "İsim",
+     "x"
+    ],
+    [
+     "der / die / das",
+     "e"
+    ],
+    [
+     "…",
+     "x"
+    ],
+    [
+     "fiil",
+     "v"
+    ]
+   ],
+   "ex": [
+    "Der Mann, [[e|der]] dort [[v|steht]], ist mein Lehrer.",
+    "Orada duran adam benim öğretmenim."
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "Üç adam yan yana; biri şapkalı. Ok şapkalı olanı gösteriyor: 'der Mann, der einen Hut trägt'."
+  },
+  {
+   "t": "h",
+   "text": "İlgi zamirleri"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Hal",
+    "[[der|eril]]",
+    "[[die|dişil]]",
+    "[[das|nötr]]",
+    "çoğul"
+   ],
+   "rows": [
+    [
+     "Nom.",
+     "der",
+     "die",
+     "das",
+     "die"
+    ],
+    [
+     "Akk.",
+     "[[e|den]]",
+     "die",
+     "das",
+     "die"
+    ],
+    [
+     "Dat.",
+     "dem",
+     "der",
+     "dem",
+     "[[e|denen]]"
+    ],
+    [
+     "Gen.",
+     "[[e|dessen]]",
+     "[[e|deren]]",
+     "[[e|dessen]]",
+     "[[e|deren]]"
+    ]
+   ],
+   "caption": "Renkliler artikelden farklı ya da dikkat isteyen biçimler"
+  },
+  {
+   "t": "h",
+   "text": "Hali nasıl bulurum?"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Görev",
+    "Örnek",
+    "Türkçe"
+   ],
+   "rows": [
+    [
+     "özne",
+     "der Freund, [[s|der]] mich besucht",
+     "beni ziyaret eden arkadaş"
+    ],
+    [
+     "nesne",
+     "der Freund, [[o|den]] ich besuche",
+     "ziyaret ettiğim arkadaş"
+    ],
+    [
+     "Dativ",
+     "der Freund, [[e|dem]] ich helfe",
+     "yardım ettiğim arkadaş"
+    ],
+    [
+     "edatla",
+     "der Freund, [[e|mit dem]] ich lerne",
+     "birlikte çalıştığım arkadaş"
+    ]
+   ]
+  },
+  {
+   "t": "tip",
+   "text": "Edat zamirin **önüne** gelir: **mit dem, für die, in dem**."
+  },
+  {
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Das ist der Film, den ich habe gesehen.",
+   "good": "Das ist der Film, [[o|den]] ich [[e|gesehen]] [[v|habe]].",
+   "why": "Yan cümlede çekimli fiil en sonda durur."
+  },
+  {
+   "t": "compare",
+   "bad": "Die Leute, die ich helfe, sind nett.",
+   "good": "Die Leute, [[e|denen]] ich helfe, sind nett.",
+   "why": "helfen Dativ ister; çoğul Dativ: denen."
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "Die Frau, [[e|deren]] Auto kaputt ist, wartet.",
+     "Arabası bozulan kadın bekliyor."
+    ],
+    [
+     "Das Kind, [[s|das]] dort spielt, ist meine Nichte.",
+     "Orada oynayan çocuk yeğenim."
+    ]
+   ]
+  }
+ ],
+ "id": "b1-04",
+ "exercises": [
+  {
+   "q": "Der Mann, ___ dort steht, ist mein Lehrer.",
+   "opts": [
+    "der",
+    "den",
+    "dem",
+    "die"
+   ],
+   "a": 0,
+   "tr": "Orada duran adam benim öğretmenim.",
+   "why": "Eril ve özne: **der**."
+  },
+  {
+   "q": "Die Frau, ___ dort arbeitet, ist Ärztin.",
+   "opts": [
+    "der",
+    "das",
+    "den",
+    "die"
+   ],
+   "a": 3,
+   "tr": "Orada çalışan kadın doktor.",
+   "why": "Dişil ve özne: **die**."
+  },
+  {
+   "q": "Das Kind, ___ dort spielt, ist meine Nichte.",
+   "opts": [
+    "der",
+    "den",
+    "das",
+    "dem"
+   ],
+   "a": 2,
+   "tr": "Orada oynayan çocuk yeğenim.",
+   "why": "Nötr ve özne: **das**."
+  },
+  {
+   "q": "Die Leute, ___ hier wohnen, sind nett.",
+   "opts": [
+    "der",
+    "die",
+    "das",
+    "denen"
+   ],
+   "a": 1,
+   "tr": "Burada oturan insanlar hoş.",
+   "why": "Çoğul özne: **die**."
+  },
+  {
+   "q": "Der Freund, ___ ich besuche, wohnt in Bonn.",
+   "opts": [
+    "den",
+    "der",
+    "dem",
+    "das"
+   ],
+   "a": 0,
+   "tr": "Ziyaret ettiğim arkadaş Bonn'da oturuyor.",
+   "why": "besuchen Akkusativ ister: **den**."
+  },
+  {
+   "q": "Das ist der Film, ___ ich gesehen habe.",
+   "opts": [
+    "der",
+    "dem",
+    "das",
+    "den"
+   ],
+   "a": 3,
+   "tr": "Bu gördüğüm film.",
+   "why": "Eril nesne Akkusativ: **den**."
+  },
+  {
+   "q": "Die Tasche, ___ ich suche, ist rot.",
+   "opts": [
+    "der",
+    "den",
+    "die",
+    "das"
+   ],
+   "a": 2,
+   "tr": "Aradığım çanta kırmızı.",
+   "why": "Dişil Akkusativ: **die**."
+  },
+  {
+   "q": "Der Freund, ___ ich helfe, ist krank.",
+   "opts": [
+    "den",
+    "dem",
+    "der",
+    "das"
+   ],
+   "a": 1,
+   "tr": "Yardım ettiğim arkadaş hasta.",
+   "why": "helfen **Dativ** ister: dem."
+  },
+  {
+   "q": "Die Frau, ___ ich danke, ist meine Chefin.",
+   "opts": [
+    "der",
+    "die",
+    "den",
+    "dem"
+   ],
+   "a": 0,
+   "tr": "Teşekkür ettiğim kadın patronum.",
+   "why": "danken Dativ ister; dişil: **der**."
+  },
+  {
+   "q": "Die Leute, ___ ich helfe, sind nett.",
+   "opts": [
+    "die",
+    "den",
+    "der",
+    "denen"
+   ],
+   "a": 3,
+   "tr": "Yardım ettiğim insanlar hoş.",
+   "why": "Çoğul Dativ: **denen**."
+  },
+  {
+   "q": "Der Freund, mit ___ ich lerne, heißt Ali.",
+   "opts": [
+    "den",
+    "der",
+    "dem",
+    "das"
+   ],
+   "a": 2,
+   "tr": "Birlikte çalıştığım arkadaşın adı Ali.",
+   "why": "mit Dativ ister: **dem**."
+  },
+  {
+   "q": "Die Freundin, mit ___ ich reise, ist lustig.",
+   "opts": [
+    "die",
+    "der",
+    "dem",
+    "den"
+   ],
+   "a": 1,
+   "tr": "Birlikte seyahat ettiğim kız arkadaş eğlenceli.",
+   "why": "mit + dişil Dativ: **der**."
+  },
+  {
+   "q": "Das Geschenk ist für den Mann, ___ uns geholfen hat.",
+   "opts": [
+    "der",
+    "den",
+    "dem",
+    "die"
+   ],
+   "a": 0,
+   "tr": "Hediye bize yardım eden adam için.",
+   "why": "Hal yan cümledeki göreve göre: özne **der**."
+  },
+  {
+   "q": "Der Kollege, für ___ ich arbeite, ist nett.",
+   "opts": [
+    "der",
+    "dem",
+    "das",
+    "den"
+   ],
+   "a": 3,
+   "tr": "Kendisi için çalıştığım meslektaş hoş.",
+   "why": "für Akkusativ ister: **den**."
+  },
+  {
+   "q": "Die Frau, ___ Auto kaputt ist, wartet.",
+   "opts": [
+    "dessen",
+    "denen",
+    "deren",
+    "der"
+   ],
+   "a": 2,
+   "tr": "Arabası bozulan kadın bekliyor.",
+   "why": "Dişil sahiplik: **deren**."
+  },
+  {
+   "q": "Der Mann, ___ Sohn hier studiert, ist Arzt.",
+   "opts": [
+    "deren",
+    "dessen",
+    "den",
+    "dem"
+   ],
+   "a": 1,
+   "tr": "Oğlu burada okuyan adam doktor.",
+   "why": "Eril sahiplik: **dessen**."
+  },
+  {
+   "q": "Die Stadt, in ___ ich wohne, ist klein. (yer)",
+   "opts": [
+    "der",
+    "die",
+    "dem",
+    "den"
+   ],
+   "a": 0,
+   "tr": "Oturduğum şehir küçük.",
+   "why": "Yer bildiren in + Dativ; dişil: **der**."
+  },
+  {
+   "q": "Das ist der Film, den ich gesehen ___.",
+   "opts": [
+    "bin",
+    "hat",
+    "haben",
+    "habe"
+   ],
+   "a": 3,
+   "tr": "Bu gördüğüm film.",
+   "why": "Yan cümlede çekimli fiil **en sonda** durur."
+  },
+  {
+   "q": "Die Kinder, ___ Eltern arbeiten, spielen hier.",
+   "opts": [
+    "dessen",
+    "denen",
+    "deren",
+    "der"
+   ],
+   "a": 2,
+   "tr": "Anne babası çalışan çocuklar burada oynuyor.",
+   "why": "Çoğul sahiplik: **deren**."
+  },
+  {
+   "q": "Das Kind, ___ ich ein Buch gebe, ist fünf.",
+   "opts": [
+    "das",
+    "dem",
+    "den",
+    "der"
+   ],
+   "a": 1,
+   "tr": "Kitap verdiğim çocuk beş yaşında.",
+   "why": "Verilen kişi Dativ; nötr: **dem**."
+  }
+ ]
 }

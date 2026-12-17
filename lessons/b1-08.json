@@ -1,200 +1,443 @@
 {
-"title": "Adjektivdeklination",
-"level": "B1",
-"summary": "İsmin önündeki sıfat, artikel türüne, cinsiyete ve hale göre ek alır.",
-"blocks": [
-{
-"t": "key",
-"items": [
-"İsmin **önünde** sıfat ek alır; **ist**'ten sonra almaz",
-"Artikel cinsiyeti gösteriyorsa sıfat **-e / -en** alır",
-"Göstermiyorsa **sıfat gösterir** (-er, -es …)"
-]
-},
-{
-"t": "img",
-"desc": "Aynı sıfatla üç nesne: 'der rote Apfel', 'ein roter Apfel', 'roter Wein'; ekler büyük ve renkli yazılsın."
-},
-{
-"t": "formula",
-"label": "Sıra",
-"parts": [
-[
-"artikel",
-"x"
-],
-[
-"sıfat + ek",
-"e"
-],
-[
-"isim",
-"x"
-]
-],
-"ex": [
-"der alt[[e|e]] Mann",
-"yaşlı adam"
-]
-},
-{
-"t": "h",
-"text": "der, die, das sonrası"
-},
-{
-"t": "table",
-"head": [
-"Hal",
-"[[der|eril]]",
-"[[die|dişil]]",
-"[[das|nötr]]",
-"çoğul"
-],
-"rows": [
-[
-"Nom.",
-"der gut[[e|e]]",
-"die gut[[e|e]]",
-"das gut[[e|e]]",
-"die gut[[e|en]]"
-],
-[
-"Akk.",
-"den gut[[e|en]]",
-"die gut[[e|e]]",
-"das gut[[e|e]]",
-"die gut[[e|en]]"
-],
-[
-"Dat.",
-"dem gut[[e|en]]",
-"der gut[[e|en]]",
-"dem gut[[e|en]]",
-"den gut[[e|en]]"
-],
-[
-"Gen.",
-"des gut[[e|en]]",
-"der gut[[e|en]]",
-"des gut[[e|en]]",
-"der gut[[e|en]]"
-]
-]
-},
-{
-"t": "h",
-"text": "ein, kein, mein sonrası"
-},
-{
-"t": "table",
-"head": [
-"Hal",
-"[[der|eril]]",
-"[[die|dişil]]",
-"[[das|nötr]]",
-"çoğul"
-],
-"rows": [
-[
-"Nom.",
-"ein gut[[e|er]]",
-"eine gut[[e|e]]",
-"ein gut[[e|es]]",
-"keine gut[[e|en]]"
-],
-[
-"Akk.",
-"einen gut[[e|en]]",
-"eine gut[[e|e]]",
-"ein gut[[e|es]]",
-"keine gut[[e|en]]"
-],
-[
-"Dat.",
-"einem gut[[e|en]]",
-"einer gut[[e|en]]",
-"einem gut[[e|en]]",
-"keinen gut[[e|en]]"
-],
-[
-"Gen.",
-"eines gut[[e|en]]",
-"einer gut[[e|en]]",
-"eines gut[[e|en]]",
-"keiner gut[[e|en]]"
-]
-]
-},
-{
-"t": "h",
-"text": "Artikelsiz"
-},
-{
-"t": "table",
-"head": [
-"Hal",
-"[[der|eril]]",
-"[[die|dişil]]",
-"[[das|nötr]]",
-"çoğul"
-],
-"rows": [
-[
-"Nom.",
-"gut[[e|er]]",
-"gut[[e|e]]",
-"gut[[e|es]]",
-"gut[[e|e]]"
-],
-[
-"Akk.",
-"gut[[e|en]]",
-"gut[[e|e]]",
-"gut[[e|es]]",
-"gut[[e|e]]"
-],
-[
-"Dat.",
-"gut[[e|em]]",
-"gut[[e|er]]",
-"gut[[e|em]]",
-"gut[[e|en]]"
-],
-[
-"Gen.",
-"gut[[e|en]]",
-"gut[[e|er]]",
-"gut[[e|en]]",
-"gut[[e|er]]"
-]
-]
-},
-{
-"t": "tip",
-"text": "**Dativ** ve **Genitiv**'de artikel (der, ein, kein …) varsa sıfat hep **-en** alır."
-},
-{
-"t": "compare",
-"bad": "Ich habe ein neu Auto.",
-"good": "Ich habe ein neu[[e|es]] Auto.",
-"why": "ein nötrü göstermez; -es sıfata gelir."
-},
-{
-"t": "ex",
-"items": [
-[
-"Ich trinke kalt[[e|es]] Wasser.",
-"Soğuk su içiyorum."
-],
-[
-"Er wohnt in einem klein[[e|en]] Dorf.",
-"Küçük bir köyde oturuyor."
-],
-[
-"Der neu[[e|e]] Kollege ist nett.",
-"Yeni iş arkadaşı hoş biri."
-]
-]
-}
-]
+ "title": "Adjektivdeklination",
+ "level": "B1",
+ "summary": "İsmin önündeki sıfat, artikel türüne, cinsiyete ve hale göre ek alır.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "İsmin **önünde** sıfat ek alır; **ist**'ten sonra almaz",
+    "Artikel cinsiyeti gösteriyorsa sıfat **-e / -en** alır",
+    "Göstermiyorsa **sıfat gösterir** (-er, -es …)"
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "Aynı sıfatla üç nesne: 'der rote Apfel', 'ein roter Apfel', 'roter Wein'; ekler büyük ve renkli yazılsın."
+  },
+  {
+   "t": "formula",
+   "label": "Sıra",
+   "parts": [
+    [
+     "artikel",
+     "x"
+    ],
+    [
+     "sıfat + ek",
+     "e"
+    ],
+    [
+     "isim",
+     "x"
+    ]
+   ],
+   "ex": [
+    "der alt[[e|e]] Mann",
+    "yaşlı adam"
+   ]
+  },
+  {
+   "t": "h",
+   "text": "der, die, das sonrası"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Hal",
+    "[[der|eril]]",
+    "[[die|dişil]]",
+    "[[das|nötr]]",
+    "çoğul"
+   ],
+   "rows": [
+    [
+     "Nom.",
+     "der gut[[e|e]]",
+     "die gut[[e|e]]",
+     "das gut[[e|e]]",
+     "die gut[[e|en]]"
+    ],
+    [
+     "Akk.",
+     "den gut[[e|en]]",
+     "die gut[[e|e]]",
+     "das gut[[e|e]]",
+     "die gut[[e|en]]"
+    ],
+    [
+     "Dat.",
+     "dem gut[[e|en]]",
+     "der gut[[e|en]]",
+     "dem gut[[e|en]]",
+     "den gut[[e|en]]"
+    ],
+    [
+     "Gen.",
+     "des gut[[e|en]]",
+     "der gut[[e|en]]",
+     "des gut[[e|en]]",
+     "der gut[[e|en]]"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "ein, kein, mein sonrası"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Hal",
+    "[[der|eril]]",
+    "[[die|dişil]]",
+    "[[das|nötr]]",
+    "çoğul"
+   ],
+   "rows": [
+    [
+     "Nom.",
+     "ein gut[[e|er]]",
+     "eine gut[[e|e]]",
+     "ein gut[[e|es]]",
+     "keine gut[[e|en]]"
+    ],
+    [
+     "Akk.",
+     "einen gut[[e|en]]",
+     "eine gut[[e|e]]",
+     "ein gut[[e|es]]",
+     "keine gut[[e|en]]"
+    ],
+    [
+     "Dat.",
+     "einem gut[[e|en]]",
+     "einer gut[[e|en]]",
+     "einem gut[[e|en]]",
+     "keinen gut[[e|en]]"
+    ],
+    [
+     "Gen.",
+     "eines gut[[e|en]]",
+     "einer gut[[e|en]]",
+     "eines gut[[e|en]]",
+     "keiner gut[[e|en]]"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Artikelsiz"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Hal",
+    "[[der|eril]]",
+    "[[die|dişil]]",
+    "[[das|nötr]]",
+    "çoğul"
+   ],
+   "rows": [
+    [
+     "Nom.",
+     "gut[[e|er]]",
+     "gut[[e|e]]",
+     "gut[[e|es]]",
+     "gut[[e|e]]"
+    ],
+    [
+     "Akk.",
+     "gut[[e|en]]",
+     "gut[[e|e]]",
+     "gut[[e|es]]",
+     "gut[[e|e]]"
+    ],
+    [
+     "Dat.",
+     "gut[[e|em]]",
+     "gut[[e|er]]",
+     "gut[[e|em]]",
+     "gut[[e|en]]"
+    ],
+    [
+     "Gen.",
+     "gut[[e|en]]",
+     "gut[[e|er]]",
+     "gut[[e|en]]",
+     "gut[[e|er]]"
+    ]
+   ]
+  },
+  {
+   "t": "tip",
+   "text": "**Dativ** ve **Genitiv**'de artikel (der, ein, kein …) varsa sıfat hep **-en** alır."
+  },
+  {
+   "t": "compare",
+   "bad": "Ich habe ein neu Auto.",
+   "good": "Ich habe ein neu[[e|es]] Auto.",
+   "why": "ein nötrü göstermez; -es sıfata gelir."
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "Ich trinke kalt[[e|es]] Wasser.",
+     "Soğuk su içiyorum."
+    ],
+    [
+     "Er wohnt in einem klein[[e|en]] Dorf.",
+     "Küçük bir köyde oturuyor."
+    ],
+    [
+     "Der neu[[e|e]] Kollege ist nett.",
+     "Yeni iş arkadaşı hoş biri."
+    ]
+   ]
+  }
+ ],
+ "id": "b1-08",
+ "exercises": [
+  {
+   "q": "Der alt___ Mann wohnt hier.",
+   "opts": [
+    "e",
+    "en",
+    "er",
+    "es"
+   ],
+   "a": 0,
+   "tr": "Yaşlı adam burada oturuyor.",
+   "why": "der'den sonra Nominativ: **-e**."
+  },
+  {
+   "q": "Die klein___ Katze schläft.",
+   "opts": [
+    "en",
+    "er",
+    "es",
+    "e"
+   ],
+   "a": 3,
+   "tr": "Küçük kedi uyuyor.",
+   "why": "die Nominativ: **-e**."
+  },
+  {
+   "q": "Ein gut___ Freund hilft immer.",
+   "opts": [
+    "e",
+    "es",
+    "er",
+    "en"
+   ],
+   "a": 2,
+   "tr": "İyi bir arkadaş hep yardım eder.",
+   "why": "ein eril cinsiyeti göstermez; sıfat **-er** alır."
+  },
+  {
+   "q": "Ich habe ein neu___ Auto.",
+   "opts": [
+    "e",
+    "es",
+    "er",
+    "en"
+   ],
+   "a": 1,
+   "tr": "Yeni bir arabam var.",
+   "why": "ein nötrü göstermez: **-es**."
+  },
+  {
+   "q": "Eine nett___ Frau arbeitet dort.",
+   "opts": [
+    "e",
+    "en",
+    "er",
+    "es"
+   ],
+   "a": 0,
+   "tr": "Hoş bir kadın orada çalışıyor.",
+   "why": "eine'den sonra Nominativ: **-e**."
+  },
+  {
+   "q": "Ich sehe den klein___ Hund.",
+   "opts": [
+    "e",
+    "er",
+    "es",
+    "en"
+   ],
+   "a": 3,
+   "tr": "Küçük köpeği görüyorum.",
+   "why": "Eril Akkusativ: **-en**."
+  },
+  {
+   "q": "Ich kaufe einen rot___ Apfel.",
+   "opts": [
+    "e",
+    "er",
+    "en",
+    "es"
+   ],
+   "a": 2,
+   "tr": "Kırmızı bir elma alıyorum.",
+   "why": "einen'den sonra **-en**."
+  },
+  {
+   "q": "Er wohnt in einem klein___ Dorf.",
+   "opts": [
+    "em",
+    "en",
+    "es",
+    "e"
+   ],
+   "a": 1,
+   "tr": "Küçük bir köyde oturuyor.",
+   "why": "Artikelli Dativ'de sıfat **-en** alır."
+  },
+  {
+   "q": "Ich helfe der alt___ Frau.",
+   "opts": [
+    "en",
+    "e",
+    "er",
+    "es"
+   ],
+   "a": 0,
+   "tr": "Yaşlı kadına yardım ediyorum.",
+   "why": "Dativ + artikel: **-en**."
+  },
+  {
+   "q": "Die neu___ Kollegen sind nett.",
+   "opts": [
+    "e",
+    "er",
+    "es",
+    "en"
+   ],
+   "a": 3,
+   "tr": "Yeni meslektaşlar hoş.",
+   "why": "die çoğuldan sonra **-en**."
+  },
+  {
+   "q": "Ich trinke kalt___ Wasser.",
+   "opts": [
+    "e",
+    "er",
+    "es",
+    "en"
+   ],
+   "a": 2,
+   "tr": "Soğuk su içiyorum.",
+   "why": "Artikelsiz nötr: sıfat **-es** ile cinsiyeti gösterir."
+  },
+  {
+   "q": "Ich trinke gern heiß___ Kaffee. (der Kaffee)",
+   "opts": [
+    "er",
+    "en",
+    "es",
+    "e"
+   ],
+   "a": 1,
+   "tr": "Sıcak kahve içmeyi severim.",
+   "why": "Artikelsiz eril Akkusativ: **-en**."
+  },
+  {
+   "q": "Frisch___ Milch ist lecker. (die Milch)",
+   "opts": [
+    "e",
+    "er",
+    "es",
+    "en"
+   ],
+   "a": 0,
+   "tr": "Taze süt lezzetli.",
+   "why": "Artikelsiz dişil Nominativ: **-e**."
+  },
+  {
+   "q": "Er kommt mit gut___ Laune. (die Laune)",
+   "opts": [
+    "e",
+    "en",
+    "es",
+    "er"
+   ],
+   "a": 3,
+   "tr": "Keyfi yerinde geliyor.",
+   "why": "Artikelsiz dişil Dativ: **-er**."
+  },
+  {
+   "q": "Bei schlecht___ Wetter bleiben wir zu Hause. (das Wetter)",
+   "opts": [
+    "en",
+    "es",
+    "em",
+    "er"
+   ],
+   "a": 2,
+   "tr": "Kötü havada evde kalıyoruz.",
+   "why": "Artikelsiz nötr Dativ: **-em**."
+  },
+  {
+   "q": "Das ist mein alt___ Fahrrad. (das Fahrrad)",
+   "opts": [
+    "e",
+    "es",
+    "er",
+    "en"
+   ],
+   "a": 1,
+   "tr": "Bu benim eski bisikletim.",
+   "why": "mein cinsiyeti göstermez: **-es**."
+  },
+  {
+   "q": "Ich habe keine gut___ Ideen.",
+   "opts": [
+    "en",
+    "e",
+    "er",
+    "es"
+   ],
+   "a": 0,
+   "tr": "Hiç iyi fikrim yok.",
+   "why": "keine çoğuldan sonra **-en**."
+  },
+  {
+   "q": "Alt___ Häuser sind oft schön.",
+   "opts": [
+    "en",
+    "er",
+    "es",
+    "e"
+   ],
+   "a": 3,
+   "tr": "Eski evler çoğunlukla güzeldir.",
+   "why": "Artikelsiz çoğul Nominativ: **-e**."
+  },
+  {
+   "q": "Das Auto des neu___ Chefs ist rot.",
+   "opts": [
+    "e",
+    "er",
+    "en",
+    "es"
+   ],
+   "a": 2,
+   "tr": "Yeni patronun arabası kırmızı.",
+   "why": "Artikelli Genitiv'de **-en**."
+  },
+  {
+   "q": "Der Apfel ist ___.",
+   "opts": [
+    "rote",
+    "rot",
+    "roter",
+    "rotes"
+   ],
+   "a": 1,
+   "tr": "Elma kırmızı.",
+   "why": "ist'ten sonra sıfat **ek almaz**."
+  }
+ ]
 }

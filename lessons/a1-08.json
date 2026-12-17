@@ -1,18 +1,434 @@
-{"title":"Possessivartikel","level":"A1","summary":"İyelik sözcüğünün kökü sahibine, eki ise arkasındaki isme göre belirlenir.",
-"blocks":[
-{"t": "key", "items": ["Kök → **kimin?** [[s|mein, dein, sein, ihr]]", "Ek → **ismin artikeli**: [[die|meine]], [[der|mein]] / [[der|meinen]]", "**ein / kein** gibi çekilir"]},
-{"t": "h", "text": "Kim, hangi sözcük?"},
-{"t": "table", "head": ["Kişi", "İyelik", "Türkçe"], "rows": [["ich", "mein", "benim"], ["du", "dein", "senin"], ["er / es", "sein", "onun (erkek / nötr)"], ["sie", "ihr", "onun (kadın)"], ["wir", "unser", "bizim"], ["ihr", "euer", "sizin"], ["sie / Sie", "ihr / Ihr", "onların / Sizin"]]},
-{"t": "img", "desc": "Bir aile resmi: baba kendi arabasını gösteriyor (sein Auto), anne kendi çantasını (ihre Tasche), çocuklar köpeklerini (ihr Hund)."},
-{"t": "h", "text": "Ekler"},
-{"t": "table", "head": ["", "[[der|eril]]", "[[die|dişil]]", "[[das|nötr]]", "çoğul"], "rows": [["Nom.", "mein", "mein[[e|e]]", "mein", "mein[[e|e]]"], ["Akk.", "mein[[e|en]]", "mein[[e|e]]", "mein", "mein[[e|e]]"]]},
-{"t": "formula", "label": "İki adım", "parts": [["Sahibi: mein-", "s"], ["İsme göre ek", "e"], ["İsim", "x"]], "ex": ["Das ist [[die|meine]] Schwester.", "Bu benim kız kardeşim."]},
-{"t": "warn", "text": "**euer** ek alınca ortadaki e düşer: [[die|eure]] Mutter, [[der|euren]] Vater."},
-{"t": "h", "text": "sein mi, ihr mi?"},
-{"t": "table", "head": ["Sahibi", "[[der|der Hund]]", "[[die|die Katze]]"], "rows": [["er (Tom)", "sein Hund", "seine Katze"], ["sie (Lisa)", "ihr Hund", "ihre Katze"]]},
-{"t": "ex", "items": [["Wo ist [[der|dein]] Schlüssel?", "Anahtarın nerede?"], ["Ich besuche [[der|meinen]] Bruder.", "Erkek kardeşimi ziyaret ediyorum."], ["Ist das [[die|Ihre]] Tasche?", "Bu sizin çantanız mı?"], ["[[die|Unsere]] Wohnung ist klein.", "Dairemiz küçük."]]},
-{"t": "h", "text": "Sık yapılan hata"},
-{"t": "compare", "bad": "Lisa und sein Bruder sind hier.", "good": "Lisa und [[e|ihr]] Bruder sind hier.", "why": "Sahibi kadın (Lisa) olduğu için ihr."},
-{"t": "compare", "bad": "Das ist mein Mutter.", "good": "Das ist mein[[e|e]] Mutter.", "why": "Mutter dişildir, -e gerekir."},
-{"t": "compare", "bad": "Ich suche mein Schlüssel.", "good": "Ich suche mein[[e|en]] Schlüssel.", "why": "Eril isim Akkusativ'de -en alır."}
-]}
+{
+ "title": "Possessivartikel",
+ "level": "A1",
+ "summary": "İyelik sözcüğünün kökü sahibine, eki ise arkasındaki isme göre belirlenir.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "Kök → **kimin?** [[s|mein, dein, sein, ihr]]",
+    "Ek → **ismin artikeli**: [[die|meine]], [[der|mein]] / [[der|meinen]]",
+    "**ein / kein** gibi çekilir"
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Kim, hangi sözcük?"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Kişi",
+    "İyelik",
+    "Türkçe"
+   ],
+   "rows": [
+    [
+     "ich",
+     "mein",
+     "benim"
+    ],
+    [
+     "du",
+     "dein",
+     "senin"
+    ],
+    [
+     "er / es",
+     "sein",
+     "onun (erkek / nötr)"
+    ],
+    [
+     "sie",
+     "ihr",
+     "onun (kadın)"
+    ],
+    [
+     "wir",
+     "unser",
+     "bizim"
+    ],
+    [
+     "ihr",
+     "euer",
+     "sizin"
+    ],
+    [
+     "sie / Sie",
+     "ihr / Ihr",
+     "onların / Sizin"
+    ]
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "Bir aile resmi: baba kendi arabasını gösteriyor (sein Auto), anne kendi çantasını (ihre Tasche), çocuklar köpeklerini (ihr Hund)."
+  },
+  {
+   "t": "h",
+   "text": "Ekler"
+  },
+  {
+   "t": "table",
+   "head": [
+    "",
+    "[[der|eril]]",
+    "[[die|dişil]]",
+    "[[das|nötr]]",
+    "çoğul"
+   ],
+   "rows": [
+    [
+     "Nom.",
+     "mein",
+     "mein[[e|e]]",
+     "mein",
+     "mein[[e|e]]"
+    ],
+    [
+     "Akk.",
+     "mein[[e|en]]",
+     "mein[[e|e]]",
+     "mein",
+     "mein[[e|e]]"
+    ]
+   ]
+  },
+  {
+   "t": "formula",
+   "label": "İki adım",
+   "parts": [
+    [
+     "Sahibi: mein-",
+     "s"
+    ],
+    [
+     "İsme göre ek",
+     "e"
+    ],
+    [
+     "İsim",
+     "x"
+    ]
+   ],
+   "ex": [
+    "Das ist [[die|meine]] Schwester.",
+    "Bu benim kız kardeşim."
+   ]
+  },
+  {
+   "t": "warn",
+   "text": "**euer** ek alınca ortadaki e düşer: [[die|eure]] Mutter, [[der|euren]] Vater."
+  },
+  {
+   "t": "h",
+   "text": "sein mi, ihr mi?"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Sahibi",
+    "[[der|der Hund]]",
+    "[[die|die Katze]]"
+   ],
+   "rows": [
+    [
+     "er (Tom)",
+     "sein Hund",
+     "seine Katze"
+    ],
+    [
+     "sie (Lisa)",
+     "ihr Hund",
+     "ihre Katze"
+    ]
+   ]
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "Wo ist [[der|dein]] Schlüssel?",
+     "Anahtarın nerede?"
+    ],
+    [
+     "Ich besuche [[der|meinen]] Bruder.",
+     "Erkek kardeşimi ziyaret ediyorum."
+    ],
+    [
+     "Ist das [[die|Ihre]] Tasche?",
+     "Bu sizin çantanız mı?"
+    ],
+    [
+     "[[die|Unsere]] Wohnung ist klein.",
+     "Dairemiz küçük."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Lisa und sein Bruder sind hier.",
+   "good": "Lisa und [[e|ihr]] Bruder sind hier.",
+   "why": "Sahibi kadın (Lisa) olduğu için ihr."
+  },
+  {
+   "t": "compare",
+   "bad": "Das ist mein Mutter.",
+   "good": "Das ist mein[[e|e]] Mutter.",
+   "why": "Mutter dişildir, -e gerekir."
+  },
+  {
+   "t": "compare",
+   "bad": "Ich suche mein Schlüssel.",
+   "good": "Ich suche mein[[e|en]] Schlüssel.",
+   "why": "Eril isim Akkusativ'de -en alır."
+  }
+ ],
+ "id": "a1-08",
+ "exercises": [
+  {
+   "q": "Das ist ___ Bruder. (ich)",
+   "opts": [
+    "meinem",
+    "meine",
+    "meinen",
+    "mein"
+   ],
+   "a": 3,
+   "tr": "Bu benim erkek kardeşim.",
+   "why": "Bruder eril, yalın halde **mein**."
+  },
+  {
+   "q": "Das ist ___ Schwester. (ich)",
+   "opts": [
+    "meinem",
+    "mein",
+    "meine",
+    "meinen"
+   ],
+   "a": 2,
+   "tr": "Bu benim kız kardeşim.",
+   "why": "Schwester dişil: **meine**."
+  },
+  {
+   "q": "Wo ist ___ Schlüssel? (du)",
+   "opts": [
+    "deinem",
+    "dein",
+    "deine",
+    "deinen"
+   ],
+   "a": 1,
+   "tr": "Anahtarın nerede?",
+   "why": "Schlüssel eril özne: **dein**."
+  },
+  {
+   "q": "Das ist Tom und das ist ___ Hund. (Tom'un)",
+   "opts": [
+    "sein",
+    "ihre",
+    "seine",
+    "ihr"
+   ],
+   "a": 0,
+   "tr": "Bu Tom, bu da onun köpeği.",
+   "why": "Sahibi erkek: **sein**; Hund eril, eksiz."
+  },
+  {
+   "q": "Das ist Lisa und das ist ___ Bruder. (Lisa'nın)",
+   "opts": [
+    "sein",
+    "ihr",
+    "ihre",
+    "seine"
+   ],
+   "a": 1,
+   "tr": "Bu Lisa, bu da onun erkek kardeşi.",
+   "why": "Sahibi kadın: **ihr**."
+  },
+  {
+   "q": "Tom liebt ___ Katze. (kendi)",
+   "opts": [
+    "sein",
+    "seine",
+    "seinen",
+    "ihr"
+   ],
+   "a": 1,
+   "tr": "Tom kedisini seviyor.",
+   "why": "Sahibi Tom: sein-; Katze dişil: **-e**."
+  },
+  {
+   "q": "Lisa sucht ___ Tasche. (kendi)",
+   "opts": [
+    "seinen",
+    "ihre",
+    "ihr",
+    "ihren"
+   ],
+   "a": 1,
+   "tr": "Lisa çantasını arıyor.",
+   "why": "Sahibi kadın: ihr-; Tasche dişil: **-e**."
+  },
+  {
+   "q": "___ Wohnung ist klein. (wir)",
+   "opts": [
+    "Unser",
+    "Unseren",
+    "Unserem",
+    "Unsere"
+   ],
+   "a": 3,
+   "tr": "Dairemiz küçük.",
+   "why": "Wohnung dişil: **unsere**."
+  },
+  {
+   "q": "Ich besuche ___ Bruder. (ich)",
+   "opts": [
+    "meine",
+    "meinem",
+    "meinen",
+    "mein"
+   ],
+   "a": 2,
+   "tr": "Erkek kardeşimi ziyaret ediyorum.",
+   "why": "Eril Akkusativ: **-en**."
+  },
+  {
+   "q": "Ich suche ___ Schlüssel. (ich)",
+   "opts": [
+    "meinen",
+    "mein",
+    "meinem",
+    "meine"
+   ],
+   "a": 0,
+   "tr": "Anahtarımı arıyorum.",
+   "why": "Eril nesne **meinen** olur."
+  },
+  {
+   "q": "Ist das ___ Tasche, Frau Kaya? (Sie)",
+   "opts": [
+    "Ihren",
+    "Ihrem",
+    "Ihr",
+    "Ihre"
+   ],
+   "a": 3,
+   "tr": "Bu sizin çantanız mı, Kaya Hanım?",
+   "why": "Nazik Siz büyük harfle; Tasche dişil: **Ihre**."
+  },
+  {
+   "q": "Das sind ___ Kinder. (wir)",
+   "opts": [
+    "unserem",
+    "unser",
+    "unsere",
+    "unseren"
+   ],
+   "a": 2,
+   "tr": "Bunlar bizim çocuklarımız.",
+   "why": "Çoğulda **-e**."
+  },
+  {
+   "q": "Du hast ___ Buch. (ich)",
+   "opts": [
+    "meine",
+    "mein",
+    "meinen",
+    "meinem"
+   ],
+   "a": 1,
+   "tr": "Kitabım sende.",
+   "why": "Buch nötr Akkusativ, eksiz: **mein**."
+  },
+  {
+   "q": "Ist das ___ Auto? (du)",
+   "opts": [
+    "dein",
+    "deinem",
+    "deine",
+    "deinen"
+   ],
+   "a": 0,
+   "tr": "Bu senin araban mı?",
+   "why": "Auto nötr: **dein**."
+  },
+  {
+   "q": "___ Mutter ist nett. (ihr = siz)",
+   "opts": [
+    "Euer",
+    "Eurem",
+    "Eure",
+    "Euren"
+   ],
+   "a": 2,
+   "tr": "Anneniz nazik.",
+   "why": "**euer** ek alınca e düşer: eure."
+  },
+  {
+   "q": "Ich kenne ___ Vater. (ihr = siz)",
+   "opts": [
+    "eure",
+    "euer",
+    "euren",
+    "eurem"
+   ],
+   "a": 2,
+   "tr": "Babanızı tanıyorum.",
+   "why": "Eril Akkusativ: **euren**."
+  },
+  {
+   "q": "Die Kinder suchen ___ Hund. (kendi)",
+   "opts": [
+    "ihren",
+    "ihre",
+    "ihr",
+    "ihrem"
+   ],
+   "a": 0,
+   "tr": "Çocuklar köpeklerini arıyor.",
+   "why": "Sahibi çoğul: ihr-; eril nesne: **ihren**."
+  },
+  {
+   "q": "Peter besucht ___ Mutter. (kendi)",
+   "opts": [
+    "seine",
+    "ihr",
+    "sein",
+    "seinen"
+   ],
+   "a": 0,
+   "tr": "Peter annesini ziyaret ediyor.",
+   "why": "Sahibi Peter: sein-; Mutter dişil: **seine**."
+  },
+  {
+   "q": "Du liebst ___ Kind. (du)",
+   "opts": [
+    "deinem",
+    "deine",
+    "deinen",
+    "dein"
+   ],
+   "a": 3,
+   "tr": "Çocuğunu seviyorsun.",
+   "why": "Kind nötr: **dein**."
+  },
+  {
+   "q": "Anna und ___ Vater kochen. (Anna'nın)",
+   "opts": [
+    "sein",
+    "ihre",
+    "seine",
+    "ihr"
+   ],
+   "a": 3,
+   "tr": "Anna ve babası yemek yapıyor.",
+   "why": "Sahibi Anna: **ihr**; Vater eril, eksiz."
+  }
+ ]
+}

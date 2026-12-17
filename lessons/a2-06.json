@@ -191,5 +191,248 @@
    "t": "tip",
    "text": "Perfekt'te dönüşlü fiiller **haben** alır: Ich habe mich geduscht."
   }
+ ],
+ "id": "a2-06",
+ "exercises": [
+  {
+   "q": "Ich freue ___ sehr.",
+   "opts": [
+    "sich",
+    "mich",
+    "ich",
+    "mein"
+   ],
+   "a": 1,
+   "tr": "Çok seviniyorum.",
+   "why": "ich + Akkusativ dönüşlü: **mich**."
+  },
+  {
+   "q": "Er freut ___ über das Geschenk.",
+   "opts": [
+    "ihm",
+    "er",
+    "sein",
+    "sich"
+   ],
+   "a": 3,
+   "tr": "Hediyeye seviniyor.",
+   "why": "er için dönüşlü zamir **sich**."
+  },
+  {
+   "q": "Beeil ___, der Bus kommt! (du)",
+   "opts": [
+    "sich",
+    "mich",
+    "du",
+    "dich"
+   ],
+   "a": 3,
+   "tr": "Acele et, otobüs geliyor!",
+   "why": "du + Akkusativ: **dich**."
+  },
+  {
+   "q": "Wir treffen ___ um acht.",
+   "opts": [
+    "sich",
+    "wir",
+    "uns",
+    "unser"
+   ],
+   "a": 2,
+   "tr": "Saat sekizde buluşuyoruz.",
+   "why": "wir için dönüşlü zamir **uns**."
+  },
+  {
+   "q": "Setzen Sie ___, bitte!",
+   "opts": [
+    "Sie",
+    "Ihnen",
+    "ihr",
+    "sich"
+   ],
+   "a": 3,
+   "tr": "Oturun lütfen!",
+   "why": "Sie ile dönüşlü zamir **sich**."
+  },
+  {
+   "q": "Ihr müsst ___ beeilen.",
+   "opts": [
+    "uns",
+    "sich",
+    "ihr",
+    "euch"
+   ],
+   "a": 3,
+   "tr": "Acele etmelisiniz.",
+   "why": "ihr için dönüşlü zamir **euch**."
+  },
+  {
+   "q": "Ich fühle ___ heute gut.",
+   "opts": [
+    "sich",
+    "mich",
+    "ich",
+    "mein"
+   ],
+   "a": 1,
+   "tr": "Bugün kendimi iyi hissediyorum.",
+   "why": "ich için Akkusativ **mich**."
+  },
+  {
+   "q": "Anna fühlt ___ heute krank.",
+   "opts": [
+    "sich",
+    "ihr",
+    "ihm",
+    "er"
+   ],
+   "a": 0,
+   "tr": "Anna bugün kendini hasta hissediyor.",
+   "why": "3. kişide dönüşlü zamir **sich**."
+  },
+  {
+   "q": "Die Kinder fühlen ___ nicht wohl.",
+   "opts": [
+    "sich",
+    "ihnen",
+    "sie",
+    "ihr"
+   ],
+   "a": 0,
+   "tr": "Çocuklar kendilerini iyi hissetmiyor.",
+   "why": "Çoğul 3. kişi: **sich**."
+  },
+  {
+   "q": "Ich wasche ___ die Hände.",
+   "opts": [
+    "mich",
+    "mir",
+    "sich",
+    "ich"
+   ],
+   "a": 1,
+   "tr": "Ellerimi yıkıyorum.",
+   "why": "Akkusativ nesne varsa zamir Dativ: **mir**."
+  },
+  {
+   "q": "Du putzt ___ die Zähne.",
+   "opts": [
+    "dich",
+    "sich",
+    "dir",
+    "du"
+   ],
+   "a": 2,
+   "tr": "Dişlerini fırçalıyorsun.",
+   "why": "die Zähne nesne olduğu için **dir**."
+  },
+  {
+   "q": "Ich ziehe ___ eine Jacke an.",
+   "opts": [
+    "mich",
+    "mir",
+    "sich",
+    "ich"
+   ],
+   "a": 1,
+   "tr": "Üstüme bir ceket giyiyorum.",
+   "why": "Nesne ceket; zamir Dativ **mir**."
+  },
+  {
+   "q": "Er wäscht ___ die Haare.",
+   "opts": [
+    "ihn",
+    "sich",
+    "er",
+    "sein"
+   ],
+   "a": 1,
+   "tr": "Saçlarını yıkıyor.",
+   "why": "3. kişide Dativ de **sich** olur."
+  },
+  {
+   "q": "Ich interessiere ___ für Musik.",
+   "opts": [
+    "mich",
+    "mir",
+    "sich",
+    "ich"
+   ],
+   "a": 0,
+   "tr": "Müzikle ilgileniyorum.",
+   "why": "Tek zamir Akkusativ: **mich**."
+  },
+  {
+   "q": "Wir haben ___ sehr beeilt.",
+   "opts": [
+    "euch",
+    "sich",
+    "unser",
+    "uns"
+   ],
+   "a": 3,
+   "tr": "Çok acele ettik.",
+   "why": "wir için **uns**."
+  },
+  {
+   "q": "Ich ___ mich heute Morgen geduscht.",
+   "opts": [
+    "hat",
+    "habe",
+    "hast",
+    "bin"
+   ],
+   "a": 1,
+   "tr": "Bu sabah duş aldım.",
+   "why": "Dönüşlü fiiller Perfekt'te **haben** alır."
+  },
+  {
+   "q": "Freust du ___ auf den Urlaub?",
+   "opts": [
+    "dir",
+    "sich",
+    "dich",
+    "du"
+   ],
+   "a": 2,
+   "tr": "Tatili sevinçle bekliyor musun?",
+   "why": "du + Akkusativ: **dich**."
+  },
+  {
+   "q": "Zieh ___ die Schuhe aus! (du)",
+   "opts": [
+    "dich",
+    "dir",
+    "sich",
+    "deine"
+   ],
+   "a": 1,
+   "tr": "Ayakkabılarını çıkar!",
+   "why": "Akkusativ nesne ayakkabılar; zamir **dir**."
+  },
+  {
+   "q": "Meine Eltern müssen ___ beeilen.",
+   "opts": [
+    "ihnen",
+    "sie",
+    "sich",
+    "ihr"
+   ],
+   "a": 2,
+   "tr": "Annemle babam acele etmeli.",
+   "why": "Çoğul 3. kişi: **sich**."
+  },
+  {
+   "q": "Am Morgen kämme ich ___ die Haare.",
+   "opts": [
+    "mir",
+    "sich",
+    "mich",
+    "mein"
+   ],
+   "a": 0,
+   "tr": "Sabahları saçımı tararım.",
+   "why": "die Haare nesne; zamir Dativ **mir**."
+  }
  ]
 }

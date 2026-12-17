@@ -190,5 +190,248 @@
    "t": "tip",
    "text": "Cümleye [[x|bitte]] eklemek nezaketi artırır: Könnten Sie das bitte wiederholen?"
   }
+ ],
+ "id": "a2-10",
+ "exercises": [
+  {
+   "q": "___ Sie mir bitte helfen?",
+   "opts": [
+    "Könntest",
+    "Könntet",
+    "Könnte",
+    "Könnten"
+   ],
+   "a": 3,
+   "tr": "Bana yardım edebilir misiniz lütfen?",
+   "why": "Sie ile çekim **könnten**."
+  },
+  {
+   "q": "___ du mir bitte helfen?",
+   "opts": [
+    "Könnte",
+    "Könntet",
+    "Könnten",
+    "Könntest"
+   ],
+   "a": 3,
+   "tr": "Bana yardım edebilir misin lütfen?",
+   "why": "du ile **könntest**."
+  },
+  {
+   "q": "Ich ___ gern einen Tee, bitte.",
+   "opts": [
+    "hätten",
+    "hätte",
+    "hättest",
+    "hättet"
+   ],
+   "a": 1,
+   "tr": "Bir çay rica ediyorum.",
+   "why": "Sipariş kalıbı: ich **hätte** gern."
+  },
+  {
+   "q": "___ Sie bitte das Fenster zumachen?",
+   "opts": [
+    "Würde",
+    "Würdet",
+    "Würden",
+    "Würdest"
+   ],
+   "a": 2,
+   "tr": "Pencereyi kapatır mısınız lütfen?",
+   "why": "Sie ile **würden**."
+  },
+  {
+   "q": "___ ihr bitte leise sein?",
+   "opts": [
+    "Könntet",
+    "Könnte",
+    "Könnten",
+    "Könntest"
+   ],
+   "a": 0,
+   "tr": "Lütfen sessiz olabilir misiniz?",
+   "why": "ihr ile **könntet**."
+  },
+  {
+   "q": "___ du bitte das Licht anmachen?",
+   "opts": [
+    "Würde",
+    "Würdest",
+    "Würden",
+    "Würdet"
+   ],
+   "a": 1,
+   "tr": "Işığı açar mısın lütfen?",
+   "why": "du ile **würdest**."
+  },
+  {
+   "q": "Könnten Sie mir bitte ___?",
+   "opts": [
+    "helfen",
+    "geholfen",
+    "helft",
+    "hilft"
+   ],
+   "a": 0,
+   "tr": "Bana yardım edebilir misiniz lütfen?",
+   "why": "Cümle sonunda **mastar** durur."
+  },
+  {
+   "q": "Ich ___ gern nach Wien fahren.",
+   "opts": [
+    "würdest",
+    "würdet",
+    "würden",
+    "würde"
+   ],
+   "a": 3,
+   "tr": "Viyana'ya gitmek isterdim.",
+   "why": "ich ile **würde**."
+  },
+  {
+   "q": "___ das möglich?",
+   "opts": [
+    "Wären",
+    "Wärt",
+    "Wärst",
+    "Wäre"
+   ],
+   "a": 3,
+   "tr": "Bu mümkün olur mu?",
+   "why": "das tekil: **wäre**."
+  },
+  {
+   "q": "Du ___ mehr schlafen. (tavsiye)",
+   "opts": [
+    "solltest",
+    "solltet",
+    "sollte",
+    "sollten"
+   ],
+   "a": 0,
+   "tr": "Daha çok uyumalısın.",
+   "why": "Tavsiye: du **solltest**."
+  },
+  {
+   "q": "Wir ___ gern die Speisekarte.",
+   "opts": [
+    "hättest",
+    "hättet",
+    "hätten",
+    "hätte"
+   ],
+   "a": 2,
+   "tr": "Menüyü rica ediyoruz.",
+   "why": "wir ile **hätten**."
+  },
+  {
+   "q": "___ ich Sie etwas fragen?",
+   "opts": [
+    "Dürftet",
+    "Dürftest",
+    "Dürften",
+    "Dürfte"
+   ],
+   "a": 3,
+   "tr": "Size bir şey sorabilir miyim?",
+   "why": "ich ile **dürfte**."
+  },
+  {
+   "q": "Was ___ du gern? (kibar istek, haben)",
+   "opts": [
+    "hätte",
+    "hättet",
+    "hätten",
+    "hättest"
+   ],
+   "a": 3,
+   "tr": "Ne arzu edersin?",
+   "why": "du ile **hättest**."
+  },
+  {
+   "q": "Ich hätte gern ___ Kaffee. (der)",
+   "opts": [
+    "einen",
+    "einem",
+    "ein",
+    "eine"
+   ],
+   "a": 0,
+   "tr": "Bir kahve rica ediyorum.",
+   "why": "İstenen şey Akkusativ: **einen**."
+  },
+  {
+   "q": "Würden Sie das bitte ___?",
+   "opts": [
+    "wiederholen",
+    "wiederholst",
+    "wiederholt",
+    "zu wiederholen"
+   ],
+   "a": 0,
+   "tr": "Bunu tekrar eder misiniz lütfen?",
+   "why": "würden sonda **mastar** ister."
+  },
+  {
+   "q": "Könntest du morgen ___?",
+   "opts": [
+    "kommst",
+    "kommt",
+    "gekommen",
+    "kommen"
+   ],
+   "a": 3,
+   "tr": "Yarın gelebilir misin?",
+   "why": "Könntest sonda **mastar** ister."
+  },
+  {
+   "q": "Meine Eltern ___ gern in Izmir wohnen.",
+   "opts": [
+    "würdest",
+    "würde",
+    "würden",
+    "würdet"
+   ],
+   "a": 2,
+   "tr": "Annemle babam İzmir'de oturmak isterdi.",
+   "why": "Çoğul özne: **würden**."
+  },
+  {
+   "q": "Er ___ gern ein Zimmer. (haben, kibar)",
+   "opts": [
+    "hättet",
+    "hättest",
+    "hätten",
+    "hätte"
+   ],
+   "a": 3,
+   "tr": "Bir oda rica ediyor.",
+   "why": "er ile **hätte**."
+  },
+  {
+   "q": "___ Sie die Tür bitte aufmachen? (können)",
+   "opts": [
+    "Kann",
+    "Konnten sein",
+    "Könnt",
+    "Könnten"
+   ],
+   "a": 3,
+   "tr": "Kapıyı açabilir misiniz lütfen?",
+   "why": "Kibar rica: **Könnten** Sie."
+  },
+  {
+   "q": "Herr Kaya, ___ Sie mir Ihren Namen sagen? (werden)",
+   "opts": [
+    "werdet",
+    "würden",
+    "würde",
+    "wurdet"
+   ],
+   "a": 1,
+   "tr": "Bay Kaya, adınızı söyler misiniz?",
+   "why": "Kibar soru: **würden** Sie."
+  }
  ]
 }

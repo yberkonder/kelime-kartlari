@@ -1,15 +1,388 @@
-{"title":"Zustandspassiv","level":"B2","summary":"sein + Partizip II işlemi değil, işlem bittikten sonraki durumu anlatır.",
-"blocks":[
-{"t":"key","items":["**werden** + Partizip II → işlem (yapılıyor)","**sein** + Partizip II → sonuç / durum (yapılmış)","Geçmişi: **war** + Partizip II"]},
-{"t":"formula","label":"Durum edilgeni","parts":[["Özne","s"],["sein","v"],["…","x"],["Partizip II","e"]],"ex":["[[s|Die Tür]] [[v|ist]] [[e|geöffnet]].","Kapı açık (açılmış durumda)."]},
-{"t":"img","desc":"Yan yana iki kare: solda bir el kapıyı açıyor ('Die Tür wird geöffnet'), sağda kapı açık duruyor ('Die Tür ist geöffnet')."},
-{"t":"h","text":"İşlem mi, durum mu?"},
-{"t":"table","head":["İşlem: werden","Durum: sein"],"rows":[["Der Tisch [[v|wird]] [[e|gedeckt]].","Der Tisch [[v|ist]] [[e|gedeckt]]."],["Sofra kuruluyor.","Sofra kurulu."],["Das Geschäft [[v|wurde]] [[e|geschlossen]].","Das Geschäft [[v|war]] [[e|geschlossen]]."],["Dükkân kapatıldı.","Dükkân kapalıydı."]]},
-{"t":"tip","text":"Test: cümleye **schon / noch** ve \"-mış durumda\" uyuyorsa **sein** kullan."},
-{"t":"h","text":"Zamanlar"},
-{"t":"table","head":["Zaman","Örnek","Türkçe"],"rows":[["Präsens","Das Zimmer [[v|ist]] [[e|reserviert]].","Oda ayırtılmış."],["Präteritum","Das Zimmer [[v|war]] [[e|reserviert]].","Oda ayırtılmıştı."],["Futur / tahmin","Das Zimmer [[v|wird]] [[e|reserviert sein]].","Oda ayırtılmış olacak."],["Modal ile","Das Zimmer [[v|muss]] [[e|reserviert sein]].","Oda ayırtılmış olmalı."]]},
-{"t":"h","text":"Sık yapılan hata"},
-{"t":"compare","bad":"Der Mechaniker arbeitet noch: Das Auto ist repariert.","good":"Der Mechaniker arbeitet noch: Das Auto [[v|wird]] [[e|repariert]].","why":"İş hâlâ sürüyorsa werden gerekir."},
-{"t":"compare","bad":"Seit Montag wird das Museum geschlossen.","good":"Seit Montag [[v|ist]] das Museum [[e|geschlossen]].","why":"seit ile süren durum: sein."},
-{"t":"ex","items":[["[[s|Das Essen]] [[v|ist]] schon [[e|gekocht]].","Yemek çoktan pişmiş."],["[[s|Alle Plätze]] [[v|sind]] [[e|besetzt]].","Bütün yerler dolu."],["[[s|Die Rechnung]] [[v|ist]] bereits [[e|bezahlt]].","Hesap zaten ödenmiş."]]}
-]}
+{
+ "title": "Zustandspassiv",
+ "level": "B2",
+ "summary": "sein + Partizip II işlemi değil, işlem bittikten sonraki durumu anlatır.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "**werden** + Partizip II → işlem (yapılıyor)",
+    "**sein** + Partizip II → sonuç / durum (yapılmış)",
+    "Geçmişi: **war** + Partizip II"
+   ]
+  },
+  {
+   "t": "formula",
+   "label": "Durum edilgeni",
+   "parts": [
+    [
+     "Özne",
+     "s"
+    ],
+    [
+     "sein",
+     "v"
+    ],
+    [
+     "…",
+     "x"
+    ],
+    [
+     "Partizip II",
+     "e"
+    ]
+   ],
+   "ex": [
+    "[[s|Die Tür]] [[v|ist]] [[e|geöffnet]].",
+    "Kapı açık (açılmış durumda)."
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "Yan yana iki kare: solda bir el kapıyı açıyor ('Die Tür wird geöffnet'), sağda kapı açık duruyor ('Die Tür ist geöffnet')."
+  },
+  {
+   "t": "h",
+   "text": "İşlem mi, durum mu?"
+  },
+  {
+   "t": "table",
+   "head": [
+    "İşlem: werden",
+    "Durum: sein"
+   ],
+   "rows": [
+    [
+     "Der Tisch [[v|wird]] [[e|gedeckt]].",
+     "Der Tisch [[v|ist]] [[e|gedeckt]]."
+    ],
+    [
+     "Sofra kuruluyor.",
+     "Sofra kurulu."
+    ],
+    [
+     "Das Geschäft [[v|wurde]] [[e|geschlossen]].",
+     "Das Geschäft [[v|war]] [[e|geschlossen]]."
+    ],
+    [
+     "Dükkân kapatıldı.",
+     "Dükkân kapalıydı."
+    ]
+   ]
+  },
+  {
+   "t": "tip",
+   "text": "Test: cümleye **schon / noch** ve \"-mış durumda\" uyuyorsa **sein** kullan."
+  },
+  {
+   "t": "h",
+   "text": "Zamanlar"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Zaman",
+    "Örnek",
+    "Türkçe"
+   ],
+   "rows": [
+    [
+     "Präsens",
+     "Das Zimmer [[v|ist]] [[e|reserviert]].",
+     "Oda ayırtılmış."
+    ],
+    [
+     "Präteritum",
+     "Das Zimmer [[v|war]] [[e|reserviert]].",
+     "Oda ayırtılmıştı."
+    ],
+    [
+     "Futur / tahmin",
+     "Das Zimmer [[v|wird]] [[e|reserviert sein]].",
+     "Oda ayırtılmış olacak."
+    ],
+    [
+     "Modal ile",
+     "Das Zimmer [[v|muss]] [[e|reserviert sein]].",
+     "Oda ayırtılmış olmalı."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Der Mechaniker arbeitet noch: Das Auto ist repariert.",
+   "good": "Der Mechaniker arbeitet noch: Das Auto [[v|wird]] [[e|repariert]].",
+   "why": "İş hâlâ sürüyorsa werden gerekir."
+  },
+  {
+   "t": "compare",
+   "bad": "Seit Montag wird das Museum geschlossen.",
+   "good": "Seit Montag [[v|ist]] das Museum [[e|geschlossen]].",
+   "why": "seit ile süren durum: sein."
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "[[s|Das Essen]] [[v|ist]] schon [[e|gekocht]].",
+     "Yemek çoktan pişmiş."
+    ],
+    [
+     "[[s|Alle Plätze]] [[v|sind]] [[e|besetzt]].",
+     "Bütün yerler dolu."
+    ],
+    [
+     "[[s|Die Rechnung]] [[v|ist]] bereits [[e|bezahlt]].",
+     "Hesap zaten ödenmiş."
+    ]
+   ]
+  }
+ ],
+ "id": "b2-02",
+ "exercises": [
+  {
+   "q": "Die Tür ___ schon geöffnet, du kannst hineingehen.",
+   "opts": [
+    "wird",
+    "bist",
+    "hatte",
+    "ist"
+   ],
+   "a": 3,
+   "tr": "Kapı çoktan açık, içeri girebilirsin.",
+   "why": "Sonuç durumu **sein + Partizip II** ile anlatılır."
+  },
+  {
+   "q": "Alle Plätze ___ besetzt, wir müssen stehen.",
+   "opts": [
+    "sind",
+    "ist",
+    "haben",
+    "hat"
+   ],
+   "a": 0,
+   "tr": "Bütün yerler dolu, ayakta durmalıyız.",
+   "why": "Çoğul durum edilgeni: **sind** besetzt."
+  },
+  {
+   "q": "Die Rechnung ist bereits ___. (bezahlen)",
+   "opts": [
+    "bezahlt",
+    "bezahlen",
+    "bezahle",
+    "gebezahlt"
+   ],
+   "a": 0,
+   "tr": "Hesap zaten ödenmiş.",
+   "why": "**sein + Partizip II**; be- fiillerinde ge- yoktur."
+  },
+  {
+   "q": "Vorsicht, der Tisch ___ gerade gedeckt. (işlem sürüyor)",
+   "opts": [
+    "hat",
+    "wird",
+    "sein",
+    "werden"
+   ],
+   "a": 1,
+   "tr": "Dikkat, sofra şu an kuruluyor.",
+   "why": "Süren işlem **werden** ile anlatılır."
+  },
+  {
+   "q": "Gestern ___ das Geschäft den ganzen Tag geschlossen. (durum)",
+   "opts": [
+    "war",
+    "habe",
+    "ist",
+    "wurden"
+   ],
+   "a": 0,
+   "tr": "Dün dükkân bütün gün kapalıydı.",
+   "why": "Geçmiş durum: **war** + Partizip II."
+  },
+  {
+   "q": "Der Mechaniker arbeitet noch: Das Auto ___ repariert.",
+   "opts": [
+    "ist",
+    "war",
+    "hat",
+    "wird"
+   ],
+   "a": 3,
+   "tr": "Tamirci hâlâ çalışıyor: Araba tamir ediliyor.",
+   "why": "İş sürüyorsa **werden** gerekir."
+  },
+  {
+   "q": "Seit Montag ___ das Museum geschlossen.",
+   "opts": [
+    "ist",
+    "wird",
+    "habe",
+    "sind"
+   ],
+   "a": 0,
+   "tr": "Müze pazartesiden beri kapalı.",
+   "why": "**seit** ile süren durum: sein."
+  },
+  {
+   "q": "Das Essen ist schon ___. (kochen)",
+   "opts": [
+    "kochen",
+    "kochte",
+    "gekocht",
+    "kocht"
+   ],
+   "a": 2,
+   "tr": "Yemek çoktan pişmiş.",
+   "why": "Durum: sein + **Partizip II**."
+  },
+  {
+   "q": "Die Läden ___ heute geschlossen. (durum, şimdi)",
+   "opts": [
+    "ist",
+    "hat",
+    "sind",
+    "wirst"
+   ],
+   "a": 2,
+   "tr": "Dükkânlar bugün kapalı.",
+   "why": "Çoğul özne: **sind**."
+  },
+  {
+   "q": "Als wir ankamen, ___ das Zimmer schon reserviert.",
+   "opts": [
+    "ist",
+    "war",
+    "hat",
+    "waren"
+   ],
+   "a": 1,
+   "tr": "Vardığımızda oda çoktan ayırtılmıştı.",
+   "why": "Geçmişteki durum: **war**."
+  },
+  {
+   "q": "Du musst nichts tun, alles ist schon ___. (vorbereiten)",
+   "opts": [
+    "vorbereiten",
+    "vorgebereitet",
+    "vorbereitet",
+    "vorzubereiten"
+   ],
+   "a": 2,
+   "tr": "Bir şey yapman gerekmiyor, her şey hazır.",
+   "why": "Durum edilgeni **Partizip II** ister."
+  },
+  {
+   "q": "Das Zimmer muss reserviert ___. (durum: ayırtılmış olmalı)",
+   "opts": [
+    "ist",
+    "sein",
+    "hat",
+    "bist"
+   ],
+   "a": 1,
+   "tr": "Oda ayırtılmış olmalı.",
+   "why": "Modaldan sonra **Partizip II + sein** gelir."
+  },
+  {
+   "q": "Die Fenster ___ den ganzen Winter geschlossen. (durum, Präteritum)",
+   "opts": [
+    "war",
+    "sind gewesen worden",
+    "waren",
+    "wurde"
+   ],
+   "a": 2,
+   "tr": "Pencereler bütün kış kapalıydı.",
+   "why": "Çoğul geçmiş durum: **waren**."
+  },
+  {
+   "q": "Keine Sorge, bis heute Abend ___ der Tisch reserviert sein. (tahmin)",
+   "opts": [
+    "ist",
+    "wird",
+    "hat",
+    "werden"
+   ],
+   "a": 1,
+   "tr": "Merak etme, akşama kadar masa ayırtılmış olur.",
+   "why": "Gelecek durum: **wird … reserviert sein**."
+  },
+  {
+   "q": "Jeden Morgen ___ das Büro um 7 Uhr von der Sekretärin geöffnet.",
+   "opts": [
+    "wird",
+    "ist",
+    "hat",
+    "werden"
+   ],
+   "a": 0,
+   "tr": "Ofis her sabah 7'de sekreter tarafından açılır.",
+   "why": "Tekrarlanan işlem **werden** ile anlatılır."
+  },
+  {
+   "q": "Das Formular ist noch nicht ___. (unterschreiben)",
+   "opts": [
+    "unterschreiben",
+    "untergeschrieben",
+    "unterschrieben",
+    "unterschreibt"
+   ],
+   "a": 2,
+   "tr": "Form henüz imzalanmamış.",
+   "why": "**unterschrieben** ge- almadan Partizip II olur."
+  },
+  {
+   "q": "Der Brief ist schon geschrieben und der Koffer ist auch schon ___. (packen)",
+   "opts": [
+    "packen",
+    "packte",
+    "packt",
+    "gepackt"
+   ],
+   "a": 3,
+   "tr": "Mektup yazılmış, valiz de hazır.",
+   "why": "Sonuç: ist + **gepackt**."
+  },
+  {
+   "q": "Die Straße ist wegen des Unfalls immer noch ___. (sperren)",
+   "opts": [
+    "sperren",
+    "gesperrt",
+    "sperrte",
+    "sperrt"
+   ],
+   "a": 1,
+   "tr": "Yol kaza yüzünden hâlâ kapalı.",
+   "why": "Süren durum: sein + **gesperrt**."
+  },
+  {
+   "q": "\"Die Tür wird geöffnet\" bir işlemdir; sonucu: \"Die Tür ___ geöffnet.\"",
+   "opts": [
+    "bist",
+    "sein",
+    "sind",
+    "ist"
+   ],
+   "a": 3,
+   "tr": "Kapı açık.",
+   "why": "İşlem **werden**, sonuç **sein**."
+  },
+  {
+   "q": "Die Koffer sind schon gepackt, aber das Taxi ___ noch nicht bestellt. (durum)",
+   "opts": [
+    "sein",
+    "sind",
+    "bist",
+    "ist"
+   ],
+   "a": 3,
+   "tr": "Valizler hazır ama taksi henüz çağrılmamış.",
+   "why": "Tekil durum edilgeni: **ist** bestellt."
+  }
+ ]
+}

@@ -1,18 +1,429 @@
-{"title":"Negation: nicht und kein","level":"A1","summary":"İsmi kein, geri kalan her şeyi nicht olumsuz yapar.",
-"blocks":[
-{"t": "key", "items": ["[[e|kein]]: **ein**'li ya da artikelsiz isim", "[[e|nicht]]: fiil, sıfat, zarf, özel isim, belirli isim", "**kein** = ein gibi çekilir, başına **k** gelir"]},
-{"t": "h", "text": "kein"},
-{"t": "table", "head": ["", "[[der|eril]]", "[[die|dişil]]", "[[das|nötr]]", "çoğul"], "rows": [["Nom.", "kein", "keine", "kein", "keine"], ["Akk.", "[[e|keinen]]", "keine", "kein", "keine"]]},
-{"t": "formula", "label": "İsmi olumsuz yapmak", "parts": [["Özne", "s"], ["Fiil", "v"], ["kein…", "e"], ["İsim", "o"]], "ex": ["[[s|Ich]] [[v|habe]] [[e|kein]] [[o|Auto]].", "Arabam yok."]},
-{"t": "ex", "items": [["Das ist [[e|keine]] Schule.", "Bu bir okul değil."], ["Er hat [[e|keinen]] Hund.", "Onun köpeği yok."], ["Wir haben [[e|keine]] Kinder.", "Çocuğumuz yok."]]},
-{"t": "img", "desc": "İki karşılaştırmalı resim: boş bir garaj ve 'kein Auto'; uyumayan, gözleri açık biri ve 'Er schläft nicht'."},
-{"t": "h", "text": "nicht"},
-{"t": "table", "head": ["Neyi olumsuz yapıyor?", "Örnek", "Türkçe"], "rows": [["fiil", "Ich rauche [[e|nicht]].", "Sigara içmiyorum."], ["sıfat", "Das ist [[e|nicht]] teuer.", "Bu pahalı değil."], ["belirli isim", "Ich kenne den Mann [[e|nicht]].", "Adamı tanımıyorum."], ["yer", "Er ist [[e|nicht]] zu Hause.", "O evde değil."], ["özel isim", "Das ist [[e|nicht]] Anna.", "Bu Anna değil."]]},
-{"t": "h", "text": "nicht nereye gelir?"},
-{"t": "table", "head": ["Durum", "Yeri", "Örnek"], "rows": [["bütün cümle", "sona yakın", "Er kommt heute [[e|nicht]]."], ["sıfat, yer, edat öbeği", "o öğeden önce", "Ich fahre [[e|nicht]] nach Bonn."], ["modal fiil", "mastardan önce", "Ich kann [[e|nicht]] kommen."]]},
-{"t": "tip", "text": "Soru: \"ein ... var mı?\" Cevap olumsuzsa **kein**: Hast du ein Fahrrad? Nein, ich habe **kein** Fahrrad."},
-{"t": "h", "text": "Sık yapılan hata"},
-{"t": "compare", "bad": "Ich habe nicht ein Auto.", "good": "Ich habe [[e|kein]] Auto.", "why": "ein + olumsuzluk = kein."},
-{"t": "compare", "bad": "Ich nicht verstehe.", "good": "Ich verstehe [[e|nicht]].", "why": "nicht, çekimli fiilden sonra gelir."},
-{"t": "compare", "bad": "Das ist kein gut.", "good": "Das ist [[e|nicht]] gut.", "why": "Sıfat tek başınaysa nicht kullanılır."}
-]}
+{
+ "title": "Negation: nicht und kein",
+ "level": "A1",
+ "summary": "İsmi kein, geri kalan her şeyi nicht olumsuz yapar.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "[[e|kein]]: **ein**'li ya da artikelsiz isim",
+    "[[e|nicht]]: fiil, sıfat, zarf, özel isim, belirli isim",
+    "**kein** = ein gibi çekilir, başına **k** gelir"
+   ]
+  },
+  {
+   "t": "h",
+   "text": "kein"
+  },
+  {
+   "t": "table",
+   "head": [
+    "",
+    "[[der|eril]]",
+    "[[die|dişil]]",
+    "[[das|nötr]]",
+    "çoğul"
+   ],
+   "rows": [
+    [
+     "Nom.",
+     "kein",
+     "keine",
+     "kein",
+     "keine"
+    ],
+    [
+     "Akk.",
+     "[[e|keinen]]",
+     "keine",
+     "kein",
+     "keine"
+    ]
+   ]
+  },
+  {
+   "t": "formula",
+   "label": "İsmi olumsuz yapmak",
+   "parts": [
+    [
+     "Özne",
+     "s"
+    ],
+    [
+     "Fiil",
+     "v"
+    ],
+    [
+     "kein…",
+     "e"
+    ],
+    [
+     "İsim",
+     "o"
+    ]
+   ],
+   "ex": [
+    "[[s|Ich]] [[v|habe]] [[e|kein]] [[o|Auto]].",
+    "Arabam yok."
+   ]
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "Das ist [[e|keine]] Schule.",
+     "Bu bir okul değil."
+    ],
+    [
+     "Er hat [[e|keinen]] Hund.",
+     "Onun köpeği yok."
+    ],
+    [
+     "Wir haben [[e|keine]] Kinder.",
+     "Çocuğumuz yok."
+    ]
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "İki karşılaştırmalı resim: boş bir garaj ve 'kein Auto'; uyumayan, gözleri açık biri ve 'Er schläft nicht'."
+  },
+  {
+   "t": "h",
+   "text": "nicht"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Neyi olumsuz yapıyor?",
+    "Örnek",
+    "Türkçe"
+   ],
+   "rows": [
+    [
+     "fiil",
+     "Ich rauche [[e|nicht]].",
+     "Sigara içmiyorum."
+    ],
+    [
+     "sıfat",
+     "Das ist [[e|nicht]] teuer.",
+     "Bu pahalı değil."
+    ],
+    [
+     "belirli isim",
+     "Ich kenne den Mann [[e|nicht]].",
+     "Adamı tanımıyorum."
+    ],
+    [
+     "yer",
+     "Er ist [[e|nicht]] zu Hause.",
+     "O evde değil."
+    ],
+    [
+     "özel isim",
+     "Das ist [[e|nicht]] Anna.",
+     "Bu Anna değil."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "nicht nereye gelir?"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Durum",
+    "Yeri",
+    "Örnek"
+   ],
+   "rows": [
+    [
+     "bütün cümle",
+     "sona yakın",
+     "Er kommt heute [[e|nicht]]."
+    ],
+    [
+     "sıfat, yer, edat öbeği",
+     "o öğeden önce",
+     "Ich fahre [[e|nicht]] nach Bonn."
+    ],
+    [
+     "modal fiil",
+     "mastardan önce",
+     "Ich kann [[e|nicht]] kommen."
+    ]
+   ]
+  },
+  {
+   "t": "tip",
+   "text": "Soru: \"ein ... var mı?\" Cevap olumsuzsa **kein**: Hast du ein Fahrrad? Nein, ich habe **kein** Fahrrad."
+  },
+  {
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Ich habe nicht ein Auto.",
+   "good": "Ich habe [[e|kein]] Auto.",
+   "why": "ein + olumsuzluk = kein."
+  },
+  {
+   "t": "compare",
+   "bad": "Ich nicht verstehe.",
+   "good": "Ich verstehe [[e|nicht]].",
+   "why": "nicht, çekimli fiilden sonra gelir."
+  },
+  {
+   "t": "compare",
+   "bad": "Das ist kein gut.",
+   "good": "Das ist [[e|nicht]] gut.",
+   "why": "Sıfat tek başınaysa nicht kullanılır."
+  }
+ ],
+ "id": "a1-05",
+ "exercises": [
+  {
+   "q": "Ich habe ___ Auto.",
+   "opts": [
+    "kein",
+    "keinen",
+    "keine",
+    "nicht"
+   ],
+   "a": 0,
+   "tr": "Arabam yok.",
+   "why": "Auto nötr: **kein**."
+  },
+  {
+   "q": "Das ist ___ Schule.",
+   "opts": [
+    "keinen",
+    "keine",
+    "nicht",
+    "kein"
+   ],
+   "a": 1,
+   "tr": "Bu bir okul değil.",
+   "why": "Schule dişil: **keine**."
+  },
+  {
+   "q": "Er hat ___ Hund.",
+   "opts": [
+    "kein",
+    "nicht",
+    "keinen",
+    "keine"
+   ],
+   "a": 2,
+   "tr": "Onun köpeği yok.",
+   "why": "Eril isim Akkusativ'de **keinen** alır."
+  },
+  {
+   "q": "Wir haben ___ Kinder.",
+   "opts": [
+    "nicht",
+    "keine",
+    "keinen",
+    "kein"
+   ],
+   "a": 1,
+   "tr": "Çocuğumuz yok.",
+   "why": "Çoğulda **keine**."
+  },
+  {
+   "q": "Das ist ___ teuer.",
+   "opts": [
+    "keine",
+    "keinen",
+    "nicht",
+    "kein"
+   ],
+   "a": 2,
+   "tr": "Bu pahalı değil.",
+   "why": "Sıfat **nicht** ile olumsuz yapılır."
+  },
+  {
+   "q": "Er schläft ___.",
+   "opts": [
+    "keinen",
+    "nicht",
+    "keine",
+    "kein"
+   ],
+   "a": 1,
+   "tr": "O uyumuyor.",
+   "why": "Fiil **nicht** ile olumsuz yapılır."
+  },
+  {
+   "q": "Er ist ___ zu Hause.",
+   "opts": [
+    "keine",
+    "keinen",
+    "nicht",
+    "kein"
+   ],
+   "a": 2,
+   "tr": "O evde değil.",
+   "why": "Yer ifadesinden önce **nicht** gelir."
+  },
+  {
+   "q": "Das ist ___ Anna.",
+   "opts": [
+    "keine",
+    "nicht",
+    "keinen",
+    "kein"
+   ],
+   "a": 1,
+   "tr": "Bu Anna değil.",
+   "why": "Özel isim **nicht** ile olumsuz yapılır."
+  },
+  {
+   "q": "Ich kenne den Mann ___.",
+   "opts": [
+    "keine",
+    "keinen",
+    "nicht",
+    "kein"
+   ],
+   "a": 2,
+   "tr": "Adamı tanımıyorum.",
+   "why": "Belirli isim **nicht** ile olumsuz yapılır."
+  },
+  {
+   "q": "Hast du ein Fahrrad? – Nein, ich habe ___ Fahrrad.",
+   "opts": [
+    "keinen",
+    "nicht",
+    "keine",
+    "kein"
+   ],
+   "a": 3,
+   "tr": "Bisikletin var mı? – Hayır, bisikletim yok.",
+   "why": "ein + olumsuzluk = **kein**."
+  },
+  {
+   "q": "Das ist ___ Hund. (değil, bir köpek)",
+   "opts": [
+    "keine",
+    "nicht",
+    "kein",
+    "keinen"
+   ],
+   "a": 2,
+   "tr": "Bu bir köpek değil.",
+   "why": "Hund eril, yalın halde **kein**."
+  },
+  {
+   "q": "Das ist ___ gut.",
+   "opts": [
+    "keine",
+    "keinen",
+    "kein",
+    "nicht"
+   ],
+   "a": 3,
+   "tr": "Bu iyi değil.",
+   "why": "Tek başına sıfat **nicht** alır."
+  },
+  {
+   "q": "Ich fahre ___ nach Bonn.",
+   "opts": [
+    "nicht",
+    "keine",
+    "keinen",
+    "kein"
+   ],
+   "a": 0,
+   "tr": "Bonn'a gitmiyorum.",
+   "why": "Edat öbeğinden önce **nicht** gelir."
+  },
+  {
+   "q": "Ich kann ___ kommen.",
+   "opts": [
+    "kein",
+    "keinen",
+    "keine",
+    "nicht"
+   ],
+   "a": 3,
+   "tr": "Gelemem.",
+   "why": "Modal cümlede **nicht** mastardan önce gelir."
+  },
+  {
+   "q": "Ich habe ___. (Zeit, dişil; yok)",
+   "opts": [
+    "keinen Zeit",
+    "keine Zeit",
+    "nicht Zeit",
+    "kein Zeit"
+   ],
+   "a": 1,
+   "tr": "Vaktim yok.",
+   "why": "Artikelsiz isim **kein** ile olumsuz olur: keine Zeit."
+  },
+  {
+   "q": "Er trinkt ___ Kaffee. (Kaffee eril)",
+   "opts": [
+    "keinen",
+    "nicht",
+    "kein",
+    "keine"
+   ],
+   "a": 0,
+   "tr": "O kahve içmiyor.",
+   "why": "Akkusativ eril: **keinen**."
+  },
+  {
+   "q": "Ich ___. (verstehen, olumsuz)",
+   "opts": [
+    "verstehe nicht",
+    "kein verstehe",
+    "verstehe kein",
+    "nicht verstehe"
+   ],
+   "a": 0,
+   "tr": "Anlamıyorum.",
+   "why": "**nicht** çekimli fiilden sonra gelir."
+  },
+  {
+   "q": "Er kommt ___. (heute, nicht)",
+   "opts": [
+    "heute keinen",
+    "heute kein",
+    "kein heute",
+    "heute nicht"
+   ],
+   "a": 3,
+   "tr": "O bugün gelmiyor.",
+   "why": "Bütün cümle olumsuzken **nicht** sona yakındır."
+  },
+  {
+   "q": "Sie hat ___ Tasche.",
+   "opts": [
+    "keine",
+    "nicht",
+    "kein",
+    "keinen"
+   ],
+   "a": 0,
+   "tr": "Onun çantası yok.",
+   "why": "Tasche dişil: **keine**."
+  },
+  {
+   "q": "Wir kaufen ___ Haus.",
+   "opts": [
+    "keine",
+    "keinen",
+    "nicht",
+    "kein"
+   ],
+   "a": 3,
+   "tr": "Ev satın almıyoruz.",
+   "why": "Haus nötr, Akkusativ de **kein**."
+  }
+ ]
+}

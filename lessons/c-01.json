@@ -1,0 +1,448 @@
+{
+ "title": "Nominalstil und Verbalstil",
+ "level": "C1–C2",
+ "summary": "Aynı bilgi fiille (cümle) ya da isimle (öbek) söylenir; resmî yazıda isim, konuşmada fiil ağır basar.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "**Verbalstil** = yan cümle + [[v|fiil]]: anlaşılır, canlı",
+    "**Nominalstil** = edat + [[e|isim]]: kısa, yoğun, resmî",
+    "Bağlaç gider, yerine **edat** gelir; özne veya nesne **Genitiv** olur"
+   ]
+  },
+  {
+   "t": "table",
+   "head": [
+    "",
+    "Verbalstil",
+    "Nominalstil"
+   ],
+   "rows": [
+    [
+     "yapı",
+     "yan cümle",
+     "edatlı öbek"
+    ],
+    [
+     "nerede",
+     "konuşma, anlatı",
+     "bilim, hukuk, haber"
+    ],
+    [
+     "örnek",
+     "Weil die Preise [[v|steigen]], …",
+     "Wegen [[e|des Anstiegs]] der Preise …"
+    ]
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "İki sütunlu görsel: solda uzun, fiilli bir cümle; sağda aynı bilginin kısa isim öbeği hali; ortada dönüşümü gösteren ok."
+  },
+  {
+   "t": "h",
+   "text": "Bağlaç → edat"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Anlam",
+    "Bağlaç",
+    "Edat",
+    "Hal"
+   ],
+   "rows": [
+    [
+     "neden",
+     "weil / da",
+     "wegen / aufgrund",
+     "Gen."
+    ],
+    [
+     "karşıtlık",
+     "obwohl",
+     "trotz",
+     "Gen."
+    ],
+    [
+     "zaman (aynı anda)",
+     "während",
+     "während",
+     "Gen."
+    ],
+    [
+     "zaman (sonra)",
+     "nachdem",
+     "nach",
+     "Dat."
+    ],
+    [
+     "zaman (önce)",
+     "bevor",
+     "vor",
+     "Dat."
+    ],
+    [
+     "koşul",
+     "wenn / falls",
+     "bei",
+     "Dat."
+    ],
+    [
+     "amaç",
+     "damit / um … zu",
+     "zu / zwecks",
+     "Dat. / Gen."
+    ],
+    [
+     "araç",
+     "indem",
+     "durch",
+     "Akk."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Dönüştürme adımları"
+  },
+  {
+   "t": "formula",
+   "label": "Nominalstil kalıbı",
+   "parts": [
+    [
+     "Edat",
+     "x"
+    ],
+    [
+     "İsim (eski fiil)",
+     "e"
+    ],
+    [
+     "Genitiv (eski özne/nesne)",
+     "o"
+    ]
+   ],
+   "ex": [
+    "[[x|Nach]] [[e|der Prüfung]] [[o|der Unterlagen]] …",
+    "Belgeler incelendikten sonra …"
+   ]
+  },
+  {
+   "t": "table",
+   "head": [
+    "Cümlede",
+    "Öbekte",
+    "Örnek"
+   ],
+   "rows": [
+    [
+     "özne",
+     "Genitiv",
+     "die Temperatur sinkt → das Sinken [[s|der Temperatur]]"
+    ],
+    [
+     "Akk. nesne",
+     "Genitiv",
+     "man baut das Haus → der Bau [[o|des Hauses]]"
+    ],
+    [
+     "edilgende yapan",
+     "durch",
+     "die Polizei kontrolliert die Pässe → die Kontrolle der Pässe [[e|durch die Polizei]]"
+    ],
+    [
+     "zarf",
+     "sıfat",
+     "er reagiert schnell → seine [[e|schnelle]] Reaktion"
+    ],
+    [
+     "edatlı nesne",
+     "edat kalır",
+     "sie nimmt am Kurs teil → ihre Teilnahme [[e|am Kurs]]"
+    ]
+   ]
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "Bei [[e|Nichtbeachtung]] der Regeln droht eine Strafe.",
+     "Kurallara uyulmaması halinde ceza uygulanabilir."
+    ],
+    [
+     "Durch [[e|regelmäßiges Üben]] verbessert man die Aussprache.",
+     "Düzenli alıştırma yaparak telaffuz geliştirilir."
+    ],
+    [
+     "Vor [[e|Beginn]] der Sitzung wurden die Unterlagen verteilt.",
+     "Oturum başlamadan önce belgeler dağıtıldı."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Trotz er krank war, arbeitete er.",
+   "good": "[[e|Trotz seiner Krankheit]] arbeitete er.",
+   "why": "trotz edattır; arkasına cümle değil isim gelir."
+  },
+  {
+   "t": "compare",
+   "bad": "die schnell Reaktion der Regierung",
+   "good": "die [[e|schnelle]] Reaktion der Regierung",
+   "why": "Zarf, ismin önünde çekimli sıfat olur."
+  },
+  {
+   "t": "warn",
+   "text": "Üst üste Genitiv okumayı zorlaştırır. İki isimden fazlası dizilirse fiilli cümleye dön."
+  }
+ ],
+ "id": "c-01",
+ "exercises": [
+  {
+   "q": "___ des schlechten Wetters fiel das Konzert aus. (neden)",
+   "opts": [
+    "Da",
+    "Denn",
+    "Wegen",
+    "Weil"
+   ],
+   "a": 2,
+   "tr": "Kötü hava yüzünden konser iptal oldu.",
+   "why": "İsim öbeğinin önüne edat gelir: **wegen** + Genitiv."
+  },
+  {
+   "q": "___ seiner Krankheit ging er zur Arbeit. (karşıtlık)",
+   "opts": [
+    "Obgleich",
+    "Dennoch",
+    "Trotz",
+    "Obwohl"
+   ],
+   "a": 2,
+   "tr": "Hastalığına rağmen işe gitti.",
+   "why": "**trotz** edattır; diğerleri isim öbeğinin önüne gelemez."
+  },
+  {
+   "q": "___ dem Essen gehen wir spazieren. (yemekten sonra)",
+   "opts": [
+    "Nachdem",
+    "Danach",
+    "Nach",
+    "Seitdem"
+   ],
+   "a": 2,
+   "tr": "Yemekten sonra yürüyüşe çıkıyoruz.",
+   "why": "İsimle **nach** kullanılır; nachdem cümle ister."
+  },
+  {
+   "q": "___ der Abfahrt kontrolliere ich das Gepäck. (hareketten önce)",
+   "opts": [
+    "Ehe",
+    "Bevor",
+    "Vorher",
+    "Vor"
+   ],
+   "a": 3,
+   "tr": "Hareketten önce bagajı kontrol ediyorum.",
+   "why": "İsimle **vor** kullanılır; bevor cümle ister."
+  },
+  {
+   "q": "___ er krank ist, bleibt er zu Hause.",
+   "opts": [
+    "Weil",
+    "Trotz",
+    "Wegen",
+    "Aufgrund"
+   ],
+   "a": 0,
+   "tr": "Hasta olduğu için evde kalıyor.",
+   "why": "Fiil sonda olan yan cümleyi bağlaç kurar: **weil**."
+  },
+  {
+   "q": "der Bau ___ Hauses (das Haus)",
+   "opts": [
+    "dem",
+    "das",
+    "des",
+    "den"
+   ],
+   "a": 2,
+   "tr": "evin inşası",
+   "why": "Eski nesne öbekte **Genitiv** olur."
+  },
+  {
+   "q": "wegen ___ Anstiegs der Preise (der Anstieg)",
+   "opts": [
+    "der",
+    "den",
+    "dem",
+    "des"
+   ],
+   "a": 3,
+   "tr": "fiyatların artışı yüzünden",
+   "why": "**wegen** burada Genitiv ister: des Anstiegs."
+  },
+  {
+   "q": "die ___ Reaktion der Regierung (schnell)",
+   "opts": [
+    "schnelle",
+    "schneller",
+    "schnellen",
+    "schnell"
+   ],
+   "a": 0,
+   "tr": "hükümetin hızlı tepkisi",
+   "why": "Zarf isim öbeğinde **çekimli sıfat** olur."
+  },
+  {
+   "q": "ihre Teilnahme ___ Kurs (teilnehmen an)",
+   "opts": [
+    "am",
+    "im",
+    "zum",
+    "beim"
+   ],
+   "a": 0,
+   "tr": "onun kursa katılımı",
+   "why": "Fiilin edatı isimde de kalır: **an**."
+  },
+  {
+   "q": "___ regelmäßiges Üben verbessert man die Aussprache. (indem man übt)",
+   "opts": [
+    "Ohne dass",
+    "Indem",
+    "Damit",
+    "Durch"
+   ],
+   "a": 3,
+   "tr": "Düzenli alıştırmayla telaffuz geliştirilir.",
+   "why": "indem yerine isimle **durch** kullanılır."
+  },
+  {
+   "q": "___ Nichtbeachtung der Regeln droht eine Strafe. (wenn man sie nicht beachtet)",
+   "opts": [
+    "Bei",
+    "Falls",
+    "Wenn",
+    "Sofern"
+   ],
+   "a": 0,
+   "tr": "Kurallara uyulmaması halinde ceza uygulanabilir.",
+   "why": "Koşul bildiren wenn yerine isimle **bei** gelir."
+  },
+  {
+   "q": "Die Temperatur sinkt. → das Sinken ___ Temperatur",
+   "opts": [
+    "die",
+    "den",
+    "dem",
+    "der"
+   ],
+   "a": 3,
+   "tr": "sıcaklığın düşmesi",
+   "why": "Eski özne **Genitiv** olur: der Temperatur."
+  },
+  {
+   "q": "die Kontrolle der Pässe ___ die Polizei (yapan)",
+   "opts": [
+    "von",
+    "mit",
+    "bei",
+    "durch"
+   ],
+   "a": 3,
+   "tr": "pasaportların polis tarafından kontrolü",
+   "why": "Akkusativ artikelle yapanı **durch** gösterir."
+  },
+  {
+   "q": "Er reagiert schnell. → ___ schnelle Reaktion",
+   "opts": [
+    "sein",
+    "seine",
+    "seiner",
+    "seinen"
+   ],
+   "a": 1,
+   "tr": "onun hızlı tepkisi",
+   "why": "Reaktion dişildir: **seine**."
+  },
+  {
+   "q": "___ Beginn der Sitzung wurden die Unterlagen verteilt. (bevor sie begann)",
+   "opts": [
+    "Vorher",
+    "Zuvor",
+    "Bevor",
+    "Vor"
+   ],
+   "a": 3,
+   "tr": "Oturum başlamadan önce belgeler dağıtıldı.",
+   "why": "İsmin önüne edat gelir: **vor**."
+  },
+  {
+   "q": "trotz ___ Krankheit (er)",
+   "opts": [
+    "sein",
+    "seiner",
+    "ihn",
+    "ihm"
+   ],
+   "a": 1,
+   "tr": "onun hastalığına rağmen",
+   "why": "**trotz** Genitiv ister; Krankheit dişil: seiner."
+  },
+  {
+   "q": "Weil die Preise steigen, … → Aufgrund ___ Preisanstiegs …",
+   "opts": [
+    "den",
+    "der",
+    "des",
+    "das"
+   ],
+   "a": 2,
+   "tr": "Fiyat artışı nedeniyle …",
+   "why": "**aufgrund** Genitiv ister."
+  },
+  {
+   "q": "Nachdem er angekommen war, … → Nach ___ Ankunft …",
+   "opts": [
+    "seine",
+    "seiner",
+    "seinen",
+    "sein"
+   ],
+   "a": 1,
+   "tr": "Varışının ardından …",
+   "why": "**nach** Dativ ister; Ankunft dişil."
+  },
+  {
+   "q": "Man prüft die Unterlagen. → die ___ der Unterlagen",
+   "opts": [
+    "Prüft",
+    "Prüfen",
+    "Geprüft",
+    "Prüfung"
+   ],
+   "a": 3,
+   "tr": "belgelerin incelenmesi",
+   "why": "die artikeli ile **-ung** ismi gelir."
+  },
+  {
+   "q": "___ die Mieten steigen, ziehen viele aufs Land. (neden)",
+   "opts": [
+    "Wegen",
+    "Infolge",
+    "Da",
+    "Aufgrund"
+   ],
+   "a": 2,
+   "tr": "Kiralar arttığı için birçok kişi köye taşınıyor.",
+   "why": "Verbalstil'de yan cümleyi **da** kurar; diğerleri edattır."
+  }
+ ]
+}

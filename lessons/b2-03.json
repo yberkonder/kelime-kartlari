@@ -1,16 +1,399 @@
-{"title":"Passiversatzformen","level":"B2","summary":"Edilgen yerine man, sein + zu, sich lassen veya -bar kullanılabilir.",
-"blocks":[
-{"t":"key","items":["**man** + aktif fiil → \"yapılır\"","**sein + zu** + mastar → yapılabilir / yapılmalı","**sich lassen** + mastar ve **-bar** → yapılabilir"]},
-{"t":"table","head":["Kalıp","Örnek","Anlamı"],"rows":[["Passiv","Das Problem [[v|kann]] [[e|gelöst werden]].","çözülebilir"],["man","[[s|Man]] [[v|kann]] das Problem [[v|lösen]].","çözülebilir"],["sich lassen","Das Problem [[v|lässt]] [[e|sich lösen]].","çözülebilir"],["sein + zu","Das Problem [[v|ist]] [[e|zu lösen]].","çözülebilir"],["-bar","Das Problem [[v|ist]] [[e|lösbar]].","çözülebilir"]],"caption":"Beş cümle de aynı şeyi söyler."},
-{"t":"img","desc":"Ortada bir yapboz parçası ve 'Das Problem kann gelöst werden'; dört yöne oklarla man, sich lassen, sein + zu, -bar cümleleri."},
-{"t":"h","text":"sein + zu"},
-{"t":"formula","label":"Yapı","parts":[["Özne","s"],["sein","v"],["…","x"],["zu + mastar","e"]],"ex":["[[s|Der Antrag]] [[v|ist]] bis Freitag [[e|abzugeben]].","Başvuru cumaya kadar teslim edilmeli."]},
-{"t":"warn","text":"**ist zu** + mastar bağlama göre **kann** veya **muss** demektir. Olumsuzda genelde imkânsızlık: Er ist nicht zu erreichen. (Ona ulaşılamıyor.)"},
-{"t":"h","text":"sich lassen ve -bar"},
-{"t":"table","head":["Fiil","sich lassen","-bar"],"rows":[["essen","Das lässt sich essen.","essbar"],["erklären","Das lässt sich erklären.","erklärbar"],["waschen","Das lässt sich waschen.","waschbar"],["machen","Das lässt sich machen.","machbar"]]},
-{"t":"tip","text":"**un- + -bar** = yapılamaz: unlösbar, undenkbar, unbezahlbar."},
-{"t":"h","text":"Sık yapılan hata"},
-{"t":"compare","bad":"Das Fenster lässt sich nicht zu öffnen.","good":"Das Fenster [[v|lässt]] sich nicht [[e|öffnen]].","why":"lassen'den sonra zu gelmez."},
-{"t":"compare","bad":"Man können hier parken.","good":"[[s|Man]] [[v|kann]] hier [[v|parken]].","why":"man her zaman 3. tekil şahıstır."},
-{"t":"ex","items":[["[[s|Die Schrift]] [[v|ist]] kaum [[e|zu lesen]].","Yazı zor okunuyor."],["[[s|Das Gerät]] [[v|lässt]] [[e|sich]] leicht [[e|bedienen]].","Cihaz kolay kullanılıyor."]]}
-]}
+{
+ "title": "Passiversatzformen",
+ "level": "B2",
+ "summary": "Edilgen yerine man, sein + zu, sich lassen veya -bar kullanılabilir.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "**man** + aktif fiil → \"yapılır\"",
+    "**sein + zu** + mastar → yapılabilir / yapılmalı",
+    "**sich lassen** + mastar ve **-bar** → yapılabilir"
+   ]
+  },
+  {
+   "t": "table",
+   "head": [
+    "Kalıp",
+    "Örnek",
+    "Anlamı"
+   ],
+   "rows": [
+    [
+     "Passiv",
+     "Das Problem [[v|kann]] [[e|gelöst werden]].",
+     "çözülebilir"
+    ],
+    [
+     "man",
+     "[[s|Man]] [[v|kann]] das Problem [[v|lösen]].",
+     "çözülebilir"
+    ],
+    [
+     "sich lassen",
+     "Das Problem [[v|lässt]] [[e|sich lösen]].",
+     "çözülebilir"
+    ],
+    [
+     "sein + zu",
+     "Das Problem [[v|ist]] [[e|zu lösen]].",
+     "çözülebilir"
+    ],
+    [
+     "-bar",
+     "Das Problem [[v|ist]] [[e|lösbar]].",
+     "çözülebilir"
+    ]
+   ],
+   "caption": "Beş cümle de aynı şeyi söyler."
+  },
+  {
+   "t": "img",
+   "desc": "Ortada bir yapboz parçası ve 'Das Problem kann gelöst werden'; dört yöne oklarla man, sich lassen, sein + zu, -bar cümleleri."
+  },
+  {
+   "t": "h",
+   "text": "sein + zu"
+  },
+  {
+   "t": "formula",
+   "label": "Yapı",
+   "parts": [
+    [
+     "Özne",
+     "s"
+    ],
+    [
+     "sein",
+     "v"
+    ],
+    [
+     "…",
+     "x"
+    ],
+    [
+     "zu + mastar",
+     "e"
+    ]
+   ],
+   "ex": [
+    "[[s|Der Antrag]] [[v|ist]] bis Freitag [[e|abzugeben]].",
+    "Başvuru cumaya kadar teslim edilmeli."
+   ]
+  },
+  {
+   "t": "warn",
+   "text": "**ist zu** + mastar bağlama göre **kann** veya **muss** demektir. Olumsuzda genelde imkânsızlık: Er ist nicht zu erreichen. (Ona ulaşılamıyor.)"
+  },
+  {
+   "t": "h",
+   "text": "sich lassen ve -bar"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Fiil",
+    "sich lassen",
+    "-bar"
+   ],
+   "rows": [
+    [
+     "essen",
+     "Das lässt sich essen.",
+     "essbar"
+    ],
+    [
+     "erklären",
+     "Das lässt sich erklären.",
+     "erklärbar"
+    ],
+    [
+     "waschen",
+     "Das lässt sich waschen.",
+     "waschbar"
+    ],
+    [
+     "machen",
+     "Das lässt sich machen.",
+     "machbar"
+    ]
+   ]
+  },
+  {
+   "t": "tip",
+   "text": "**un- + -bar** = yapılamaz: unlösbar, undenkbar, unbezahlbar."
+  },
+  {
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Das Fenster lässt sich nicht zu öffnen.",
+   "good": "Das Fenster [[v|lässt]] sich nicht [[e|öffnen]].",
+   "why": "lassen'den sonra zu gelmez."
+  },
+  {
+   "t": "compare",
+   "bad": "Man können hier parken.",
+   "good": "[[s|Man]] [[v|kann]] hier [[v|parken]].",
+   "why": "man her zaman 3. tekil şahıstır."
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "[[s|Die Schrift]] [[v|ist]] kaum [[e|zu lesen]].",
+     "Yazı zor okunuyor."
+    ],
+    [
+     "[[s|Das Gerät]] [[v|lässt]] [[e|sich]] leicht [[e|bedienen]].",
+     "Cihaz kolay kullanılıyor."
+    ]
+   ]
+  }
+ ],
+ "id": "b2-03",
+ "exercises": [
+  {
+   "q": "___ kann hier parken.",
+   "opts": [
+    "Ihr",
+    "Wir",
+    "Man",
+    "Alle"
+   ],
+   "a": 2,
+   "tr": "Buraya park edilebilir.",
+   "why": "Genel özne **man** 3. tekil fiil alır."
+  },
+  {
+   "q": "Man ___ hier nicht rauchen. (dürfen)",
+   "opts": [
+    "dürfen",
+    "dürft",
+    "darf",
+    "darfst"
+   ],
+   "a": 2,
+   "tr": "Burada sigara içilmez.",
+   "why": "**man** her zaman 3. tekil şahıstır."
+  },
+  {
+   "q": "Das Problem lässt sich leicht ___. (lösen)",
+   "opts": [
+    "zu lösen",
+    "gelöst",
+    "löst",
+    "lösen"
+   ],
+   "a": 3,
+   "tr": "Sorun kolayca çözülebilir.",
+   "why": "**sich lassen** mastar ister, zu almaz."
+  },
+  {
+   "q": "Das Problem ist leicht zu ___. (lösen)",
+   "opts": [
+    "lösen",
+    "gelöst",
+    "löst",
+    "lösbar"
+   ],
+   "a": 0,
+   "tr": "Sorun kolay çözülür.",
+   "why": "Yapı: **sein + zu + mastar**."
+  },
+  {
+   "q": "Der Pilz ist giftig, er ist nicht ___. (essen)",
+   "opts": [
+    "essen",
+    "essbar",
+    "isst",
+    "aß"
+   ],
+   "a": 1,
+   "tr": "Mantar zehirli, yenmez.",
+   "why": "**-bar** yapılabilirlik bildirir."
+  },
+  {
+   "q": "Der Antrag ___ bis Freitag abzugeben.",
+   "opts": [
+    "hat sich",
+    "lässt",
+    "wird sich",
+    "ist"
+   ],
+   "a": 3,
+   "tr": "Başvuru cumaya kadar teslim edilmeli.",
+   "why": "**sein + zu** burada zorunluluk bildirir."
+  },
+  {
+   "q": "Das Gerät ___ sich leicht bedienen.",
+   "opts": [
+    "lässt",
+    "ist",
+    "wird",
+    "kann"
+   ],
+   "a": 0,
+   "tr": "Cihaz kolay kullanılıyor.",
+   "why": "Edilgen yerine **sich lassen** + mastar."
+  },
+  {
+   "q": "Die Schrift ist kaum ___.",
+   "opts": [
+    "lesen",
+    "gelesen zu",
+    "zu lesen",
+    "zu gelesen"
+   ],
+   "a": 2,
+   "tr": "Yazı zor okunuyor.",
+   "why": "**sein + zu + mastar** kullanılır."
+  },
+  {
+   "q": "Die Frage lässt ___ nicht beantworten.",
+   "opts": [
+    "ihm",
+    "sich",
+    "es",
+    "zu"
+   ],
+   "a": 1,
+   "tr": "Soru cevaplanamıyor.",
+   "why": "Kalıp: **sich lassen** + mastar."
+  },
+  {
+   "q": "Der Stoff ist ___, du kannst ihn in der Maschine waschen.",
+   "opts": [
+    "waschbar",
+    "waschlos",
+    "gewaschen zu",
+    "wäschtbar"
+   ],
+   "a": 0,
+   "tr": "Kumaş yıkanabilir.",
+   "why": "Fiil kökü + **-bar**."
+  },
+  {
+   "q": "Dieser Fehler ist ___, so etwas kann niemand bezahlen.",
+   "opts": [
+    "bezahlbar",
+    "unbezahlbar",
+    "bezahlt",
+    "zahlend"
+   ],
+   "a": 1,
+   "tr": "Bu hata ödenemeyecek kadar pahalı.",
+   "why": "**un- + -bar** yapılamazlık bildirir."
+  },
+  {
+   "q": "Die Fenster ___ sich nicht öffnen.",
+   "opts": [
+    "lassen",
+    "lässt",
+    "sind",
+    "werden"
+   ],
+   "a": 0,
+   "tr": "Pencereler açılamıyor.",
+   "why": "Çoğul özne: **lassen**."
+  },
+  {
+   "q": "Er ist heute nicht ___. (erreichen)",
+   "opts": [
+    "erreichen",
+    "zu erreicht",
+    "erreicht zu",
+    "zu erreichen"
+   ],
+   "a": 3,
+   "tr": "Bugün ona ulaşılamıyor.",
+   "why": "Olumsuz **sein + zu** imkânsızlık anlatır."
+  },
+  {
+   "q": "Die Aufgaben ___ bis morgen zu erledigen.",
+   "opts": [
+    "lassen",
+    "sind",
+    "ist",
+    "haben sich"
+   ],
+   "a": 1,
+   "tr": "Görevler yarına kadar halledilmeli.",
+   "why": "Çoğul özne: **sind** zu erledigen."
+  },
+  {
+   "q": "Aktif \"man kann das erklären\" = Das ___ erklären.",
+   "opts": [
+    "ist sich",
+    "lässt",
+    "wird sich",
+    "lässt sich"
+   ],
+   "a": 3,
+   "tr": "Bu açıklanabilir.",
+   "why": "**sich lassen** = yapılabilir."
+  },
+  {
+   "q": "Das kann erklärt werden. = Das ist ___.",
+   "opts": [
+    "erklären",
+    "erklärbar",
+    "erklärlos",
+    "zu erklärt"
+   ],
+   "a": 1,
+   "tr": "Bu açıklanabilir.",
+   "why": "**-bar** eki kann + edilgenin yerine geçer."
+  },
+  {
+   "q": "Der Koffer muss kontrolliert werden. = Der Koffer ist ___ kontrollieren.",
+   "opts": [
+    "um",
+    "zum",
+    "zu",
+    "für"
+   ],
+   "a": 2,
+   "tr": "Valiz kontrol edilmeli.",
+   "why": "**sein + zu** = müssen + edilgen."
+  },
+  {
+   "q": "In Deutschland ___ man am Sonntag nicht einkaufen. (können)",
+   "opts": [
+    "können",
+    "könnt",
+    "kannst",
+    "kann"
+   ],
+   "a": 3,
+   "tr": "Almanya'da pazar günü alışveriş yapılamaz.",
+   "why": "**man** ile fiil 3. tekil olur."
+  },
+  {
+   "q": "Die Rechnung kann online bezahlt werden. = Die Rechnung ist online ___.",
+   "opts": [
+    "bezahlbar",
+    "bezahlen",
+    "bezahle",
+    "zu bezahlt"
+   ],
+   "a": 0,
+   "tr": "Fatura internetten ödenebilir.",
+   "why": "**-bar** yapılabilir demektir."
+  },
+  {
+   "q": "Mit diesem Werkzeug ___ sich alles reparieren.",
+   "opts": [
+    "ist",
+    "lassen",
+    "lässt",
+    "lasst"
+   ],
+   "a": 2,
+   "tr": "Bu aletle her şey tamir edilebilir.",
+   "why": "**alles** tekildir: lässt sich."
+  }
+ ]
+}

@@ -1,15 +1,394 @@
-{"title":"Funktionsverbgefüge","level":"B2","summary":"Anlamı isim taşır, fiil yalnız yardımcıdır; kalıp olarak ezberlenir.",
-"blocks":[
-{"t":"key","items":["[[o|İsim]] + [[v|yardımcı fiil]] = tek anlam","Çoğu zaman basit bir fiilin resmî hali","Fiil ve edat **değiştirilemez**"]},
-{"t":"formula","label":"Yapı","parts":[["Özne","s"],["Fiil","v"],["…","x"],["(edat) + İsim","o"]],"ex":["[[s|Wir]] [[v|treffen]] heute [[o|eine Entscheidung]].","Bugün bir karar veriyoruz."]},
-{"t":"img","desc":"Bir toplantı masası; ortada büyük bir damga vurulan kâğıt: 'eine Entscheidung treffen' = 'entscheiden'."},
-{"t":"h","text":"En sık kalıplar"},
-{"t":"table","head":["Kalıp","Basit hali","Türkçe"],"rows":[["eine Entscheidung [[v|treffen]]","entscheiden","karar vermek"],["eine Frage [[v|stellen]]","fragen","soru sormak"],["Antwort [[v|geben]]","antworten","cevap vermek"],["Hilfe [[v|leisten]]","helfen","yardım etmek"],["Kritik [[v|üben]] an + Dat.","kritisieren","eleştirmek"]]},
-{"t":"h","text":"Edatlı kalıplar"},
-{"t":"table","head":["Kalıp","Türkçe","Örnek"],"rows":[["zur Verfügung [[v|stehen]]","hizmete hazır olmak","Ich stehe zur Verfügung."],["in Frage [[v|kommen]]","söz konusu olmak","Das kommt nicht in Frage."],["in Anspruch [[v|nehmen]]","yararlanmak","Er nimmt Hilfe in Anspruch."],["zum Ausdruck [[v|bringen]]","ifade etmek","Sie bringt ihren Dank zum Ausdruck."]]},
-{"t":"tip","text":"**bringen** başlatır, **kommen** olur, **sein** sürer: in Gang bringen → in Gang kommen → in Gang sein."},
-{"t":"h","text":"Sık yapılan hata"},
-{"t":"compare","bad":"Ich mache eine Entscheidung.","good":"Ich [[v|treffe]] eine Entscheidung.","why":"Türkçe/İngilizce etkisi: karar ile treffen."},
-{"t":"compare","bad":"Darf ich eine Frage fragen?","good":"Darf ich eine Frage [[v|stellen]]?","why":"Frage ile fragen değil, stellen kullanılır."},
-{"t":"ex","items":[["[[s|Die Polizei]] [[v|nimmt]] [[o|Kontakt]] zu den Zeugen auf.","Polis tanıklarla temasa geçiyor."],["[[s|Das neue Gesetz]] [[v|tritt]] im Mai [[o|in Kraft]].","Yeni yasa mayısta yürürlüğe giriyor."]]}
-]}
+{
+ "title": "Funktionsverbgefüge",
+ "level": "B2",
+ "summary": "Anlamı isim taşır, fiil yalnız yardımcıdır; kalıp olarak ezberlenir.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "[[o|İsim]] + [[v|yardımcı fiil]] = tek anlam",
+    "Çoğu zaman basit bir fiilin resmî hali",
+    "Fiil ve edat **değiştirilemez**"
+   ]
+  },
+  {
+   "t": "formula",
+   "label": "Yapı",
+   "parts": [
+    [
+     "Özne",
+     "s"
+    ],
+    [
+     "Fiil",
+     "v"
+    ],
+    [
+     "…",
+     "x"
+    ],
+    [
+     "(edat) + İsim",
+     "o"
+    ]
+   ],
+   "ex": [
+    "[[s|Wir]] [[v|treffen]] heute [[o|eine Entscheidung]].",
+    "Bugün bir karar veriyoruz."
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "Bir toplantı masası; ortada büyük bir damga vurulan kâğıt: 'eine Entscheidung treffen' = 'entscheiden'."
+  },
+  {
+   "t": "h",
+   "text": "En sık kalıplar"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Kalıp",
+    "Basit hali",
+    "Türkçe"
+   ],
+   "rows": [
+    [
+     "eine Entscheidung [[v|treffen]]",
+     "entscheiden",
+     "karar vermek"
+    ],
+    [
+     "eine Frage [[v|stellen]]",
+     "fragen",
+     "soru sormak"
+    ],
+    [
+     "Antwort [[v|geben]]",
+     "antworten",
+     "cevap vermek"
+    ],
+    [
+     "Hilfe [[v|leisten]]",
+     "helfen",
+     "yardım etmek"
+    ],
+    [
+     "Kritik [[v|üben]] an + Dat.",
+     "kritisieren",
+     "eleştirmek"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Edatlı kalıplar"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Kalıp",
+    "Türkçe",
+    "Örnek"
+   ],
+   "rows": [
+    [
+     "zur Verfügung [[v|stehen]]",
+     "hizmete hazır olmak",
+     "Ich stehe zur Verfügung."
+    ],
+    [
+     "in Frage [[v|kommen]]",
+     "söz konusu olmak",
+     "Das kommt nicht in Frage."
+    ],
+    [
+     "in Anspruch [[v|nehmen]]",
+     "yararlanmak",
+     "Er nimmt Hilfe in Anspruch."
+    ],
+    [
+     "zum Ausdruck [[v|bringen]]",
+     "ifade etmek",
+     "Sie bringt ihren Dank zum Ausdruck."
+    ]
+   ]
+  },
+  {
+   "t": "tip",
+   "text": "**bringen** başlatır, **kommen** olur, **sein** sürer: in Gang bringen → in Gang kommen → in Gang sein."
+  },
+  {
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Ich mache eine Entscheidung.",
+   "good": "Ich [[v|treffe]] eine Entscheidung.",
+   "why": "Türkçe/İngilizce etkisi: karar ile treffen."
+  },
+  {
+   "t": "compare",
+   "bad": "Darf ich eine Frage fragen?",
+   "good": "Darf ich eine Frage [[v|stellen]]?",
+   "why": "Frage ile fragen değil, stellen kullanılır."
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "[[s|Die Polizei]] [[v|nimmt]] [[o|Kontakt]] zu den Zeugen auf.",
+     "Polis tanıklarla temasa geçiyor."
+    ],
+    [
+     "[[s|Das neue Gesetz]] [[v|tritt]] im Mai [[o|in Kraft]].",
+     "Yeni yasa mayısta yürürlüğe giriyor."
+    ]
+   ]
+  }
+ ],
+ "id": "b2-07",
+ "exercises": [
+  {
+   "q": "Ich ___ heute eine Entscheidung.",
+   "opts": [
+    "treffe",
+    "mache",
+    "tue",
+    "frage"
+   ],
+   "a": 0,
+   "tr": "Bugün bir karar veriyorum.",
+   "why": "Kalıp: **eine Entscheidung treffen**."
+  },
+  {
+   "q": "Darf ich eine Frage ___?",
+   "opts": [
+    "stellen",
+    "fragen",
+    "treffen",
+    "üben"
+   ],
+   "a": 0,
+   "tr": "Bir soru sorabilir miyim?",
+   "why": "Kalıp: **eine Frage stellen**."
+  },
+  {
+   "q": "Er kann mir keine Antwort ___.",
+   "opts": [
+    "stellen",
+    "geben",
+    "treffen",
+    "üben"
+   ],
+   "a": 1,
+   "tr": "Bana cevap veremiyor.",
+   "why": "Kalıp: **Antwort geben**."
+  },
+  {
+   "q": "Der Arzt muss sofort Hilfe ___.",
+   "opts": [
+    "üben",
+    "treffen",
+    "leisten",
+    "stellen"
+   ],
+   "a": 2,
+   "tr": "Doktor hemen yardım etmeli.",
+   "why": "Kalıp: **Hilfe leisten**."
+  },
+  {
+   "q": "Die Zeitung ___ Kritik an der Regierung.",
+   "opts": [
+    "macht",
+    "tritt",
+    "stellt",
+    "übt"
+   ],
+   "a": 3,
+   "tr": "Gazete hükümeti eleştiriyor.",
+   "why": "Kalıp: **Kritik üben an** + Dativ."
+  },
+  {
+   "q": "Am Nachmittag ___ ich Ihnen zur Verfügung.",
+   "opts": [
+    "bringe",
+    "nehme",
+    "trete",
+    "stehe"
+   ],
+   "a": 3,
+   "tr": "Öğleden sonra emrinizdeyim.",
+   "why": "Kalıp: **zur Verfügung stehen**."
+  },
+  {
+   "q": "Das ___ nicht in Frage.",
+   "opts": [
+    "nimmt",
+    "bringt",
+    "kommt",
+    "trifft"
+   ],
+   "a": 2,
+   "tr": "Bu söz konusu olamaz.",
+   "why": "Kalıp: **in Frage kommen**."
+  },
+  {
+   "q": "Er ___ Hilfe in Anspruch.",
+   "opts": [
+    "bringt",
+    "nimmt",
+    "kommt",
+    "steht"
+   ],
+   "a": 1,
+   "tr": "Yardımdan yararlanıyor.",
+   "why": "Kalıp: **in Anspruch nehmen**."
+  },
+  {
+   "q": "Sie ___ ihren Dank zum Ausdruck.",
+   "opts": [
+    "nimmt",
+    "bringt",
+    "kommt",
+    "steht"
+   ],
+   "a": 1,
+   "tr": "Teşekkürünü ifade ediyor.",
+   "why": "Kalıp: **zum Ausdruck bringen**."
+  },
+  {
+   "q": "Die Polizei ___ Kontakt zu den Zeugen auf.",
+   "opts": [
+    "trifft",
+    "steht",
+    "kommt",
+    "nimmt"
+   ],
+   "a": 3,
+   "tr": "Polis tanıklarla temasa geçiyor.",
+   "why": "Kalıp: **Kontakt aufnehmen**."
+  },
+  {
+   "q": "Das neue Gesetz ___ im Mai in Kraft.",
+   "opts": [
+    "trifft",
+    "nimmt",
+    "bringt",
+    "tritt"
+   ],
+   "a": 3,
+   "tr": "Yeni yasa mayısta yürürlüğe giriyor.",
+   "why": "Kalıp: **in Kraft treten**."
+  },
+  {
+   "q": "„entscheiden“ = eine Entscheidung ___",
+   "opts": [
+    "treffen",
+    "leisten",
+    "üben",
+    "stellen"
+   ],
+   "a": 0,
+   "tr": "karar vermek",
+   "why": "entscheiden = **eine Entscheidung treffen**."
+  },
+  {
+   "q": "„helfen“ = ___ leisten",
+   "opts": [
+    "Hilfe",
+    "Frage",
+    "Antwort",
+    "Kraft"
+   ],
+   "a": 0,
+   "tr": "yardım etmek",
+   "why": "helfen = **Hilfe leisten**."
+  },
+  {
+   "q": "Er übt Kritik ___ dem Plan.",
+   "opts": [
+    "über",
+    "für",
+    "an",
+    "gegen"
+   ],
+   "a": 2,
+   "tr": "Planı eleştiriyor.",
+   "why": "Edat değişmez: **Kritik üben an**."
+  },
+  {
+   "q": "Die Räume stehen den Studenten ___ Verfügung.",
+   "opts": [
+    "in",
+    "zum",
+    "zur",
+    "für"
+   ],
+   "a": 2,
+   "tr": "Odalar öğrencilerin kullanımına açık.",
+   "why": "Kalıpta edat sabittir: **zur Verfügung**."
+  },
+  {
+   "q": "Das kommt nicht ___ Frage.",
+   "opts": [
+    "zur",
+    "in",
+    "auf",
+    "an"
+   ],
+   "a": 1,
+   "tr": "Olmaz öyle şey.",
+   "why": "Kalıp: **in Frage kommen**."
+  },
+  {
+   "q": "Mit einem Anruf hat er die Sache in Gang ___. (başlattı)",
+   "opts": [
+    "gekommen",
+    "gewesen",
+    "gestanden",
+    "gebracht"
+   ],
+   "a": 3,
+   "tr": "Bir telefonla işi başlattı.",
+   "why": "**bringen** başlatır: in Gang bringen."
+  },
+  {
+   "q": "Endlich ist das Projekt in Gang ___. (kendiliğinden başladı)",
+   "opts": [
+    "gekommen",
+    "gestellt",
+    "genommen",
+    "getroffen"
+   ],
+   "a": 0,
+   "tr": "Sonunda proje harekete geçti.",
+   "why": "**kommen** oluşu anlatır: in Gang kommen."
+  },
+  {
+   "q": "Sie möchte ihre Meinung ___ Ausdruck bringen.",
+   "opts": [
+    "in",
+    "an",
+    "zum",
+    "auf"
+   ],
+   "a": 2,
+   "tr": "Görüşünü ifade etmek istiyor.",
+   "why": "Kalıp: **zum Ausdruck bringen**."
+  },
+  {
+   "q": "Wir möchten Ihr Angebot gern in ___ nehmen. (yararlanmak)",
+   "opts": [
+    "Ausdruck",
+    "Anspruch",
+    "Verfügung",
+    "Kraft"
+   ],
+   "a": 1,
+   "tr": "Teklifinizden yararlanmak istiyoruz.",
+   "why": "**in Anspruch nehmen** = yararlanmak."
+  }
+ ]
+}

@@ -1,0 +1,419 @@
+{
+ "title": "Erweiterte Partizipialattribute",
+ "level": "C1–C2",
+ "summary": "Bir ilgi cümlesinin tamamı, artikel ile isim arasına sığdırılır.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "Sıra: **artikel + ekler + Partizip (çekimli) + isim**",
+    "**Partizip I** (-end): etken, o sırada süren",
+    "**Partizip II**: çoğunlukla edilgen veya tamamlanmış",
+    "**zu + Partizip I**: yapılabilir / yapılması gereken"
+   ]
+  },
+  {
+   "t": "formula",
+   "label": "Genişletilmiş öbek",
+   "parts": [
+    [
+     "die",
+     "x"
+    ],
+    [
+     "seit Jahren von Experten",
+     "e"
+    ],
+    [
+     "geforderte",
+     "v"
+    ],
+    [
+     "Reform",
+     "o"
+    ]
+   ],
+   "ex": [
+    "die [[e|seit Jahren von Experten]] [[v|geforderte]] Reform",
+    "uzmanların yıllardır talep ettiği reform"
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "Artikel ile isim arasına kutular halinde eklerin ve Partizip'in yerleştiği bir 'sandviç' şeması; kutular renkli olsun."
+  },
+  {
+   "t": "h",
+   "text": "Üç tür"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Tür",
+    "Öbek",
+    "İlgi cümlesi karşılığı"
+   ],
+   "rows": [
+    [
+     "Partizip I",
+     "die [[v|steigenden]] Preise",
+     "die Preise, die steigen"
+    ],
+    [
+     "Partizip II (edilgen)",
+     "der [[v|reparierte]] Wagen",
+     "der Wagen, der repariert wurde"
+    ],
+    [
+     "Partizip II (sein)",
+     "der [[v|angekommene]] Zug",
+     "der Zug, der angekommen ist"
+    ],
+    [
+     "zu + Partizip I",
+     "die [[v|zu lösende]] Aufgabe",
+     "die Aufgabe, die gelöst werden muss"
+    ]
+   ]
+  },
+  {
+   "t": "warn",
+   "text": "zu + Partizip I edilgendir: **ein nicht zu unterschätzendes Risiko** = küçümsenmemesi gereken bir risk. Ayrılabilen fiilde zu araya girer: **ab[[e|zu]]schließend**."
+  },
+  {
+   "t": "h",
+   "text": "Nasıl çözülür?"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Adım",
+    "Yap",
+    "Örnekte"
+   ],
+   "rows": [
+    [
+     "1",
+     "artikel + ismi bul",
+     "die … Daten"
+    ],
+    [
+     "2",
+     "isimden önceki Partizip'i bul",
+     "erhobenen"
+    ],
+    [
+     "3",
+     "aradaki her şeyi cümleye taşı",
+     "im letzten Jahr"
+    ]
+   ],
+   "caption": "die [[e|im letzten Jahr]] [[v|erhobenen]] Daten → die Daten, die im letzten Jahr erhoben wurden"
+  },
+  {
+   "t": "h",
+   "text": "Çekim: normal sıfat gibi"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Hal",
+    "Örnek"
+   ],
+   "rows": [
+    [
+     "Nom.",
+     "der im Garten spielend[[e|e]] Junge / ein im Garten spielend[[e|er]] Junge"
+    ],
+    [
+     "Akk.",
+     "den im Garten spielend[[e|en]] Jungen"
+    ],
+    [
+     "Dat.",
+     "dem im Garten spielend[[e|en]] Jungen"
+    ],
+    [
+     "Gen.",
+     "des im Garten spielend[[e|en]] Jungen"
+    ]
+   ]
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "Die [[e|von der Regierung]] [[v|beschlossenen]] Maßnahmen treten bald in Kraft.",
+     "Hükümetin karar verdiği önlemler yakında yürürlüğe girecek."
+    ],
+    [
+     "Das ist ein [[e|kaum]] [[v|zu lösendes]] Problem.",
+     "Bu neredeyse çözülemeyecek bir sorun."
+    ],
+    [
+     "Die [[e|sich ständig]] [[v|verändernde]] Technik überfordert viele.",
+     "Sürekli değişen teknoloji birçok kişiyi zorluyor."
+    ]
+   ]
+  },
+  {
+   "t": "compare",
+   "bad": "die von ihm geschrieben Briefe",
+   "good": "die [[e|von ihm]] [[v|geschriebenen]] Briefe",
+   "why": "İsmin önündeki Partizip sıfat eki alır."
+  },
+  {
+   "t": "compare",
+   "bad": "die verändernde Welt",
+   "good": "die [[e|sich]] [[v|verändernde]] Welt",
+   "why": "Dönüşlü fiilde sich, Partizip I ile de korunur."
+  },
+  {
+   "t": "tip",
+   "text": "Okurken önce artikel ile ismi birleştir, ortadaki uzun parçayı sonra çöz."
+  }
+ ],
+ "id": "c-02",
+ "exercises": [
+  {
+   "q": "die ___ Preise (steigen, o sırada süren)",
+   "opts": [
+    "steigenden",
+    "steigend",
+    "steigen",
+    "steigende"
+   ],
+   "a": 0,
+   "tr": "artan fiyatlar",
+   "why": "Partizip I sıfat eki alır: çoğulda **-en**."
+  },
+  {
+   "q": "Der ___ Wagen steht vor der Tür. (reparieren, tamir edilmiş)",
+   "opts": [
+    "repariert",
+    "reparieren",
+    "reparierten",
+    "reparierte"
+   ],
+   "a": 3,
+   "tr": "Tamir edilmiş araba kapının önünde duruyor.",
+   "why": "**der** + Nominativ eril: -e."
+  },
+  {
+   "q": "der gerade ___ Zug (ankommen, şu an gelmekte)",
+   "opts": [
+    "ankommende",
+    "ankommen",
+    "angekommen",
+    "ankommend"
+   ],
+   "a": 0,
+   "tr": "şu anda gelmekte olan tren",
+   "why": "Süren eylem **Partizip I** ile ve ekle söylenir."
+  },
+  {
+   "q": "ein im Garten ___ Junge (spielen)",
+   "opts": [
+    "spielender",
+    "spielend",
+    "spielende",
+    "spielendes"
+   ],
+   "a": 0,
+   "tr": "bahçede oynayan bir çocuk",
+   "why": "**ein** + eril Nominativ: -er."
+  },
+  {
+   "q": "Ich sehe den im Garten ___ Jungen.",
+   "opts": [
+    "spielende",
+    "spielend",
+    "spielenden",
+    "spielender"
+   ],
+   "a": 2,
+   "tr": "Bahçede oynayan çocuğu görüyorum.",
+   "why": "Akkusativ eril **den** sonrası -en."
+  },
+  {
+   "q": "die ___ Aufgabe (lösen, çözülmesi gereken)",
+   "opts": [
+    "zu lösen",
+    "gelöst zu",
+    "zu lösende",
+    "lösen zu"
+   ],
+   "a": 2,
+   "tr": "çözülmesi gereken ödev",
+   "why": "**zu + Partizip I** + sıfat eki kullanılır."
+  },
+  {
+   "q": "Das ist ein kaum zu ___ Problem. (lösen)",
+   "opts": [
+    "gelöstes",
+    "lösendes",
+    "lösen",
+    "lösende"
+   ],
+   "a": 1,
+   "tr": "Bu neredeyse çözülemeyecek bir sorun.",
+   "why": "zu ile **Partizip I** gelir; nötr ein sonrası -es."
+  },
+  {
+   "q": "die sich ständig ___ Technik (verändern)",
+   "opts": [
+    "verändern",
+    "verändernd",
+    "verändernde",
+    "veränderte"
+   ],
+   "a": 2,
+   "tr": "sürekli değişen teknoloji",
+   "why": "Süren değişim **Partizip I** ile: -nde."
+  },
+  {
+   "q": "die ___ verändernde Welt",
+   "opts": [
+    "er",
+    "sein",
+    "sich",
+    "man"
+   ],
+   "a": 2,
+   "tr": "değişen dünya",
+   "why": "Dönüşlü fiilde **sich** korunur."
+  },
+  {
+   "q": "die von der Regierung ___ Maßnahmen (beschließen)",
+   "opts": [
+    "beschließenden",
+    "beschlossenen",
+    "beschlossene",
+    "beschlossen"
+   ],
+   "a": 1,
+   "tr": "hükümetin karar verdiği önlemler",
+   "why": "Edilgen anlam **Partizip II**; çoğulda -en."
+  },
+  {
+   "q": "die von ihm ___ Briefe (schreiben)",
+   "opts": [
+    "geschriebenen",
+    "schreibenden",
+    "geschrieben",
+    "geschriebene"
+   ],
+   "a": 0,
+   "tr": "onun yazdığı mektuplar",
+   "why": "Mektup yazılmıştır: **Partizip II** + -en."
+  },
+  {
+   "q": "die im letzten Jahr ___ Daten (erheben)",
+   "opts": [
+    "erhobenen",
+    "erhoben",
+    "erhebenden",
+    "erhobene"
+   ],
+   "a": 0,
+   "tr": "geçen yıl toplanan veriler",
+   "why": "Edilgen: **erhoben** + çoğul eki -en."
+  },
+  {
+   "q": "die seit Jahren von Experten ___ Reform (fordern)",
+   "opts": [
+    "fordernde",
+    "gefordert",
+    "geforderte",
+    "geforderten"
+   ],
+   "a": 2,
+   "tr": "uzmanların yıllardır talep ettiği reform",
+   "why": "**die** + Nominativ dişil: -e; anlam edilgen."
+  },
+  {
+   "q": "ein nicht zu ___ Risiko (unterschätzen)",
+   "opts": [
+    "unterschätzen",
+    "unterschätzendes",
+    "unterschätzende",
+    "unterschätztes"
+   ],
+   "a": 1,
+   "tr": "küçümsenmemesi gereken bir risk",
+   "why": "**zu + Partizip I**, nötr ein sonrası -es."
+  },
+  {
+   "q": "die bis Freitag ___ Arbeit (abschließen, bitirilmesi gereken)",
+   "opts": [
+    "abzuschließen",
+    "abzuschließende",
+    "zu abschließende",
+    "abschließende zu"
+   ],
+   "a": 1,
+   "tr": "cumaya kadar bitirilmesi gereken iş",
+   "why": "Ayrılabilen fiilde **zu** araya girer."
+  },
+  {
+   "q": "mit dem im Garten ___ Jungen (spielen)",
+   "opts": [
+    "spielenden",
+    "spielender",
+    "spielende",
+    "spielendem"
+   ],
+   "a": 0,
+   "tr": "bahçede oynayan çocukla",
+   "why": "**dem** sonrası sıfat eki -en."
+  },
+  {
+   "q": "das Spielzeug des im Garten ___ Jungen",
+   "opts": [
+    "spielendes",
+    "spielende",
+    "spielender",
+    "spielenden"
+   ],
+   "a": 3,
+   "tr": "bahçede oynayan çocuğun oyuncağı",
+   "why": "Genitiv **des** sonrası -en."
+  },
+  {
+   "q": "die Daten, die erhoben wurden = die ___ Daten",
+   "opts": [
+    "erhebenden",
+    "zu erhebenden",
+    "erhobenen",
+    "erhebende"
+   ],
+   "a": 2,
+   "tr": "toplanmış veriler",
+   "why": "Tamamlanmış edilgen **Partizip II** ile."
+  },
+  {
+   "q": "die Aufgabe, die gelöst werden muss = die ___ Aufgabe",
+   "opts": [
+    "gelöst habende",
+    "zu lösende",
+    "lösende",
+    "gelöste"
+   ],
+   "a": 1,
+   "tr": "çözülmesi gereken ödev",
+   "why": "Zorunluluk: **zu + Partizip I**."
+  },
+  {
+   "q": "der Zug, der angekommen ist = der ___ Zug",
+   "opts": [
+    "anzukommende",
+    "ankommende",
+    "angekommen",
+    "angekommene"
+   ],
+   "a": 3,
+   "tr": "gelmiş olan tren",
+   "why": "sein ile tamamlanan eylem **Partizip II** olur."
+  }
+ ]
+}

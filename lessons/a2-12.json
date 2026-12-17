@@ -185,5 +185,248 @@
    "t": "tip",
    "text": "Partikelleri kelime kelime çevirme; cümlenin **tonunu** Türkçeye aktar (-sana, bir, ya, ki)."
   }
+ ],
+ "id": "a2-12",
+ "exercises": [
+  {
+   "q": "Schau ___! (yumuşak rica)",
+   "opts": [
+    "kein",
+    "ob",
+    "mal",
+    "als"
+   ],
+   "a": 2,
+   "tr": "Bir bak!",
+   "why": "**mal** ricayı yumuşatır."
+  },
+  {
+   "q": "Kommst du nicht? – ___, ich komme!",
+   "opts": [
+    "Doch",
+    "Kein",
+    "Nein",
+    "Ja"
+   ],
+   "a": 0,
+   "tr": "Gelmiyor musun? – Geliyorum!",
+   "why": "Olumsuz soruya olumlu cevap **Doch**."
+  },
+  {
+   "q": "Warte ___! (bir dakika)",
+   "opts": [
+    "dass",
+    "ob",
+    "mal",
+    "als"
+   ],
+   "a": 2,
+   "tr": "Bir dakika bekle!",
+   "why": "Ricayı yumuşatan sözcük **mal**."
+  },
+  {
+   "q": "Wie heißt du ___? (soruda merak)",
+   "opts": [
+    "sehr",
+    "ob",
+    "als",
+    "denn"
+   ],
+   "a": 3,
+   "tr": "Adın ne bakayım?",
+   "why": "Soruda merak: **denn**."
+  },
+  {
+   "q": "Komm ___ mit! (teşvik)",
+   "opts": [
+    "doch",
+    "dass",
+    "ob",
+    "als"
+   ],
+   "a": 0,
+   "tr": "Hadi gelsene!",
+   "why": "Teşvik tonu **doch** ile verilir."
+  },
+  {
+   "q": "Gib mir ___ das Salz. (yumuşak rica)",
+   "opts": [
+    "wie",
+    "ob",
+    "mal",
+    "als"
+   ],
+   "a": 2,
+   "tr": "Tuzu bir uzatıver.",
+   "why": "Emirde yumuşatma: **mal**."
+  },
+  {
+   "q": "Das ist ___ toll! (şaşırma)",
+   "opts": [
+    "kein",
+    "als",
+    "ob",
+    "ja"
+   ],
+   "a": 3,
+   "tr": "Aa, bu harika!",
+   "why": "Şaşırma tonu: **ja**."
+  },
+  {
+   "q": "Was machst du ___ hier? (merak)",
+   "opts": [
+    "ob",
+    "denn",
+    "dass",
+    "als"
+   ],
+   "a": 1,
+   "tr": "Sen burada ne yapıyorsun bakayım?",
+   "why": "Soruya merak katan **denn**."
+  },
+  {
+   "q": "Du weißt ___, wo er wohnt. (hatırlatma)",
+   "opts": [
+    "doch",
+    "als",
+    "ob",
+    "wie"
+   ],
+   "a": 0,
+   "tr": "Nerede oturduğunu biliyorsun ya.",
+   "why": "Hatırlatma tonu: **doch**."
+  },
+  {
+   "q": "Er ist ___ noch ein Kind. (biliyorsun ya)",
+   "opts": [
+    "wie",
+    "ob",
+    "ja",
+    "als"
+   ],
+   "a": 2,
+   "tr": "O daha çocuk ya.",
+   "why": "Ortak bilgi: **ja**."
+  },
+  {
+   "q": "Ruf ihn ___ an! ('yapıver')",
+   "opts": [
+    "als",
+    "kein",
+    "ob",
+    "einfach"
+   ],
+   "a": 3,
+   "tr": "Onu arayıver!",
+   "why": "'yapıver' tonu: **einfach**."
+  },
+  {
+   "q": "Hilf mir ___ mal! (rica)",
+   "opts": [
+    "ob",
+    "als",
+    "bitte",
+    "kein"
+   ],
+   "a": 2,
+   "tr": "Bana bir yardım et lütfen.",
+   "why": "Rica sözcüğü **bitte**."
+  },
+  {
+   "q": "Setz dich ___! (teşvik)",
+   "opts": [
+    "dass",
+    "ob",
+    "als",
+    "doch"
+   ],
+   "a": 3,
+   "tr": "Otursana!",
+   "why": "Teşvik: **doch**."
+  },
+  {
+   "q": "Trinkst du keinen Tee? – ___, gern!",
+   "opts": [
+    "Nicht",
+    "Doch",
+    "Ja",
+    "Kein"
+   ],
+   "a": 1,
+   "tr": "Çay içmez misin? – İçerim, memnuniyetle!",
+   "why": "Olumsuz soruya 'evet' yerine **doch**."
+  },
+  {
+   "q": "Kommst du heute? – ___, ich komme.",
+   "opts": [
+    "Nicht",
+    "Ja",
+    "Doch",
+    "Kein"
+   ],
+   "a": 1,
+   "tr": "Bugün geliyor musun? – Evet, geliyorum.",
+   "why": "Olumlu soruya olumlu cevap **ja**."
+  },
+  {
+   "q": "Hast du kein Geld? – ___, ich habe Geld.",
+   "opts": [
+    "Doch",
+    "Kein",
+    "Ja",
+    "Nicht"
+   ],
+   "a": 0,
+   "tr": "Paran yok mu? – Var.",
+   "why": "kein içeren soruya tersini **doch** söyler."
+  },
+  {
+   "q": "Komm ___ mal her! (teşvik)",
+   "opts": [
+    "dass",
+    "ob",
+    "als",
+    "doch"
+   ],
+   "a": 3,
+   "tr": "Gelsene buraya!",
+   "why": "**doch** teşvik eder; mal ile birlikte kullanılır."
+  },
+  {
+   "q": "___ mal her! (du; kommen)",
+   "opts": [
+    "Kommst",
+    "Kommen",
+    "Kommt du",
+    "Komm"
+   ],
+   "a": 3,
+   "tr": "Gel bakayım buraya!",
+   "why": "Partikel emir fiilinden **sonra** gelir."
+  },
+  {
+   "q": "Schauen Sie ___ hier! (yumuşak rica)",
+   "opts": [
+    "als",
+    "dass",
+    "mal",
+    "ob"
+   ],
+   "a": 2,
+   "tr": "Buraya bir bakın.",
+   "why": "Ricayı **mal** yumuşatır."
+  },
+  {
+   "q": "Wo warst du ___? (merak)",
+   "opts": [
+    "denn",
+    "ob",
+    "dass",
+    "als"
+   ],
+   "a": 0,
+   "tr": "Neredeydin sen?",
+   "why": "Soruda merak: **denn**."
+  }
  ]
 }

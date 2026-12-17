@@ -1,0 +1,434 @@
+{
+ "title": "Register und Stil",
+ "level": "C1–C2",
+ "summary": "Aynı istek, kime ve nerede söylendiğine göre farklı sözcük ve yapılarla kurulur.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "**umgangssprachlich**: arkadaş arası",
+    "**neutral**: her yerde güvenli",
+    "**gehoben / formell**: resmî yazı, başvuru",
+    "Bir metinde düzeyleri **karıştırma**"
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Aynı anlam, üç düzey"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Anlam",
+    "Günlük",
+    "Nötr",
+    "Resmî"
+   ],
+   "rows": [
+    [
+     "almak",
+     "kriegen",
+     "bekommen",
+     "erhalten"
+    ],
+    [
+     "sormak / istemek",
+     "—",
+     "bitten um",
+     "ersuchen um"
+    ],
+    [
+     "iş",
+     "der Job",
+     "die Arbeit",
+     "die Tätigkeit"
+    ],
+    [
+     "para",
+     "die Kohle",
+     "das Geld",
+     "die finanziellen Mittel"
+    ],
+    [
+     "başlamak",
+     "loslegen",
+     "anfangen",
+     "beginnen"
+    ]
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "Günlük, nötr ve resmî dili gösteren üç basamaklı merdiven; her basamakta aynı isteğin o düzeydeki cümlesi yazsın."
+  },
+  {
+   "t": "h",
+   "text": "Resmî yazışma"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Yer",
+    "Kalıp"
+   ],
+   "rows": [
+    [
+     "hitap (isim yok)",
+     "Sehr geehrte Damen und Herren,"
+    ],
+    [
+     "hitap (isimli)",
+     "Sehr geehrte Frau Weber, / Sehr geehrter Herr Weber,"
+    ],
+    [
+     "giriş",
+     "ich wende mich an Sie, weil …"
+    ],
+    [
+     "rica",
+     "Ich wäre Ihnen dankbar, wenn Sie … [[v|könnten]]."
+    ],
+    [
+     "kapanış",
+     "Mit freundlichen Grüßen"
+    ]
+   ]
+  },
+  {
+   "t": "formula",
+   "label": "Kibar rica",
+   "parts": [
+    [
+     "Könnten",
+     "v"
+    ],
+    [
+     "Sie",
+     "s"
+    ],
+    [
+     "mir bitte die Unterlagen",
+     "o"
+    ],
+    [
+     "zusenden?",
+     "v"
+    ]
+   ],
+   "ex": [
+    "[[v|Könnten]] [[s|Sie]] mir bitte die Unterlagen [[v|zusenden]]?",
+    "Bana belgeleri gönderebilir misiniz?"
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Yumuşatma ve kesinlik"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Etki",
+    "Nasıl?",
+    "Örnek"
+   ],
+   "rows": [
+    [
+     "yumuşatma",
+     "Konjunktiv II",
+     "Ich [[v|würde]] eher abraten."
+    ],
+    [
+     "yumuşatma",
+     "sözcükler",
+     "Das ist [[e|vielleicht]] etwas zu teuer."
+    ],
+    [
+     "nesnellik",
+     "man / edilgen",
+     "Es [[v|wird]] davon ausgegangen, dass …"
+    ],
+    [
+     "sertlik",
+     "düz emir",
+     "Schick mir das sofort!"
+    ]
+   ]
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "Ich [[v|hätte]] gern einen Termin.",
+     "Bir randevu almak istiyorum."
+    ],
+    [
+     "Kannst du mir mal kurz helfen?",
+     "Bana bir el atar mısın?"
+    ],
+    [
+     "Wir bitten um Ihr Verständnis.",
+     "Anlayışınızı rica ederiz."
+    ]
+   ]
+  },
+  {
+   "t": "compare",
+   "bad": "Sehr geehrter Frau Weber,",
+   "good": "Sehr [[die|geehrte Frau]] Weber,",
+   "why": "Kadın için geehrte, erkek için geehrter."
+  },
+  {
+   "t": "compare",
+   "bad": "Sehr geehrte Damen und Herren, ich will den Job haben.",
+   "good": "Sehr geehrte Damen und Herren, ich [[v|bewerbe]] mich um die Stelle.",
+   "why": "Başvuruda ich will ve der Job fazla kaba ve günlük kalır."
+  },
+  {
+   "t": "warn",
+   "text": "Resmî yazıda **du**, **kriegen**, **Kohle**, **mal** kullanma. Sie ve Ihnen her zaman büyük harfle yazılır."
+  }
+ ],
+ "id": "c-04",
+ "exercises": [
+  {
+   "q": "Sehr ___ Damen und Herren,",
+   "opts": [
+    "geehrten",
+    "geehrter",
+    "geehrte",
+    "geehrtes"
+   ],
+   "a": 2,
+   "tr": "Sayın yetkililer,",
+   "why": "Çoğul hitapta **geehrte** kullanılır."
+  },
+  {
+   "q": "Sehr ___ Frau Weber,",
+   "opts": [
+    "geehrtes",
+    "geehrter",
+    "geehrte",
+    "geehrten"
+   ],
+   "a": 2,
+   "tr": "Sayın Bayan Weber,",
+   "why": "Kadın için **geehrte**."
+  },
+  {
+   "q": "Sehr ___ Herr Weber,",
+   "opts": [
+    "geehrte",
+    "geehrten",
+    "geehrter",
+    "geehrtes"
+   ],
+   "a": 2,
+   "tr": "Sayın Bay Weber,",
+   "why": "Erkek için **geehrter**."
+  },
+  {
+   "q": "Mit ___ Grüßen",
+   "opts": [
+    "freundlicher",
+    "freundlichen",
+    "freundliches",
+    "freundliche"
+   ],
+   "a": 1,
+   "tr": "Saygılarımla",
+   "why": "mit Dativ ister; çoğulda **-en**."
+  },
+  {
+   "q": "Wir bitten ___ Ihr Verständnis.",
+   "opts": [
+    "an",
+    "nach",
+    "für",
+    "um"
+   ],
+   "a": 3,
+   "tr": "Anlayışınızı rica ederiz.",
+   "why": "Kalıp: **bitten um**."
+  },
+  {
+   "q": "Ich bewerbe mich ___ die Stelle.",
+   "opts": [
+    "an",
+    "zu",
+    "nach",
+    "um"
+   ],
+   "a": 3,
+   "tr": "Bu pozisyona başvuruyorum.",
+   "why": "Kalıp: **sich bewerben um**."
+  },
+  {
+   "q": "Ich wende mich ___ Sie, weil ich eine Frage habe.",
+   "opts": [
+    "bei",
+    "an",
+    "zu",
+    "auf"
+   ],
+   "a": 1,
+   "tr": "Bir sorum olduğu için size yazıyorum.",
+   "why": "Kalıp: **sich wenden an**."
+  },
+  {
+   "q": "Ich wäre Ihnen dankbar, wenn Sie mir helfen ___.",
+   "opts": [
+    "könnte",
+    "könnten",
+    "konntet",
+    "können werden"
+   ],
+   "a": 1,
+   "tr": "Bana yardımcı olabilirseniz minnettar olurum.",
+   "why": "Kibar ricada **könnten** (Konjunktiv II)."
+  },
+  {
+   "q": "___ Sie mir bitte die Unterlagen zusenden?",
+   "opts": [
+    "Könnten",
+    "Könntest",
+    "Könntet",
+    "Könnte"
+   ],
+   "a": 0,
+   "tr": "Bana belgeleri gönderebilir misiniz?",
+   "why": "Sie ile **Könnten** kullanılır."
+  },
+  {
+   "q": "Ich ___ gern einen Termin. (kibar)",
+   "opts": [
+    "hättest",
+    "hätte",
+    "hätten",
+    "hat"
+   ],
+   "a": 1,
+   "tr": "Bir randevu almak istiyorum.",
+   "why": "Kalıp: **ich hätte gern**."
+  },
+  {
+   "q": "Ich ___ eher abraten.",
+   "opts": [
+    "würdest",
+    "werdet",
+    "würden",
+    "würde"
+   ],
+   "a": 3,
+   "tr": "Ben pek tavsiye etmezdim.",
+   "why": "Yumuşatma: **ich würde**."
+  },
+  {
+   "q": "Es ___ davon ausgegangen, dass die Preise steigen.",
+   "opts": [
+    "werden",
+    "hat",
+    "ist zu",
+    "wird"
+   ],
+   "a": 3,
+   "tr": "Fiyatların artacağı varsayılıyor.",
+   "why": "Nesnel anlatım: **es wird** + Partizip II."
+  },
+  {
+   "q": "Resmî: Wir haben Ihr Schreiben ___. (almak)",
+   "opts": [
+    "abgekriegt",
+    "gekriegt",
+    "erhalten",
+    "geschnappt"
+   ],
+   "a": 2,
+   "tr": "Yazınızı aldık.",
+   "why": "Resmî dilde bekommen yerine **erhalten**."
+  },
+  {
+   "q": "Resmî: Er sucht eine neue ___ als Ingenieur. (iş)",
+   "opts": [
+    "Tätigkeit",
+    "Schufterei",
+    "Plackerei",
+    "Maloche"
+   ],
+   "a": 0,
+   "tr": "Mühendis olarak yeni bir iş arıyor.",
+   "why": "Resmî sözcük **Tätigkeit**; diğerleri argo."
+  },
+  {
+   "q": "Günlük: Ich habe keine ___ mehr. (para, argo)",
+   "opts": [
+    "Kohle",
+    "Vermögenswerte",
+    "Finanzen",
+    "Mittel"
+   ],
+   "a": 0,
+   "tr": "Beş param kalmadı.",
+   "why": "Günlük dilde para için **die Kohle** denir."
+  },
+  {
+   "q": "Günlük: Los, wir legen ___! (başlayalım)",
+   "opts": [
+    "los",
+    "an",
+    "ab",
+    "auf"
+   ],
+   "a": 0,
+   "tr": "Hadi, girişelim!",
+   "why": "Günlük dildeki karşılık **loslegen**: los ayrılır."
+  },
+  {
+   "q": "Resmî: Wir ___ um eine baldige Antwort. (rica)",
+   "opts": [
+    "ersuchen",
+    "betteln",
+    "drängeln",
+    "quengeln"
+   ],
+   "a": 0,
+   "tr": "En kısa sürede yanıt vermenizi rica ederiz.",
+   "why": "Resmî rica fiili **ersuchen um**."
+  },
+  {
+   "q": "Vielen Dank für ___ Antwort. (resmî siz)",
+   "opts": [
+    "eure",
+    "Ihre",
+    "ihre",
+    "deine"
+   ],
+   "a": 1,
+   "tr": "Yanıtınız için teşekkür ederiz.",
+   "why": "Resmî siz **büyük harfle** yazılır: Ihre."
+  },
+  {
+   "q": "Arkadaşa: ___ du mir mal kurz helfen?",
+   "opts": [
+    "Können",
+    "Könnten",
+    "Könnt",
+    "Kannst"
+   ],
+   "a": 3,
+   "tr": "Bana bir el atar mısın?",
+   "why": "du ile **kannst** kullanılır."
+  },
+  {
+   "q": "Das ist ___ etwas zu teuer. (yumuşatma)",
+   "opts": [
+    "definitiv",
+    "vielleicht",
+    "absolut",
+    "eindeutig"
+   ],
+   "a": 1,
+   "tr": "Bu belki biraz pahalı.",
+   "why": "**vielleicht** ifadeyi yumuşatır."
+  }
+ ]
+}

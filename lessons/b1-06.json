@@ -1,144 +1,387 @@
 {
-"title": "um … zu und damit",
-"level": "B1",
-"summary": "İkisi de amaç bildirir: özne aynıysa um … zu, farklıysa damit.",
-"blocks": [
-{
-"t": "key",
-"items": [
-"**Aynı özne** → [[e|um … zu]] + mastar",
-"**Farklı özne** → [[e|damit]] + yan cümle (fiil sonda)",
-"Soru: **Wozu? / Warum?** (ne amaçla?)"
-]
-},
-{
-"t": "formula",
-"label": "um … zu (aynı özne)",
-"parts": [
-[
-"Ana cümle",
-"x"
-],
-[
-"um",
-"e"
-],
-[
-"nesne",
-"o"
-],
-[
-"zu",
-"e"
-],
-[
-"mastar",
-"v"
-]
-],
-"ex": [
-"Ich spare, [[e|um]] ein Auto [[e|zu]] [[v|kaufen]].",
-"Araba almak için para biriktiriyorum."
-]
-},
-{
-"t": "formula",
-"label": "damit (farklı özne)",
-"parts": [
-[
-"Ana cümle",
-"x"
-],
-[
-"damit",
-"e"
-],
-[
-"özne",
-"s"
-],
-[
-"…",
-"x"
-],
-[
-"fiil",
-"v"
-]
-],
-"ex": [
-"Ich rufe an, [[e|damit]] [[s|du]] Bescheid [[v|weißt]].",
-"Haberin olsun diye arıyorum."
-]
-},
-{
-"t": "h",
-"text": "Farkı gör"
-},
-{
-"t": "img",
-"desc": "İki kare: solda koşan adam 'um fit zu bleiben'; sağda çocuğuna mont giydiren anne 'damit das Kind nicht friert'."
-},
-{
-"t": "h",
-"text": "Hangisini seçeyim?"
-},
-{
-"t": "table",
-"head": [
-"Durum",
-"Yapı",
-"Örnek"
-],
-"rows": [
-[
-"Ben çalışıyorum, ben kazanacağım",
-"[[e|um … zu]]",
-"Ich lerne, um die Prüfung zu bestehen."
-],
-[
-"Ben açıklıyorum, sen anlayacaksın",
-"[[e|damit]]",
-"Ich erkläre es, damit du es verstehst."
-]
-]
-},
-{
-"t": "tip",
-"text": "**damit** aynı özneyle de doğrudur, ama **um … zu** daha doğaldır."
-},
-{
-"t": "warn",
-"text": "**wollen** ve **möchten** amaç cümlesinde kullanılmaz; amaç anlamı zaten vardır."
-},
-{
-"t": "h",
-"text": "Sık yapılan hata"
-},
-{
-"t": "compare",
-"bad": "Ich gebe dir Geld, um du einkaufen kannst.",
-"good": "Ich gebe dir Geld, [[e|damit]] [[s|du]] einkaufen kannst.",
-"why": "Özne değişiyor; um … zu olmaz."
-},
-{
-"t": "compare",
-"bad": "Ich lerne Deutsch, für in Berlin arbeiten.",
-"good": "Ich lerne Deutsch, [[e|um]] in Berlin [[e|zu]] arbeiten.",
-"why": "Fiille amaç için für kullanılmaz."
-},
-{
-"t": "ex",
-"items": [
-[
-"Er steht früh auf, [[e|um]] pünktlich [[e|zu]] sein.",
-"Vaktinde olmak için erken kalkıyor."
-],
-[
-"Sie spricht langsam, [[e|damit]] alle sie verstehen.",
-"Herkes onu anlasın diye yavaş konuşuyor."
-]
-]
-}
-]
+ "title": "um … zu und damit",
+ "level": "B1",
+ "summary": "İkisi de amaç bildirir: özne aynıysa um … zu, farklıysa damit.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "**Aynı özne** → [[e|um … zu]] + mastar",
+    "**Farklı özne** → [[e|damit]] + yan cümle (fiil sonda)",
+    "Soru: **Wozu? / Warum?** (ne amaçla?)"
+   ]
+  },
+  {
+   "t": "formula",
+   "label": "um … zu (aynı özne)",
+   "parts": [
+    [
+     "Ana cümle",
+     "x"
+    ],
+    [
+     "um",
+     "e"
+    ],
+    [
+     "nesne",
+     "o"
+    ],
+    [
+     "zu",
+     "e"
+    ],
+    [
+     "mastar",
+     "v"
+    ]
+   ],
+   "ex": [
+    "Ich spare, [[e|um]] ein Auto [[e|zu]] [[v|kaufen]].",
+    "Araba almak için para biriktiriyorum."
+   ]
+  },
+  {
+   "t": "formula",
+   "label": "damit (farklı özne)",
+   "parts": [
+    [
+     "Ana cümle",
+     "x"
+    ],
+    [
+     "damit",
+     "e"
+    ],
+    [
+     "özne",
+     "s"
+    ],
+    [
+     "…",
+     "x"
+    ],
+    [
+     "fiil",
+     "v"
+    ]
+   ],
+   "ex": [
+    "Ich rufe an, [[e|damit]] [[s|du]] Bescheid [[v|weißt]].",
+    "Haberin olsun diye arıyorum."
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Farkı gör"
+  },
+  {
+   "t": "img",
+   "desc": "İki kare: solda koşan adam 'um fit zu bleiben'; sağda çocuğuna mont giydiren anne 'damit das Kind nicht friert'."
+  },
+  {
+   "t": "h",
+   "text": "Hangisini seçeyim?"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Durum",
+    "Yapı",
+    "Örnek"
+   ],
+   "rows": [
+    [
+     "Ben çalışıyorum, ben kazanacağım",
+     "[[e|um … zu]]",
+     "Ich lerne, um die Prüfung zu bestehen."
+    ],
+    [
+     "Ben açıklıyorum, sen anlayacaksın",
+     "[[e|damit]]",
+     "Ich erkläre es, damit du es verstehst."
+    ]
+   ]
+  },
+  {
+   "t": "tip",
+   "text": "**damit** aynı özneyle de doğrudur, ama **um … zu** daha doğaldır."
+  },
+  {
+   "t": "warn",
+   "text": "**wollen** ve **möchten** amaç cümlesinde kullanılmaz; amaç anlamı zaten vardır."
+  },
+  {
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Ich gebe dir Geld, um du einkaufen kannst.",
+   "good": "Ich gebe dir Geld, [[e|damit]] [[s|du]] einkaufen kannst.",
+   "why": "Özne değişiyor; um … zu olmaz."
+  },
+  {
+   "t": "compare",
+   "bad": "Ich lerne Deutsch, für in Berlin arbeiten.",
+   "good": "Ich lerne Deutsch, [[e|um]] in Berlin [[e|zu]] arbeiten.",
+   "why": "Fiille amaç için für kullanılmaz."
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "Er steht früh auf, [[e|um]] pünktlich [[e|zu]] sein.",
+     "Vaktinde olmak için erken kalkıyor."
+    ],
+    [
+     "Sie spricht langsam, [[e|damit]] alle sie verstehen.",
+     "Herkes onu anlasın diye yavaş konuşuyor."
+    ]
+   ]
+  }
+ ],
+ "id": "b1-06",
+ "exercises": [
+  {
+   "q": "Ich spare, ___ ein Auto zu kaufen.",
+   "opts": [
+    "damit",
+    "für",
+    "um",
+    "weil"
+   ],
+   "a": 2,
+   "tr": "Araba almak için para biriktiriyorum.",
+   "why": "Aynı özne: **um … zu**."
+  },
+  {
+   "q": "Ich rufe an, ___ du Bescheid weißt.",
+   "opts": [
+    "um",
+    "damit",
+    "für",
+    "zu"
+   ],
+   "a": 1,
+   "tr": "Haberin olsun diye arıyorum.",
+   "why": "Özne farklı: **damit**."
+  },
+  {
+   "q": "Er steht früh auf, um pünktlich ___ sein.",
+   "opts": [
+    "zu",
+    "für",
+    "an",
+    "nach"
+   ],
+   "a": 0,
+   "tr": "Vaktinde olmak için erken kalkıyor.",
+   "why": "um … **zu** + mastar."
+  },
+  {
+   "q": "Ich lerne Deutsch, ___ in Berlin zu arbeiten.",
+   "opts": [
+    "damit",
+    "für",
+    "weil",
+    "um"
+   ],
+   "a": 3,
+   "tr": "Berlin'de çalışmak için Almanca öğreniyorum.",
+   "why": "Fiille amaç **um … zu** ile bildirilir."
+  },
+  {
+   "q": "Sie spricht langsam, ___ alle sie verstehen.",
+   "opts": [
+    "um",
+    "zum",
+    "damit",
+    "für"
+   ],
+   "a": 2,
+   "tr": "Herkes onu anlasın diye yavaş konuşuyor.",
+   "why": "Özne değişiyor: **damit**."
+  },
+  {
+   "q": "Ich gebe dir Geld, ___ du einkaufen kannst.",
+   "opts": [
+    "um",
+    "damit",
+    "für",
+    "zu"
+   ],
+   "a": 1,
+   "tr": "Alışveriş yapabilesin diye sana para veriyorum.",
+   "why": "Farklı özne: um … zu olmaz, **damit**."
+  },
+  {
+   "q": "Er läuft jeden Tag, ___ fit zu bleiben.",
+   "opts": [
+    "um",
+    "damit",
+    "für",
+    "dass"
+   ],
+   "a": 0,
+   "tr": "Formda kalmak için her gün koşuyor.",
+   "why": "Aynı özne + zu: **um**."
+  },
+  {
+   "q": "Die Mutter zieht dem Kind eine Jacke an, ___ es nicht friert.",
+   "opts": [
+    "um",
+    "für",
+    "zum",
+    "damit"
+   ],
+   "a": 3,
+   "tr": "Anne, üşümesin diye çocuğa mont giydiriyor.",
+   "why": "Özne farklı ve çekimli fiil var: **damit**."
+  },
+  {
+   "q": "Ich erkläre es, ___ du es verstehst.",
+   "opts": [
+    "um",
+    "für",
+    "damit",
+    "zu"
+   ],
+   "a": 2,
+   "tr": "Anlayasın diye açıklıyorum.",
+   "why": "ben açıklıyorum, sen anlıyorsun: **damit**."
+  },
+  {
+   "q": "Ich brauche eine Brille, um besser ___. (sehen)",
+   "opts": [
+    "sehen",
+    "zu sehen",
+    "zu sehe",
+    "sehen zu"
+   ],
+   "a": 1,
+   "tr": "Daha iyi görmek için gözlüğe ihtiyacım var.",
+   "why": "um … **zu** + mastar sonda."
+  },
+  {
+   "q": "Sie geht in die Stadt, um ___. (einkaufen)",
+   "opts": [
+    "einzukaufen",
+    "zu einkaufen",
+    "einkaufen",
+    "einkaufen zu"
+   ],
+   "a": 0,
+   "tr": "Alışveriş yapmak için şehre gidiyor.",
+   "why": "Ayrılabilen fiilde zu araya girer: ein**zu**kaufen."
+  },
+  {
+   "q": "Ich spreche leise, damit das Baby nicht ___. (aufwachen)",
+   "opts": [
+    "aufzuwachen",
+    "aufwachen",
+    "aufgewacht",
+    "aufwacht"
+   ],
+   "a": 3,
+   "tr": "Bebek uyanmasın diye alçak sesle konuşuyorum.",
+   "why": "damit yan cümlesinde **çekimli fiil** sonda."
+  },
+  {
+   "q": "Er arbeitet viel, damit seine Kinder studieren ___.",
+   "opts": [
+    "kann",
+    "zu können",
+    "können",
+    "könnt"
+   ],
+   "a": 2,
+   "tr": "Çocukları okuyabilsin diye çok çalışıyor.",
+   "why": "Çoğul özne: **können**, sonda."
+  },
+  {
+   "q": "Ich schreibe es auf, um es nicht ___. (vergessen)",
+   "opts": [
+    "vergessen",
+    "zu vergessen",
+    "verzugessen",
+    "vergesse"
+   ],
+   "a": 1,
+   "tr": "Unutmamak için not alıyorum.",
+   "why": "ver- ayrılmaz: **zu vergessen**."
+  },
+  {
+   "q": "___ lernst du Deutsch? Um in Berlin zu arbeiten.",
+   "opts": [
+    "Wozu",
+    "Womit",
+    "Wovon",
+    "Woran"
+   ],
+   "a": 0,
+   "tr": "Almancayı ne için öğreniyorsun? Berlin'de çalışmak için.",
+   "why": "Amaç sorusu **Wozu?** ile sorulur."
+  },
+  {
+   "q": "Ich fahre früh los, ___ keinen Stau zu haben.",
+   "opts": [
+    "damit",
+    "ohne dass",
+    "weil",
+    "um"
+   ],
+   "a": 3,
+   "tr": "Trafiğe takılmamak için erken yola çıkıyorum.",
+   "why": "Aynı özne, zu + mastar: **um**."
+  },
+  {
+   "q": "Mach bitte das Licht an, ___ ich besser lesen kann.",
+   "opts": [
+    "um",
+    "zu",
+    "damit",
+    "für"
+   ],
+   "a": 2,
+   "tr": "Daha iyi okuyabileyim diye lütfen ışığı aç.",
+   "why": "Özne farklı: **damit**."
+  },
+  {
+   "q": "Wir nehmen ein Taxi, um nicht zu spät ___. (kommen)",
+   "opts": [
+    "kommen",
+    "zu kommen",
+    "kommen zu",
+    "gekommen"
+   ],
+   "a": 1,
+   "tr": "Geç kalmamak için taksiye biniyoruz.",
+   "why": "um … **zu kommen**."
+  },
+  {
+   "q": "Der Lehrer schreibt groß, damit alle es lesen ___.",
+   "opts": [
+    "können",
+    "kann",
+    "zu können",
+    "könnt"
+   ],
+   "a": 0,
+   "tr": "Herkes okuyabilsin diye öğretmen büyük yazıyor.",
+   "why": "alle çoğuldur: **können**."
+  },
+  {
+   "q": "Ich mache Sport, ___ gesund zu bleiben.",
+   "opts": [
+    "damit",
+    "für",
+    "dass",
+    "um"
+   ],
+   "a": 3,
+   "tr": "Sağlıklı kalmak için spor yapıyorum.",
+   "why": "**um … zu** aynı özneyle amaç bildirir."
+  }
+ ]
 }

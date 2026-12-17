@@ -1,20 +1,461 @@
-{"title":"Satzbau: Verb an Position 2 und Fragen","level":"A1","summary":"Düz cümlede çekimli fiil hep ikinci sıradadır; evet/hayır sorusunda başa geçer.",
-"blocks":[
-{"t": "key", "items": ["Düz cümle: [[v|fiil]] **2. sırada**", "W-sorusu: soru sözcüğü + [[v|fiil]] + [[s|özne]]", "Evet/hayır sorusu: [[v|fiil]] **başta**"]},
-{"t": "h", "text": "Düz cümle"},
-{"t": "formula", "label": "Normal sıra", "parts": [["Özne", "s"], ["Fiil (2.)", "v"], ["Diğer", "x"]], "ex": ["[[s|Ich]] [[v|spiele]] heute Tennis.", "Bugün tenis oynuyorum."]},
-{"t": "formula", "label": "Başa başka öğe gelirse", "parts": [["Heute", "x"], ["Fiil (2.)", "v"], ["Özne", "s"], ["Diğer", "x"]], "ex": ["Heute [[v|spiele]] [[s|ich]] Tennis.", "Bugün tenis oynuyorum."]},
-{"t": "tip", "text": "\"2. sıra\" ikinci **kelime** değil, ikinci **öğe** demektir: **Am Montag** [[v|arbeite]] ich."},
-{"t": "img", "desc": "Üç kutulu bir tren: ortadaki kırmızı vagonda 'FİİL' yazsın ve yerinden hiç oynamasın; diğer vagonlar yer değiştirebilsin."},
-{"t": "h", "text": "Sorular"},
-{"t": "table", "head": ["1. sıra", "2. sıra", "Devamı", "Türkçe"], "rows": [["Wo", "[[v|wohnst]]", "[[s|du]]?", "Nerede oturuyorsun?"], ["Was", "[[v|machst]]", "[[s|du]]?", "Ne yapıyorsun?"], ["—", "[[v|Wohnst]]", "[[s|du]] hier?", "Burada mı oturuyorsun?"], ["—", "[[v|Kommt]]", "[[s|er]] heute?", "Bugün geliyor mu?"]], "caption": "W-sorusu ve evet/hayır sorusu"},
-{"t": "table", "head": ["Soru sözcüğü", "Türkçe", "Soru sözcüğü", "Türkçe"], "rows": [["wer", "kim", "wann", "ne zaman"], ["was", "ne", "wie", "nasıl"], ["wo", "nerede", "warum", "neden"], ["wohin", "nereye", "woher", "nereden"]]},
-{"t": "h", "text": "Cevaplar ve bağlama"},
-{"t": "table", "head": ["Soru", "Cevap", "Ne zaman?"], "rows": [["Kommst du?", "**Ja**, ich komme.", "olumlu soruya evet"], ["Kommst du?", "**Nein**, ich komme nicht.", "hayır"], ["Kommst du nicht?", "**Doch**, ich komme.", "olumsuz soruya \"hayır, aksine\""]]},
-{"t": "ex", "items": [["Ich komme, **aber** er [[v|bleibt]] hier.", "Ben geliyorum ama o burada kalıyor."], ["Ich trinke Tee **und** sie [[v|trinkt]] Kaffee.", "Ben çay içiyorum, o da kahve içiyor."]]},
-{"t": "tip", "text": "**und, aber, oder** sıraya sayılmaz; onlardan sonra cümle normal devam eder."},
-{"t": "h", "text": "Sık yapılan hata"},
-{"t": "compare", "bad": "Heute ich gehe ins Kino.", "good": "Heute [[v|gehe]] ich ins Kino.", "why": "Fiil 2. sırada kalmalı, özne arkasına geçer."},
-{"t": "compare", "bad": "Wo du wohnst?", "good": "Wo [[v|wohnst]] du?", "why": "Soru sözcüğünden hemen sonra fiil gelir."},
-{"t": "compare", "bad": "Ich Deutsch lerne.", "good": "Ich [[v|lerne]] Deutsch.", "why": "Türkçedeki gibi fiil sona atılmaz."}
-]}
+{
+ "title": "Satzbau: Verb an Position 2 und Fragen",
+ "level": "A1",
+ "summary": "Düz cümlede çekimli fiil hep ikinci sıradadır; evet/hayır sorusunda başa geçer.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "Düz cümle: [[v|fiil]] **2. sırada**",
+    "W-sorusu: soru sözcüğü + [[v|fiil]] + [[s|özne]]",
+    "Evet/hayır sorusu: [[v|fiil]] **başta**"
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Düz cümle"
+  },
+  {
+   "t": "formula",
+   "label": "Normal sıra",
+   "parts": [
+    [
+     "Özne",
+     "s"
+    ],
+    [
+     "Fiil (2.)",
+     "v"
+    ],
+    [
+     "Diğer",
+     "x"
+    ]
+   ],
+   "ex": [
+    "[[s|Ich]] [[v|spiele]] heute Tennis.",
+    "Bugün tenis oynuyorum."
+   ]
+  },
+  {
+   "t": "formula",
+   "label": "Başa başka öğe gelirse",
+   "parts": [
+    [
+     "Heute",
+     "x"
+    ],
+    [
+     "Fiil (2.)",
+     "v"
+    ],
+    [
+     "Özne",
+     "s"
+    ],
+    [
+     "Diğer",
+     "x"
+    ]
+   ],
+   "ex": [
+    "Heute [[v|spiele]] [[s|ich]] Tennis.",
+    "Bugün tenis oynuyorum."
+   ]
+  },
+  {
+   "t": "tip",
+   "text": "\"2. sıra\" ikinci **kelime** değil, ikinci **öğe** demektir: **Am Montag** [[v|arbeite]] ich."
+  },
+  {
+   "t": "img",
+   "desc": "Üç kutulu bir tren: ortadaki kırmızı vagonda 'FİİL' yazsın ve yerinden hiç oynamasın; diğer vagonlar yer değiştirebilsin."
+  },
+  {
+   "t": "h",
+   "text": "Sorular"
+  },
+  {
+   "t": "table",
+   "head": [
+    "1. sıra",
+    "2. sıra",
+    "Devamı",
+    "Türkçe"
+   ],
+   "rows": [
+    [
+     "Wo",
+     "[[v|wohnst]]",
+     "[[s|du]]?",
+     "Nerede oturuyorsun?"
+    ],
+    [
+     "Was",
+     "[[v|machst]]",
+     "[[s|du]]?",
+     "Ne yapıyorsun?"
+    ],
+    [
+     "—",
+     "[[v|Wohnst]]",
+     "[[s|du]] hier?",
+     "Burada mı oturuyorsun?"
+    ],
+    [
+     "—",
+     "[[v|Kommt]]",
+     "[[s|er]] heute?",
+     "Bugün geliyor mu?"
+    ]
+   ],
+   "caption": "W-sorusu ve evet/hayır sorusu"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Soru sözcüğü",
+    "Türkçe",
+    "Soru sözcüğü",
+    "Türkçe"
+   ],
+   "rows": [
+    [
+     "wer",
+     "kim",
+     "wann",
+     "ne zaman"
+    ],
+    [
+     "was",
+     "ne",
+     "wie",
+     "nasıl"
+    ],
+    [
+     "wo",
+     "nerede",
+     "warum",
+     "neden"
+    ],
+    [
+     "wohin",
+     "nereye",
+     "woher",
+     "nereden"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Cevaplar ve bağlama"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Soru",
+    "Cevap",
+    "Ne zaman?"
+   ],
+   "rows": [
+    [
+     "Kommst du?",
+     "**Ja**, ich komme.",
+     "olumlu soruya evet"
+    ],
+    [
+     "Kommst du?",
+     "**Nein**, ich komme nicht.",
+     "hayır"
+    ],
+    [
+     "Kommst du nicht?",
+     "**Doch**, ich komme.",
+     "olumsuz soruya \"hayır, aksine\""
+    ]
+   ]
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "Ich komme, **aber** er [[v|bleibt]] hier.",
+     "Ben geliyorum ama o burada kalıyor."
+    ],
+    [
+     "Ich trinke Tee **und** sie [[v|trinkt]] Kaffee.",
+     "Ben çay içiyorum, o da kahve içiyor."
+    ]
+   ]
+  },
+  {
+   "t": "tip",
+   "text": "**und, aber, oder** sıraya sayılmaz; onlardan sonra cümle normal devam eder."
+  },
+  {
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Heute ich gehe ins Kino.",
+   "good": "Heute [[v|gehe]] ich ins Kino.",
+   "why": "Fiil 2. sırada kalmalı, özne arkasına geçer."
+  },
+  {
+   "t": "compare",
+   "bad": "Wo du wohnst?",
+   "good": "Wo [[v|wohnst]] du?",
+   "why": "Soru sözcüğünden hemen sonra fiil gelir."
+  },
+  {
+   "t": "compare",
+   "bad": "Ich Deutsch lerne.",
+   "good": "Ich [[v|lerne]] Deutsch.",
+   "why": "Türkçedeki gibi fiil sona atılmaz."
+  }
+ ],
+ "id": "a1-03",
+ "exercises": [
+  {
+   "q": "Ich ___ heute Tennis. (spielen)",
+   "opts": [
+    "spiele",
+    "spielst",
+    "spielt",
+    "spielen"
+   ],
+   "a": 0,
+   "tr": "Bugün tenis oynuyorum.",
+   "why": "Fiil 2. sırada ve özneye göre çekilir."
+  },
+  {
+   "q": "___ wohnst du? – In Izmir.",
+   "opts": [
+    "Wer",
+    "Wohin",
+    "Woher",
+    "Wo"
+   ],
+   "a": 3,
+   "tr": "Nerede oturuyorsun? – İzmir'de.",
+   "why": "Nerede sorusu **wo** ile sorulur."
+  },
+  {
+   "q": "___ machst du? – Ich koche.",
+   "opts": [
+    "Wo",
+    "Woher",
+    "Was",
+    "Wer"
+   ],
+   "a": 2,
+   "tr": "Ne yapıyorsun? – Yemek yapıyorum.",
+   "why": "Ne sorusu **was** ile sorulur."
+  },
+  {
+   "q": "___ kommst du? – Aus der Türkei.",
+   "opts": [
+    "Wohin",
+    "Woher",
+    "Wo",
+    "Wer"
+   ],
+   "a": 1,
+   "tr": "Nereden geliyorsun? – Türkiye'den.",
+   "why": "Nereden sorusu **woher** ile sorulur."
+  },
+  {
+   "q": "___ heißt du? – Ich heiße Ali.",
+   "opts": [
+    "Wo",
+    "Wer",
+    "Was",
+    "Wie"
+   ],
+   "a": 3,
+   "tr": "Adın ne? – Adım Ali.",
+   "why": "Ad sorulurken **wie** kullanılır."
+  },
+  {
+   "q": "___ kommst du? – Um acht Uhr.",
+   "opts": [
+    "Wann",
+    "Was",
+    "Wer",
+    "Wo"
+   ],
+   "a": 0,
+   "tr": "Ne zaman geliyorsun? – Saat sekizde.",
+   "why": "Ne zaman sorusu **wann** ile sorulur."
+  },
+  {
+   "q": "___ du hier? (wohnen)",
+   "opts": [
+    "Wohne",
+    "Wohnen",
+    "Wohnst",
+    "Wohnt"
+   ],
+   "a": 2,
+   "tr": "Burada mı oturuyorsun?",
+   "why": "Evet/hayır sorusunda fiil başa gelir."
+  },
+  {
+   "q": "___ er heute? (kommen)",
+   "opts": [
+    "Kommt",
+    "Kommen",
+    "Kommst",
+    "Komme"
+   ],
+   "a": 0,
+   "tr": "Bugün geliyor mu?",
+   "why": "Evet/hayır sorusunda çekilmiş fiil başta durur."
+  },
+  {
+   "q": "Kommst du? – ___, ich komme.",
+   "opts": [
+    "Ja",
+    "Doch",
+    "Kein",
+    "Nicht"
+   ],
+   "a": 0,
+   "tr": "Geliyor musun? – Evet, geliyorum.",
+   "why": "Olumlu soruya evet cevabı **ja**."
+  },
+  {
+   "q": "Kommst du nicht? – ___, ich komme.",
+   "opts": [
+    "Ja",
+    "Doch",
+    "Nein",
+    "Nicht"
+   ],
+   "a": 1,
+   "tr": "Gelmiyor musun? – Yo, geliyorum.",
+   "why": "Olumsuz soruya aksini söylerken **doch**."
+  },
+  {
+   "q": "Heute ___ ins Kino. (ich, gehen)",
+   "opts": [
+    "ich gehe",
+    "gehe ich",
+    "ich gehen",
+    "gehen ich"
+   ],
+   "a": 1,
+   "tr": "Bugün sinemaya gidiyorum.",
+   "why": "Fiil 2. sırada kalır, özne arkasına geçer."
+  },
+  {
+   "q": "Wo ___? (du, wohnen)",
+   "opts": [
+    "du wohnst",
+    "wohnen du",
+    "wohnst du",
+    "du wohnen"
+   ],
+   "a": 2,
+   "tr": "Nerede oturuyorsun?",
+   "why": "Soru sözcüğünden hemen sonra fiil gelir."
+  },
+  {
+   "q": "Ich ___. (lernen, Deutsch)",
+   "opts": [
+    "lernen Deutsch",
+    "Deutsch lernen",
+    "Deutsch lerne",
+    "lerne Deutsch"
+   ],
+   "a": 3,
+   "tr": "Almanca öğreniyorum.",
+   "why": "Fiil 2. sıradadır, sona atılmaz."
+  },
+  {
+   "q": "Am Montag ___. (ich, arbeiten)",
+   "opts": [
+    "ich arbeiten",
+    "arbeite ich",
+    "arbeiten ich",
+    "ich arbeite"
+   ],
+   "a": 1,
+   "tr": "Pazartesi çalışıyorum.",
+   "why": "2. sıra ikinci öğedir; **Am Montag** tek öğedir."
+  },
+  {
+   "q": "Was ___? (er, machen)",
+   "opts": [
+    "machen er",
+    "er machen",
+    "macht er",
+    "er macht"
+   ],
+   "a": 2,
+   "tr": "O ne yapıyor?",
+   "why": "W-sorusunda sıra: soru sözcüğü, fiil, özne."
+  },
+  {
+   "q": "Ich komme, aber er ___ hier. (bleiben)",
+   "opts": [
+    "bleibst",
+    "bleibe",
+    "bleiben",
+    "bleibt"
+   ],
+   "a": 3,
+   "tr": "Ben geliyorum ama o burada kalıyor.",
+   "why": "**aber** sıraya sayılmaz; cümle normal devam eder."
+  },
+  {
+   "q": "Ich trinke Tee und ___ Kaffee. (sie = o kadın, trinken)",
+   "opts": [
+    "sie trinkt",
+    "trinkt sie",
+    "sie trinkst",
+    "trinken sie"
+   ],
+   "a": 0,
+   "tr": "Ben çay içiyorum, o da kahve içiyor.",
+   "why": "**und** sonrasında sıra özne + fiil."
+  },
+  {
+   "q": "Morgen ___ Tennis. (wir, spielen)",
+   "opts": [
+    "wir spielen",
+    "spielen wir",
+    "wir spielt",
+    "spielt wir"
+   ],
+   "a": 1,
+   "tr": "Yarın tenis oynuyoruz.",
+   "why": "Başa zaman gelince fiil yine 2. sırada kalır."
+  },
+  {
+   "q": "___ kommt heute? – Anna.",
+   "opts": [
+    "Wo",
+    "Wie",
+    "Wer",
+    "Wann"
+   ],
+   "a": 2,
+   "tr": "Bugün kim geliyor? – Anna.",
+   "why": "Kim sorusu **wer** ile sorulur."
+  },
+  {
+   "q": "___ gehst du? – Ins Kino.",
+   "opts": [
+    "Wo",
+    "Woher",
+    "Wer",
+    "Wohin"
+   ],
+   "a": 3,
+   "tr": "Nereye gidiyorsun? – Sinemaya.",
+   "why": "Nereye sorusu **wohin** ile sorulur."
+  }
+ ]
+}

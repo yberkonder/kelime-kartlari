@@ -178,5 +178,248 @@
    "good": "Ich habe eine Pizza [[e|gegessen]].",
    "why": "Partizip II en sona gider."
   }
+ ],
+ "id": "a2-04",
+ "exercises": [
+  {
+   "q": "Ich ___ gestern Pizza gegessen.",
+   "opts": [
+    "habe",
+    "hat",
+    "bin",
+    "ist"
+   ],
+   "a": 0,
+   "tr": "Dün pizza yedim.",
+   "why": "essen **haben** ile; ich habe."
+  },
+  {
+   "q": "Wir ___ nach Berlin gefahren.",
+   "opts": [
+    "seid",
+    "sind",
+    "haben",
+    "ist"
+   ],
+   "a": 1,
+   "tr": "Berlin'e gittik.",
+   "why": "Yer değiştirme **sein** alır: wir sind."
+  },
+  {
+   "q": "___ du gut geschlafen?",
+   "opts": [
+    "Hat",
+    "Ist",
+    "Hast",
+    "Bist"
+   ],
+   "a": 2,
+   "tr": "İyi uyudun mu?",
+   "why": "schlafen **haben** alır: du hast."
+  },
+  {
+   "q": "Er ___ nach Hause gegangen.",
+   "opts": [
+    "habt",
+    "ist",
+    "hat",
+    "bin"
+   ],
+   "a": 1,
+   "tr": "Eve gitti.",
+   "why": "gehen **sein** ile kurulur: er ist."
+  },
+  {
+   "q": "Ich habe den ganzen Tag ___. (arbeiten)",
+   "opts": [
+    "gearbeiten",
+    "arbeitet",
+    "arbeiten",
+    "gearbeitet"
+   ],
+   "a": 3,
+   "tr": "Bütün gün çalıştım.",
+   "why": "Düzenli Partizip: ge- + kök + **-et**."
+  },
+  {
+   "q": "Er hat einen Kaffee ___. (trinken)",
+   "opts": [
+    "trinken",
+    "getrunken",
+    "trank",
+    "getrinkt"
+   ],
+   "a": 1,
+   "tr": "Bir kahve içti.",
+   "why": "trinken düzensizdir: **getrunken**."
+  },
+  {
+   "q": "Sie ___ um sieben aufgestanden.",
+   "opts": [
+    "hat",
+    "ist",
+    "haben",
+    "bist"
+   ],
+   "a": 1,
+   "tr": "Yedide kalktı.",
+   "why": "aufstehen durum değişimi: **sein**."
+  },
+  {
+   "q": "Wir sind zu Hause ___. (bleiben)",
+   "opts": [
+    "geblieben",
+    "gebleibt",
+    "gebleiben",
+    "bleiben"
+   ],
+   "a": 0,
+   "tr": "Evde kaldık.",
+   "why": "bleiben Partizip II: **geblieben**."
+  },
+  {
+   "q": "Ich ___ im Supermarkt eingekauft.",
+   "opts": [
+    "hast",
+    "habe",
+    "sind",
+    "bin"
+   ],
+   "a": 1,
+   "tr": "Süpermarkette alışveriş yaptım.",
+   "why": "einkaufen **haben** alır: ich habe."
+  },
+  {
+   "q": "Er hat seine Oma ___. (besuchen)",
+   "opts": [
+    "gebesucht",
+    "besucht",
+    "besuchte",
+    "besuchen"
+   ],
+   "a": 1,
+   "tr": "Büyükannesini ziyaret etti.",
+   "why": "be- ile başlayan fiil **ge-** almaz."
+  },
+  {
+   "q": "Sie hat in Ankara ___. (studieren)",
+   "opts": [
+    "studieren",
+    "gestudieren",
+    "studiert",
+    "gestudiert"
+   ],
+   "a": 2,
+   "tr": "Ankara'da üniversite okudu.",
+   "why": "-ieren fiilleri **ge-** almaz."
+  },
+  {
+   "q": "Ich habe Milch ___. (einkaufen)",
+   "opts": [
+    "einkauft",
+    "eingekaufen",
+    "eingekauft",
+    "geeinkauft"
+   ],
+   "a": 2,
+   "tr": "Süt satın aldım.",
+   "why": "Ayrılabilen fiilde **ge** ekten sonra gelir."
+  },
+  {
+   "q": "Hast du den Film ___? (sehen)",
+   "opts": [
+    "geseht",
+    "gesehen",
+    "sehen",
+    "sah"
+   ],
+   "a": 1,
+   "tr": "Filmi gördün mü?",
+   "why": "sehen düzensizdir: **gesehen**."
+  },
+  {
+   "q": "___ ihr mit dem Flugzeug geflogen?",
+   "opts": [
+    "Hat",
+    "Sind",
+    "Habt",
+    "Seid"
+   ],
+   "a": 3,
+   "tr": "Uçakla mı gittiniz?",
+   "why": "fliegen **sein** alır: ihr seid."
+  },
+  {
+   "q": "Ich habe das Buch schon ___. (lesen)",
+   "opts": [
+    "lesen",
+    "gelest",
+    "gelesen",
+    "las"
+   ],
+   "a": 2,
+   "tr": "Kitabı çoktan okudum.",
+   "why": "lesen Partizip II: **gelesen**."
+  },
+  {
+   "q": "Meine Eltern ___ gestern gekommen.",
+   "opts": [
+    "sind",
+    "haben",
+    "ist",
+    "seid"
+   ],
+   "a": 0,
+   "tr": "Annemle babam dün geldi.",
+   "why": "kommen **sein** alır; çoğul: sind."
+  },
+  {
+   "q": "Ich ___ mich auf den Stuhl gesetzt.",
+   "opts": [
+    "bin",
+    "ist",
+    "habe",
+    "hat"
+   ],
+   "a": 2,
+   "tr": "Sandalyeye oturdum.",
+   "why": "Dönüşlü fiiller **haben** alır."
+  },
+  {
+   "q": "Er hat das Geld ___. (nehmen)",
+   "opts": [
+    "genehmen",
+    "genehmt",
+    "nahm",
+    "genommen"
+   ],
+   "a": 3,
+   "tr": "Parayı aldı.",
+   "why": "nehmen Partizip II: **genommen**."
+  },
+  {
+   "q": "Ich bin noch nie in Wien ___. (sein)",
+   "opts": [
+    "war",
+    "gewesen",
+    "sein",
+    "geseint"
+   ],
+   "a": 1,
+   "tr": "Viyana'da hiç bulunmadım.",
+   "why": "sein fiilinin Partizip II biçimi **gewesen**."
+  },
+  {
+   "q": "Gestern ___ ich eine E-Mail geschrieben.",
+   "opts": [
+    "bin",
+    "habe",
+    "hat",
+    "hast"
+   ],
+   "a": 1,
+   "tr": "Dün bir e-posta yazdım.",
+   "why": "schreiben **haben** alır: ich habe."
+  }
  ]
 }

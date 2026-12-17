@@ -154,5 +154,248 @@
    "good": "Wenn ich Geld [[v|hätte]], [[v|würde]] ich ein Haus [[e|kaufen]].",
    "why": "Hayalde iki cümle de Konjunktiv II olur."
   }
+ ],
+ "id": "b1-07",
+ "exercises": [
+  {
+   "q": "Wenn ich reich ___, würde ich reisen.",
+   "opts": [
+    "hätte",
+    "sei",
+    "wärst",
+    "wäre"
+   ],
+   "a": 3,
+   "tr": "Zengin olsam seyahat ederdim.",
+   "why": "sein'ın Konjunktiv II biçimi **wäre**."
+  },
+  {
+   "q": "Wenn ich Zeit ___, würde ich kommen.",
+   "opts": [
+    "habe",
+    "haben",
+    "hätte",
+    "hättest"
+   ],
+   "a": 2,
+   "tr": "Vaktim olsa gelirdim.",
+   "why": "Gerçek dışı koşulda **hätte**."
+  },
+  {
+   "q": "Ich ___ jetzt gern am Meer.",
+   "opts": [
+    "würde",
+    "wäre",
+    "hätte",
+    "wärst"
+   ],
+   "a": 1,
+   "tr": "Şimdi deniz kenarında olmak isterdim.",
+   "why": "Yer için sein: **wäre**."
+  },
+  {
+   "q": "Wenn du mehr Geld ___, was würdest du kaufen?",
+   "opts": [
+    "hättest",
+    "hätte",
+    "wärst",
+    "würdest"
+   ],
+   "a": 0,
+   "tr": "Daha çok paran olsa ne alırdın?",
+   "why": "du için **hättest**."
+  },
+  {
+   "q": "Wenn ich Zeit hätte, ___ ich kommen.",
+   "opts": [
+    "wäre",
+    "hätte",
+    "würdest",
+    "würde"
+   ],
+   "a": 3,
+   "tr": "Vaktim olsa gelirdim.",
+   "why": "Mastarla **würde** kullanılır."
+  },
+  {
+   "q": "Du ___ gern mehr schlafen.",
+   "opts": [
+    "würde",
+    "wärst",
+    "würdest",
+    "hättest"
+   ],
+   "a": 2,
+   "tr": "Daha çok uyumak isterdin.",
+   "why": "du + mastar: **würdest**."
+  },
+  {
+   "q": "Wenn wir reich ___, würden wir ein Haus kaufen.",
+   "opts": [
+    "wäre",
+    "wären",
+    "hätten",
+    "wärt"
+   ],
+   "a": 1,
+   "tr": "Zengin olsak ev alırdık.",
+   "why": "wir için **wären**."
+  },
+  {
+   "q": "Wenn ihr Zeit ___, könnten wir reden.",
+   "opts": [
+    "hättet",
+    "hätte",
+    "wärt",
+    "hätten"
+   ],
+   "a": 0,
+   "tr": "Vaktiniz olsa konuşabilirdik.",
+   "why": "ihr için **hättet**."
+  },
+  {
+   "q": "Wenn er nur hier ___!",
+   "opts": [
+    "würde",
+    "hätte",
+    "wärst",
+    "wäre"
+   ],
+   "a": 3,
+   "tr": "Keşke o burada olsa!",
+   "why": "Dilek cümlesinde sein: **wäre**."
+  },
+  {
+   "q": "Wenn ich ___ mehr Zeit hätte!",
+   "opts": [
+    "viele",
+    "sehr",
+    "doch",
+    "zu"
+   ],
+   "a": 2,
+   "tr": "Keşke daha çok vaktim olsa!",
+   "why": "Dilekte **doch / nur** kullanılır."
+  },
+  {
+   "q": "An deiner Stelle ___ ich zum Arzt gehen.",
+   "opts": [
+    "wäre",
+    "würde",
+    "hätte",
+    "würdest"
+   ],
+   "a": 1,
+   "tr": "Senin yerinde olsam doktora giderdim.",
+   "why": "Mastarla öneri: **würde**."
+  },
+  {
+   "q": "Wenn ich Geld hätte, würde ich ein Auto ___.",
+   "opts": [
+    "kaufen",
+    "gekauft",
+    "kaufte",
+    "kaufe"
+   ],
+   "a": 0,
+   "tr": "Param olsa araba alırdım.",
+   "why": "würde + **mastar**."
+  },
+  {
+   "q": "___ du mir bitte helfen? (kibar rica)",
+   "opts": [
+    "Könnte",
+    "Hättest",
+    "Wärst",
+    "Könntest"
+   ],
+   "a": 3,
+   "tr": "Bana yardım edebilir misin lütfen?",
+   "why": "Modalın Konjunktiv II'si, du: **könntest**."
+  },
+  {
+   "q": "Wenn er nicht so müde wäre, ___ er mitkommen.",
+   "opts": [
+    "wäre",
+    "hätte",
+    "würde",
+    "würdet"
+   ],
+   "a": 2,
+   "tr": "Bu kadar yorgun olmasa gelirdi.",
+   "why": "er + mastar: **würde**."
+  },
+  {
+   "q": "Wenn ich Zeit habe, ___ ich. (gerçek, olabilir)",
+   "opts": [
+    "käme",
+    "komme",
+    "kommst",
+    "gekommen"
+   ],
+   "a": 1,
+   "tr": "Vaktim olursa gelirim.",
+   "why": "Gerçek koşulda **Präsens** kullanılır."
+  },
+  {
+   "q": "Wenn ich Zeit hätte, ___ ich. (kommen, gerçek dışı)",
+   "opts": [
+    "käme",
+    "komme",
+    "kam",
+    "kämst"
+   ],
+   "a": 0,
+   "tr": "Vaktim olsa gelirdim.",
+   "why": "kommen'in Konjunktiv II biçimi **käme**."
+  },
+  {
+   "q": "Wenn sie in Berlin wohnen würde, ___ ich sie oft besuchen.",
+   "opts": [
+    "wäre",
+    "hätte",
+    "würdest",
+    "würde"
+   ],
+   "a": 3,
+   "tr": "O Berlin'de otursa onu sık ziyaret ederdim.",
+   "why": "ich + besuchen: **würde**."
+  },
+  {
+   "q": "Ich ___ gern einen Hund, aber meine Wohnung ist zu klein.",
+   "opts": [
+    "wäre",
+    "hättest",
+    "hätte",
+    "habt"
+   ],
+   "a": 2,
+   "tr": "Bir köpeğim olsun isterdim ama evim çok küçük.",
+   "why": "İsim nesnesiyle dilek: **hätte** gern."
+  },
+  {
+   "q": "Wenn die Kinder nicht krank ___, würden sie in die Schule gehen.",
+   "opts": [
+    "wäre",
+    "wären",
+    "hätten",
+    "wärt"
+   ],
+   "a": 1,
+   "tr": "Çocuklar hasta olmasa okula giderlerdi.",
+   "why": "Çoğul + sıfat: **wären**."
+  },
+  {
+   "q": "Wenn das Wetter schön wäre, ___ wir im Park sitzen.",
+   "opts": [
+    "würden",
+    "wären",
+    "hätten",
+    "würdet"
+   ],
+   "a": 0,
+   "tr": "Hava güzel olsa parkta otururduk.",
+   "why": "wir + mastar: **würden**."
+  }
  ]
 }

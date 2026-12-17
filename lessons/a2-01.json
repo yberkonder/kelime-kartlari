@@ -202,5 +202,248 @@
    "good": "Ich spiele mit [[e|den]] Kinder[[e|n]].",
    "why": "Çoğul Dativ: den + isme -n."
   }
+ ],
+ "id": "a2-01",
+ "exercises": [
+  {
+   "q": "Ich gebe ___ Kind einen Ball. (das Kind)",
+   "opts": [
+    "der",
+    "das",
+    "dem",
+    "den"
+   ],
+   "a": 2,
+   "tr": "Çocuğa bir top veriyorum.",
+   "why": "Kime sorusu Dativ ister; das → **dem**."
+  },
+  {
+   "q": "Ich fahre mit ___ Bus. (der Bus)",
+   "opts": [
+    "den",
+    "der",
+    "das",
+    "dem"
+   ],
+   "a": 3,
+   "tr": "Otobüsle gidiyorum.",
+   "why": "mit Dativ ister; der → **dem**."
+  },
+  {
+   "q": "Er gibt ___ Frau das Buch. (die Frau)",
+   "opts": [
+    "die",
+    "der",
+    "dem",
+    "den"
+   ],
+   "a": 1,
+   "tr": "Kadına kitabı veriyor.",
+   "why": "Dişil Dativ: die → **der**."
+  },
+  {
+   "q": "Kannst du ___ helfen? (ich)",
+   "opts": [
+    "mein",
+    "ich",
+    "mir",
+    "mich"
+   ],
+   "a": 2,
+   "tr": "Bana yardım edebilir misin?",
+   "why": "ich zamirinin Dativ biçimi **mir**."
+  },
+  {
+   "q": "Sie kommt aus ___ Haus. (das Haus)",
+   "opts": [
+    "den",
+    "dem",
+    "das",
+    "der"
+   ],
+   "a": 1,
+   "tr": "Evden çıkıyor.",
+   "why": "aus Dativ ister; das → **dem**."
+  },
+  {
+   "q": "Nach ___ Essen trinken wir Tee. (das Essen)",
+   "opts": [
+    "den",
+    "der",
+    "dem",
+    "das"
+   ],
+   "a": 2,
+   "tr": "Yemekten sonra çay içeriz.",
+   "why": "nach Dativ ister: **dem** Essen."
+  },
+  {
+   "q": "Ich spiele mit ___ Kindern. (çoğul)",
+   "opts": [
+    "die",
+    "der",
+    "dem",
+    "den"
+   ],
+   "a": 3,
+   "tr": "Çocuklarla oynuyorum.",
+   "why": "Çoğul Dativ artikeli **den**."
+  },
+  {
+   "q": "Er wohnt bei ___ Eltern. (er; sein-)",
+   "opts": [
+    "seiner",
+    "seinen",
+    "seinem",
+    "seine"
+   ],
+   "a": 1,
+   "tr": "Ailesinin yanında oturuyor.",
+   "why": "bei + çoğul Dativ: **seinen** Eltern."
+  },
+  {
+   "q": "Ich komme gerade von ___ Mutter. (meine Mutter)",
+   "opts": [
+    "meine",
+    "meinen",
+    "meiner",
+    "meinem"
+   ],
+   "a": 2,
+   "tr": "Şu an annemin yanından geliyorum.",
+   "why": "von Dativ ister; dişil: **meiner**."
+  },
+  {
+   "q": "Wir lernen seit ___ Jahr Deutsch. (das Jahr)",
+   "opts": [
+    "ein",
+    "einer",
+    "einen",
+    "einem"
+   ],
+   "a": 3,
+   "tr": "Bir yıldır Almanca öğreniyoruz.",
+   "why": "seit Dativ ister: **einem** Jahr."
+  },
+  {
+   "q": "Ich gehe ___ Schule. (zu + der)",
+   "opts": [
+    "beim",
+    "zur",
+    "zum",
+    "zu"
+   ],
+   "a": 1,
+   "tr": "Okula gidiyorum.",
+   "why": "zu der kısalınca **zur** olur."
+  },
+  {
+   "q": "Er ist gerade ___ Arzt. (bei + dem)",
+   "opts": [
+    "vom",
+    "zur",
+    "bei",
+    "beim"
+   ],
+   "a": 3,
+   "tr": "Şu anda doktorda.",
+   "why": "bei dem → **beim**."
+  },
+  {
+   "q": "Die Lehrerin gibt ___ Schülern die Hefte. (çoğul)",
+   "opts": [
+    "das",
+    "dem",
+    "den",
+    "die"
+   ],
+   "a": 2,
+   "tr": "Öğretmen öğrencilere defterleri veriyor.",
+   "why": "Çoğul alıcı Dativ: **den** Schülern."
+  },
+  {
+   "q": "Ich schreibe meinem Freund. Ich schreibe ___ eine E-Mail.",
+   "opts": [
+    "ihn",
+    "sein",
+    "ihm",
+    "er"
+   ],
+   "a": 2,
+   "tr": "Ona bir e-posta yazıyorum.",
+   "why": "er zamirinin Dativ biçimi **ihm**."
+  },
+  {
+   "q": "Das ist Anna. Ich gebe ___ meine Nummer.",
+   "opts": [
+    "sie",
+    "ihm",
+    "ihn",
+    "ihr"
+   ],
+   "a": 3,
+   "tr": "Ona numaramı veriyorum.",
+   "why": "sie (tekil) Dativde **ihr** olur."
+  },
+  {
+   "q": "Herr Kaya, ich zeige ___ das Zimmer. (Sie)",
+   "opts": [
+    "Ihnen",
+    "Sie",
+    "Ihr",
+    "Ihre"
+   ],
+   "a": 0,
+   "tr": "Size odayı göstereyim.",
+   "why": "Sie zamirinin Dativ biçimi **Ihnen**."
+  },
+  {
+   "q": "Ich spiele Fußball mit meinen ___. (der Freund, çoğul)",
+   "opts": [
+    "Freunden",
+    "Freundes",
+    "Freunde",
+    "Freund"
+   ],
+   "a": 0,
+   "tr": "Arkadaşlarımla futbol oynuyorum.",
+   "why": "Çoğul Dativde isme **-n** eklenir."
+  },
+  {
+   "q": "Der Vater kauft ___ Sohn ein Fahrrad. (der Sohn)",
+   "opts": [
+    "sein",
+    "seinem",
+    "seinen",
+    "seine"
+   ],
+   "a": 1,
+   "tr": "Baba oğluna bir bisiklet alıyor.",
+   "why": "Alıcı Dativdir; eril: **seinem**."
+  },
+  {
+   "q": "Kommt ihr morgen? Ich bringe ___ einen Kuchen mit. (ihr)",
+   "opts": [
+    "ihnen",
+    "euch",
+    "euer",
+    "eure"
+   ],
+   "a": 1,
+   "tr": "Size bir pasta getireceğim.",
+   "why": "ihr zamirinin Dativ biçimi **euch**."
+  },
+  {
+   "q": "Meine Oma erzählt ___ Kind eine Geschichte. (ein Kind)",
+   "opts": [
+    "einer",
+    "ein",
+    "einen",
+    "einem"
+   ],
+   "a": 3,
+   "tr": "Büyükannem bir çocuğa hikâye anlatıyor.",
+   "why": "Nötr Dativ: **einem** Kind."
+  }
  ]
 }

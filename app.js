@@ -326,11 +326,11 @@ const GRAMMAR_BY_LEVEL={
     ["Zweiteilige Konnektoren", "İki parçalı bağlaçlar", "b2-11"]
   ],
   c:[
-    ["Nominalstil und Verbalstil", "Ad öbekli ve fiil öbekli üslup"],
-    ["Erweiterte Partizipialattribute", "Genişletilmiş sıfat-fiil öbekleri"],
-    ["Textkohärenz und Konnektoren", "Metin bütünlüğü ve bağlayıcılar"],
-    ["Register und Stil", "Dil düzeyi ve üslup"],
-    ["Redewendungen und Idiome", "Deyimler ve kalıp ifadeler"]
+    ["Nominalstil und Verbalstil", "Ad öbekli ve fiil öbekli üslup", "c-01"],
+    ["Erweiterte Partizipialattribute", "Genişletilmiş sıfat-fiil öbekleri", "c-02"],
+    ["Textkohärenz und Konnektoren", "Metin bütünlüğü ve bağlayıcılar", "c-03"],
+    ["Register und Stil", "Dil düzeyi ve üslup", "c-04"],
+    ["Redewendungen und Idiome", "Deyimler ve kalıp ifadeler", "c-05"]
   ]
 };
 const THEMES_BY_LEVEL={
@@ -380,7 +380,7 @@ function lessons(){v={name:'lessons'};app.innerHTML=`<h1>Konu anlatımı</h1>${n
   ${grammarFolders((id,de,tr)=>`<button class="deck" data-lesson="${id}"><span class="name"><b>${de}</b><span class="muted">${tr}</span></span><span class="muted">Oku ›</span></button>`)}`}
 function drills(){v={name:'drills'};app.innerHTML=`<h1>Alıştırmalar</h1>${nav('drills')}
   ${[['artgame','Artikel oyunu','A1 isimleri: der, die, das'],['verbs','Fiil çekimleri','Düzensiz fiiller: Präsens, Präteritum, Perfekt']].map(([k,t,d])=>`<button class="deck" data-go="${k}"><span class="name"><b>${t}</b><span class="muted">${d}</span></span><span class="muted">Başla ›</span></button>`).join('')}
-  ${grammarFolders((id,de,tr)=>{if(!LESSONS.some(x=>x[0]===id))return'';const b=best(id);return`<button class="deck" data-quiz="${id}"><span class="name"><b>${de}</b><span class="muted">${tr} · 10 soru${b?` · en iyi: ${b.best}/10`:''}</span></span><span class="muted">Başla ›</span></button>`})}
+  ${grammarFolders((id,de,tr)=>{const b=best(id);return`<button class="deck" data-quiz="${id}"><span class="name"><b>${de}</b><span class="muted">${tr} · 10 soru${b?` · en iyi: ${b.best}/10`:''}</span></span><span class="muted">Başla ›</span></button>`})}
   <h3>Genel alıştırmalar</h3>${soonList([['Boşluk doldurma','Cümlede eksik kelimeyi bul'],['Metin eşleştirme','Kısa metinleri doğru başlık ya da cevapla eşleştir']])}`}
 function themes(){v={name:'themes'};app.innerHTML=`<h1>Temalar</h1>${nav('themes')}
   ${['a1','a2','b1'].map((l,i)=>folder(LNAME[l],LVL_SUB[l].split(' — ')[1]+' · '+THEMES_BY_LEVEL[l].length+' tema',soonList(THEMES_BY_LEVEL[l]),i===0)).join('')}`}

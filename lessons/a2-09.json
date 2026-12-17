@@ -192,5 +192,248 @@
    "good": "Ich denke jeden Tag [[x|an]] dich.",
    "why": "Birini aklından geçirmek: denken an."
   }
+ ],
+ "id": "a2-09",
+ "exercises": [
+  {
+   "q": "Ich warte ___ den Bus.",
+   "opts": [
+    "auf",
+    "von",
+    "an",
+    "zu"
+   ],
+   "a": 0,
+   "tr": "Otobüsü bekliyorum.",
+   "why": "-i beklemek: warten **auf**."
+  },
+  {
+   "q": "Ich denke oft ___ dich.",
+   "opts": [
+    "zu",
+    "bei",
+    "an",
+    "auf"
+   ],
+   "a": 2,
+   "tr": "Sık sık seni düşünüyorum.",
+   "why": "Birini düşünmek: denken **an**."
+  },
+  {
+   "q": "Er interessiert sich ___ Sport.",
+   "opts": [
+    "über",
+    "für",
+    "mit",
+    "auf"
+   ],
+   "a": 1,
+   "tr": "Sporla ilgileniyor.",
+   "why": "sich interessieren **für**."
+  },
+  {
+   "q": "Er träumt ___ einem Haus.",
+   "opts": [
+    "für",
+    "ohne",
+    "durch",
+    "von"
+   ],
+   "a": 3,
+   "tr": "Bir evin hayalini kuruyor.",
+   "why": "hayalini kurmak: träumen **von**."
+  },
+  {
+   "q": "Ich telefoniere ___ meiner Mutter.",
+   "opts": [
+    "für",
+    "ohne",
+    "durch",
+    "mit"
+   ],
+   "a": 3,
+   "tr": "Annemle telefonda konuşuyorum.",
+   "why": "telefonieren **mit** + Dativ."
+  },
+  {
+   "q": "Er fragt ___ dem Weg.",
+   "opts": [
+    "für",
+    "ohne",
+    "nach",
+    "durch"
+   ],
+   "a": 2,
+   "tr": "Yolu soruyor.",
+   "why": "-i sormak: fragen **nach**."
+  },
+  {
+   "q": "Ich fange ___ der Arbeit an.",
+   "opts": [
+    "für",
+    "ohne",
+    "durch",
+    "mit"
+   ],
+   "a": 3,
+   "tr": "İşe başlıyorum.",
+   "why": "anfangen **mit** + Dativ."
+  },
+  {
+   "q": "Sie nimmt ___ dem Kurs teil.",
+   "opts": [
+    "für",
+    "an",
+    "ohne",
+    "durch"
+   ],
+   "a": 1,
+   "tr": "Kursa katılıyor.",
+   "why": "teilnehmen **an** + Dativ."
+  },
+  {
+   "q": "Ich ärgere mich ___ den Lärm.",
+   "opts": [
+    "an",
+    "für",
+    "über",
+    "mit"
+   ],
+   "a": 2,
+   "tr": "Gürültüye kızıyorum.",
+   "why": "sich ärgern **über** + Akkusativ."
+  },
+  {
+   "q": "Ich warte auf ___ Freund. (mein)",
+   "opts": [
+    "meinem",
+    "meinen",
+    "meiner",
+    "mein"
+   ],
+   "a": 1,
+   "tr": "Arkadaşımı bekliyorum.",
+   "why": "warten auf Akkusativ ister: **meinen**."
+  },
+  {
+   "q": "Er träumt von ___ Urlaub. (ein)",
+   "opts": [
+    "einen",
+    "einer",
+    "ein",
+    "einem"
+   ],
+   "a": 3,
+   "tr": "Bir tatil hayali kuruyor.",
+   "why": "von Dativ ister: **einem**."
+  },
+  {
+   "q": "Sie spricht über ___ Arbeit. (ihr)",
+   "opts": [
+    "ihre",
+    "ihrem",
+    "ihrer",
+    "ihren"
+   ],
+   "a": 0,
+   "tr": "İşi hakkında konuşuyor.",
+   "why": "sprechen über + Akkusativ: **ihre**."
+  },
+  {
+   "q": "___ wartest du? – Auf den Zug.",
+   "opts": [
+    "Womit",
+    "Worauf",
+    "Wofür",
+    "Woran"
+   ],
+   "a": 1,
+   "tr": "Neyi bekliyorsun?",
+   "why": "Şey için auf → **worauf**."
+  },
+  {
+   "q": "___ wen wartest du? – Auf Ali.",
+   "opts": [
+    "An",
+    "Von",
+    "Mit",
+    "Auf"
+   ],
+   "a": 3,
+   "tr": "Kimi bekliyorsun?",
+   "why": "Kişi için edat + wen: **auf** wen."
+  },
+  {
+   "q": "Mit ___ telefonierst du?",
+   "opts": [
+    "was",
+    "wem",
+    "wer",
+    "wen"
+   ],
+   "a": 1,
+   "tr": "Kiminle telefonda konuşuyorsun?",
+   "why": "mit Dativ ister: **wem**."
+  },
+  {
+   "q": "___ interessierst du dich? – Für Musik.",
+   "opts": [
+    "Wovon",
+    "Womit",
+    "Wofür",
+    "Worauf"
+   ],
+   "a": 2,
+   "tr": "Neyle ilgileniyorsun?",
+   "why": "Şey için für → **wofür**."
+  },
+  {
+   "q": "Der Urlaub beginnt bald. Ich warte schon ___.",
+   "opts": [
+    "damit",
+    "auf ihn auf",
+    "daran",
+    "darauf"
+   ],
+   "a": 3,
+   "tr": "Onu çoktan bekliyorum.",
+   "why": "Şeye gönderme: **da + r + auf**."
+  },
+  {
+   "q": "___ träumst du? – Von einem Auto.",
+   "opts": [
+    "Woran",
+    "Wofür",
+    "Worauf",
+    "Wovon"
+   ],
+   "a": 3,
+   "tr": "Neyin hayalini kuruyorsun?",
+   "why": "von ile soru: **wovon**."
+  },
+  {
+   "q": "Das ist meine Schwester. Ich denke oft an ___.",
+   "opts": [
+    "ihr",
+    "ihre",
+    "daran",
+    "sie"
+   ],
+   "a": 3,
+   "tr": "Sık sık onu düşünüyorum.",
+   "why": "Kişi için an + Akkusativ: **sie**."
+  },
+  {
+   "q": "Die Prüfung ist schwer. Ich denke oft ___.",
+   "opts": [
+    "daran",
+    "darauf",
+    "damit",
+    "an sie an"
+   ],
+   "a": 0,
+   "tr": "Sık sık onu düşünüyorum.",
+   "why": "Şey için an → **daran**."
+  }
  ]
 }

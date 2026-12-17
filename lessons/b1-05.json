@@ -1,146 +1,389 @@
 {
-"title": "Infinitiv mit zu",
-"level": "B1",
-"summary": "İki fiili bağlarken ikinci fiil çoğu zaman zu + mastar olarak sona gider.",
-"blocks": [
-{
-"t": "key",
-"items": [
-"[[e|zu]] + [[v|mastar]] cümlenin **sonunda**",
-"Ayrılabilen fiilde araya girer: an[[e|zu]]rufen",
-"Modal fiillerden sonra **zu yok**"
-]
-},
-{
-"t": "formula",
-"label": "Yapı",
-"parts": [
-[
-"Ana cümle",
-"x"
-],
-[
-"nesne …",
-"o"
-],
-[
-"zu",
-"e"
-],
-[
-"mastar",
-"v"
-]
-],
-"ex": [
-"Ich versuche, früh [[e|zu]] [[v|schlafen]].",
-"Erken uyumaya çalışıyorum."
-]
-},
-{
-"t": "h",
-"text": "zu isteyen kalıplar"
-},
-{
-"t": "table",
-"head": [
-"Kalıp",
-"Örnek",
-"Türkçe"
-],
-"rows": [
-[
-"versuchen",
-"Er versucht, [[e|zu]] schlafen.",
-"uyumaya çalışıyor"
-],
-[
-"vergessen",
-"Ich habe vergessen, Brot [[e|zu]] kaufen.",
-"ekmek almayı unuttum"
-],
-[
-"anfangen",
-"Sie fängt an [[e|zu]] singen.",
-"şarkı söylemeye başlıyor"
-],
-[
-"Lust haben",
-"Hast du Lust, Tennis [[e|zu]] spielen?",
-"tenis oynamak ister misin"
-],
-[
-"es ist wichtig",
-"Es ist wichtig, viel [[e|zu]] lesen.",
-"çok okumak önemli"
-]
-]
-},
-{
-"t": "img",
-"desc": "Yapılacaklar listesi: 'Ich habe vergessen, ...' başlığı altında süt almak, anneyi aramak, erken kalkmak resimleri."
-},
-{
-"t": "h",
-"text": "zu nereye girer?"
-},
-{
-"t": "table",
-"head": [
-"Fiil türü",
-"Biçim"
-],
-"rows": [
-[
-"normal",
-"[[e|zu]] lernen"
-],
-[
-"ayrılabilen",
-"auf[[e|zu]]stehen, ein[[e|zu]]kaufen"
-],
-[
-"ayrılmayan",
-"[[e|zu]] verstehen, [[e|zu]] besuchen"
-],
-[
-"iki parçalı",
-"spazieren [[e|zu]] gehen"
-]
-]
-},
-{
-"t": "h",
-"text": "zu kullanılmayanlar"
-},
-{
-"t": "warn",
-"text": "**können, müssen, wollen, sollen, dürfen, möchten**, ayrıca **lassen, sehen, hören** → **zu** almaz."
-},
-{
-"t": "compare",
-"bad": "Ich muss zu arbeiten.",
-"good": "Ich [[v|muss]] [[v|arbeiten]].",
-"why": "Modal fiilden sonra yalın mastar gelir."
-},
-{
-"t": "compare",
-"bad": "Ich versuche zu aufstehen.",
-"good": "Ich versuche, früh auf[[e|zu]]stehen.",
-"why": "Ayrılabilen fiilde zu önek ile kökün arasına girer."
-},
-{
-"t": "ex",
-"items": [
-[
-"Es ist schön, dich [[e|zu]] sehen.",
-"Seni görmek güzel."
-],
-[
-"Ich habe keine Zeit, das Zimmer auf[[e|zu]]räumen.",
-"Odayı toplamaya vaktim yok."
-]
-]
-}
-]
+ "title": "Infinitiv mit zu",
+ "level": "B1",
+ "summary": "İki fiili bağlarken ikinci fiil çoğu zaman zu + mastar olarak sona gider.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "[[e|zu]] + [[v|mastar]] cümlenin **sonunda**",
+    "Ayrılabilen fiilde araya girer: an[[e|zu]]rufen",
+    "Modal fiillerden sonra **zu yok**"
+   ]
+  },
+  {
+   "t": "formula",
+   "label": "Yapı",
+   "parts": [
+    [
+     "Ana cümle",
+     "x"
+    ],
+    [
+     "nesne …",
+     "o"
+    ],
+    [
+     "zu",
+     "e"
+    ],
+    [
+     "mastar",
+     "v"
+    ]
+   ],
+   "ex": [
+    "Ich versuche, früh [[e|zu]] [[v|schlafen]].",
+    "Erken uyumaya çalışıyorum."
+   ]
+  },
+  {
+   "t": "h",
+   "text": "zu isteyen kalıplar"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Kalıp",
+    "Örnek",
+    "Türkçe"
+   ],
+   "rows": [
+    [
+     "versuchen",
+     "Er versucht, [[e|zu]] schlafen.",
+     "uyumaya çalışıyor"
+    ],
+    [
+     "vergessen",
+     "Ich habe vergessen, Brot [[e|zu]] kaufen.",
+     "ekmek almayı unuttum"
+    ],
+    [
+     "anfangen",
+     "Sie fängt an [[e|zu]] singen.",
+     "şarkı söylemeye başlıyor"
+    ],
+    [
+     "Lust haben",
+     "Hast du Lust, Tennis [[e|zu]] spielen?",
+     "tenis oynamak ister misin"
+    ],
+    [
+     "es ist wichtig",
+     "Es ist wichtig, viel [[e|zu]] lesen.",
+     "çok okumak önemli"
+    ]
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "Yapılacaklar listesi: 'Ich habe vergessen, ...' başlığı altında süt almak, anneyi aramak, erken kalkmak resimleri."
+  },
+  {
+   "t": "h",
+   "text": "zu nereye girer?"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Fiil türü",
+    "Biçim"
+   ],
+   "rows": [
+    [
+     "normal",
+     "[[e|zu]] lernen"
+    ],
+    [
+     "ayrılabilen",
+     "auf[[e|zu]]stehen, ein[[e|zu]]kaufen"
+    ],
+    [
+     "ayrılmayan",
+     "[[e|zu]] verstehen, [[e|zu]] besuchen"
+    ],
+    [
+     "iki parçalı",
+     "spazieren [[e|zu]] gehen"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "zu kullanılmayanlar"
+  },
+  {
+   "t": "warn",
+   "text": "**können, müssen, wollen, sollen, dürfen, möchten**, ayrıca **lassen, sehen, hören** → **zu** almaz."
+  },
+  {
+   "t": "compare",
+   "bad": "Ich muss zu arbeiten.",
+   "good": "Ich [[v|muss]] [[v|arbeiten]].",
+   "why": "Modal fiilden sonra yalın mastar gelir."
+  },
+  {
+   "t": "compare",
+   "bad": "Ich versuche zu aufstehen.",
+   "good": "Ich versuche, früh auf[[e|zu]]stehen.",
+   "why": "Ayrılabilen fiilde zu önek ile kökün arasına girer."
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "Es ist schön, dich [[e|zu]] sehen.",
+     "Seni görmek güzel."
+    ],
+    [
+     "Ich habe keine Zeit, das Zimmer auf[[e|zu]]räumen.",
+     "Odayı toplamaya vaktim yok."
+    ]
+   ]
+  }
+ ],
+ "id": "b1-05",
+ "exercises": [
+  {
+   "q": "Ich versuche, früh ___ schlafen.",
+   "opts": [
+    "um",
+    "zu",
+    "zum",
+    "an"
+   ],
+   "a": 1,
+   "tr": "Erken uyumaya çalışıyorum.",
+   "why": "versuchen **zu** + mastar ister."
+  },
+  {
+   "q": "Ich habe vergessen, Brot zu ___.",
+   "opts": [
+    "kaufen",
+    "kaufe",
+    "gekauft",
+    "kauft"
+   ],
+   "a": 0,
+   "tr": "Ekmek almayı unuttum.",
+   "why": "zu'dan sonra **mastar** gelir."
+  },
+  {
+   "q": "Ich muss heute ___. (arbeiten)",
+   "opts": [
+    "zu arbeiten",
+    "gearbeitet",
+    "arbeite",
+    "arbeiten"
+   ],
+   "a": 3,
+   "tr": "Bugün çalışmam gerekiyor.",
+   "why": "Modal fiilden sonra **zu yok**."
+  },
+  {
+   "q": "Sie fängt an zu ___. (singen)",
+   "opts": [
+    "singt",
+    "gesungen",
+    "singen",
+    "singe"
+   ],
+   "a": 2,
+   "tr": "Şarkı söylemeye başlıyor.",
+   "why": "anfangen + zu + **mastar**."
+  },
+  {
+   "q": "Hast du Lust, Tennis ___ spielen?",
+   "opts": [
+    "um",
+    "zu",
+    "für",
+    "zum"
+   ],
+   "a": 1,
+   "tr": "Tenis oynamak ister misin?",
+   "why": "Lust haben **zu** + mastar ister."
+  },
+  {
+   "q": "Es ist wichtig, viel ___. (lesen)",
+   "opts": [
+    "zu lesen",
+    "lesen zu",
+    "zum lesen",
+    "gelesen"
+   ],
+   "a": 0,
+   "tr": "Çok okumak önemli.",
+   "why": "es ist wichtig + **zu** + mastar."
+  },
+  {
+   "q": "Ich versuche, früh ___. (aufstehen)",
+   "opts": [
+    "zu aufstehen",
+    "aufstehen zu",
+    "aufgestanden",
+    "aufzustehen"
+   ],
+   "a": 3,
+   "tr": "Erken kalkmaya çalışıyorum.",
+   "why": "Ayrılabilen fiilde zu **araya** girer."
+  },
+  {
+   "q": "Ich habe keine Zeit, das Zimmer ___. (aufräumen)",
+   "opts": [
+    "zu aufräumen",
+    "aufräumen zu",
+    "aufzuräumen",
+    "aufgeräumt"
+   ],
+   "a": 2,
+   "tr": "Odayı toplamaya vaktim yok.",
+   "why": "Ayrılabilen fiil: auf**zu**räumen."
+  },
+  {
+   "q": "Er vergisst oft, ___. (einkaufen)",
+   "opts": [
+    "zu einkaufen",
+    "einzukaufen",
+    "einkaufen zu",
+    "eingekauft"
+   ],
+   "a": 1,
+   "tr": "Alışveriş yapmayı sık sık unutuyor.",
+   "why": "zu önek ile kök arasına girer: ein**zu**kaufen."
+  },
+  {
+   "q": "Es ist schwer, alles ___. (verstehen)",
+   "opts": [
+    "zu verstehen",
+    "verzustehen",
+    "verstehen zu",
+    "verstanden"
+   ],
+   "a": 0,
+   "tr": "Her şeyi anlamak zor.",
+   "why": "Ayrılmayan fiilde zu **önde** durur."
+  },
+  {
+   "q": "Ich habe Lust, dich ___. (besuchen)",
+   "opts": [
+    "bezusuchen",
+    "besuchen zu",
+    "besucht",
+    "zu besuchen"
+   ],
+   "a": 3,
+   "tr": "Canım seni ziyaret etmek istiyor.",
+   "why": "be- ayrılmaz: **zu besuchen**."
+  },
+  {
+   "q": "Es ist schön, mit dir ___. (spazieren gehen)",
+   "opts": [
+    "zu spazieren gehen",
+    "spazierenzu gehen",
+    "spazieren zu gehen",
+    "spazieren gehen zu"
+   ],
+   "a": 2,
+   "tr": "Seninle gezmeye çıkmak güzel.",
+   "why": "İki parçalı fiilde zu **ikinci fiilden önce** gelir."
+  },
+  {
+   "q": "Du kannst hier ___. (warten)",
+   "opts": [
+    "zu warten",
+    "warten",
+    "gewartet",
+    "wartest"
+   ],
+   "a": 1,
+   "tr": "Burada bekleyebilirsin.",
+   "why": "können zu almaz."
+  },
+  {
+   "q": "Wir wollen am Sonntag ___. (ausschlafen)",
+   "opts": [
+    "ausschlafen",
+    "auszuschlafen",
+    "zu ausschlafen",
+    "ausgeschlafen"
+   ],
+   "a": 0,
+   "tr": "Pazar günü uykumuzu almak istiyoruz.",
+   "why": "wollen'den sonra **yalın mastar** gelir."
+  },
+  {
+   "q": "Ich höre die Kinder ___. (lachen)",
+   "opts": [
+    "zu lachen",
+    "gelacht",
+    "zum Lachen",
+    "lachen"
+   ],
+   "a": 3,
+   "tr": "Çocukların güldüğünü duyuyorum.",
+   "why": "hören'den sonra **zu** kullanılmaz."
+  },
+  {
+   "q": "Er lässt mich nicht ___. (gehen)",
+   "opts": [
+    "zu gehen",
+    "gegangen",
+    "gehen",
+    "gehst"
+   ],
+   "a": 2,
+   "tr": "Gitmeme izin vermiyor.",
+   "why": "lassen **zu** almaz."
+  },
+  {
+   "q": "Du darfst hier nicht ___. (rauchen)",
+   "opts": [
+    "zu rauchen",
+    "rauchen",
+    "geraucht",
+    "rauchst"
+   ],
+   "a": 1,
+   "tr": "Burada sigara içemezsin.",
+   "why": "dürfen modal fiildir, **zu** yok."
+  },
+  {
+   "q": "Vergiss nicht, mich ___. (anrufen)",
+   "opts": [
+    "anzurufen",
+    "zu anrufen",
+    "anrufen zu",
+    "angerufen"
+   ],
+   "a": 0,
+   "tr": "Beni aramayı unutma.",
+   "why": "Ayrılabilen fiil: an**zu**rufen."
+  },
+  {
+   "q": "Ich habe versucht, die Tür ___. (aufmachen)",
+   "opts": [
+    "zu aufmachen",
+    "aufmachen zu",
+    "aufgemacht",
+    "aufzumachen"
+   ],
+   "a": 3,
+   "tr": "Kapıyı açmaya çalıştım.",
+   "why": "versuchen + auf**zu**machen."
+  },
+  {
+   "q": "Sie hat angefangen, Deutsch ___. (lernen)",
+   "opts": [
+    "lernen zu",
+    "zum lernen",
+    "zu lernen",
+    "gelernt"
+   ],
+   "a": 2,
+   "tr": "Almanca öğrenmeye başladı.",
+   "why": "anfangen + **zu** + mastar, sonda."
+  }
+ ]
 }

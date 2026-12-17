@@ -1,177 +1,420 @@
 {
-"title": "Futur I",
-"level": "B1",
-"summary": "werden + mastar: gelecek planı, söz ve tahmin anlatır.",
-"blocks": [
-{
-"t": "key",
-"items": [
-"[[v|werden]] + [[e|mastar]] (sonda)",
-"Zaman belliyse çoğu kez **Präsens** yeter",
-"**wohl / wahrscheinlich** ile şimdiki tahmin"
-]
-},
-{
-"t": "formula",
-"label": "Yapı",
-"parts": [
-[
-"Özne",
-"s"
-],
-[
-"werden",
-"v"
-],
-[
-"…",
-"x"
-],
-[
-"mastar",
-"e"
-]
-],
-"ex": [
-"[[s|Ich]] [[v|werde]] dich [[e|anrufen]].",
-"Seni arayacağım."
-]
-},
-{
-"t": "table",
-"head": [
-"Kişi",
-"werden",
-"Örnek"
-],
-"rows": [
-[
-"ich",
-"[[v|werde]]",
-"ich werde kommen"
-],
-[
-"du",
-"[[v|wirst]]",
-"du wirst kommen"
-],
-[
-"er/sie/es",
-"[[v|wird]]",
-"er wird kommen"
-],
-[
-"wir",
-"[[v|werden]]",
-"wir werden kommen"
-],
-[
-"ihr",
-"[[v|werdet]]",
-"ihr werdet kommen"
-],
-[
-"sie/Sie",
-"[[v|werden]]",
-"sie werden kommen"
-]
-]
-},
-{
-"t": "img",
-"desc": "Falcının kristal küresi yanında takvim: 'Morgen wird es regnen' yazılı hava durumu resmi."
-},
-{
-"t": "h",
-"text": "Ne zaman?"
-},
-{
-"t": "table",
-"head": [
-"Kullanım",
-"Örnek",
-"Türkçe"
-],
-"rows": [
-[
-"söz",
-"Ich [[v|werde]] dir [[e|helfen]].",
-"Sana yardım edeceğim."
-],
-[
-"tahmin",
-"Es [[v|wird]] morgen [[e|regnen]].",
-"Yarın yağmur yağacak."
-],
-[
-"şimdiki tahmin",
-"Er [[v|wird]] wohl zu Hause [[e|sein]].",
-"Herhalde evdedir."
-],
-[
-"niyet",
-"Ich [[v|werde]] mehr Sport [[e|machen]].",
-"Daha çok spor yapacağım."
-]
-]
-},
-{
-"t": "h",
-"text": "werden'in üç işi"
-},
-{
-"t": "table",
-"head": [
-"Yapı",
-"Anlam",
-"Örnek"
-],
-"rows": [
-[
-"werden + isim/sıfat",
-"olmak",
-"Er wird Arzt."
-],
-[
-"werden + mastar",
-"gelecek",
-"Er wird kommen."
-],
-[
-"werden + Partizip II",
-"edilgen",
-"Er wird gefragt."
-]
-]
-},
-{
-"t": "h",
-"text": "Sık yapılan hata"
-},
-{
-"t": "compare",
-"bad": "Ich will bald 30.",
-"good": "Ich [[v|werde]] bald 30.",
-"why": "will istemek demektir; olmak / gelecek için werden."
-},
-{
-"t": "compare",
-"bad": "Ich werde kommen morgen.",
-"good": "Ich [[v|werde]] morgen [[e|kommen]].",
-"why": "Mastar cümlenin sonunda durur."
-},
-{
-"t": "ex",
-"items": [
-[
-"Nächstes Jahr [[v|werde]] ich nach Österreich [[e|fahren]].",
-"Gelecek yıl Avusturya'ya gideceğim."
-],
-[
-"Du [[v|wirst]] das schon [[e|schaffen]].",
-"Bunu başaracaksın, merak etme."
-]
-]
-}
-]
+ "title": "Futur I",
+ "level": "B1",
+ "summary": "werden + mastar: gelecek planı, söz ve tahmin anlatır.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "[[v|werden]] + [[e|mastar]] (sonda)",
+    "Zaman belliyse çoğu kez **Präsens** yeter",
+    "**wohl / wahrscheinlich** ile şimdiki tahmin"
+   ]
+  },
+  {
+   "t": "formula",
+   "label": "Yapı",
+   "parts": [
+    [
+     "Özne",
+     "s"
+    ],
+    [
+     "werden",
+     "v"
+    ],
+    [
+     "…",
+     "x"
+    ],
+    [
+     "mastar",
+     "e"
+    ]
+   ],
+   "ex": [
+    "[[s|Ich]] [[v|werde]] dich [[e|anrufen]].",
+    "Seni arayacağım."
+   ]
+  },
+  {
+   "t": "table",
+   "head": [
+    "Kişi",
+    "werden",
+    "Örnek"
+   ],
+   "rows": [
+    [
+     "ich",
+     "[[v|werde]]",
+     "ich werde kommen"
+    ],
+    [
+     "du",
+     "[[v|wirst]]",
+     "du wirst kommen"
+    ],
+    [
+     "er/sie/es",
+     "[[v|wird]]",
+     "er wird kommen"
+    ],
+    [
+     "wir",
+     "[[v|werden]]",
+     "wir werden kommen"
+    ],
+    [
+     "ihr",
+     "[[v|werdet]]",
+     "ihr werdet kommen"
+    ],
+    [
+     "sie/Sie",
+     "[[v|werden]]",
+     "sie werden kommen"
+    ]
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "Falcının kristal küresi yanında takvim: 'Morgen wird es regnen' yazılı hava durumu resmi."
+  },
+  {
+   "t": "h",
+   "text": "Ne zaman?"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Kullanım",
+    "Örnek",
+    "Türkçe"
+   ],
+   "rows": [
+    [
+     "söz",
+     "Ich [[v|werde]] dir [[e|helfen]].",
+     "Sana yardım edeceğim."
+    ],
+    [
+     "tahmin",
+     "Es [[v|wird]] morgen [[e|regnen]].",
+     "Yarın yağmur yağacak."
+    ],
+    [
+     "şimdiki tahmin",
+     "Er [[v|wird]] wohl zu Hause [[e|sein]].",
+     "Herhalde evdedir."
+    ],
+    [
+     "niyet",
+     "Ich [[v|werde]] mehr Sport [[e|machen]].",
+     "Daha çok spor yapacağım."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "werden'in üç işi"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Yapı",
+    "Anlam",
+    "Örnek"
+   ],
+   "rows": [
+    [
+     "werden + isim/sıfat",
+     "olmak",
+     "Er wird Arzt."
+    ],
+    [
+     "werden + mastar",
+     "gelecek",
+     "Er wird kommen."
+    ],
+    [
+     "werden + Partizip II",
+     "edilgen",
+     "Er wird gefragt."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Ich will bald 30.",
+   "good": "Ich [[v|werde]] bald 30.",
+   "why": "will istemek demektir; olmak / gelecek için werden."
+  },
+  {
+   "t": "compare",
+   "bad": "Ich werde kommen morgen.",
+   "good": "Ich [[v|werde]] morgen [[e|kommen]].",
+   "why": "Mastar cümlenin sonunda durur."
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "Nächstes Jahr [[v|werde]] ich nach Österreich [[e|fahren]].",
+     "Gelecek yıl Avusturya'ya gideceğim."
+    ],
+    [
+     "Du [[v|wirst]] das schon [[e|schaffen]].",
+     "Bunu başaracaksın, merak etme."
+    ]
+   ]
+  }
+ ],
+ "id": "b1-13",
+ "exercises": [
+  {
+   "q": "Ich ___ dich anrufen. (Futur I)",
+   "opts": [
+    "wirst",
+    "werde",
+    "wird",
+    "werden"
+   ],
+   "a": 1,
+   "tr": "Seni arayacağım.",
+   "why": "ich için **werde**."
+  },
+  {
+   "q": "Du ___ das schon schaffen.",
+   "opts": [
+    "wirst",
+    "werde",
+    "wird",
+    "werdet"
+   ],
+   "a": 0,
+   "tr": "Bunu başaracaksın.",
+   "why": "du için **wirst**."
+  },
+  {
+   "q": "Es ___ morgen regnen.",
+   "opts": [
+    "wirst",
+    "werde",
+    "werdet",
+    "wird"
+   ],
+   "a": 3,
+   "tr": "Yarın yağmur yağacak.",
+   "why": "es için **wird**."
+  },
+  {
+   "q": "Wir ___ nach Österreich fahren.",
+   "opts": [
+    "wird",
+    "werdet",
+    "werden",
+    "wirst"
+   ],
+   "a": 2,
+   "tr": "Avusturya'ya gideceğiz.",
+   "why": "wir için **werden**."
+  },
+  {
+   "q": "Ihr ___ viel Spaß haben.",
+   "opts": [
+    "wird",
+    "werdet",
+    "wirst",
+    "werde"
+   ],
+   "a": 1,
+   "tr": "Çok eğleneceksiniz.",
+   "why": "ihr için **werdet**."
+  },
+  {
+   "q": "Die Kinder ___ später kommen.",
+   "opts": [
+    "werden",
+    "wird",
+    "werdet",
+    "wirst"
+   ],
+   "a": 0,
+   "tr": "Çocuklar sonra gelecek.",
+   "why": "Çoğul özne: **werden**."
+  },
+  {
+   "q": "Ich werde dir ___. (helfen)",
+   "opts": [
+    "geholfen",
+    "helfe",
+    "zu helfen",
+    "helfen"
+   ],
+   "a": 3,
+   "tr": "Sana yardım edeceğim.",
+   "why": "Futur I: werden + **mastar**."
+  },
+  {
+   "q": "Er wird wohl zu Hause ___. (sein)",
+   "opts": [
+    "ist",
+    "gewesen",
+    "sein",
+    "zu sein"
+   ],
+   "a": 2,
+   "tr": "Herhalde evdedir.",
+   "why": "wohl + Futur I ile şimdiki tahmin: **sein**."
+  },
+  {
+   "q": "Ich werde mehr Sport ___. (machen)",
+   "opts": [
+    "gemacht",
+    "machen",
+    "mache",
+    "zu machen"
+   ],
+   "a": 1,
+   "tr": "Daha çok spor yapacağım.",
+   "why": "Mastar sonda, **zu** almaz."
+  },
+  {
+   "q": "Sie wird morgen ihre Oma ___. (besuchen)",
+   "opts": [
+    "besuchen",
+    "besucht",
+    "besuche",
+    "zu besuchen"
+   ],
+   "a": 0,
+   "tr": "Yarın büyükannesini ziyaret edecek.",
+   "why": "wird + **mastar**."
+  },
+  {
+   "q": "Du wirst bald gut Deutsch ___. (sprechen)",
+   "opts": [
+    "gesprochen",
+    "sprichst",
+    "zu sprechen",
+    "sprechen"
+   ],
+   "a": 3,
+   "tr": "Yakında iyi Almanca konuşacaksın.",
+   "why": "wirst + **mastar** sonda."
+  },
+  {
+   "q": "Ich ___ bald 30. (yaşı dolacak)",
+   "opts": [
+    "will",
+    "bekomme",
+    "werde",
+    "wird"
+   ],
+   "a": 2,
+   "tr": "Yakında 30 olacağım.",
+   "why": "olmak için **werden**; will istemek demektir."
+  },
+  {
+   "q": "Mein Bruder ___ Arzt. (olmak, gelecekte)",
+   "opts": [
+    "werden",
+    "wird",
+    "werdet",
+    "wirst"
+   ],
+   "a": 1,
+   "tr": "Kardeşim doktor olacak.",
+   "why": "werden + isim: **olmak**."
+  },
+  {
+   "q": "Er wird ___. (gelecek: kommen)",
+   "opts": [
+    "kommen",
+    "gekommen",
+    "kommt",
+    "zu kommen"
+   ],
+   "a": 0,
+   "tr": "O gelecek.",
+   "why": "Gelecek: werden + **mastar**."
+  },
+  {
+   "q": "Morgen ___ ich ins Kino. (Präsens yeter; gehen)",
+   "opts": [
+    "gehst",
+    "geht",
+    "gegangen",
+    "gehe"
+   ],
+   "a": 3,
+   "tr": "Yarın sinemaya gidiyorum.",
+   "why": "Zaman belliyse **Präsens** yeter."
+  },
+  {
+   "q": "Das Wetter ___ morgen schön sein.",
+   "opts": [
+    "wirst",
+    "werden",
+    "wird",
+    "werdet"
+   ],
+   "a": 2,
+   "tr": "Yarın hava güzel olacak.",
+   "why": "das Wetter tekildir: **wird**."
+  },
+  {
+   "q": "Wo ist Ali? Er wird ___ noch im Büro sein. (herhalde)",
+   "opts": [
+    "viel",
+    "wohl",
+    "zu",
+    "sehr"
+   ],
+   "a": 1,
+   "tr": "Ali nerede? Herhalde hâlâ ofiste.",
+   "why": "**wohl** ile şimdiki tahmin."
+  },
+  {
+   "q": "Ich verspreche es: Ich ___ pünktlich kommen.",
+   "opts": [
+    "werde",
+    "wurde",
+    "wird",
+    "werden"
+   ],
+   "a": 0,
+   "tr": "Söz veriyorum, vaktinde geleceğim.",
+   "why": "Söz verirken **werden** + mastar."
+  },
+  {
+   "q": "Ihr werdet die Prüfung ___. (bestehen)",
+   "opts": [
+    "bestanden",
+    "besteht",
+    "zu bestehen",
+    "bestehen"
+   ],
+   "a": 3,
+   "tr": "Sınavı geçeceksiniz.",
+   "why": "werdet + **mastar**."
+  },
+  {
+   "q": "Nächstes Jahr wird meine Schwester in Wien ___. (studieren)",
+   "opts": [
+    "studiert",
+    "studierst",
+    "studieren",
+    "zu studieren"
+   ],
+   "a": 2,
+   "tr": "Kız kardeşim gelecek yıl Viyana'da okuyacak.",
+   "why": "Futur I'de mastar **sonda** durur."
+  }
+ ]
 }

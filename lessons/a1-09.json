@@ -1,18 +1,431 @@
-{"title":"Imperativ","level":"A1","summary":"Emir cümlesinde fiil başa gelir; kime söylendiğine göre üç biçim vardır.",
-"blocks":[
-{"t": "key", "items": ["**du**: yalnız kök → [[v|Komm]]!", "**ihr**: fiil + -t → [[v|Kommt]]!", "**Sie**: fiil + Sie → [[v|Kommen Sie]]!"]},
-{"t": "h", "text": "Üç biçim"},
-{"t": "table", "head": ["Mastar", "du", "ihr", "Sie"], "rows": [["kommen", "[[v|Komm]]!", "[[v|Kommt]]!", "[[v|Kommen]] [[s|Sie]]!"], ["warten", "[[v|Warte]]!", "[[v|Wartet]]!", "[[v|Warten]] [[s|Sie]]!"], ["nehmen", "[[v|Nimm]]!", "[[v|Nehmt]]!", "[[v|Nehmen]] [[s|Sie]]!"], ["fahren", "[[v|Fahr]]!", "[[v|Fahrt]]!", "[[v|Fahren]] [[s|Sie]]!"], ["aufstehen", "[[v|Steh]] [[e|auf]]!", "[[v|Steht]] [[e|auf]]!", "[[v|Stehen]] [[s|Sie]] [[e|auf]]!"]]},
-{"t": "formula", "label": "du biçimi nasıl yapılır?", "parts": [["du kommst", "x"], ["du ve -st sil", "e"], ["Komm!", "v"]], "ex": ["[[v|Komm]] bitte her!", "Lütfen buraya gel!"]},
-{"t": "img", "desc": "Sınıfta üç sahne: öğretmen tek öğrenciye 'Komm!', iki öğrenciye 'Kommt!', takım elbiseli bir yetişkine 'Kommen Sie!' diyor."},
-{"t": "h", "text": "Dikkat edilecekler"},
-{"t": "table", "head": ["Kural", "du emri", "Türkçe"], "rows": [["e → i / ie değişimi **kalır**", "[[v|Lies]]! [[v|Gib]] mir das!", "Oku! Onu bana ver!"], ["a → ä değişimi **olmaz**", "[[v|Schlaf]] gut!", "İyi uyu!"], ["kök -t, -d: -e gelir", "[[v|Arbeite]]!", "Çalış!"]]},
-{"t": "table", "head": ["Kime", "sein", "haben"], "rows": [["du", "[[v|Sei]] ruhig!", "[[v|Hab]] keine Angst!"], ["ihr", "[[v|Seid]] ruhig!", "[[v|Habt]] keine Angst!"], ["Sie", "[[v|Seien]] Sie ruhig!", "[[v|Haben]] Sie keine Angst!"]], "caption": "sein ve haben"},
-{"t": "tip", "text": "**bitte** ve **mal** emri yumuşatır: [[v|Warte]] **bitte** kurz! (Lütfen biraz bekle!)"},
-{"t": "h", "text": "Günlük emirler"},
-{"t": "ex", "items": [["[[v|Mach]] die Tür [[e|zu]]!", "Kapıyı kapat!"], ["[[v|Öffnet]] die Bücher!", "Kitapları açın!"], ["[[v|Sprechen]] Sie bitte langsam!", "Lütfen yavaş konuşun!"]]},
-{"t": "h", "text": "Sık yapılan hata"},
-{"t": "compare", "bad": "Du komm hier!", "good": "[[v|Komm]] her!", "why": "du emrinde du söylenmez."},
-{"t": "compare", "bad": "Nehm den Bus!", "good": "[[v|Nimm]] den Bus!", "why": "nehmen: e → i değişimi emirde de kalır."},
-{"t": "compare", "bad": "Kommen bitte!", "good": "[[v|Kommen]] Sie bitte!", "why": "Sie biçiminde Sie mutlaka söylenir."}
-]}
+{
+ "title": "Imperativ",
+ "level": "A1",
+ "summary": "Emir cümlesinde fiil başa gelir; kime söylendiğine göre üç biçim vardır.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "**du**: yalnız kök → [[v|Komm]]!",
+    "**ihr**: fiil + -t → [[v|Kommt]]!",
+    "**Sie**: fiil + Sie → [[v|Kommen Sie]]!"
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Üç biçim"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Mastar",
+    "du",
+    "ihr",
+    "Sie"
+   ],
+   "rows": [
+    [
+     "kommen",
+     "[[v|Komm]]!",
+     "[[v|Kommt]]!",
+     "[[v|Kommen]] [[s|Sie]]!"
+    ],
+    [
+     "warten",
+     "[[v|Warte]]!",
+     "[[v|Wartet]]!",
+     "[[v|Warten]] [[s|Sie]]!"
+    ],
+    [
+     "nehmen",
+     "[[v|Nimm]]!",
+     "[[v|Nehmt]]!",
+     "[[v|Nehmen]] [[s|Sie]]!"
+    ],
+    [
+     "fahren",
+     "[[v|Fahr]]!",
+     "[[v|Fahrt]]!",
+     "[[v|Fahren]] [[s|Sie]]!"
+    ],
+    [
+     "aufstehen",
+     "[[v|Steh]] [[e|auf]]!",
+     "[[v|Steht]] [[e|auf]]!",
+     "[[v|Stehen]] [[s|Sie]] [[e|auf]]!"
+    ]
+   ]
+  },
+  {
+   "t": "formula",
+   "label": "du biçimi nasıl yapılır?",
+   "parts": [
+    [
+     "du kommst",
+     "x"
+    ],
+    [
+     "du ve -st sil",
+     "e"
+    ],
+    [
+     "Komm!",
+     "v"
+    ]
+   ],
+   "ex": [
+    "[[v|Komm]] bitte her!",
+    "Lütfen buraya gel!"
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "Sınıfta üç sahne: öğretmen tek öğrenciye 'Komm!', iki öğrenciye 'Kommt!', takım elbiseli bir yetişkine 'Kommen Sie!' diyor."
+  },
+  {
+   "t": "h",
+   "text": "Dikkat edilecekler"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Kural",
+    "du emri",
+    "Türkçe"
+   ],
+   "rows": [
+    [
+     "e → i / ie değişimi **kalır**",
+     "[[v|Lies]]! [[v|Gib]] mir das!",
+     "Oku! Onu bana ver!"
+    ],
+    [
+     "a → ä değişimi **olmaz**",
+     "[[v|Schlaf]] gut!",
+     "İyi uyu!"
+    ],
+    [
+     "kök -t, -d: -e gelir",
+     "[[v|Arbeite]]!",
+     "Çalış!"
+    ]
+   ]
+  },
+  {
+   "t": "table",
+   "head": [
+    "Kime",
+    "sein",
+    "haben"
+   ],
+   "rows": [
+    [
+     "du",
+     "[[v|Sei]] ruhig!",
+     "[[v|Hab]] keine Angst!"
+    ],
+    [
+     "ihr",
+     "[[v|Seid]] ruhig!",
+     "[[v|Habt]] keine Angst!"
+    ],
+    [
+     "Sie",
+     "[[v|Seien]] Sie ruhig!",
+     "[[v|Haben]] Sie keine Angst!"
+    ]
+   ],
+   "caption": "sein ve haben"
+  },
+  {
+   "t": "tip",
+   "text": "**bitte** ve **mal** emri yumuşatır: [[v|Warte]] **bitte** kurz! (Lütfen biraz bekle!)"
+  },
+  {
+   "t": "h",
+   "text": "Günlük emirler"
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "[[v|Mach]] die Tür [[e|zu]]!",
+     "Kapıyı kapat!"
+    ],
+    [
+     "[[v|Öffnet]] die Bücher!",
+     "Kitapları açın!"
+    ],
+    [
+     "[[v|Sprechen]] Sie bitte langsam!",
+     "Lütfen yavaş konuşun!"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Du komm hier!",
+   "good": "[[v|Komm]] her!",
+   "why": "du emrinde du söylenmez."
+  },
+  {
+   "t": "compare",
+   "bad": "Nehm den Bus!",
+   "good": "[[v|Nimm]] den Bus!",
+   "why": "nehmen: e → i değişimi emirde de kalır."
+  },
+  {
+   "t": "compare",
+   "bad": "Kommen bitte!",
+   "good": "[[v|Kommen]] Sie bitte!",
+   "why": "Sie biçiminde Sie mutlaka söylenir."
+  }
+ ],
+ "id": "a1-09",
+ "exercises": [
+  {
+   "q": "Ali, ___ bitte her! (kommen)",
+   "opts": [
+    "kommst",
+    "kommt",
+    "komm",
+    "kommen"
+   ],
+   "a": 2,
+   "tr": "Ali, lütfen buraya gel!",
+   "why": "du emri yalnız köktür."
+  },
+  {
+   "q": "Kinder, ___ her! (kommen)",
+   "opts": [
+    "kommst",
+    "kommen",
+    "komm",
+    "kommt"
+   ],
+   "a": 3,
+   "tr": "Çocuklar, buraya gelin!",
+   "why": "ihr emri fiil + **-t**."
+  },
+  {
+   "q": "Herr Kaya, ___ bitte! (kommen)",
+   "opts": [
+    "komm Sie",
+    "kommen Sie",
+    "Sie kommt",
+    "kommt Sie"
+   ],
+   "a": 1,
+   "tr": "Kaya Bey, lütfen gelin!",
+   "why": "Sie emri: fiil + **Sie**."
+  },
+  {
+   "q": "Ayşe, ___ mir das Buch! (geben)",
+   "opts": [
+    "gibst",
+    "gebt",
+    "geb",
+    "gib"
+   ],
+   "a": 3,
+   "tr": "Ayşe, bana kitabı ver!",
+   "why": "e → i değişimi du emrinde kalır."
+  },
+  {
+   "q": "Ali, ___ den Bus! (nehmen)",
+   "opts": [
+    "nimm",
+    "nimmst",
+    "nehm",
+    "nehmt"
+   ],
+   "a": 0,
+   "tr": "Ali, otobüse bin!",
+   "why": "nehmen: du emri **nimm**."
+  },
+  {
+   "q": "Ece, ___ den Text! (lesen)",
+   "opts": [
+    "les",
+    "liest",
+    "lies",
+    "lest"
+   ],
+   "a": 2,
+   "tr": "Ece, metni oku!",
+   "why": "e → ie değişimi emirde kalır."
+  },
+  {
+   "q": "Tom, ___ gut! (schlafen)",
+   "opts": [
+    "schlaf",
+    "schläfst",
+    "schläf",
+    "schlaft"
+   ],
+   "a": 0,
+   "tr": "Tom, iyi uykular!",
+   "why": "a → ä değişimi emirde olmaz."
+  },
+  {
+   "q": "Ali, ___ kurz! (warten)",
+   "opts": [
+    "warten",
+    "wartest",
+    "warte",
+    "wartet"
+   ],
+   "a": 2,
+   "tr": "Ali, biraz bekle!",
+   "why": "Kök -t ile bitince **-e** eklenir."
+  },
+  {
+   "q": "Lisa, ___ bitte nicht so schnell! (fahren)",
+   "opts": [
+    "fährt",
+    "fahr",
+    "fährst",
+    "fahrt"
+   ],
+   "a": 1,
+   "tr": "Lisa, lütfen bu kadar hızlı sürme!",
+   "why": "fahren: du emrinde umlaut yok."
+  },
+  {
+   "q": "Kinder, ___ die Bücher! (öffnen)",
+   "opts": [
+    "öffne",
+    "öffnest",
+    "öffnen",
+    "öffnet"
+   ],
+   "a": 3,
+   "tr": "Çocuklar, kitapları açın!",
+   "why": "ihr emri **-et / -t** alır."
+  },
+  {
+   "q": "Frau Demir, ___ langsam! (sprechen)",
+   "opts": [
+    "Sie spricht",
+    "sprechen Sie",
+    "sprich Sie",
+    "sprecht Sie"
+   ],
+   "a": 1,
+   "tr": "Demir Hanım, yavaş konuşun!",
+   "why": "Sie biçiminde Sie mutlaka söylenir."
+  },
+  {
+   "q": "Ali, ___ ruhig! (sein)",
+   "opts": [
+    "seien",
+    "seid",
+    "bist",
+    "sei"
+   ],
+   "a": 3,
+   "tr": "Ali, sakin ol!",
+   "why": "sein: du emri **sei**."
+  },
+  {
+   "q": "Kinder, ___ ruhig! (sein)",
+   "opts": [
+    "seid",
+    "sei",
+    "sind",
+    "seien"
+   ],
+   "a": 0,
+   "tr": "Çocuklar, sessiz olun!",
+   "why": "sein: ihr emri **seid**."
+  },
+  {
+   "q": "___ Sie bitte ruhig! (sein)",
+   "opts": [
+    "Seid",
+    "Sei",
+    "Seien",
+    "Seit"
+   ],
+   "a": 2,
+   "tr": "Lütfen sakin olun!",
+   "why": "sein: Sie emri **Seien Sie**."
+  },
+  {
+   "q": "Ece, ___ keine Angst! (haben)",
+   "opts": [
+    "habt",
+    "hab",
+    "hast",
+    "haben"
+   ],
+   "a": 1,
+   "tr": "Ece, korkma!",
+   "why": "haben: du emri **hab**."
+  },
+  {
+   "q": "Ali, mach die Tür ___! (zumachen)",
+   "opts": [
+    "zum",
+    "zu",
+    "zumachen",
+    "zumache"
+   ],
+   "a": 1,
+   "tr": "Ali, kapıyı kapat!",
+   "why": "Ayrılabilen ön ek sona gider."
+  },
+  {
+   "q": "Ayşe, ___ auf! (aufstehen)",
+   "opts": [
+    "steh",
+    "stehst",
+    "aufsteh",
+    "steht"
+   ],
+   "a": 0,
+   "tr": "Ayşe, kalk!",
+   "why": "du emri kök, ön ek sonda: **Steh auf!**"
+  },
+  {
+   "q": "Kinder, ___ auf! (aufstehen)",
+   "opts": [
+    "steht",
+    "stehst",
+    "aufsteht",
+    "steh"
+   ],
+   "a": 0,
+   "tr": "Çocuklar, kalkın!",
+   "why": "ihr emri: **Steht auf!**"
+  },
+  {
+   "q": "Freunde, ___ den Bus! (nehmen)",
+   "opts": [
+    "nehmst",
+    "nimm",
+    "nimmt",
+    "nehmt"
+   ],
+   "a": 3,
+   "tr": "Arkadaşlar, otobüse binin!",
+   "why": "ihr emrinde kök değişmez."
+  },
+  {
+   "q": "Deniz, ___ nicht so viel! (arbeiten)",
+   "opts": [
+    "arbeitet",
+    "arbeitest",
+    "arbeite",
+    "arbeiten"
+   ],
+   "a": 2,
+   "tr": "Deniz, o kadar çok çalışma!",
+   "why": "Kök -t ile bitince du emri **arbeite**."
+  }
+ ]
+}

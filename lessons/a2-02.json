@@ -188,5 +188,248 @@
    "t": "tip",
    "text": "Fiili tek başına değil, kişiyle ezberle: **jemandem helfen** (birine yardım etmek). jemandem = Dativ, jemanden = Akkusativ."
   }
+ ],
+ "id": "a2-02",
+ "exercises": [
+  {
+   "q": "Ich helfe ___. (du)",
+   "opts": [
+    "dir",
+    "du",
+    "dich",
+    "dein"
+   ],
+   "a": 0,
+   "tr": "Sana yardım ediyorum.",
+   "why": "helfen Dativ ister: **dir**."
+  },
+  {
+   "q": "Wir danken ___. (Sie)",
+   "opts": [
+    "Sie",
+    "Ihnen",
+    "Ihre",
+    "Ihr"
+   ],
+   "a": 1,
+   "tr": "Size teşekkür ederiz.",
+   "why": "danken Dativ ister: **Ihnen**."
+  },
+  {
+   "q": "Das Buch gehört ___ Bruder. (mein)",
+   "opts": [
+    "meine",
+    "meinen",
+    "mein",
+    "meinem"
+   ],
+   "a": 3,
+   "tr": "Kitap erkek kardeşime ait.",
+   "why": "gehören Dativ ister; eril: **meinem**."
+  },
+  {
+   "q": "Er antwortet ___ nicht. (ich)",
+   "opts": [
+    "ich",
+    "mir",
+    "mein",
+    "mich"
+   ],
+   "a": 1,
+   "tr": "Bana cevap vermiyor.",
+   "why": "antworten Dativ ister: **mir**."
+  },
+  {
+   "q": "Ich helfe ___ Mann. (der Mann)",
+   "opts": [
+    "der",
+    "dem",
+    "den",
+    "das"
+   ],
+   "a": 1,
+   "tr": "Adama yardım ediyorum.",
+   "why": "helfen Dativ ister; der → **dem**."
+  },
+  {
+   "q": "Die Suppe ___ uns gut. (schmecken)",
+   "opts": [
+    "schmecke",
+    "schmecken",
+    "schmeckst",
+    "schmeckt"
+   ],
+   "a": 3,
+   "tr": "Çorbanın tadı bize güzel geliyor.",
+   "why": "Fiil özneye göre çekilir: die Suppe **schmeckt**."
+  },
+  {
+   "q": "Die Schuhe ___ mir. (gefallen)",
+   "opts": [
+    "gefallen",
+    "gefällt",
+    "gefalle",
+    "gefällst"
+   ],
+   "a": 0,
+   "tr": "Ayakkabıları beğeniyorum.",
+   "why": "Özne çoğul: die Schuhe **gefallen**."
+  },
+  {
+   "q": "Die Stadt ___ ihm sehr. (gefallen)",
+   "opts": [
+    "gefällt",
+    "gefallen",
+    "gefälle",
+    "gefallt"
+   ],
+   "a": 0,
+   "tr": "Şehir çok hoşuna gidiyor.",
+   "why": "Tekil özne: **gefällt**."
+  },
+  {
+   "q": "Wie geht es ___? (du)",
+   "opts": [
+    "du",
+    "dich",
+    "dein",
+    "dir"
+   ],
+   "a": 3,
+   "tr": "Nasılsın?",
+   "why": "Wie geht es kalıbı Dativ ister: **dir**."
+  },
+  {
+   "q": "Ich gratuliere ___ zum Geburtstag! (er)",
+   "opts": [
+    "ihn",
+    "ihm",
+    "er",
+    "sein"
+   ],
+   "a": 1,
+   "tr": "Onun doğum gününü kutluyorum.",
+   "why": "gratulieren Dativ ister: **ihm**."
+  },
+  {
+   "q": "Die Hose passt ___ nicht. (ich)",
+   "opts": [
+    "meine",
+    "mich",
+    "ich",
+    "mir"
+   ],
+   "a": 3,
+   "tr": "Pantolon bana olmuyor.",
+   "why": "passen Dativ ister: **mir**."
+  },
+  {
+   "q": "Das Auto gehört ___ Nachbarin. (die)",
+   "opts": [
+    "der",
+    "den",
+    "die",
+    "dem"
+   ],
+   "a": 0,
+   "tr": "Araba komşu kadına ait.",
+   "why": "gehören Dativ ister; dişil: **der**."
+  },
+  {
+   "q": "Hör ___ bitte zu! (ich)",
+   "opts": [
+    "mein",
+    "mich",
+    "mir",
+    "ich"
+   ],
+   "a": 2,
+   "tr": "Lütfen beni dinle!",
+   "why": "zuhören Dativ ister: **mir**."
+  },
+  {
+   "q": "Mein Kopf tut ___ weh. (ich)",
+   "opts": [
+    "ich",
+    "meine",
+    "mir",
+    "mein"
+   ],
+   "a": 2,
+   "tr": "Başım ağrıyor.",
+   "why": "wehtun ile kişi Dativ olur: **mir**."
+  },
+  {
+   "q": "Du fehlst ___ sehr. (wir)",
+   "opts": [
+    "wir",
+    "unser",
+    "uns",
+    "unsere"
+   ],
+   "a": 2,
+   "tr": "Seni çok özlüyoruz.",
+   "why": "fehlen ile özleyen kişi Dativ: **uns**."
+  },
+  {
+   "q": "Der Film hat ___ gut gefallen. (sie, çoğul)",
+   "opts": [
+    "sie",
+    "ihrer",
+    "ihnen",
+    "ihre"
+   ],
+   "a": 2,
+   "tr": "Film onların çok hoşuna gitti.",
+   "why": "gefallen Dativ ister: **ihnen**."
+  },
+  {
+   "q": "Die Kinder helfen ___ Mutter. (die)",
+   "opts": [
+    "der",
+    "den",
+    "die",
+    "dem"
+   ],
+   "a": 0,
+   "tr": "Çocuklar anneye yardım ediyor.",
+   "why": "helfen Dativ ister: **der** Mutter."
+  },
+  {
+   "q": "___ gefällt das Kleid? (hangi kişiye)",
+   "opts": [
+    "Wer",
+    "Wen",
+    "Wessen",
+    "Wem"
+   ],
+   "a": 3,
+   "tr": "Elbise kimin hoşuna gidiyor?",
+   "why": "gefallen kişiyi Dativ ister: **Wem**."
+  },
+  {
+   "q": "Ich glaube ___ Kindern. (die, çoğul)",
+   "opts": [
+    "den",
+    "die",
+    "dem",
+    "der"
+   ],
+   "a": 0,
+   "tr": "Çocuklara inanıyorum.",
+   "why": "glauben Dativ ister; çoğul: **den**."
+  },
+  {
+   "q": "Schmeckt ___ die Pizza? (ihr)",
+   "opts": [
+    "euch",
+    "euer",
+    "eure",
+    "dich"
+   ],
+   "a": 0,
+   "tr": "Pizzayı beğendiniz mi?",
+   "why": "schmecken kişiyi Dativ ister: **euch**."
+  }
  ]
 }

@@ -1,168 +1,411 @@
 {
-"title": "Genitiv und Präpositionen mit Genitiv",
-"level": "B1",
-"summary": "Genitiv aitlik bildirir ve bazı edatlardan sonra gelir.",
-"blocks": [
-{
-"t": "key",
-"items": [
-"**Kimin / neyin?** → Genitiv",
-"Eril ve nötr: **des** + isim **-(e)s**; dişil ve çoğul: **der**",
-"**wegen, trotz, während, statt** + Genitiv"
-]
-},
-{
-"t": "table",
-"head": [
-"",
-"[[der|eril]]",
-"[[die|dişil]]",
-"[[das|nötr]]",
-"çoğul"
-],
-"rows": [
-[
-"belirli",
-"des Mann[[e|es]]",
-"der Frau",
-"des Kind[[e|es]]",
-"der Kinder"
-],
-[
-"belirsiz",
-"eines Mann[[e|es]]",
-"einer Frau",
-"eines Kind[[e|es]]",
-"—"
-]
-]
-},
-{
-"t": "formula",
-"label": "Sıra: sahip olunan önce",
-"parts": [
-[
-"İsim",
-"x"
-],
-[
-"des / der",
-"e"
-],
-[
-"sahip",
-"x"
-]
-],
-"ex": [
-"das Auto [[e|des]] Vaters",
-"babanın arabası"
-]
-},
-{
-"t": "img",
-"desc": "Bir araba ve yanında baba; araba üstünde 'das Auto', babanın üstünde 'des Vaters', ikisini bağlayan ok."
-},
-{
-"t": "h",
-"text": "-s mi, -es mi?"
-},
-{
-"t": "table",
-"head": [
-"İsim",
-"Genitiv"
-],
-"rows": [
-[
-"tek heceli (Kind)",
-"des Kind[[e|es]]"
-],
-[
-"-s, -ß, -z ile biten (Haus)",
-"des Haus[[e|es]]"
-],
-[
-"çok heceli (Lehrer)",
-"des Lehrer[[e|s]]"
-],
-[
-"özel isim",
-"Annas Buch"
-]
-]
-},
-{
-"t": "h",
-"text": "Genitiv isteyen edatlar"
-},
-{
-"t": "table",
-"head": [
-"Edat",
-"Türkçe",
-"Örnek"
-],
-"rows": [
-[
-"wegen",
-"yüzünden",
-"wegen [[e|des]] Regens"
-],
-[
-"trotz",
-"-e rağmen",
-"trotz [[e|der]] Kälte"
-],
-[
-"während",
-"sırasında",
-"während [[e|des]] Unterrichts"
-],
-[
-"statt",
-"yerine",
-"statt [[e|eines]] Briefes"
-],
-[
-"innerhalb",
-"içinde (süre)",
-"innerhalb [[e|einer]] Woche"
-]
-]
-},
-{
-"t": "tip",
-"text": "Konuşmada sık sık **von + Dativ** duyarsın: **das Auto von meinem Vater**."
-},
-{
-"t": "h",
-"text": "Sık yapılan hata"
-},
-{
-"t": "compare",
-"bad": "Das ist das Haus des Mann.",
-"good": "Das ist das Haus des Mann[[e|es]].",
-"why": "Eril ve nötr isim de ek alır."
-},
-{
-"t": "compare",
-"bad": "Der Vater Auto ist neu.",
-"good": "Das Auto [[e|des]] Vaters ist neu.",
-"why": "Türkçe sıra Almancaya taşınmaz."
-},
-{
-"t": "ex",
-"items": [
-[
-"Trotz [[e|des]] Regens gehen wir spazieren.",
-"Yağmura rağmen yürüyüşe çıkıyoruz."
-],
-[
-"Das ist die Tasche [[e|meiner]] Schwester.",
-"Bu kız kardeşimin çantası."
-]
-]
-}
-]
+ "title": "Genitiv und Präpositionen mit Genitiv",
+ "level": "B1",
+ "summary": "Genitiv aitlik bildirir ve bazı edatlardan sonra gelir.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "**Kimin / neyin?** → Genitiv",
+    "Eril ve nötr: **des** + isim **-(e)s**; dişil ve çoğul: **der**",
+    "**wegen, trotz, während, statt** + Genitiv"
+   ]
+  },
+  {
+   "t": "table",
+   "head": [
+    "",
+    "[[der|eril]]",
+    "[[die|dişil]]",
+    "[[das|nötr]]",
+    "çoğul"
+   ],
+   "rows": [
+    [
+     "belirli",
+     "des Mann[[e|es]]",
+     "der Frau",
+     "des Kind[[e|es]]",
+     "der Kinder"
+    ],
+    [
+     "belirsiz",
+     "eines Mann[[e|es]]",
+     "einer Frau",
+     "eines Kind[[e|es]]",
+     "—"
+    ]
+   ]
+  },
+  {
+   "t": "formula",
+   "label": "Sıra: sahip olunan önce",
+   "parts": [
+    [
+     "İsim",
+     "x"
+    ],
+    [
+     "des / der",
+     "e"
+    ],
+    [
+     "sahip",
+     "x"
+    ]
+   ],
+   "ex": [
+    "das Auto [[e|des]] Vaters",
+    "babanın arabası"
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "Bir araba ve yanında baba; araba üstünde 'das Auto', babanın üstünde 'des Vaters', ikisini bağlayan ok."
+  },
+  {
+   "t": "h",
+   "text": "-s mi, -es mi?"
+  },
+  {
+   "t": "table",
+   "head": [
+    "İsim",
+    "Genitiv"
+   ],
+   "rows": [
+    [
+     "tek heceli (Kind)",
+     "des Kind[[e|es]]"
+    ],
+    [
+     "-s, -ß, -z ile biten (Haus)",
+     "des Haus[[e|es]]"
+    ],
+    [
+     "çok heceli (Lehrer)",
+     "des Lehrer[[e|s]]"
+    ],
+    [
+     "özel isim",
+     "Annas Buch"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Genitiv isteyen edatlar"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Edat",
+    "Türkçe",
+    "Örnek"
+   ],
+   "rows": [
+    [
+     "wegen",
+     "yüzünden",
+     "wegen [[e|des]] Regens"
+    ],
+    [
+     "trotz",
+     "-e rağmen",
+     "trotz [[e|der]] Kälte"
+    ],
+    [
+     "während",
+     "sırasında",
+     "während [[e|des]] Unterrichts"
+    ],
+    [
+     "statt",
+     "yerine",
+     "statt [[e|eines]] Briefes"
+    ],
+    [
+     "innerhalb",
+     "içinde (süre)",
+     "innerhalb [[e|einer]] Woche"
+    ]
+   ]
+  },
+  {
+   "t": "tip",
+   "text": "Konuşmada sık sık **von + Dativ** duyarsın: **das Auto von meinem Vater**."
+  },
+  {
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Das ist das Haus des Mann.",
+   "good": "Das ist das Haus des Mann[[e|es]].",
+   "why": "Eril ve nötr isim de ek alır."
+  },
+  {
+   "t": "compare",
+   "bad": "Der Vater Auto ist neu.",
+   "good": "Das Auto [[e|des]] Vaters ist neu.",
+   "why": "Türkçe sıra Almancaya taşınmaz."
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "Trotz [[e|des]] Regens gehen wir spazieren.",
+     "Yağmura rağmen yürüyüşe çıkıyoruz."
+    ],
+    [
+     "Das ist die Tasche [[e|meiner]] Schwester.",
+     "Bu kız kardeşimin çantası."
+    ]
+   ]
+  }
+ ],
+ "id": "b1-09",
+ "exercises": [
+  {
+   "q": "Das ist das Auto ___ Vaters.",
+   "opts": [
+    "der",
+    "des",
+    "dem",
+    "den"
+   ],
+   "a": 1,
+   "tr": "Bu babanın arabası.",
+   "why": "Eril Genitiv: **des** + -s."
+  },
+  {
+   "q": "Das ist die Tasche ___ Frau.",
+   "opts": [
+    "der",
+    "des",
+    "die",
+    "den"
+   ],
+   "a": 0,
+   "tr": "Bu kadının çantası.",
+   "why": "Dişil Genitiv: **der**."
+  },
+  {
+   "q": "Die Farbe ___ Autos ist schön.",
+   "opts": [
+    "der",
+    "den",
+    "das",
+    "des"
+   ],
+   "a": 3,
+   "tr": "Arabanın rengi güzel.",
+   "why": "Nötr Genitiv: **des** + -s."
+  },
+  {
+   "q": "Die Spielsachen ___ Kinder sind neu. (çoğul)",
+   "opts": [
+    "des",
+    "den",
+    "der",
+    "die"
+   ],
+   "a": 2,
+   "tr": "Çocukların oyuncakları yeni.",
+   "why": "Çoğul Genitiv: **der**."
+  },
+  {
+   "q": "Das ist das Haus des ___. (Mann)",
+   "opts": [
+    "Mann",
+    "Mannes",
+    "Manne",
+    "Mannen"
+   ],
+   "a": 1,
+   "tr": "Bu adamın evi.",
+   "why": "Tek heceli eril isim **-es** alır."
+  },
+  {
+   "q": "Das Zimmer des ___ ist groß. (Kind)",
+   "opts": [
+    "Kindes",
+    "Kind",
+    "Kinde",
+    "Kinden"
+   ],
+   "a": 0,
+   "tr": "Çocuğun odası büyük.",
+   "why": "Tek heceli nötr isim **-es** alır."
+  },
+  {
+   "q": "Das Dach des ___ ist rot. (Haus)",
+   "opts": [
+    "Haus",
+    "Hauss",
+    "Hausen",
+    "Hauses"
+   ],
+   "a": 3,
+   "tr": "Evin çatısı kırmızı.",
+   "why": "-s ile biten isim **-es** alır."
+  },
+  {
+   "q": "Das Büro des ___ ist oben. (Lehrer)",
+   "opts": [
+    "Lehrer",
+    "Lehreres",
+    "Lehrers",
+    "Lehrern"
+   ],
+   "a": 2,
+   "tr": "Öğretmenin odası yukarıda.",
+   "why": "Çok heceli eril isim **-s** alır."
+  },
+  {
+   "q": "Das ist die Tasche ___ Schwester. (mein)",
+   "opts": [
+    "meines",
+    "meiner",
+    "meinem",
+    "meine"
+   ],
+   "a": 1,
+   "tr": "Bu kız kardeşimin çantası.",
+   "why": "Dişil Genitiv: **meiner**."
+  },
+  {
+   "q": "Der Name ___ Bruders ist Can. (mein)",
+   "opts": [
+    "meines",
+    "meiner",
+    "meinem",
+    "meinen"
+   ],
+   "a": 0,
+   "tr": "Erkek kardeşimin adı Can.",
+   "why": "Eril Genitiv: **meines** + -s."
+  },
+  {
+   "q": "Das ist das Auto ___ Freundes. (ein)",
+   "opts": [
+    "einer",
+    "einem",
+    "einen",
+    "eines"
+   ],
+   "a": 3,
+   "tr": "Bu bir arkadaşın arabası.",
+   "why": "Eril belirsiz Genitiv: **eines**."
+  },
+  {
+   "q": "Wegen ___ Regens bleiben wir zu Hause.",
+   "opts": [
+    "der",
+    "die",
+    "des",
+    "das"
+   ],
+   "a": 2,
+   "tr": "Yağmur yüzünden evde kalıyoruz.",
+   "why": "wegen + Genitiv; eril: **des**."
+  },
+  {
+   "q": "Trotz ___ Kälte geht er spazieren.",
+   "opts": [
+    "des",
+    "der",
+    "die",
+    "das"
+   ],
+   "a": 1,
+   "tr": "Soğuğa rağmen yürüyüşe çıkıyor.",
+   "why": "trotz + Genitiv; die Kälte: **der**."
+  },
+  {
+   "q": "Während ___ Unterrichts darf man nicht telefonieren.",
+   "opts": [
+    "des",
+    "der",
+    "die",
+    "das"
+   ],
+   "a": 0,
+   "tr": "Ders sırasında telefonla konuşulmaz.",
+   "why": "während + eril Genitiv: **des**."
+  },
+  {
+   "q": "Statt ___ Briefes schreibt er eine E-Mail. (ein)",
+   "opts": [
+    "einer",
+    "einem",
+    "einen",
+    "eines"
+   ],
+   "a": 3,
+   "tr": "Mektup yerine e-posta yazıyor.",
+   "why": "statt + eril Genitiv: **eines**."
+  },
+  {
+   "q": "Innerhalb ___ Woche bekommen Sie eine Antwort. (ein)",
+   "opts": [
+    "eines",
+    "einem",
+    "einer",
+    "einen"
+   ],
+   "a": 2,
+   "tr": "Bir hafta içinde cevap alacaksınız.",
+   "why": "innerhalb + dişil Genitiv: **einer**."
+  },
+  {
+   "q": "___ des Regens gehen wir spazieren. (-e rağmen)",
+   "opts": [
+    "Wegen",
+    "Trotz",
+    "Während",
+    "Statt"
+   ],
+   "a": 1,
+   "tr": "Yağmura rağmen yürüyüşe çıkıyoruz.",
+   "why": "-e rağmen anlamı **trotz** ile verilir."
+  },
+  {
+   "q": "___ der Ferien arbeite ich im Café. (sırasında)",
+   "opts": [
+    "Während",
+    "Trotz",
+    "Statt",
+    "Wegen"
+   ],
+   "a": 0,
+   "tr": "Tatil sırasında kafede çalışıyorum.",
+   "why": "sırasında: **während**."
+  },
+  {
+   "q": "___ der Krankheit kann sie nicht kommen. (yüzünden)",
+   "opts": [
+    "Trotz",
+    "Statt",
+    "Während",
+    "Wegen"
+   ],
+   "a": 3,
+   "tr": "Hastalık yüzünden gelemiyor.",
+   "why": "yüzünden: **wegen**."
+  },
+  {
+   "q": "Das ist ___ Buch. (Anna'nın kitabı)",
+   "opts": [
+    "Anna",
+    "Annaes",
+    "Annas",
+    "der Annas"
+   ],
+   "a": 2,
+   "tr": "Bu Anna'nın kitabı.",
+   "why": "Özel isim **-s** alır ve öne gelir."
+  }
+ ]
 }

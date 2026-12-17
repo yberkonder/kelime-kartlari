@@ -1,17 +1,463 @@
-{"title":"Unregelmäßige Verben im Präsens","level":"A1","summary":"Bazı fiillerde du ve er/sie/es biçiminde kökteki sesli harf değişir.",
-"blocks":[
-{"t": "key", "items": ["Değişim yalnız [[s|du]] ve [[s|er / sie / es]] biçiminde olur", "Üç kalıp: [[e|a → ä]], [[e|e → i]], [[e|e → ie]]", "**sein** ve **haben** ayrıca ezberlenir"]},
-{"t": "h", "text": "Sesli harf değişimi"},
-{"t": "table", "head": ["Kalıp", "Mastar", "ich", "du", "er / sie / es"], "rows": [["a → ä", "fahren", "fahre", "f[[e|ä]]hrst", "f[[e|ä]]hrt"], ["a → ä", "schlafen", "schlafe", "schl[[e|ä]]fst", "schl[[e|ä]]ft"], ["au → äu", "laufen", "laufe", "l[[e|äu]]fst", "l[[e|äu]]ft"], ["e → i", "sprechen", "spreche", "spr[[e|i]]chst", "spr[[e|i]]cht"], ["e → i", "essen", "esse", "[[e|i]]sst", "[[e|i]]sst"], ["e → ie", "lesen", "lese", "l[[e|ie]]st", "l[[e|ie]]st"], ["e → ie", "sehen", "sehe", "s[[e|ie]]hst", "s[[e|ie]]ht"]]},
-{"t": "tip", "text": "**wir, ihr, sie** biçiminde kök değişmez: wir fahren, ihr fahrt, sie fahren."},
-{"t": "img", "desc": "Büyük oklarla üç kalıp: a→ä (araba süren biri: fahren), e→i (yemek yiyen biri: essen), e→ie (kitap okuyan biri: lesen)."},
-{"t": "h", "text": "Özel fiiller"},
-{"t": "table", "head": ["Fiil", "du", "er / sie / es", "Türkçe"], "rows": [["nehmen", "n[[e|imm]]st", "n[[e|imm]]t", "almak"], ["geben", "g[[e|i]]bst", "g[[e|i]]bt", "vermek"], ["treffen", "tr[[e|i]]ffst", "tr[[e|i]]fft", "buluşmak"], ["helfen", "h[[e|i]]lfst", "h[[e|i]]lft", "yardım etmek"], ["wissen", "w[[e|ei]]ßt", "w[[e|ei]]ß", "bilmek"]]},
-{"t": "h", "text": "sein ve haben"},
-{"t": "table", "head": ["Özne", "sein (olmak)", "haben (sahip olmak)"], "rows": [["ich", "[[v|bin]]", "[[v|habe]]"], ["du", "[[v|bist]]", "[[v|hast]]"], ["er / sie / es", "[[v|ist]]", "[[v|hat]]"], ["wir", "[[v|sind]]", "[[v|haben]]"], ["ihr", "[[v|seid]]", "[[v|habt]]"], ["sie / Sie", "[[v|sind]]", "[[v|haben]]"]]},
-{"t": "ex", "items": [["[[s|Er]] [[v|fährt]] mit dem Bus.", "O otobüsle gidiyor."], ["[[v|Sprichst]] [[s|du]] Englisch?", "İngilizce konuşuyor musun?"], ["[[s|Sie]] [[v|liest]] ein Buch.", "O (kadın) kitap okuyor."], ["[[s|Ich]] [[v|weiß]] es nicht.", "Bilmiyorum."]]},
-{"t": "h", "text": "Sık yapılan hata"},
-{"t": "compare", "bad": "Er sprecht Deutsch.", "good": "Er spr[[e|i]]cht Deutsch.", "why": "sprechen: e → i değişir."},
-{"t": "compare", "bad": "Du fahrst nach Hause.", "good": "Du f[[e|ä]]hrst nach Hause.", "why": "fahren: du ve er biçiminde ä olur."},
-{"t": "compare", "bad": "Ihr fährt heute.", "good": "Ihr fahrt heute.", "why": "ihr biçiminde kök değişmez."}
-]}
+{
+ "title": "Unregelmäßige Verben im Präsens",
+ "level": "A1",
+ "summary": "Bazı fiillerde du ve er/sie/es biçiminde kökteki sesli harf değişir.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "Değişim yalnız [[s|du]] ve [[s|er / sie / es]] biçiminde olur",
+    "Üç kalıp: [[e|a → ä]], [[e|e → i]], [[e|e → ie]]",
+    "**sein** ve **haben** ayrıca ezberlenir"
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Sesli harf değişimi"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Kalıp",
+    "Mastar",
+    "ich",
+    "du",
+    "er / sie / es"
+   ],
+   "rows": [
+    [
+     "a → ä",
+     "fahren",
+     "fahre",
+     "f[[e|ä]]hrst",
+     "f[[e|ä]]hrt"
+    ],
+    [
+     "a → ä",
+     "schlafen",
+     "schlafe",
+     "schl[[e|ä]]fst",
+     "schl[[e|ä]]ft"
+    ],
+    [
+     "au → äu",
+     "laufen",
+     "laufe",
+     "l[[e|äu]]fst",
+     "l[[e|äu]]ft"
+    ],
+    [
+     "e → i",
+     "sprechen",
+     "spreche",
+     "spr[[e|i]]chst",
+     "spr[[e|i]]cht"
+    ],
+    [
+     "e → i",
+     "essen",
+     "esse",
+     "[[e|i]]sst",
+     "[[e|i]]sst"
+    ],
+    [
+     "e → ie",
+     "lesen",
+     "lese",
+     "l[[e|ie]]st",
+     "l[[e|ie]]st"
+    ],
+    [
+     "e → ie",
+     "sehen",
+     "sehe",
+     "s[[e|ie]]hst",
+     "s[[e|ie]]ht"
+    ]
+   ]
+  },
+  {
+   "t": "tip",
+   "text": "**wir, ihr, sie** biçiminde kök değişmez: wir fahren, ihr fahrt, sie fahren."
+  },
+  {
+   "t": "img",
+   "desc": "Büyük oklarla üç kalıp: a→ä (araba süren biri: fahren), e→i (yemek yiyen biri: essen), e→ie (kitap okuyan biri: lesen)."
+  },
+  {
+   "t": "h",
+   "text": "Özel fiiller"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Fiil",
+    "du",
+    "er / sie / es",
+    "Türkçe"
+   ],
+   "rows": [
+    [
+     "nehmen",
+     "n[[e|imm]]st",
+     "n[[e|imm]]t",
+     "almak"
+    ],
+    [
+     "geben",
+     "g[[e|i]]bst",
+     "g[[e|i]]bt",
+     "vermek"
+    ],
+    [
+     "treffen",
+     "tr[[e|i]]ffst",
+     "tr[[e|i]]fft",
+     "buluşmak"
+    ],
+    [
+     "helfen",
+     "h[[e|i]]lfst",
+     "h[[e|i]]lft",
+     "yardım etmek"
+    ],
+    [
+     "wissen",
+     "w[[e|ei]]ßt",
+     "w[[e|ei]]ß",
+     "bilmek"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "sein ve haben"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Özne",
+    "sein (olmak)",
+    "haben (sahip olmak)"
+   ],
+   "rows": [
+    [
+     "ich",
+     "[[v|bin]]",
+     "[[v|habe]]"
+    ],
+    [
+     "du",
+     "[[v|bist]]",
+     "[[v|hast]]"
+    ],
+    [
+     "er / sie / es",
+     "[[v|ist]]",
+     "[[v|hat]]"
+    ],
+    [
+     "wir",
+     "[[v|sind]]",
+     "[[v|haben]]"
+    ],
+    [
+     "ihr",
+     "[[v|seid]]",
+     "[[v|habt]]"
+    ],
+    [
+     "sie / Sie",
+     "[[v|sind]]",
+     "[[v|haben]]"
+    ]
+   ]
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "[[s|Er]] [[v|fährt]] mit dem Bus.",
+     "O otobüsle gidiyor."
+    ],
+    [
+     "[[v|Sprichst]] [[s|du]] Englisch?",
+     "İngilizce konuşuyor musun?"
+    ],
+    [
+     "[[s|Sie]] [[v|liest]] ein Buch.",
+     "O (kadın) kitap okuyor."
+    ],
+    [
+     "[[s|Ich]] [[v|weiß]] es nicht.",
+     "Bilmiyorum."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Er sprecht Deutsch.",
+   "good": "Er spr[[e|i]]cht Deutsch.",
+   "why": "sprechen: e → i değişir."
+  },
+  {
+   "t": "compare",
+   "bad": "Du fahrst nach Hause.",
+   "good": "Du f[[e|ä]]hrst nach Hause.",
+   "why": "fahren: du ve er biçiminde ä olur."
+  },
+  {
+   "t": "compare",
+   "bad": "Ihr fährt heute.",
+   "good": "Ihr fahrt heute.",
+   "why": "ihr biçiminde kök değişmez."
+  }
+ ],
+ "id": "a1-02",
+ "exercises": [
+  {
+   "q": "Ich ___ Student. (sein)",
+   "opts": [
+    "bist",
+    "ist",
+    "sind",
+    "bin"
+   ],
+   "a": 3,
+   "tr": "Ben öğrenciyim.",
+   "why": "sein: ich **bin**."
+  },
+  {
+   "q": "Du ___ einen Hund. (haben)",
+   "opts": [
+    "habst",
+    "hat",
+    "hast",
+    "habe"
+   ],
+   "a": 2,
+   "tr": "Bir köpeğin var.",
+   "why": "haben: du **hast**."
+  },
+  {
+   "q": "Er ___ mein Freund. (sein)",
+   "opts": [
+    "bin",
+    "ist",
+    "bist",
+    "seid"
+   ],
+   "a": 1,
+   "tr": "O benim arkadaşım.",
+   "why": "sein: er **ist**."
+  },
+  {
+   "q": "Anna ___ ein Auto. (haben)",
+   "opts": [
+    "hat",
+    "hast",
+    "habe",
+    "habt"
+   ],
+   "a": 0,
+   "tr": "Anna'nın bir arabası var.",
+   "why": "haben: er / sie / es **hat**."
+  },
+  {
+   "q": "Wir ___ zu Hause. (sein)",
+   "opts": [
+    "seid",
+    "bist",
+    "ist",
+    "sind"
+   ],
+   "a": 3,
+   "tr": "Evdeyiz.",
+   "why": "sein: wir **sind**."
+  },
+  {
+   "q": "Ihr ___ nett. (sein)",
+   "opts": [
+    "sind",
+    "bist",
+    "ist",
+    "seid"
+   ],
+   "a": 3,
+   "tr": "Siz naziksiniz.",
+   "why": "sein: ihr **seid**."
+  },
+  {
+   "q": "Er ___ mit dem Bus. (fahren)",
+   "opts": [
+    "fahren",
+    "fährt",
+    "fahrt",
+    "fahrst"
+   ],
+   "a": 1,
+   "tr": "O otobüsle gidiyor.",
+   "why": "fahren: er biçiminde **a → ä**."
+  },
+  {
+   "q": "Du ___ Englisch. (sprechen)",
+   "opts": [
+    "sprichst",
+    "spricht",
+    "sprechst",
+    "sprecht"
+   ],
+   "a": 0,
+   "tr": "İngilizce konuşuyorsun.",
+   "why": "sprechen: du biçiminde **e → i**."
+  },
+  {
+   "q": "Sie liest ein Buch und er ___ fern. (sehen)",
+   "opts": [
+    "siehst",
+    "sehen",
+    "seht",
+    "sieht"
+   ],
+   "a": 3,
+   "tr": "Kadın kitap okuyor, adam televizyon izliyor.",
+   "why": "sehen: er biçiminde **e → ie**."
+  },
+  {
+   "q": "Du ___ ein Buch. (lesen)",
+   "opts": [
+    "lieest",
+    "liest",
+    "lesen",
+    "lest"
+   ],
+   "a": 1,
+   "tr": "Kitap okuyorsun.",
+   "why": "lesen: du **liest**."
+  },
+  {
+   "q": "Das Baby ___ viel. (schlafen)",
+   "opts": [
+    "schlafen",
+    "schlaft",
+    "schläft",
+    "schläfst"
+   ],
+   "a": 2,
+   "tr": "Bebek çok uyuyor.",
+   "why": "schlafen: es biçiminde **a → ä**."
+  },
+  {
+   "q": "Mein Vater ___ Brot. (essen)",
+   "opts": [
+    "isst",
+    "essen",
+    "esse",
+    "esst"
+   ],
+   "a": 0,
+   "tr": "Babam ekmek yiyor.",
+   "why": "essen: er biçiminde **e → i**."
+  },
+  {
+   "q": "Du ___ schnell. (laufen)",
+   "opts": [
+    "läuft",
+    "laufst",
+    "läufst",
+    "lauft"
+   ],
+   "a": 2,
+   "tr": "Hızlı koşuyorsun.",
+   "why": "laufen: du biçiminde **au → äu**."
+  },
+  {
+   "q": "Er ___ den Bus. (nehmen)",
+   "opts": [
+    "nimmt",
+    "nehmt",
+    "nimmst",
+    "nehmst"
+   ],
+   "a": 0,
+   "tr": "O otobüse biniyor.",
+   "why": "nehmen: er **nimmt**."
+  },
+  {
+   "q": "Du ___ mir das Buch. (geben)",
+   "opts": [
+    "gibst",
+    "gebst",
+    "gibt",
+    "gebt"
+   ],
+   "a": 0,
+   "tr": "Bana kitabı veriyorsun.",
+   "why": "geben: du **gibst**."
+  },
+  {
+   "q": "Ich ___ es nicht. (wissen)",
+   "opts": [
+    "weißt",
+    "weiß",
+    "wisse",
+    "wissen"
+   ],
+   "a": 1,
+   "tr": "Bilmiyorum.",
+   "why": "wissen: ich **weiß**."
+  },
+  {
+   "q": "Sie hilft mir und du ___ ihm. (helfen)",
+   "opts": [
+    "helfst",
+    "helft",
+    "hilft",
+    "hilfst"
+   ],
+   "a": 3,
+   "tr": "O bana yardım ediyor, sen de ona.",
+   "why": "helfen: du biçiminde **e → i**."
+  },
+  {
+   "q": "Ihr ___ heute nach Bonn. (fahren)",
+   "opts": [
+    "fährst",
+    "fahrst",
+    "fahrt",
+    "fährt"
+   ],
+   "a": 2,
+   "tr": "Bugün Bonn'a gidiyorsunuz.",
+   "why": "ihr biçiminde kök değişmez."
+  },
+  {
+   "q": "Wir ___ Deutsch. (sprechen)",
+   "opts": [
+    "spricht",
+    "sprichen",
+    "sprechen",
+    "sprecht"
+   ],
+   "a": 2,
+   "tr": "Almanca konuşuyoruz.",
+   "why": "wir biçiminde kök değişmez."
+  },
+  {
+   "q": "Er ___ Anna um sechs. (treffen)",
+   "opts": [
+    "treffst",
+    "trifft",
+    "trefft",
+    "triffst"
+   ],
+   "a": 1,
+   "tr": "O Anna ile altıda buluşuyor.",
+   "why": "treffen: er **trifft**."
+  }
+ ]
+}

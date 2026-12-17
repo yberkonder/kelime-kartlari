@@ -1,17 +1,448 @@
-{"title":"Pluralbildung","level":"A1","summary":"Almancada çoğul eki isimden isime değişir; her ismi çoğuluyla öğrenmek gerekir.",
-"blocks":[
-{"t": "key", "items": ["Çoğulda artikel hep [[die|die]]", "Beş ana kalıp: [[e|-e, -er, -(e)n, -s, eksiz]]", "Bazı isimlerde sesli harf de değişir: a → ä, o → ö, u → ü"]},
-{"t": "h", "text": "Kalıplar"},
-{"t": "table", "head": ["Ek", "Tekil", "Çoğul", "Türkçe"], "rows": [["-e", "der Tag", "die Tag[[e|e]]", "gün"], ["¨-e", "der Stuhl", "die St[[e|ü]]hl[[e|e]]", "sandalye"], ["¨-er", "das Buch", "die B[[e|ü]]ch[[e|er]]", "kitap"], ["-er", "das Kind", "die Kind[[e|er]]", "çocuk"], ["-n", "die Lampe", "die Lampe[[e|n]]", "lamba"], ["-en", "die Frau", "die Frau[[e|en]]", "kadın"], ["-s", "das Auto", "die Auto[[e|s]]", "araba"], ["—", "der Lehrer", "die Lehrer", "öğretmen"], ["¨", "der Apfel", "die [[e|Ä]]pfel", "elma"]]},
-{"t": "img", "desc": "Solda tek elma, sandalye, kitap; sağda çok sayıda elma, sandalye, kitap; altlarında Apfel/Äpfel, Stuhl/Stühle, Buch/Bücher yazsın."},
-{"t": "h", "text": "Tahmin ipuçları"},
-{"t": "table", "head": ["İsim nasıl?", "Genelde", "Örnek"], "rows": [["-e ile biten dişil", "-n", "die Tasche → die Taschen"], ["-ung, -heit, -keit", "-en", "die Wohnung → die Wohnungen"], ["-er, -el, -en (eril, nötr)", "eksiz (bazen ¨)", "das Zimmer → die Zimmer"], ["-a, -o, -i, -y", "-s", "das Sofa → die Sofas"], ["-chen, -lein", "eksiz", "das Mädchen → die Mädchen"], ["-in", "-nen", "die Lehrerin → die Lehrerinnen"]]},
-{"t": "tip", "text": "Sözlükte **der Stuhl, ¨-e** yazıyorsa çoğul **die Stühle** demektir."},
-{"t": "h", "text": "Kullanım"},
-{"t": "formula", "label": "Sayı + çoğul", "parts": [["Özne", "s"], ["Fiil", "v"], ["Sayı", "x"], ["Çoğul isim", "e"]], "ex": ["[[s|Ich]] [[v|habe]] zwei Brüder.", "İki erkek kardeşim var."]},
-{"t": "ex", "items": [["[[die|Die]] Kinder spielen.", "Çocuklar oynuyor."], ["Ich kaufe fünf Äpfel.", "Beş elma alıyorum."], ["Hier sind keine Stühle.", "Burada sandalye yok."]]},
-{"t": "h", "text": "Sık yapılan hata"},
-{"t": "compare", "bad": "Ich habe zwei Bruder.", "good": "Ich habe zwei Br[[e|ü]]der.", "why": "Türkçede sayıdan sonra tekil gelir, Almancada çoğul."},
-{"t": "compare", "bad": "Die Kinder spielt.", "good": "Die Kinder spiel[[e|en]].", "why": "Çoğul özne çoğul fiil ister."},
-{"t": "compare", "bad": "Zwei Buchs, bitte.", "good": "Zwei B[[e|ü]]ch[[e|er]], bitte.", "why": "Her isme -s eklenmez."}
-]}
+{
+ "title": "Pluralbildung",
+ "level": "A1",
+ "summary": "Almancada çoğul eki isimden isime değişir; her ismi çoğuluyla öğrenmek gerekir.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "Çoğulda artikel hep [[die|die]]",
+    "Beş ana kalıp: [[e|-e, -er, -(e)n, -s, eksiz]]",
+    "Bazı isimlerde sesli harf de değişir: a → ä, o → ö, u → ü"
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Kalıplar"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Ek",
+    "Tekil",
+    "Çoğul",
+    "Türkçe"
+   ],
+   "rows": [
+    [
+     "-e",
+     "der Tag",
+     "die Tag[[e|e]]",
+     "gün"
+    ],
+    [
+     "¨-e",
+     "der Stuhl",
+     "die St[[e|ü]]hl[[e|e]]",
+     "sandalye"
+    ],
+    [
+     "¨-er",
+     "das Buch",
+     "die B[[e|ü]]ch[[e|er]]",
+     "kitap"
+    ],
+    [
+     "-er",
+     "das Kind",
+     "die Kind[[e|er]]",
+     "çocuk"
+    ],
+    [
+     "-n",
+     "die Lampe",
+     "die Lampe[[e|n]]",
+     "lamba"
+    ],
+    [
+     "-en",
+     "die Frau",
+     "die Frau[[e|en]]",
+     "kadın"
+    ],
+    [
+     "-s",
+     "das Auto",
+     "die Auto[[e|s]]",
+     "araba"
+    ],
+    [
+     "—",
+     "der Lehrer",
+     "die Lehrer",
+     "öğretmen"
+    ],
+    [
+     "¨",
+     "der Apfel",
+     "die [[e|Ä]]pfel",
+     "elma"
+    ]
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "Solda tek elma, sandalye, kitap; sağda çok sayıda elma, sandalye, kitap; altlarında Apfel/Äpfel, Stuhl/Stühle, Buch/Bücher yazsın."
+  },
+  {
+   "t": "h",
+   "text": "Tahmin ipuçları"
+  },
+  {
+   "t": "table",
+   "head": [
+    "İsim nasıl?",
+    "Genelde",
+    "Örnek"
+   ],
+   "rows": [
+    [
+     "-e ile biten dişil",
+     "-n",
+     "die Tasche → die Taschen"
+    ],
+    [
+     "-ung, -heit, -keit",
+     "-en",
+     "die Wohnung → die Wohnungen"
+    ],
+    [
+     "-er, -el, -en (eril, nötr)",
+     "eksiz (bazen ¨)",
+     "das Zimmer → die Zimmer"
+    ],
+    [
+     "-a, -o, -i, -y",
+     "-s",
+     "das Sofa → die Sofas"
+    ],
+    [
+     "-chen, -lein",
+     "eksiz",
+     "das Mädchen → die Mädchen"
+    ],
+    [
+     "-in",
+     "-nen",
+     "die Lehrerin → die Lehrerinnen"
+    ]
+   ]
+  },
+  {
+   "t": "tip",
+   "text": "Sözlükte **der Stuhl, ¨-e** yazıyorsa çoğul **die Stühle** demektir."
+  },
+  {
+   "t": "h",
+   "text": "Kullanım"
+  },
+  {
+   "t": "formula",
+   "label": "Sayı + çoğul",
+   "parts": [
+    [
+     "Özne",
+     "s"
+    ],
+    [
+     "Fiil",
+     "v"
+    ],
+    [
+     "Sayı",
+     "x"
+    ],
+    [
+     "Çoğul isim",
+     "e"
+    ]
+   ],
+   "ex": [
+    "[[s|Ich]] [[v|habe]] zwei Brüder.",
+    "İki erkek kardeşim var."
+   ]
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "[[die|Die]] Kinder spielen.",
+     "Çocuklar oynuyor."
+    ],
+    [
+     "Ich kaufe fünf Äpfel.",
+     "Beş elma alıyorum."
+    ],
+    [
+     "Hier sind keine Stühle.",
+     "Burada sandalye yok."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Ich habe zwei Bruder.",
+   "good": "Ich habe zwei Br[[e|ü]]der.",
+   "why": "Türkçede sayıdan sonra tekil gelir, Almancada çoğul."
+  },
+  {
+   "t": "compare",
+   "bad": "Die Kinder spielt.",
+   "good": "Die Kinder spiel[[e|en]].",
+   "why": "Çoğul özne çoğul fiil ister."
+  },
+  {
+   "t": "compare",
+   "bad": "Zwei Buchs, bitte.",
+   "good": "Zwei B[[e|ü]]ch[[e|er]], bitte.",
+   "why": "Her isme -s eklenmez."
+  }
+ ],
+ "id": "a1-10",
+ "exercises": [
+  {
+   "q": "Ich bleibe zwei ___ hier. (Tag)",
+   "opts": [
+    "Täger",
+    "Tagen",
+    "Tage",
+    "Tags"
+   ],
+   "a": 2,
+   "tr": "İki gün burada kalıyorum.",
+   "why": "Tag çoğulda **-e** alır."
+  },
+  {
+   "q": "Ich habe drei ___. (Kind)",
+   "opts": [
+    "Kinds",
+    "Kindern",
+    "Kinde",
+    "Kinder"
+   ],
+   "a": 3,
+   "tr": "Üç çocuğum var.",
+   "why": "Kind çoğulda **-er** alır."
+  },
+  {
+   "q": "zwei ___ (Auto)",
+   "opts": [
+    "Auten",
+    "Autos",
+    "Auter",
+    "Autoe"
+   ],
+   "a": 1,
+   "tr": "iki araba",
+   "why": "-o ile bitenler **-s** alır."
+  },
+  {
+   "q": "Ich habe zwei ___. (Lampe)",
+   "opts": [
+    "Lampe",
+    "Lamper",
+    "Lampen",
+    "Lampes"
+   ],
+   "a": 2,
+   "tr": "İki lambam var.",
+   "why": "-e ile biten dişiller **-n** alır."
+  },
+  {
+   "q": "Hier sind zwei ___. (Frau)",
+   "opts": [
+    "Fraus",
+    "Fraun",
+    "Fräue",
+    "Frauen"
+   ],
+   "a": 3,
+   "tr": "Burada iki kadın var.",
+   "why": "Frau çoğulda **-en** alır."
+  },
+  {
+   "q": "Ich kaufe drei ___. (Buch)",
+   "opts": [
+    "Bücher",
+    "Buchs",
+    "Buche",
+    "Buchen"
+   ],
+   "a": 0,
+   "tr": "Üç kitap alıyorum.",
+   "why": "Buch: umlaut + **-er**."
+  },
+  {
+   "q": "Wir haben vier ___. (Stuhl)",
+   "opts": [
+    "Stühlen",
+    "Stühle",
+    "Stuhlen",
+    "Stuhls"
+   ],
+   "a": 1,
+   "tr": "Dört sandalyemiz var.",
+   "why": "Stuhl: umlaut + **-e**."
+  },
+  {
+   "q": "Ich kaufe fünf ___. (Apfel)",
+   "opts": [
+    "Äpfel",
+    "Äpfeln",
+    "Apfeln",
+    "Apfels"
+   ],
+   "a": 0,
+   "tr": "Beş elma alıyorum.",
+   "why": "Apfel ek almaz, yalnız umlaut alır."
+  },
+  {
+   "q": "Die ___ sind nett. (Lehrer)",
+   "opts": [
+    "Lehrer",
+    "Lehrers",
+    "Lehreren",
+    "Lehrere"
+   ],
+   "a": 0,
+   "tr": "Öğretmenler nazik.",
+   "why": "-er ile biten eril isim çoğulda eksizdir."
+  },
+  {
+   "q": "Ich habe zwei ___. (Bruder)",
+   "opts": [
+    "Bruders",
+    "Brüdern",
+    "Brüder",
+    "Bruder"
+   ],
+   "a": 2,
+   "tr": "İki erkek kardeşim var.",
+   "why": "Bruder çoğulda umlaut alır."
+  },
+  {
+   "q": "Die Wohnung hat zwei ___. (Zimmer)",
+   "opts": [
+    "Zimmern",
+    "Zimmere",
+    "Zimmer",
+    "Zimmers"
+   ],
+   "a": 2,
+   "tr": "Dairenin iki odası var.",
+   "why": "-er ile biten nötr isim eksizdir."
+  },
+  {
+   "q": "Die ___ sind klein. (Wohnung)",
+   "opts": [
+    "Wohnungen",
+    "Wohnunger",
+    "Wohnunge",
+    "Wohnungs"
+   ],
+   "a": 0,
+   "tr": "Daireler küçük.",
+   "why": "**-ung** ile bitenler **-en** alır."
+  },
+  {
+   "q": "zwei ___ (Sofa)",
+   "opts": [
+    "Sofen",
+    "Sofas",
+    "Sofae",
+    "Sofar"
+   ],
+   "a": 1,
+   "tr": "iki kanepe",
+   "why": "-a ile bitenler **-s** alır."
+  },
+  {
+   "q": "Die zwei ___ spielen. (Mädchen)",
+   "opts": [
+    "Mädchener",
+    "Mädchene",
+    "Mädchenen",
+    "Mädchen"
+   ],
+   "a": 3,
+   "tr": "İki kız oynuyor.",
+   "why": "**-chen** ile bitenler eksizdir."
+  },
+  {
+   "q": "Die ___ sind hier. (Lehrerin)",
+   "opts": [
+    "Lehrerinen",
+    "Lehrerins",
+    "Lehrerine",
+    "Lehrerinnen"
+   ],
+   "a": 3,
+   "tr": "Kadın öğretmenler burada.",
+   "why": "**-in** ile bitenler **-nen** alır."
+  },
+  {
+   "q": "___ Kinder spielen.",
+   "opts": [
+    "Die",
+    "Der",
+    "Ein",
+    "Das"
+   ],
+   "a": 0,
+   "tr": "Çocuklar oynuyor.",
+   "why": "Çoğulda artikel hep **die**."
+  },
+  {
+   "q": "Die Kinder ___. (spielen)",
+   "opts": [
+    "spielst",
+    "spiele",
+    "spielt",
+    "spielen"
+   ],
+   "a": 3,
+   "tr": "Çocuklar oynuyor.",
+   "why": "Çoğul özne çoğul fiil ister."
+  },
+  {
+   "q": "Zwei ___, bitte. (Tasche)",
+   "opts": [
+    "Tascher",
+    "Taschen",
+    "Tasches",
+    "Täsche"
+   ],
+   "a": 1,
+   "tr": "İki çanta, lütfen.",
+   "why": "-e ile biten dişil **-n** alır."
+  },
+  {
+   "q": "Die ___ sind neu. (Tisch)",
+   "opts": [
+    "Tischer",
+    "Tische",
+    "Tischen",
+    "Tischs"
+   ],
+   "a": 1,
+   "tr": "Masalar yeni.",
+   "why": "Tisch çoğulda **-e** alır."
+  },
+  {
+   "q": "Hier sind keine ___. (Stuhl)",
+   "opts": [
+    "Stuhlen",
+    "Stuhle",
+    "Stühle",
+    "Stuhls"
+   ],
+   "a": 2,
+   "tr": "Burada sandalye yok.",
+   "why": "**¨-e**: die Stühle."
+  }
+ ]
+}

@@ -1,127 +1,370 @@
 {
-"title": "n-Deklination",
-"level": "B1",
-"summary": "Bazı eril isimler Nominativ dışında her halde -(e)n alır.",
-"blocks": [
-{
-"t": "key",
-"items": [
-"Yalnız bazı [[der|eril]] isimler",
-"Nom. dışında hep [[e|-n / -en]]",
-"Çoğu **canlı**: insan, hayvan, meslek"
-]
-},
-{
-"t": "table",
-"head": [
-"Hal",
-"der Junge",
-"der Student"
-],
-"rows": [
-[
-"Nom.",
-"der Junge",
-"der Student"
-],
-[
-"Akk.",
-"den Junge[[e|n]]",
-"den Student[[e|en]]"
-],
-[
-"Dat.",
-"dem Junge[[e|n]]",
-"dem Student[[e|en]]"
-],
-[
-"Gen.",
-"des Junge[[e|n]]",
-"des Student[[e|en]]"
-]
-]
-},
-{
-"t": "img",
-"desc": "Bir çocuk dört karede: 'der Junge', 'Ich sehe den Jungen', 'Ich helfe dem Jungen', 'der Ball des Jungen'; -n harfi büyük."
-},
-{
-"t": "h",
-"text": "Hangi isimler?"
-},
-{
-"t": "table",
-"head": [
-"İpucu",
-"Örnekler"
-],
-"rows": [
-[
-"-e ile biten eril canlı",
-"der Junge, der Kollege, der Kunde"
-],
-[
-"-ent, -ant",
-"der Student, der Praktikant"
-],
-[
-"-ist, -at",
-"der Tourist, der Soldat"
-],
-[
-"milliyet (-e)",
-"der Türke, der Franzose"
-],
-[
-"diğer",
-"der Mensch, der Nachbar, der Herr"
-]
-]
-},
-{
-"t": "tip",
-"text": "**Herr**: tekilde Nom. dışında [[e|Herrn]], çoğulda **Herren**."
-},
-{
-"t": "warn",
-"text": "**der Name** özeldir: den Namen, dem Namen, des Namen[[e|s]]."
-},
-{
-"t": "h",
-"text": "Sık yapılan hata"
-},
-{
-"t": "compare",
-"bad": "Ich kenne den Student.",
-"good": "Ich kenne den Student[[e|en]].",
-"why": "Student n-çekimine girer."
-},
-{
-"t": "compare",
-"bad": "Ich spreche mit Herr Kaya.",
-"good": "Ich spreche mit [[e|Herrn]] Kaya.",
-"why": "mit Dativ ister; Herr → Herrn."
-},
-{
-"t": "h",
-"text": "Örnekler"
-},
-{
-"t": "ex",
-"items": [
-[
-"Ich helfe meinem Nachbar[[e|n]].",
-"Komşuma yardım ediyorum."
-],
-[
-"Der Verkäufer berät den Kunde[[e|n]].",
-"Satıcı müşteriye bilgi veriyor."
-],
-[
-"Wie ist der Name Ihres Kollege[[e|n]]?",
-"İş arkadaşınızın adı ne?"
-]
-]
-}
-]
+ "title": "n-Deklination",
+ "level": "B1",
+ "summary": "Bazı eril isimler Nominativ dışında her halde -(e)n alır.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "Yalnız bazı [[der|eril]] isimler",
+    "Nom. dışında hep [[e|-n / -en]]",
+    "Çoğu **canlı**: insan, hayvan, meslek"
+   ]
+  },
+  {
+   "t": "table",
+   "head": [
+    "Hal",
+    "der Junge",
+    "der Student"
+   ],
+   "rows": [
+    [
+     "Nom.",
+     "der Junge",
+     "der Student"
+    ],
+    [
+     "Akk.",
+     "den Junge[[e|n]]",
+     "den Student[[e|en]]"
+    ],
+    [
+     "Dat.",
+     "dem Junge[[e|n]]",
+     "dem Student[[e|en]]"
+    ],
+    [
+     "Gen.",
+     "des Junge[[e|n]]",
+     "des Student[[e|en]]"
+    ]
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "Bir çocuk dört karede: 'der Junge', 'Ich sehe den Jungen', 'Ich helfe dem Jungen', 'der Ball des Jungen'; -n harfi büyük."
+  },
+  {
+   "t": "h",
+   "text": "Hangi isimler?"
+  },
+  {
+   "t": "table",
+   "head": [
+    "İpucu",
+    "Örnekler"
+   ],
+   "rows": [
+    [
+     "-e ile biten eril canlı",
+     "der Junge, der Kollege, der Kunde"
+    ],
+    [
+     "-ent, -ant",
+     "der Student, der Praktikant"
+    ],
+    [
+     "-ist, -at",
+     "der Tourist, der Soldat"
+    ],
+    [
+     "milliyet (-e)",
+     "der Türke, der Franzose"
+    ],
+    [
+     "diğer",
+     "der Mensch, der Nachbar, der Herr"
+    ]
+   ]
+  },
+  {
+   "t": "tip",
+   "text": "**Herr**: tekilde Nom. dışında [[e|Herrn]], çoğulda **Herren**."
+  },
+  {
+   "t": "warn",
+   "text": "**der Name** özeldir: den Namen, dem Namen, des Namen[[e|s]]."
+  },
+  {
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Ich kenne den Student.",
+   "good": "Ich kenne den Student[[e|en]].",
+   "why": "Student n-çekimine girer."
+  },
+  {
+   "t": "compare",
+   "bad": "Ich spreche mit Herr Kaya.",
+   "good": "Ich spreche mit [[e|Herrn]] Kaya.",
+   "why": "mit Dativ ister; Herr → Herrn."
+  },
+  {
+   "t": "h",
+   "text": "Örnekler"
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "Ich helfe meinem Nachbar[[e|n]].",
+     "Komşuma yardım ediyorum."
+    ],
+    [
+     "Der Verkäufer berät den Kunde[[e|n]].",
+     "Satıcı müşteriye bilgi veriyor."
+    ],
+    [
+     "Wie ist der Name Ihres Kollege[[e|n]]?",
+     "İş arkadaşınızın adı ne?"
+    ]
+   ]
+  }
+ ],
+ "id": "b1-11",
+ "exercises": [
+  {
+   "q": "Ich kenne den ___. (Student)",
+   "opts": [
+    "Student",
+    "Studentes",
+    "Students",
+    "Studenten"
+   ],
+   "a": 3,
+   "tr": "Öğrenciyi tanıyorum.",
+   "why": "n-çekimi: Akkusativ **-en**."
+  },
+  {
+   "q": "Ich sehe den ___. (Junge)",
+   "opts": [
+    "Junge",
+    "Junges",
+    "Jungen",
+    "Jungens"
+   ],
+   "a": 2,
+   "tr": "Çocuğu görüyorum.",
+   "why": "der Junge Akkusativ'de **-n** alır."
+  },
+  {
+   "q": "Der ___ kommt heute. (Kunde)",
+   "opts": [
+    "Kunden",
+    "Kunde",
+    "Kundes",
+    "Kundem"
+   ],
+   "a": 1,
+   "tr": "Müşteri bugün geliyor.",
+   "why": "**Nominativ**'de ek yoktur."
+  },
+  {
+   "q": "Ich helfe dem ___. (Junge)",
+   "opts": [
+    "Jungen",
+    "Junge",
+    "Junges",
+    "Jungem"
+   ],
+   "a": 0,
+   "tr": "Çocuğa yardım ediyorum.",
+   "why": "Dativ'de **-n** gelir."
+  },
+  {
+   "q": "Ich helfe meinem ___. (Nachbar)",
+   "opts": [
+    "Nachbar",
+    "Nachbars",
+    "Nachbarem",
+    "Nachbarn"
+   ],
+   "a": 3,
+   "tr": "Komşuma yardım ediyorum.",
+   "why": "der Nachbar n-çekimine girer."
+  },
+  {
+   "q": "Der Verkäufer berät den ___. (Kunde)",
+   "opts": [
+    "Kunde",
+    "Kundes",
+    "Kunden",
+    "Kundens"
+   ],
+   "a": 2,
+   "tr": "Satıcı müşteriye bilgi veriyor.",
+   "why": "Akkusativ: **Kunden**."
+  },
+  {
+   "q": "Ich spreche mit ___ Kaya. (Herr)",
+   "opts": [
+    "Herr",
+    "Herrn",
+    "Herren",
+    "Herres"
+   ],
+   "a": 1,
+   "tr": "Bay Kaya ile konuşuyorum.",
+   "why": "Tekilde Herr → **Herrn**."
+  },
+  {
+   "q": "Guten Tag, ___ Kaya!",
+   "opts": [
+    "Herr",
+    "Herrn",
+    "Herren",
+    "Herres"
+   ],
+   "a": 0,
+   "tr": "İyi günler Bay Kaya!",
+   "why": "Hitap Nominativ'dir: **Herr**."
+  },
+  {
+   "q": "Meine Damen und ___!",
+   "opts": [
+    "Herrn",
+    "Herr",
+    "Herres",
+    "Herren"
+   ],
+   "a": 3,
+   "tr": "Bayanlar ve baylar!",
+   "why": "Çoğul: **Herren**."
+  },
+  {
+   "q": "Der Ball des ___ ist neu. (Junge)",
+   "opts": [
+    "Junge",
+    "Junges",
+    "Jungen",
+    "Jungem"
+   ],
+   "a": 2,
+   "tr": "Çocuğun topu yeni.",
+   "why": "Genitiv'de de **-n** gelir."
+  },
+  {
+   "q": "Wie ist der Name Ihres ___? (Kollege)",
+   "opts": [
+    "Kollege",
+    "Kollegen",
+    "Kolleges",
+    "Kollegens"
+   ],
+   "a": 1,
+   "tr": "İş arkadaşınızın adı ne?",
+   "why": "Kollege Genitiv: **-n**."
+  },
+  {
+   "q": "Wir fragen den ___. (Tourist)",
+   "opts": [
+    "Touristen",
+    "Tourist",
+    "Touristes",
+    "Tourists"
+   ],
+   "a": 0,
+   "tr": "Turiste soruyoruz.",
+   "why": "-ist ile biten isim: **-en**."
+  },
+  {
+   "q": "Er arbeitet mit einem ___. (Praktikant)",
+   "opts": [
+    "Praktikant",
+    "Praktikants",
+    "Praktikantem",
+    "Praktikanten"
+   ],
+   "a": 3,
+   "tr": "Bir stajyerle çalışıyor.",
+   "why": "-ant ile biten isim: **-en**."
+  },
+  {
+   "q": "Kennst du den ___ dort? (Mensch)",
+   "opts": [
+    "Mensch",
+    "Mensches",
+    "Menschen",
+    "Menschs"
+   ],
+   "a": 2,
+   "tr": "Oradaki insanı tanıyor musun?",
+   "why": "der Mensch n-çekimine girer."
+  },
+  {
+   "q": "Die Mutter gibt dem ___ Wasser. (Soldat)",
+   "opts": [
+    "Soldat",
+    "Soldaten",
+    "Soldats",
+    "Soldatem"
+   ],
+   "a": 1,
+   "tr": "Anne askere su veriyor.",
+   "why": "-at ile biten isim: **-en**."
+  },
+  {
+   "q": "Ich habe einen ___ als Freund. (Franzose)",
+   "opts": [
+    "Franzosen",
+    "Franzose",
+    "Franzoses",
+    "Franzosem"
+   ],
+   "a": 0,
+   "tr": "Fransız bir arkadaşım var.",
+   "why": "Milliyet adı (-e) n-çekimine girer."
+  },
+  {
+   "q": "Wie schreibt man den ___? (Name)",
+   "opts": [
+    "Name",
+    "Names",
+    "Namens",
+    "Namen"
+   ],
+   "a": 3,
+   "tr": "Bu isim nasıl yazılır?",
+   "why": "der Name Akkusativ: **Namen**."
+  },
+  {
+   "q": "Die Bedeutung des ___ ist interessant. (Name)",
+   "opts": [
+    "Namen",
+    "Name",
+    "Namens",
+    "Namem"
+   ],
+   "a": 2,
+   "tr": "İsmin anlamı ilginç.",
+   "why": "der Name Genitiv'de **-ns** alır."
+  },
+  {
+   "q": "Ich sehe den ___. (Lehrer)",
+   "opts": [
+    "Lehreren",
+    "Lehrer",
+    "Lehrern",
+    "Lehrers"
+   ],
+   "a": 1,
+   "tr": "Öğretmeni görüyorum.",
+   "why": "der Lehrer n-çekimine **girmez**."
+  },
+  {
+   "q": "Ich danke ___ Kollegen. (tekil, der Kollege)",
+   "opts": [
+    "dem",
+    "den",
+    "der",
+    "des"
+   ],
+   "a": 0,
+   "tr": "İş arkadaşıma teşekkür ediyorum.",
+   "why": "danken Dativ ister; tekil eril: **dem**."
+  }
+ ]
 }

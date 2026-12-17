@@ -201,5 +201,248 @@
    "good": "Sie ist schön[[e|er]].",
    "why": "Almancada 'mehr + sıfat' ile üstünlük kurulmaz."
   }
+ ],
+ "id": "a2-07",
+ "exercises": [
+  {
+   "q": "Ein Auto ist ___ als ein Fahrrad. (schnell)",
+   "opts": [
+    "schneller",
+    "am schnellsten",
+    "schnellste",
+    "schnell"
+   ],
+   "a": 0,
+   "tr": "Araba bisikletten hızlıdır.",
+   "why": "als ile Komparativ: sıfat + **-er**."
+  },
+  {
+   "q": "Ali ist älter ___ Mehmet.",
+   "opts": [
+    "am",
+    "wie",
+    "so",
+    "als"
+   ],
+   "a": 3,
+   "tr": "Ali, Mehmet'ten büyük.",
+   "why": "Fark varsa **als** kullanılır."
+  },
+  {
+   "q": "Er ist so groß ___ sein Vater.",
+   "opts": [
+    "zu",
+    "am",
+    "als",
+    "wie"
+   ],
+   "a": 3,
+   "tr": "Babası kadar uzun.",
+   "why": "Eşitlik kalıbı so … **wie**."
+  },
+  {
+   "q": "Mein Bruder ist ___ als ich. (klein)",
+   "opts": [
+    "klein",
+    "kleiner",
+    "am kleinsten",
+    "kleinste"
+   ],
+   "a": 1,
+   "tr": "Erkek kardeşim benden kısa.",
+   "why": "Komparativ: **kleiner**."
+  },
+  {
+   "q": "Heute ist es ___ als gestern. (warm)",
+   "opts": [
+    "wärmer",
+    "am wärmsten",
+    "warmer",
+    "wärme"
+   ],
+   "a": 0,
+   "tr": "Bugün dünden daha sıcak.",
+   "why": "warm umlaut alır: **wärmer**."
+  },
+  {
+   "q": "Mein Opa ist ___ als mein Vater. (alt)",
+   "opts": [
+    "alter",
+    "am ältesten",
+    "alt",
+    "älter"
+   ],
+   "a": 3,
+   "tr": "Dedem babamdan yaşlı.",
+   "why": "alt → **älter**."
+  },
+  {
+   "q": "Der Kuchen schmeckt ___ als das Brot. (gut)",
+   "opts": [
+    "am besten",
+    "guter",
+    "mehr gut",
+    "besser"
+   ],
+   "a": 3,
+   "tr": "Pastanın tadı ekmekten daha iyi.",
+   "why": "gut düzensizdir: **besser**."
+  },
+  {
+   "q": "Ich trinke ___ Tee als Kaffee. (gern)",
+   "opts": [
+    "gerner",
+    "gern",
+    "lieber",
+    "am liebsten"
+   ],
+   "a": 2,
+   "tr": "Çayı kahveye tercih ederim.",
+   "why": "gern → **lieber**."
+  },
+  {
+   "q": "Er arbeitet ___ als ich. (viel)",
+   "opts": [
+    "viel",
+    "vieler",
+    "mehr",
+    "am meisten"
+   ],
+   "a": 2,
+   "tr": "Benden daha çok çalışıyor.",
+   "why": "viel düzensizdir: **mehr**."
+  },
+  {
+   "q": "Im Juli ist es ___. (en sıcak)",
+   "opts": [
+    "am wärmer",
+    "am wärmsten",
+    "wärmste",
+    "am warmsten"
+   ],
+   "a": 1,
+   "tr": "Hava en çok temmuzda sıcak olur.",
+   "why": "en anlamı: **am …-sten**."
+  },
+  {
+   "q": "Von allen Kindern läuft Ayşe ___. (schnell)",
+   "opts": [
+    "am schnellsten",
+    "am schneller",
+    "schnellster",
+    "mehr schnell"
+   ],
+   "a": 0,
+   "tr": "Çocuklar içinde en hızlı Ayşe koşuyor.",
+   "why": "Superlativ: **am schnellsten**."
+  },
+  {
+   "q": "Berlin ist ___ als Bonn. (groß)",
+   "opts": [
+    "am größten",
+    "mehr groß",
+    "großer",
+    "größer"
+   ],
+   "a": 3,
+   "tr": "Berlin, Bonn'dan büyük.",
+   "why": "groß → **größer**."
+  },
+  {
+   "q": "Welches Obst isst du am ___? (gern)",
+   "opts": [
+    "gernsten",
+    "liebsten",
+    "liebste",
+    "lieber"
+   ],
+   "a": 1,
+   "tr": "En çok hangi meyveyi seversin?",
+   "why": "gern Superlativ: am **liebsten**."
+  },
+  {
+   "q": "Dieses Haus ist am ___. (hoch)",
+   "opts": [
+    "hochsten",
+    "höher",
+    "höchsten",
+    "höhesten"
+   ],
+   "a": 2,
+   "tr": "En yüksek olan bu ev.",
+   "why": "hoch → am **höchsten**."
+  },
+  {
+   "q": "Das Hotel ist ___ als die Wohnung. (teuer)",
+   "opts": [
+    "teuerste",
+    "mehr teuer",
+    "teurer",
+    "am teuersten"
+   ],
+   "a": 2,
+   "tr": "Otel daireden daha pahalı.",
+   "why": "teuer → **teurer**."
+  },
+  {
+   "q": "Das ist der ___ Berg hier. (hoch)",
+   "opts": [
+    "am höchsten",
+    "hochste",
+    "höher",
+    "höchste"
+   ],
+   "a": 3,
+   "tr": "Bu, buradaki en yüksek dağ.",
+   "why": "İsimden önce: der **höchste**."
+  },
+  {
+   "q": "Istanbul ist die ___ Stadt. (schön)",
+   "opts": [
+    "am schönsten",
+    "schöner",
+    "schönste",
+    "schönsten"
+   ],
+   "a": 2,
+   "tr": "İstanbul en güzel şehir.",
+   "why": "die + sıfat + **-ste**."
+  },
+  {
+   "q": "Meine Schwester ist ___ als ich. (jung)",
+   "opts": [
+    "am jüngsten",
+    "jünger",
+    "junger",
+    "jung"
+   ],
+   "a": 1,
+   "tr": "Kız kardeşim benden genç.",
+   "why": "jung → **jünger**."
+  },
+  {
+   "q": "Die Schule ist ___ als der Bahnhof. (nah)",
+   "opts": [
+    "naher",
+    "nächste",
+    "am nächsten",
+    "näher"
+   ],
+   "a": 3,
+   "tr": "Okul gardan daha yakın.",
+   "why": "nah → **näher**."
+  },
+  {
+   "q": "Er hat die ___ Punkte. (viel; en çok)",
+   "opts": [
+    "vielsten",
+    "mehrsten",
+    "am meisten",
+    "meisten"
+   ],
+   "a": 3,
+   "tr": "En çok puan onda.",
+   "why": "viel Superlativ: die **meisten**."
+  }
  ]
 }
