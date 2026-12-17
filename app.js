@@ -87,7 +87,7 @@ let v={name:'home'},toastT,undo=null,shown=0;
 const toast=m=>{document.querySelector('.toast')?.remove();const d=document.createElement('div');d.className='toast';d.textContent=m;document.body.append(d);clearTimeout(toastT);toastT=setTimeout(()=>d.remove(),3500)};
 const wordHTML=w=>(w.art?`<span class="${esc(w.art)}">${esc(w.art)}</span> `:'')+esc(w.de);
 const cnt=c=>`<span class="cn n">${c.neu}</span><span class="cn l">${c.learn}</span><span class="cn r">${c.rev}</span>`;
-const nav=tab=>`<nav class="tabs">${[['home','Kartlar'],['lessons','Konu anlatımı'],['drills','Alıştırmalar'],['themes','Temalar'],['exams','Sınavlar']].map(([k,n])=>`<button data-go="${k}" class="${tab===k?'on':''}">${n}</button>`).join('')}</nav>`;
+const nav=tab=>`<nav class="tabs">${[['home','Kartlar'],['lessons','Konu anlatımı'],['drills','Alıştırmalar'],['themes','Temalar'],['stories','Hikayeler'],['exams','Sınavlar']].map(([k,n])=>`<button data-go="${k}" class="${tab===k?'on':''}">${n}</button>`).join('')}</nav>`;
 const ago=ms=>{const m=Math.round((Date.now()-ms)/6e4);return m<1?'az önce':m<60?m+' dk önce':m<1440?Math.round(m/60)+' sa önce':Math.round(m/1440)+' gün önce'};
 function syncLine(){
   if(!sb)return`<div class="sync"><span class="muted">Eşitleme kapalı: kartlar sadece bu cihazda.</span></div>`;
@@ -96,7 +96,7 @@ function syncLine(){
   const st=syncing?'Eşitleniyor…':syncErr?'Eşitlenemedi: '+syncErr:!navigator.onLine?`Çevrimdışı${pend?` · ${pend} değişiklik bekliyor`:''}`:S.lastSync?'Eşitlendi, '+ago(S.lastSync):'Henüz eşitlenmedi';
   return`<div class="sync"><span class="muted">${esc(st)}</span><button data-go="login">Hesap</button></div>`;
 }
-function render(){({home,overview,study,browse,edit,login,opts,drills,themes,exams,lessons,lesson,quiz}[v.name]||home)()}
+function render(){({home,overview,study,browse,edit,login,opts,drills,themes,stories,exams,lessons,lesson,quiz}[v.name]||home)()}
 
 function deckRow(id,extra=''){
   const cards=deckCards(id),c=counts(cards,prog,Date.now(),conf(),doneToday(cards,dayOf(Date.now(),conf())));
@@ -342,6 +342,8 @@ function drills(){v={name:'drills'};app.innerHTML=`<h1>Alıştırmalar</h1>${nav
   <h3>Genel alıştırmalar</h3>${soonList([['Boşluk doldurma','Cümlede eksik kelimeyi bul'],['Metin eşleştirme','Kısa metinleri doğru başlık ya da cevapla eşleştir']])}`}
 function themes(){v={name:'themes'};app.innerHTML=`<h1>Temalar</h1>${nav('themes')}
   ${['a1','a2','b1'].map((l,i)=>folder(LNAME[l],LVL_SUB[l].split(' — ')[1]+' · '+THEMES_BY_LEVEL[l].length+' tema',soonList(THEMES_BY_LEVEL[l]),i===0)).join('')}`}
+function stories(){v={name:'stories'};app.innerHTML=`<h1>Hikayeler</h1>${nav('stories')}
+  ${LEVELS.map(l=>folder(LNAME[l],'Hazırlanıyor','<p class="muted">Hikayeler yakında.</p>')).join('')}`}
 function exams(){v={name:'exams'};app.innerHTML=`<h1>Sınavlar</h1>${nav('exams')}${soonList([['Goethe-Zertifikat','Lesen, Hören, Schreiben, Sprechen soru tipleri'],['ÖSD','Österreichisches Sprachdiplom soru tipleri'],['TOEFL','Reading, Listening soru tipleri']])}`}
 async function lesson(){
   const id=v.lesson;let L;
