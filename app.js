@@ -68,6 +68,7 @@ document.addEventListener('visibilitychange',()=>document.visibilityState==='vis
 // --- Desteler
 const LNAME={a1:'A1',a2:'A2',b1:'B1',b2:'B2',c1:'C1',c2:'C2'};
 const shuffle=(a,seed)=>{a=a.slice();let s=seed||1;for(let i=a.length-1;i>0;i--){s=(s*16807)%2147483647;const j=s%(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
+const mixUp=a=>shuffle(a,1+Math.floor(Math.random()*2147483646));   // her çalışmada farklı sıra
 const mixLevels=()=>(conf().mix||['a1']).filter(l=>WORDS[l]);
 function deckCards(id){
   if(id.startsWith('lvl-'))return WORDS[id.slice(4)]||[];
@@ -151,7 +152,7 @@ function study(){
     studyBody(top,v.cur.card,Date.now(),conf(),v.cur.open);
     return;
   }
-  const cards=v.cards||(v.cards=deckCards(v.deck)),now=Date.now(),C=conf(),done=doneToday(cards,dayOf(now,C));
+  const cards=v.cards||(v.cards=mixUp(deckCards(v.deck))),now=Date.now(),C=conf(),done=doneToday(cards,dayOf(now,C));
   if(!v.cur||v.cur.done){const n=next(cards,prog,now,C,done,shown);v.cur=n.card?{card:n.card,q:n.q,open:false}:{wait:n.wait}}
   const c=counts(cards,prog,now,C,done),q=v.cur.q;
   const top=`<div class="bar"><button data-go="overview">‹ ${esc(deckName(v.deck))}</button><span class="cnts"><span class="cn n ${q==='new'?'u':''}">${c.neu}</span><span class="cn l ${q==='learn'?'u':''}">${c.learn}</span><span class="cn r ${q==='review'?'u':''}">${c.rev}</span></span><button id="undo" ${undo?'':'disabled'}>Geri al</button></div>`;
@@ -387,7 +388,7 @@ app.addEventListener('click',async e=>{
   if(ds.auth){v={name:'login',mode:ds.auth,deck:v.deck};login();return}
   if(ds.filter!=null){v={name:'browse',deck:v.deck,filter:+ds.filter,q:''};window.scrollTo(0,0);browse();return}
   if(ds.bfilter!=null){v.filter=ds.bfilter==='all'?null:+ds.bfilter;browse();return}
-  if(ds.studyf!=null){const f=+ds.studyf,queue=deckCards(v.deck).filter(c=>lastRating(prog(c.id))===f);if(!queue.length){toast('Bu grupta kart yok.');return}undo=null;v={name:'study',deck:v.deck,studyFilter:f,queue,qi:0,cur:null};window.scrollTo(0,0);study();return}
+  if(ds.studyf!=null){const f=+ds.studyf,queue=deckCards(v.deck).filter(c=>lastRating(prog(c.id))===f);if(!queue.length){toast('Bu grupta kart yok.');return}undo=null;v={name:'study',deck:v.deck,studyFilter:f,queue:mixUp(queue),qi:0,cur:null};window.scrollTo(0,0);study();return}
   if(ds.go){const keep={deck:v.deck,q:v.q,lesson:v.lesson};v={name:ds.go,...(['overview','study','browse','opts','login','lesson'].includes(ds.go)?keep:{})};if(ds.go==='study'){v.cards=null;v.cur=null;shown=0;undo=null}render()}
   else if(ds.open){v={name:'overview',deck:ds.open};render()}
   else if(ds.add){v={name:'edit',deck:v.deck};render()}
