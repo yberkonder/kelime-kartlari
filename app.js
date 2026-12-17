@@ -12,6 +12,7 @@ try{const s=JSON.parse(localStorage.getItem(LK)||'null');if(s)S={...S,...s}}catc
 const save=()=>{try{localStorage.setItem(LK,JSON.stringify(S))}catch(e){toast('Cihaza kaydedilemedi: '+e.message)}};
 const live=kind=>Object.values(S.items).filter(i=>i.kind===kind&&!i.del).map(i=>i.data);
 const prog=id=>{const i=S.items['p:'+id];return i&&!i.del?i.data:null};
+const lastRating=p=>!p?null:(p.lastR===0||p.lastR===1||p.lastR===2)?p.lastR:(p.t==='review'?2:p.step>0?1:0);
 // Günlük yeni kart ve tekrar sınırı yok: isteyen istediği kadar çalışır.
 const conf=()=>({...DEFAULTS,...(S.items.cfg&&!S.items.cfg.del?S.items.cfg.data:{}),newPerDay:Infinity,revPerDay:Infinity});
 function put(kind,id,data,upd=Date.now()){S.items[id]={id,kind,data,upd,del:false,dirty:true};save();soon()}
@@ -67,10 +68,15 @@ document.addEventListener('visibilitychange',()=>document.visibilityState==='vis
 // --- Desteler
 const LNAME={a1:'A1',a2:'A2',b1:'B1',b2:'B2',c1:'C1',c2:'C2'};
 const shuffle=(a,seed)=>{a=a.slice();let s=seed||1;for(let i=a.length-1;i>0;i--){s=(s*16807)%2147483647;const j=s%(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
+const mixUp=a=>shuffle(a,1+Math.floor(Math.random()*2147483646));   // her çalışmada farklı sıra
 const mixLevels=()=>(conf().mix||['a1']).filter(l=>WORDS[l]);
+// Tür filtresi: kapatılan türler saklanır, böylece yeni bir tür varsayılan olarak seçili gelir.
+const posOff=()=>new Set(conf().posOff||[]);
+const allWords=id=>id==='mix'?mixLevels().flatMap(l=>WORDS[l]):WORDS[id.slice(4)]||[];
+const byPos=a=>{const off=posOff();return a.filter(w=>!off.has(w.pos))};
 function deckCards(id){
-  if(id.startsWith('lvl-'))return WORDS[id.slice(4)]||[];
-  if(id==='mix')return shuffle(mixLevels().flatMap(l=>WORDS[l]),7);   // yeni kartlar seviyeler karışık gelir
+  if(id.startsWith('lvl-'))return byPos(allWords(id));
+  if(id==='mix')return shuffle(byPos(allWords(id)),7);   // yeni kartlar seviyeler karışık gelir
   return live('card').filter(c=>c.deck===id).sort((a,b)=>(a.n??0)-(b.n??0)).map(c=>({id:c.id,de:c.front,art:c.art,pl:'',tr:c.back,ex:c.ex,exTr:c.exTr,tip:'',custom:1}));
 }
 function doneToday(cards,t){let n=0,r=0;for(const c of cards){const p=prog(c.id);if(p){if(p.first===t)n++;if(p.rv===t)r++}}return{n,r}}
@@ -81,7 +87,7 @@ let v={name:'home'},toastT,undo=null,shown=0;
 const toast=m=>{document.querySelector('.toast')?.remove();const d=document.createElement('div');d.className='toast';d.textContent=m;document.body.append(d);clearTimeout(toastT);toastT=setTimeout(()=>d.remove(),3500)};
 const wordHTML=w=>(w.art?`<span class="${esc(w.art)}">${esc(w.art)}</span> `:'')+esc(w.de);
 const cnt=c=>`<span class="cn n">${c.neu}</span><span class="cn l">${c.learn}</span><span class="cn r">${c.rev}</span>`;
-const nav=tab=>`<nav class="tabs">${[['home','Kartlar'],['lessons','Konu anlatımı'],['drills','Alıştırmalar'],['exams','Sınavlar']].map(([k,n])=>`<button data-go="${k}" class="${tab===k?'on':''}">${n}</button>`).join('')}</nav>`;
+const nav=tab=>`<nav class="tabs">${[['home','Kartlar'],['lessons','Konu anlatımı'],['drills','Alıştırmalar'],['themes','Temalar'],['stories','Hikayeler'],['exams','Sınavlar']].map(([k,n])=>`<button data-go="${k}" class="${tab===k?'on':''}">${n}</button>`).join('')}</nav>`;
 const ago=ms=>{const m=Math.round((Date.now()-ms)/6e4);return m<1?'az önce':m<60?m+' dk önce':m<1440?Math.round(m/60)+' sa önce':Math.round(m/1440)+' gün önce'};
 function syncLine(){
   if(!sb)return`<div class="sync"><span class="muted">Eşitleme kapalı: kartlar sadece bu cihazda.</span></div>`;
@@ -90,7 +96,7 @@ function syncLine(){
   const st=syncing?'Eşitleniyor…':syncErr?'Eşitlenemedi: '+syncErr:!navigator.onLine?`Çevrimdışı${pend?` · ${pend} değişiklik bekliyor`:''}`:S.lastSync?'Eşitlendi, '+ago(S.lastSync):'Henüz eşitlenmedi';
   return`<div class="sync"><span class="muted">${esc(st)}</span><button data-go="login">Hesap</button></div>`;
 }
-function render(){({home,overview,study,browse,edit,login,opts,drills,exams,lessons,lesson,quiz}[v.name]||home)()}
+function render(){({home,overview,study,browse,edit,login,opts,drills,themes,stories,exams,lessons,lesson,quiz}[v.name]||home)()}
 
 function deckRow(id,extra=''){
   const cards=deckCards(id),c=counts(cards,prog,Date.now(),conf(),doneToday(cards,dayOf(Date.now(),conf())));
@@ -110,16 +116,51 @@ function home(){
 function overview(){
   const id=v.deck,cards=deckCards(id),t=dayOf(Date.now(),conf()),c=counts(cards,prog,Date.now(),conf(),doneToday(cards,t));
   const seen=cards.filter(x=>prog(x.id)).length,mature=cards.filter(x=>(prog(x.id)?.ivl||0)>=21).length;
+  const rc=[0,0,0];for(const x of cards){const r=lastRating(prog(x.id));if(r!=null)rc[r]++}
   const mix=id==='mix'?`<div class="pick"><p class="muted">Hangi seviyeler karışsın?</p><div class="row">${LEVELS.map(l=>`<label class="chk ${WORDS[l]?'':'off'}"><input type="checkbox" data-mix="${l}" ${mixLevels().includes(l)?'checked':''} ${WORDS[l]?'':'disabled'}> ${LNAME[l]}${WORDS[l]?'':' (yakında)'}</label>`).join('')}</div></div>`:'';
+  const nPos={},off=posOff();
+  if(id==='mix'||id.startsWith('lvl-'))for(const w of allWords(id))nPos[w.pos]=(nPos[w.pos]||0)+1;
+  const types=Object.keys(nPos).sort((a,b)=>nPos[b]-nPos[a]),chk=(attr,on,label)=>`<label class="chk"><input type="checkbox" ${attr} ${on?'checked':''}> ${label}</label>`;
+  const posPick=types.length?`<div class="pick"><p class="muted">Hangi türler gelsin?</p><div class="row">${chk('data-posall',types.every(p=>!off.has(p)),'Tümü')}${types.map(p=>chk(`data-pos="${esc(p)}"`,!off.has(p),`${esc(p[0].toLocaleUpperCase('tr')+p.slice(1))} <span class="muted">${nPos[p]}</span>`)).join('')}</div></div>`:'';
   app.innerHTML=`<div class="bar"><button data-go="home">‹ Desteler</button><button data-go="opts">Ayarlar</button></div>
-  <h2>${esc(deckName(id))}</h2>${mix}
+  <h2>${esc(deckName(id))}</h2>${mix}${posPick}
   <div class="ov"><div><b class="n">${c.neu}</b><span>Yeni</span></div><div><b class="l">${c.learn}</b><span>Öğreniliyor</span></div><div><b class="r">${c.rev}</b><span>Tekrar</span></div></div>
-  <button class="main big" data-go="study" ${c.neu+c.learn+c.rev?'':'disabled'}>${c.neu+c.learn+c.rev?'Çalış':'Bugünlük bitti'}</button>
+  <div class="ov">
+    <button class="ovbtn r0" data-filter="0"><b>${rc[0]}</b><span>Yeniden</span></button>
+    <button class="ovbtn r1" data-filter="1"><b>${rc[1]}</b><span>Kısmen</span></button>
+    <button class="ovbtn r2" data-filter="2"><b>${rc[2]}</b><span>Tamam</span></button>
+  </div>
+  <button class="main big" data-go="study" ${c.neu+c.learn+c.rev?'':'disabled'}>${c.neu+c.learn+c.rev?'Çalış':types.length&&!cards.length?'En az bir tür seç':'Bugünlük bitti'}</button>
   <p class="muted">${cards.length} kart · ${seen} görüldü · ${mature} kalıcı (21+ gün)</p>
   <div class="row"><button data-go="browse">Kartlara göz at</button>${id.startsWith('lvl-')||id==='mix'?'':'<button data-add="1">Kart ekle</button><button id="deldeck">Desteyi sil</button>'}</div>`;
 }
+function studyBody(top,w,now,C,open){
+  const p=prog(w.id),labs=label(p,now,C);
+  app.innerHTML=top+`<div class="card ${p?.leech?'leech':''} ${open?'swipeable':''}">
+    <div class="sbadge" aria-hidden="true"></div>
+    <div class="word">${wordHTML(w)}</div>
+    ${w.pos?`<div class="muted pos">${esc(w.pos)}${open&&w.pl&&w.pl!=='-'?' · çoğul: die '+esc(w.pl):''}</div>`:''}
+    <button class="say" data-say="${esc((w.art?w.art+' ':'')+w.de)}" aria-label="Kelimeyi dinle">Dinle</button>
+    ${open?`<hr><div class="mean">${esc(w.tr)}</div>
+    ${w.ex?`<p class="ex"><button class="say sm" data-say="${esc(w.ex)}" aria-label="Cümleyi dinle">Dinle</button> ${esc(w.ex)}<br><span class="muted">${esc(w.exTr)}</span></p>`:''}
+    ${w.tip?`<p class="tip">${esc(w.tip)}</p>`:''}${p?.leech?'<p class="tip">Bu kart çok unutuldu (sülük). Örnek cümleyi yüksek sesle oku, kendi cümleni kur.</p>':''}`:''}
+  </div>
+  ${open?`<div class="rate">${[['Yeniden',0],['Kısmen',1],['Tamam',2]].map(([n,r])=>`<button data-rate="${r}" class="r${r}">${n}<small>${labs[r]}</small></button>`).join('')}</div><p class="muted sw-hint">← Yeniden · ↑ Kısmen · Tamam →</p>`
+  :`<div class="rate one"><button class="main" id="show">Cevabı göster</button></div>`}`;
+}
 function study(){
-  const cards=v.cards||(v.cards=deckCards(v.deck)),now=Date.now(),C=conf(),done=doneToday(cards,dayOf(now,C));
+  if(v.queue!=null){
+    const lbl=['Yeniden','Kısmen','Tamam'][v.studyFilter];
+    const top=`<div class="bar"><button data-filter="${v.studyFilter}">‹ ${lbl}</button><span class="muted">${Math.min(v.qi+1,v.queue.length)} / ${v.queue.length}</span><button id="undo" ${undo?'':'disabled'}>Geri al</button></div>`;
+    if(v.qi>=v.queue.length){
+      app.innerHTML=top+`<div class="card"><div class="word">Grup tamamlandı</div><p class="muted">Bu gruptaki ${v.queue.length} kartı çalıştın.</p><div class="row"><button class="main" data-filter="${v.studyFilter}">Listeye dön</button><button data-go="overview">Desteye dön</button></div></div>`;
+      return;
+    }
+    if(!v.cur||v.cur.done)v.cur={card:v.queue[v.qi],q:'custom',open:false};
+    studyBody(top,v.cur.card,Date.now(),conf(),v.cur.open);
+    return;
+  }
+  const cards=v.cards||(v.cards=mixUp(deckCards(v.deck))),now=Date.now(),C=conf(),done=doneToday(cards,dayOf(now,C));
   if(!v.cur||v.cur.done){const n=next(cards,prog,now,C,done,shown);v.cur=n.card?{card:n.card,q:n.q,open:false}:{wait:n.wait}}
   const c=counts(cards,prog,now,C,done),q=v.cur.q;
   const top=`<div class="bar"><button data-go="overview">‹ ${esc(deckName(v.deck))}</button><span class="cnts"><span class="cn n ${q==='new'?'u':''}">${c.neu}</span><span class="cn l ${q==='learn'?'u':''}">${c.learn}</span><span class="cn r ${q==='review'?'u':''}">${c.rev}</span></span><button id="undo" ${undo?'':'disabled'}>Geri al</button></div>`;
@@ -130,40 +171,39 @@ function study(){
     if(m)clearTimeout(v.wt),v.wt=setTimeout(()=>{if(v.name==='study'){v.cur=null;study()}},Math.min(v.cur.wait-now+500,60000));
     return;
   }
-  const p=prog(w.id),labs=label(p,now,C),open=v.cur.open;
-  app.innerHTML=top+`<div class="card ${p?.leech?'leech':''}">
-    <div class="word">${wordHTML(w)}</div>
-    ${w.pos?`<div class="muted pos">${esc(w.pos)}${open&&w.pl&&w.pl!=='-'?' · çoğul: die '+esc(w.pl):''}</div>`:''}
-    <button class="say" data-say="${esc((w.art?w.art+' ':'')+w.de)}" aria-label="Kelimeyi dinle">Dinle</button>
-    ${open?`<hr><div class="mean">${esc(w.tr)}</div>
-    ${w.ex?`<p class="ex"><button class="say sm" data-say="${esc(w.ex)}" aria-label="Cümleyi dinle">Dinle</button> ${esc(w.ex)}<br><span class="muted">${esc(w.exTr)}</span></p>`:''}
-    ${w.tip?`<p class="tip">${esc(w.tip)}</p>`:''}${p?.leech?'<p class="tip">Bu kart çok unutuldu (sülük). Örnek cümleyi yüksek sesle oku, kendi cümleni kur.</p>':''}`:''}
-  </div>
-  ${open?`<div class="rate">${['Tekrar','Zor','İyi','Kolay'].map((n,r)=>`<button data-rate="${r}" class="r${r}">${n}<small>${labs[r]}</small></button>`).join('')}</div>`
-  :`<div class="rate one"><button class="main" id="show">Cevabı göster</button></div>`}`;
+  studyBody(top,w,now,C,v.cur.open);
 }
 function rate(r){
   const w=v.cur?.card;if(!w||!v.cur.open)return;
   const now=Date.now(),C=conf(),before=prog(w.id),was=v.cur.q;
   const n=answer(before,r,now,C,Math.random);
   if(before?.t==='review'||was==='review')n.rv=dayOf(now,C);
-  undo={id:w.id,before,item:S.items['p:'+w.id]?{...S.items['p:'+w.id]}:null};
+  n.lastR=r;
+  undo={id:w.id,before,item:S.items['p:'+w.id]?{...S.items['p:'+w.id]}:null,qi:v.queue!=null?v.qi:null};
+  if(v.queue!=null)v.qi++;
   put('prog','p:'+w.id,n);shown++;v.cur={done:true};study();
 }
 function doUndo(){
   if(!undo)return;
   if(undo.before)put('prog','p:'+undo.id,undo.before);else del('p:'+undo.id);
+  if(v.queue!=null&&undo.qi!=null){v.qi=undo.qi;const w=v.queue[v.qi];undo=null;shown=Math.max(0,shown-1);v.cur={card:w,q:'custom',open:true};study();return}
   const w=v.cards.find(c=>c.id===undo.id);undo=null;shown=Math.max(0,shown-1);
   v.cur={card:w,q:prog(w.id)?.t==='review'?'review':prog(w.id)?'learn':'new',open:true};study();
 }
 function browse(){
-  const cards=deckCards(v.deck),qq=(v.q||'').toLowerCase(),t=dayOf(Date.now(),conf());
-  const list=(qq?cards.filter(c=>(c.de+' '+c.tr).toLowerCase().includes(qq)):cards).slice(0,200);
+  const cards=deckCards(v.deck),qq=(v.q||'').toLowerCase(),t=dayOf(Date.now(),conf()),f=v.filter;
+  const rc=[0,0,0];for(const x of cards){const r=lastRating(prog(x.id));if(r!=null)rc[r]++}
+  const base=f==null?cards:cards.filter(c=>lastRating(prog(c.id))===f);
+  const filtered=qq?base.filter(c=>(c.de+' '+c.tr).toLowerCase().includes(qq)):base;
+  const list=filtered.slice(0,200);
   const due=c=>{const p=prog(c.id);if(!p)return'yeni';if(p.t!=='review')return'öğreniliyor';return p.due<=t?'bugün':(p.due-t)+' g sonra'};
+  const pills=[['all','Tümü'],['0',`Yeniden (${rc[0]})`],['1',`Kısmen (${rc[1]})`],['2',`Tamam (${rc[2]})`]].map(([k,lbl])=>`<button data-bfilter="${k}" class="${(f==null&&k==='all')||(f!=null&&String(f)===k)?'on':''}">${lbl}</button>`).join('');
   app.innerHTML=`<div class="bar"><button data-go="overview">‹ ${esc(deckName(v.deck))}</button></div>
   <input id="q" placeholder="Ara (Almanca ya da Türkçe)" value="${esc(v.q||'')}" autocapitalize="off">
-  <p class="muted">${qq?list.length+' sonuç':cards.length+' kart'}${list.length===200?' (ilk 200 gösteriliyor)':''}</p>
-  <table class="list"><tbody>${list.map(c=>`<tr><td><b>${wordHTML(c)}</b><br><span class="muted">${esc(c.tr)}</span></td><td class="muted">${due(c)}</td>${c.custom?`<td><button data-edit="${esc(c.id)}">Düzenle</button></td>`:''}</tr>`).join('')}</tbody></table>`;
+  <div class="fpills">${pills}</div>
+  ${f!=null&&base.length?`<button class="main big" data-studyf="${f}">${['Yeniden','Kısmen','Tamam'][f]} kartlarını çalış (${base.length})</button>`:''}
+  <p class="muted">${filtered.length} kart${filtered.length>200?' (ilk 200 gösteriliyor)':''}</p>
+  ${list.length?`<table class="list"><tbody>${list.map(c=>`<tr><td><b>${wordHTML(c)}</b><br><span class="muted">${esc(c.tr)}</span></td><td class="muted">${due(c)}</td>${c.custom?`<td><button data-edit="${esc(c.id)}">Düzenle</button></td>`:''}</tr>`).join('')}</tbody></table>`:'<p class="muted">Bu grupta henüz kart yok.</p>'}`;
 }
 function edit(){
   const c=live('card').find(x=>x.id===v.card)||{art:'',front:'',back:'',ex:'',exTr:''},isNew=!v.card;
@@ -211,17 +251,99 @@ function login(){
 }
 const soonList=(items)=>items.map(([n,d])=>`<div class="deck off"><span class="name"><b>${n}</b><span class="muted">${d}</span></span><span class="soon">Yakında</span></div>`).join('');
 
-// --- Konu anlatımı ve alıştırmalar (lessons/*.json)
-const LESSONS=[['trennbar','Ayrılabilen fiiller','aufstehen → Ich stehe um 7 Uhr auf.'],['konjunktionen','Bağlaçlar','und, aber, weil, dass, deshalb…']];
+// --- Konu anlatımı, alıştırmalar ve temalar (A1 / A2 / B1)
+const LESSONS=[['trennbar','Trennbare Verben (Ayrılabilen Fiiller)','aufstehen → Ich stehe um 7 Uhr auf.'],['konjunktionen','Konnektoren (Bağlaçlar)','und, aber, weil, dass, deshalb…']];
+const LVL_SUB={a1:'A1 — Grundstufe',a2:'A2 — Grundstufe',b1:'B1 — Mittelstufe'};
+const GRAMMAR_BY_LEVEL={
+  a1:{
+    active:[['trennbar','Trennbare Verben (Ayrılabilen Fiiller)','aufstehen → Ich stehe um 7 Uhr auf.']],
+    soon:[
+      ['Satzbau (Cümle Yapısı)','Aussagesatz, Negation (nicht / kein), Ja/Nein ve W-Fragen'],
+      ['Verben & Zeiten (Fiiller ve Zamanlar)','Präsens, sein/haben, ünlü değişimli fiiller, Modalverben'],
+      ['Nomen & Artikel (İsimler ve Artikeller)','der/die/das, ein/eine, kein/keine, çoğul ve büyük harf'],
+      ['Kasus (İsmin Halleri)','Nominativ, Akkusativ ve Dativ (kişi zamirleri dahil)'],
+      ['Präpositionen (Edatlar)','Akkusativ (für, ohne, um…) ve Dativ (mit, bei, seit, zu…)'],
+      ['Zeit & Uhrzeit (Zaman ve Saatler)','Saatler, günler, aylar, mevsimler, wann / wie lange'],
+      ['Possessivartikel & Imperativ','mein, dein, sein… iyelik artikelleri ve emir kipi (du, ihr, Sie)'],
+      ['Vergangenheit – Einstieg (Geçmişe Giriş)','Präteritum (war, hatte) ve Perfekt temelleri']
+    ]
+  },
+  a2:{
+    active:[['konjunktionen','Konnektoren (Bağlaçlar)','und, aber, weil, dass, deshalb…']],
+    soon:[
+      ['Vergangenheitsformen (Geçmiş Zamanlar)','Perfekt (haben/sein) ve Präteritum (sein, haben, werden, modal)'],
+      ['Wechselpräpositionen (Çift Yönlü Edatlar)','an, auf, in, neben, über, unter, vor, zwischen (wo? / wohin?)'],
+      ['Adjektive & Steigerung (Sıfatlar ve Karşılaştırma)','Sıfat çekimi temelleri, Komparativ ve Superlativ'],
+      ['Pronomen & Indefinitpronomen','man, es, etwas/nichts, jemand/niemand, welcher, dieser'],
+      ['Zukunft & Höflichkeit (Gelecek ve Kibarlık)','werden ile gelecek, Konjunktiv II giriş (könntest, würde)'],
+      ['Orts- und Zeitangaben (Yer ve Zaman)','in, an, auf, bei, zu, nach, aus (şehir, ülke, kurum, adres)']
+    ]
+  },
+  b1:{
+    active:[],
+    soon:[
+      ['Komplexe Satzstrukturen (Karmaşık Cümleler)','dass, weil, obwohl, während, bevor, nachdem, seitdem, sodass, um…zu'],
+      ['Relativsätze (İlgi Cümleleri)','der, die, das tüm hallerde ve edatlı ilgi cümleleri (mit dem, in der)'],
+      ['Passiv (Edilgen Çatı)','Vorgangspassiv (werden + Partizip II) ve Zustandspassiv (sein)'],
+      ['Konjunktiv II','Kibar ricalar, tavsiyeler (sollte, müsste, könnte) ve koşul cümleleri'],
+      ['Adjektivdeklination (Tam Sıfat Çekimi)','Belirli, belirsiz ve artikelsiz çekim (Nom., Akk., Dat.)'],
+      ['Genitiv & Genitivpräpositionen','Genitiv kullanımı ve wegen, trotz, während, statt edatları'],
+      ['Indirekte Fragen & Temporalsätze','ob ve W- dolaylı soruları; als, wenn, wann ayrımı'],
+      ['Verben mit Präpositionen & wo-/da-','warten auf, sich freuen über/auf, denken an; worauf / darauf']
+    ]
+  }
+};
+const THEMES_BY_LEVEL={
+  a1:[
+    ['Sich vorstellen, Begrüßung, Alphabet & Buchstabieren','Kendini tanıtma, selamlaşma, alfabe ve kodlama'],
+    ['Zahlen, Preise und Einkaufen','Sayılar, fiyatlar ve alışveriş (süpermarket, giyim, bütçe)'],
+    ['Familie, Familienstand und Bekannte','Aile, medeni hal ve tanıdıklar'],
+    ['Berufe, Arbeitsplätze und Arbeitszeiten','Meslekler, iş yerleri ve çalışma saatleri'],
+    ['Wohnung, Zimmer, Möbel und Wohnen','Ev, odalar, mobilyalar ve yaşam'],
+    ['Essen, Trinken und Restaurant','Yeme içme, restoranda sipariş ve öğünler'],
+    ['Tagesablauf, Wochenende und Freizeit','Günlük rutin, hafta sonu ve boş zaman'],
+    ['Verkehrsmittel, Fahrkarten und Mobilität','Ulaşım, bilet alma ve yol tarifi'],
+    ['Gesundheit (Grundlagen)','Vücut bölümleri ve doktorda basit şikayetler'],
+    ['Urlaub, Reisepläne und Wetter','Tatil, seyahat planları ve hava durumu']
+  ],
+  a2:[
+    ['Biografie und vergangene Erlebnisse','Özgeçmiş, geçmiş deneyimler, eski seyahatler ve çocukluk'],
+    ['Bildung, Schule/Studium und Beruf','Eğitim, okul/üniversite, kurslar ve kariyer'],
+    ['Einkaufen, Vergleiche und Reklamation','Karşılaştırma, iade/değişim ve tüketici hakları'],
+    ['Ernährung, Sport und Fitness','Beslenme, sağlıklı yaşam, spor ve fitness'],
+    ['Wohnungssuche, Nachbarschaft und Umzug','Ev arama, bina kuralları, komşuluk ve taşınma'],
+    ['Reiseorganisation und Hotelbuchung','Seyahat planı, otel rezervasyonu, bagaj ve sorunlar'],
+    ['Medien, Internet und soziale Netzwerke','Medya, internet, sosyal ağlar ve ilgi alanları'],
+    ['Gefühle, Meinung, Bitten und Vorschläge','Duygular, fikir belirtme, rica ve öneriler'],
+    ['Wetter, Umweltbewusstsein und Natur','Hava durumu, çevre bilinci ve doğa'],
+    ['Bank, Post und formelle Kommunikation','Banka, postane, randevu ve resmi/yarı resmi iletişim']
+  ],
+  b1:[
+    ['Arbeitswelt, Bewerbung und Karriere','İş dünyası, başvuru, mülakat ve iş iletişimi'],
+    ['Bildungssysteme, Sprachen und Lernstrategien','Eğitim sistemleri, yabancı dil, sınav ve öğrenme stratejileri'],
+    ['Konsum, Werbung und Nachhaltigkeit','Tüketim, markalar/reklam, sürdürülebilirlik ve çevre'],
+    ['Beziehungen, Freundschaft und Generationen','İlişkiler, arkadaşlık, kuşak farkları ve birlikte yaşam'],
+    ['Kultur, Kunst, Literatur und Film/Theater','Kültür, sanat, edebiyat, film/tiyatro ve eleştiriler'],
+    ['Wissenschaft, Technik und Digitalisierung','Bilim, teknoloji, dijitalleşme ve günlük hayata etkisi'],
+    ['Mobilität, Migration und Interkulturalität','Hareketlilik, göç, kültürlerarası deneyim ve yurt dışı yaşam'],
+    ['Gesundheitssystem, Stress und Prävention','Sağlık sistemi, stres yönetimi, ruh sağlığı ve korunma'],
+    ['Argumentieren und Diskutieren','Artı-eksi tartma, itiraz etme ve uzlaşma']
+  ]
+};
+const folder=(title,sub,body,open=false)=>`<details class="folder"${open?' open':''}><summary><span>${esc(title)} <span class="muted">${esc(sub)}</span></span></summary><div class="folder-body">${body}</div></details>`;
 const LES={};
 async function getLesson(id){if(!LES[id]){const r=await fetch('lessons/'+id+'.json');if(!r.ok)throw new Error('HTTP '+r.status);LES[id]=await r.json()}return LES[id]}
 const fmt=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
 const best=id=>conf().drills?.[id];
 function lessons(){v={name:'lessons'};app.innerHTML=`<h1>Konu anlatımı</h1>${nav('lessons')}
-  ${LESSONS.map(([id,t,d])=>`<button class="deck" data-lesson="${id}"><span class="name"><b>${t}</b><span class="muted">${esc(d)}</span></span><span class="muted">Oku ›</span></button>`).join('')}`}
+  ${['a1','a2','b1'].map((l,i)=>{const g=GRAMMAR_BY_LEVEL[l];const body=g.active.map(([id,t,d])=>`<button class="deck" data-lesson="${id}"><span class="name"><b>${t}</b><span class="muted">${esc(d)}</span></span><span class="muted">Oku ›</span></button>`).join('')+soonList(g.soon);return folder(LNAME[l],LVL_SUB[l].split(' — ')[1]+' · '+(g.active.length+g.soon.length)+' konu',body,i===0)}).join('')}`}
 function drills(){v={name:'drills'};app.innerHTML=`<h1>Alıştırmalar</h1>${nav('drills')}
-  ${LESSONS.map(([id,t])=>{const b=best(id);return`<button class="deck" data-quiz="${id}"><span class="name"><b>${t}</b><span class="muted">10 soru${b?` · en iyi: ${b.best}/10`:''}</span></span><span class="muted">Başla ›</span></button>`}).join('')}
-  ${soonList([['Boşluk doldurma','Cümlede eksik kelimeyi bul'],['Metin eşleştirme','Kısa metinleri doğru başlık ya da cevapla eşleştir']])}`}
+  ${['a1','a2','b1'].map((l,i)=>{const g=GRAMMAR_BY_LEVEL[l];const body=g.active.map(([id,t])=>{const b=best(id);return`<button class="deck" data-quiz="${id}"><span class="name"><b>${t}</b><span class="muted">10 soru${b?` · en iyi: ${b.best}/10`:''}</span></span><span class="muted">Başla ›</span></button>`}).join('')+soonList(g.soon);return folder(LNAME[l],LVL_SUB[l].split(' — ')[1]+' · '+(g.active.length+g.soon.length)+' konu',body,i===0)}).join('')}
+  <h3>Genel alıştırmalar</h3>${soonList([['Boşluk doldurma','Cümlede eksik kelimeyi bul'],['Metin eşleştirme','Kısa metinleri doğru başlık ya da cevapla eşleştir']])}`}
+function themes(){v={name:'themes'};app.innerHTML=`<h1>Temalar</h1>${nav('themes')}
+  ${['a1','a2','b1'].map((l,i)=>folder(LNAME[l],LVL_SUB[l].split(' — ')[1]+' · '+THEMES_BY_LEVEL[l].length+' tema',soonList(THEMES_BY_LEVEL[l]),i===0)).join('')}`}
+function stories(){v={name:'stories'};app.innerHTML=`<h1>Hikayeler</h1>${nav('stories')}
+  ${LEVELS.map(l=>folder(LNAME[l],'Hazırlanıyor','<p class="muted">Hikayeler yakında.</p>')).join('')}`}
 function exams(){v={name:'exams'};app.innerHTML=`<h1>Sınavlar</h1>${nav('exams')}${soonList([['Goethe-Zertifikat','Lesen, Hören, Schreiben, Sprechen soru tipleri'],['ÖSD','Österreichisches Sprachdiplom soru tipleri'],['TOEFL','Reading, Listening soru tipleri']])}`}
 async function lesson(){
   const id=v.lesson;let L;
@@ -274,6 +396,9 @@ app.addEventListener('click',async e=>{
   if(b.id==='qwrong'){v.qz={id:v.qz.id,from:v.qz.from,only:v.qz.wrong};quiz();return}
   if(b.id==='qagain'){v.qz={id:v.qz.id,from:v.qz.from};quiz();return}
   if(ds.auth){v={name:'login',mode:ds.auth,deck:v.deck};login();return}
+  if(ds.filter!=null){v={name:'browse',deck:v.deck,filter:+ds.filter,q:''};window.scrollTo(0,0);browse();return}
+  if(ds.bfilter!=null){v.filter=ds.bfilter==='all'?null:+ds.bfilter;browse();return}
+  if(ds.studyf!=null){const f=+ds.studyf,queue=deckCards(v.deck).filter(c=>lastRating(prog(c.id))===f);if(!queue.length){toast('Bu grupta kart yok.');return}undo=null;v={name:'study',deck:v.deck,studyFilter:f,queue:mixUp(queue),qi:0,cur:null};window.scrollTo(0,0);study();return}
   if(ds.go){const keep={deck:v.deck,q:v.q,lesson:v.lesson};v={name:ds.go,...(['overview','study','browse','opts','login','lesson'].includes(ds.go)?keep:{})};if(ds.go==='study'){v.cards=null;v.cur=null;shown=0;undo=null}render()}
   else if(ds.open){v={name:'overview',deck:ds.open};render()}
   else if(ds.add){v={name:'edit',deck:v.deck};render()}
@@ -288,7 +413,13 @@ app.addEventListener('click',async e=>{
   else if(b.id==='logout'){await sb.auth.signOut();user=null;home()}
 });
 app.addEventListener('change',e=>{
-  const l=e.target.dataset?.mix;if(!l)return;
+  const d=e.target.dataset||{};
+  if(d.pos!=null||d.posall!=null){
+    const off=posOff(),on=e.target.checked;
+    for(const p of d.posall!=null?new Set(allWords(v.deck).map(w=>w.pos)):[d.pos])on?off.delete(p):off.add(p);
+    put('cfg','cfg',{...(S.items.cfg?.data||{}),posOff:[...off]});overview();return;
+  }
+  const l=d.mix;if(!l)return;
   const set=new Set(mixLevels());e.target.checked?set.add(l):set.delete(l);
   put('cfg','cfg',{...(S.items.cfg?.data||{}),mix:LEVELS.filter(x=>set.has(x))});overview();
 });
@@ -324,9 +455,52 @@ addEventListener('keydown',e=>{
   if(!v.cur?.card)return;
   if(!v.cur.open&&(e.key===' '||e.key==='Enter')){e.preventDefault();v.cur.open=true;study()}
   else if(v.cur.open&&(e.key===' '||e.key==='Enter')){e.preventDefault();rate(2)}
-  else if(v.cur.open&&['1','2','3','4'].includes(e.key))rate(+e.key-1);
+  else if(v.cur.open&&e.key==='1')rate(0);
+  else if(v.cur.open&&e.key==='2')rate(1);
+  else if(v.cur.open&&e.key==='3')rate(2);
   else if(e.key==='z'&&(e.ctrlKey||e.metaKey))doUndo();
 });
+
+let sw=null;
+const swReset=s=>{s.el.style.transition='transform .2s ease-out';s.el.style.transform='';s.el.classList.remove('dragging','sw-r','sw-l','sw-u');s.badge.textContent='';};
+app.addEventListener('pointerdown',e=>{
+  if(sw||v.name!=='study'||!v.cur?.open||e.target.closest('button'))return;
+  const el=e.target.closest('.card.swipeable');if(!el)return;
+  sw={el,badge:el.querySelector('.sbadge'),id:e.pointerId,x0:e.clientX,y0:e.clientY,dx:0,dy:0,locked:false};
+  el.style.transition='none';el.classList.add('dragging');
+  el.setPointerCapture?.(e.pointerId);
+});
+app.addEventListener('pointermove',e=>{
+  if(!sw||sw.locked||e.pointerId!==sw.id)return;
+  const dx=e.clientX-sw.x0,rawY=e.clientY-sw.y0,dy=rawY>0?rawY*0.25:rawY;
+  sw.dx=dx;sw.dy=dy;
+  sw.el.style.transform=`translate3d(${dx}px,${dy}px,0) rotate(${(dx*0.04).toFixed(2)}deg)`;
+  sw.el.classList.remove('sw-r','sw-l','sw-u');
+  if(Math.hypot(dx,dy)>25){
+    if(Math.abs(dx)>=Math.abs(dy)){
+      if(dx>0){sw.el.classList.add('sw-r');sw.badge.textContent='Tamam'}
+      else{sw.el.classList.add('sw-l');sw.badge.textContent='Yeniden'}
+    }else if(dy<0){sw.el.classList.add('sw-u');sw.badge.textContent='Kısmen'}
+    else sw.badge.textContent='';
+  }else sw.badge.textContent='';
+});
+app.addEventListener('pointerup',e=>{
+  if(!sw||sw.locked||e.pointerId!==sw.id)return;
+  const s=sw,{dx,dy}=s;
+  let r=null,fly='';
+  if(Math.abs(dx)>=Math.abs(dy)){
+    if(dx>=75){r=2;fly='translate3d(120vw,0,0) rotate(12deg)'}
+    else if(dx<=-75){r=0;fly='translate3d(-120vw,0,0) rotate(-12deg)'}
+  }else if(dy<=-70){r=1;fly='translate3d(0,-90vh,0)'}
+  if(r!=null){
+    s.locked=true;sw=null;
+    s.el.classList.remove('dragging');
+    s.el.style.transition='transform .16s ease-out, opacity .16s ease-out';
+    s.el.style.transform=fly;s.el.style.opacity='0';
+    setTimeout(()=>rate(r),150);
+  }else{swReset(s);sw=null}
+});
+app.addEventListener('pointercancel',e=>{if(!sw||e.pointerId!==sw.id)return;swReset(sw);sw=null;});
 
 // --- Seçince çeviri: kelimeye basılı tut ya da cümle seç, altta çevirisi çıkar.
 // Önce A1 sözlüğüne bakar (anında), yoksa MyMemory çeviri servisine sorar; sonuçlar cihazda saklanır.
@@ -372,5 +546,9 @@ tl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
 
 save();purgeOld();
 loadData().then(()=>{render();if(sb)sb.auth.getSession().then(({data})=>{user=data.session?.user||null;if(user)sync();else if(v.name==='home')home()})});
-if('serviceWorker' in navigator&&isSecureContext)navigator.serviceWorker.register('sw.js').catch(()=>{});
+if('serviceWorker' in navigator&&isSecureContext){
+  let reloaded=false;
+  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!reloaded){reloaded=true;location.reload()}});
+  navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
 }
