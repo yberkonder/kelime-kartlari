@@ -1,0 +1,15 @@
+{"title":"Subjektive Modalverben","level":"B2","summary":"Modal fiiller tahmin derecesi veya başkasının iddiasını da anlatır.",
+"blocks":[
+{"t":"key","items":["Tahmin: **muss > dürfte > könnte**","**soll** → söylentiye göre; **will** → kendi iddiası","Geçmiş tahmin: modal + [[e|Partizip II + haben/sein]]"]},
+{"t":"table","head":["Modal","Eminlik","Örnek","Türkçe"],"rows":[["muss","çok emin","Er [[v|muss]] krank sein.","Hasta olmalı."],["dürfte","muhtemel","Er [[v|dürfte]] krank sein.","Büyük ihtimalle hasta."],["kann / könnte","olası","Er [[v|könnte]] krank sein.","Hasta olabilir."],["mag","belki","Er [[v|mag]] krank sein.","Hasta olabilir (belki)."],["kann nicht","imkânsız","Er [[v|kann]] nicht krank sein.","Hasta olamaz."]]},
+{"t":"img","desc":"Yüzde 0'dan yüzde 100'e uzanan bir eminlik cetveli; üzerinde kann nicht, mag, könnte, dürfte, muss işaretli."},
+{"t":"h","text":"soll ve will"},
+{"t":"table","head":["Cümle","Anlamı"],"rows":[["Er [[v|soll]] reich sein.","Zenginmiş (diyorlar)."],["Er [[v|will]] reich sein.","Zengin olduğunu iddia ediyor."],["Sie [[v|soll]] in Rom gewohnt haben.","Roma'da oturmuş (diyorlar)."],["Er [[v|will]] nichts gesehen haben.","Hiçbir şey görmediğini iddia ediyor."]]},
+{"t":"h","text":"Geçmiş hakkında tahmin"},
+{"t":"formula","label":"Yapı","parts":[["Özne","s"],["Modal","v"],["…","x"],["Partizip II + haben/sein","e"]],"ex":["[[s|Er]] [[v|muss]] den Zug [[e|verpasst haben]].","Treni kaçırmış olmalı."]},
+{"t":"warn","text":"**Er musste gehen** = gitmek zorundaydı. **Er muss gegangen sein** = gitmiş olmalı. Tahminde modal şimdiki zamanda kalır."},
+{"t":"h","text":"Sık yapılan hata"},
+{"t":"compare","bad":"Er muss krank gewesen haben.","good":"Er [[v|muss]] krank [[e|gewesen sein]].","why":"sein fiilinin geçmişi sein ile kurulur."},
+{"t":"compare","bad":"Sie muss nach Hause gegangen haben.","good":"Sie [[v|muss]] nach Hause [[e|gegangen sein]].","why":"gehen geçmişte sein alır."},
+{"t":"ex","items":[["Das [[v|dürfte]] etwa zwei Stunden dauern.","Bu herhalde iki saat kadar sürer."],["Der Film [[v|soll]] sehr gut sein.","Film çok iyiymiş."]]}
+]}

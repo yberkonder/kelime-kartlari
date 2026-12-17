@@ -1,0 +1,182 @@
+{
+ "title": "Perfekt mit haben und sein",
+ "level": "A2",
+ "summary": "Konuşurken geçmiş zaman, haben ya da sein ile cümle sonundaki Partizip II kullanılarak kurulur.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "[[v|haben / sein]] 2. yerde + [[e|Partizip II]] en sonda",
+    "**sein**: yer değiştirme ya da durum değişimi (nesnesiz)",
+    "**haben**: diğer fiillerin çoğu"
+   ]
+  },
+  {
+   "t": "formula",
+   "label": "Perfekt",
+   "parts": [
+    [
+     "Özne",
+     "s"
+    ],
+    [
+     "haben / sein",
+     "v"
+    ],
+    [
+     "Diğer",
+     "x"
+    ],
+    [
+     "Partizip II",
+     "e"
+    ]
+   ],
+   "ex": [
+    "[[s|Ich]] [[v|habe]] gestern Pizza [[e|gegessen]].",
+    "Dün pizza yedim."
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "Zaman çizgisi: solda 'gestern' altında koşan adam (ist gelaufen) ve pizza yiyen adam (hat gegessen), sağda 'heute'."
+  },
+  {
+   "t": "h",
+   "text": "haben mi, sein mi?"
+  },
+  {
+   "t": "table",
+   "head": [
+    "sein ile",
+    "Partizip",
+    "haben ile",
+    "Partizip"
+   ],
+   "rows": [
+    [
+     "gehen",
+     "ist gegangen",
+     "essen",
+     "hat gegessen"
+    ],
+    [
+     "fahren",
+     "ist gefahren",
+     "trinken",
+     "hat getrunken"
+    ],
+    [
+     "kommen",
+     "ist gekommen",
+     "sehen",
+     "hat gesehen"
+    ],
+    [
+     "fliegen",
+     "ist geflogen",
+     "schlafen",
+     "hat geschlafen"
+    ],
+    [
+     "aufstehen",
+     "ist aufgestanden",
+     "arbeiten",
+     "hat gearbeitet"
+    ],
+    [
+     "bleiben",
+     "ist geblieben",
+     "lesen",
+     "hat gelesen"
+    ],
+    [
+     "sein",
+     "ist gewesen",
+     "haben",
+     "hat gehabt"
+    ]
+   ]
+  },
+  {
+   "t": "tip",
+   "text": "**bleiben** ve **sein** hareket anlatmaz ama yine **sein** alır. Dönüşlü fiiller ise hep **haben** alır: Ich habe mich gesetzt."
+  },
+  {
+   "t": "h",
+   "text": "Partizip II nasıl yapılır?"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Tür",
+    "Kalıp",
+    "Örnek"
+   ],
+   "rows": [
+    [
+     "düzenli",
+     "ge- + kök + -t",
+     "machen → [[e|ge]]mach[[e|t]]"
+    ],
+    [
+     "düzensiz",
+     "ge- + … + -en",
+     "nehmen → [[e|ge]]nomm[[e|en]]"
+    ],
+    [
+     "ayrılabilen",
+     "ek + ge + …",
+     "einkaufen → ein[[e|ge]]kauft"
+    ],
+    [
+     "-ieren",
+     "ge- yok, -t",
+     "studieren → studier[[e|t]]"
+    ],
+    [
+     "be-, ver-, er-…",
+     "ge- yok",
+     "besuchen → besuch[[e|t]]"
+    ]
+   ]
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "Wir [[v|sind]] nach Berlin [[e|gefahren]].",
+     "Berlin'e gittik."
+    ],
+    [
+     "[[v|Hast]] du gut [[e|geschlafen]]?",
+     "İyi uyudun mu?"
+    ],
+    [
+     "Sie [[v|ist]] um sieben [[e|aufgestanden]].",
+     "Yedide kalktı."
+    ],
+    [
+     "Er [[v|hat]] seine Oma [[e|besucht]].",
+     "Büyükannesini ziyaret etti."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Ich habe nach Hause gegangen.",
+   "good": "Ich [[v|bin]] nach Hause gegangen.",
+   "why": "gehen yer değiştirme bildirir: sein."
+  },
+  {
+   "t": "compare",
+   "bad": "Ich habe gegessen eine Pizza.",
+   "good": "Ich habe eine Pizza [[e|gegessen]].",
+   "why": "Partizip II en sona gider."
+  }
+ ]
+}

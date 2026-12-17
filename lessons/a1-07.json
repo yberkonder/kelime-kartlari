@@ -1,0 +1,17 @@
+{"title":"Modalverben","level":"A1","summary":"Modal fiil çekilir ve 2. sırada durur; asıl fiil mastar halinde en sona gider.",
+"blocks":[
+{"t": "key", "items": ["[[v|Modal fiil]] 2. sırada, [[v|mastar]] **sonda**", "**ich** ve **er/sie/es** biçimi aynıdır, ek almaz", "Çoğunda tekilde sesli harf değişir"]},
+{"t": "formula", "label": "Cümle çerçevesi", "parts": [["Özne", "s"], ["Modal", "v"], ["Diğer", "x"], ["Mastar", "v"]], "ex": ["[[s|Ich]] [[v|kann]] gut [[v|schwimmen]].", "İyi yüzebiliyorum."]},
+{"t": "h", "text": "Anlamları"},
+{"t": "table", "head": ["Fiil", "Anlam", "Örnek", "Türkçe"], "rows": [["können", "-ebilmek", "Ich [[v|kann]] kochen.", "Yemek yapabiliyorum."], ["müssen", "zorunda olmak", "Ich [[v|muss]] lernen.", "Ders çalışmam gerek."], ["dürfen", "izinli olmak", "[[v|Darf]] ich rein?", "Girebilir miyim?"], ["sollen", "-meli (başkasının isteği)", "Du [[v|sollst]] kommen.", "Gelmen isteniyor."], ["wollen", "istemek (kararlı)", "Er [[v|will]] schlafen.", "Uyumak istiyor."], ["möchten", "istemek (kibar)", "Ich [[v|möchte]] zahlen.", "Ödemek istiyorum."], ["mögen", "sevmek", "Ich [[v|mag]] Tee.", "Çayı severim."]]},
+{"t": "img", "desc": "Trafik levhaları tarzında simgeler: yeşil izin levhası (dürfen), kırmızı yasak (nicht dürfen), ünlem (müssen), kas (können), kalp (mögen)."},
+{"t": "h", "text": "Çekim"},
+{"t": "table", "head": ["Özne", "können", "müssen", "dürfen", "wollen"], "rows": [["ich", "kann", "muss", "darf", "will"], ["du", "kannst", "musst", "darfst", "willst"], ["er / sie / es", "kann", "muss", "darf", "will"], ["wir", "können", "müssen", "dürfen", "wollen"], ["ihr", "könnt", "müsst", "dürft", "wollt"], ["sie / Sie", "können", "müssen", "dürfen", "wollen"]]},
+{"t": "table", "head": ["Özne", "sollen", "mögen", "möchten"], "rows": [["ich", "soll", "mag", "möchte"], ["du", "sollst", "magst", "möchtest"], ["er / sie / es", "soll", "mag", "möchte"], ["wir", "sollen", "mögen", "möchten"], ["ihr", "sollt", "mögt", "möchtet"], ["sie / Sie", "sollen", "mögen", "möchten"]]},
+{"t": "warn", "text": "**nicht müssen** = gerek yok. **nicht dürfen** = yasak. Hier **darf** man nicht parken: Buraya park etmek yasak."},
+{"t": "ex", "items": [["[[v|Kannst]] du mir [[v|helfen]]?", "Bana yardım edebilir misin?"], ["Du [[v|musst]] nicht [[v|kommen]].", "Gelmek zorunda değilsin."]]},
+{"t": "h", "text": "Sık yapılan hata"},
+{"t": "compare", "bad": "Ich kann schwimme.", "good": "Ich kann [[v|schwimmen]].", "why": "İkinci fiil mastar kalır."},
+{"t": "compare", "bad": "Er kannt kommen.", "good": "Er [[v|kann]] kommen.", "why": "er biçimi ek almaz."},
+{"t": "compare", "bad": "Ich muss lernen Deutsch.", "good": "Ich muss Deutsch [[v|lernen]].", "why": "Mastar cümlenin sonuna gider."}
+]}

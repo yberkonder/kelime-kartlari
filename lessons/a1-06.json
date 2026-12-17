@@ -1,0 +1,14 @@
+{"title":"Nominativ und Akkusativ","level":"A1","summary":"Cümlede işi yapan Nominativ, işten etkilenen Akkusativ olur.",
+"blocks":[
+{"t":"key","items":["[[s|Kim yapıyor?]] → **Nominativ** (yalın hal)","[[o|Neyi / kimi?]] → **Akkusativ** (-i hali)","Sadece [[der|eril]] artikel değişir: [[der|der → den]], [[der|ein → einen]]"]},
+{"t":"formula","label":"Temel cümle","parts":[["Özne (Nom.)","s"],["Fiil","v"],["Nesne (Akk.)","o"]],"ex":["[[s|Der Mann]] [[v|kauft]] [[o|den Apfel]].","Adam elmayı satın alıyor."]},
+{"t":"img","desc":"Bir adam elma satın alıyor: adamın üstünde 'Nominativ', elmanın üstünde 'Akkusativ' yazsın."},
+{"t":"h","text":"Artikel tablosu"},
+{"t":"table","head":["","[[der|eril]]","[[die|dişil]]","[[das|nötr]]","çoğul"],"rows":[["Nom.","der / ein","die / eine","das / ein","die / —"],["Akk.","[[e|den / einen]]","die / eine","das / ein","die / —"]]},
+{"t":"tip","text":"Akılda tut: Akkusativ'de sadece **der** değişir, sonuna **-n** gelir."},
+{"t":"h","text":"Sık yapılan hata"},
+{"t":"compare","bad":"Ich habe ein Bruder.","good":"Ich habe [[e|einen]] Bruder.","why":"haben fiili Akkusativ ister; Bruder erildir."},
+{"t":"h","text":"Akkusativ isteyen fiiller"},
+{"t":"table","head":["Fiil","Türkçe","Örnek"],"rows":[["haben","sahip olmak","Ich habe [[o|einen Hund]]."],["brauchen","ihtiyacı olmak","Er braucht [[o|den Schlüssel]]."],["kaufen","satın almak","Wir kaufen [[o|das Brot]]."],["sehen","görmek","Siehst du [[o|den Bus]]?"]]},
+{"t":"ex","items":[["Ich suche [[o|meinen]] Pass.","Pasaportumu arıyorum."],["[[s|Der Kaffee]] ist heiß.","Kahve sıcak."]]}
+]}

@@ -1,0 +1,157 @@
+{
+"title": "Relativsätze",
+"level": "B1",
+"summary": "İlgi cümlesi bir ismi açıklar: Türkçedeki -en / -dığı yapısı.",
+"blocks": [
+{
+"t": "key",
+"items": [
+"Zamirin **cinsiyeti ve sayısı** → açıkladığı isimden",
+"Zamirin **hali** → yan cümledeki görevinden",
+"Fiil **en sona**, virgül zorunlu"
+]
+},
+{
+"t": "formula",
+"label": "Yapı",
+"parts": [
+[
+"İsim",
+"x"
+],
+[
+"der / die / das",
+"e"
+],
+[
+"…",
+"x"
+],
+[
+"fiil",
+"v"
+]
+],
+"ex": [
+"Der Mann, [[e|der]] dort [[v|steht]], ist mein Lehrer.",
+"Orada duran adam benim öğretmenim."
+]
+},
+{
+"t": "img",
+"desc": "Üç adam yan yana; biri şapkalı. Ok şapkalı olanı gösteriyor: 'der Mann, der einen Hut trägt'."
+},
+{
+"t": "h",
+"text": "İlgi zamirleri"
+},
+{
+"t": "table",
+"head": [
+"Hal",
+"[[der|eril]]",
+"[[die|dişil]]",
+"[[das|nötr]]",
+"çoğul"
+],
+"rows": [
+[
+"Nom.",
+"der",
+"die",
+"das",
+"die"
+],
+[
+"Akk.",
+"[[e|den]]",
+"die",
+"das",
+"die"
+],
+[
+"Dat.",
+"dem",
+"der",
+"dem",
+"[[e|denen]]"
+],
+[
+"Gen.",
+"[[e|dessen]]",
+"[[e|deren]]",
+"[[e|dessen]]",
+"[[e|deren]]"
+]
+],
+"caption": "Renkliler artikelden farklı ya da dikkat isteyen biçimler"
+},
+{
+"t": "h",
+"text": "Hali nasıl bulurum?"
+},
+{
+"t": "table",
+"head": [
+"Görev",
+"Örnek",
+"Türkçe"
+],
+"rows": [
+[
+"özne",
+"der Freund, [[s|der]] mich besucht",
+"beni ziyaret eden arkadaş"
+],
+[
+"nesne",
+"der Freund, [[o|den]] ich besuche",
+"ziyaret ettiğim arkadaş"
+],
+[
+"Dativ",
+"der Freund, [[e|dem]] ich helfe",
+"yardım ettiğim arkadaş"
+],
+[
+"edatla",
+"der Freund, [[e|mit dem]] ich lerne",
+"birlikte çalıştığım arkadaş"
+]
+]
+},
+{
+"t": "tip",
+"text": "Edat zamirin **önüne** gelir: **mit dem, für die, in dem**."
+},
+{
+"t": "h",
+"text": "Sık yapılan hata"
+},
+{
+"t": "compare",
+"bad": "Das ist der Film, den ich habe gesehen.",
+"good": "Das ist der Film, [[o|den]] ich [[e|gesehen]] [[v|habe]].",
+"why": "Yan cümlede çekimli fiil en sonda durur."
+},
+{
+"t": "compare",
+"bad": "Die Leute, die ich helfe, sind nett.",
+"good": "Die Leute, [[e|denen]] ich helfe, sind nett.",
+"why": "helfen Dativ ister; çoğul Dativ: denen."
+},
+{
+"t": "ex",
+"items": [
+[
+"Die Frau, [[e|deren]] Auto kaputt ist, wartet.",
+"Arabası bozulan kadın bekliyor."
+],
+[
+"Das Kind, [[s|das]] dort spielt, ist meine Nichte.",
+"Orada oynayan çocuk yeğenim."
+]
+]
+}
+]
+}

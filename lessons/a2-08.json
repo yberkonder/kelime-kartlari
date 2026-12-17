@@ -1,0 +1,157 @@
+{
+ "title": "Adjektivdeklination (Einführung)",
+ "level": "A2",
+ "summary": "İsimden önce gelen sıfat, artikele ve hale göre bir ek alır.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "İsimden **sonra** sıfat ek almaz: Der Hund ist klein.",
+    "İsimden **önce** ek alır: der klein[[e|e]] Hund",
+    "der / die / das sonrası: çoğunlukla [[e|-e]] ya da [[e|-en]]",
+    "ein sonrası: cinsiyeti sıfat gösterir ([[e|-er, -es]])"
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "Küçük köpek resmi iki kez: birinde 'Der Hund ist klein', diğerinde 'ein kleiner Hund'; -er eki renkli olsun."
+  },
+  {
+   "t": "h",
+   "text": "der, die, das sonrası"
+  },
+  {
+   "t": "table",
+   "head": [
+    "",
+    "[[der|eril]]",
+    "[[die|dişil]]",
+    "[[das|nötr]]",
+    "çoğul"
+   ],
+   "rows": [
+    [
+     "Nom.",
+     "der gut[[e|e]]",
+     "die gut[[e|e]]",
+     "das gut[[e|e]]",
+     "die gut[[e|en]]"
+    ],
+    [
+     "Akk.",
+     "den gut[[e|en]]",
+     "die gut[[e|e]]",
+     "das gut[[e|e]]",
+     "die gut[[e|en]]"
+    ],
+    [
+     "Dat.",
+     "dem gut[[e|en]]",
+     "der gut[[e|en]]",
+     "dem gut[[e|en]]",
+     "den gut[[e|en]]"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "ein, kein, mein sonrası"
+  },
+  {
+   "t": "table",
+   "head": [
+    "",
+    "[[der|eril]]",
+    "[[die|dişil]]",
+    "[[das|nötr]]",
+    "çoğul"
+   ],
+   "rows": [
+    [
+     "Nom.",
+     "ein gut[[e|er]]",
+     "eine gut[[e|e]]",
+     "ein gut[[e|es]]",
+     "meine gut[[e|en]]"
+    ],
+    [
+     "Akk.",
+     "einen gut[[e|en]]",
+     "eine gut[[e|e]]",
+     "ein gut[[e|es]]",
+     "meine gut[[e|en]]"
+    ],
+    [
+     "Dat.",
+     "einem gut[[e|en]]",
+     "einer gut[[e|en]]",
+     "einem gut[[e|en]]",
+     "meinen gut[[e|en]]"
+    ]
+   ]
+  },
+  {
+   "t": "tip",
+   "text": "Kısa yol: **Dativ** ve **çoğul** (artikelli) → hep [[e|-en]]."
+  },
+  {
+   "t": "formula",
+   "label": "Sıfatın yeri",
+   "parts": [
+    [
+     "Artikel",
+     "x"
+    ],
+    [
+     "Sıfat + ek",
+     "e"
+    ],
+    [
+     "İsim",
+     "o"
+    ]
+   ],
+   "ex": [
+    "ein [[e|neues]] [[o|Auto]]",
+    "yeni bir araba"
+   ]
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "Das ist ein [[e|netter]] Mann.",
+     "Bu nazik bir adam."
+    ],
+    [
+     "Ich kaufe den [[e|roten]] Pullover.",
+     "Kırmızı kazağı alıyorum."
+    ],
+    [
+     "Sie wohnt in einer [[e|kleinen]] Stadt.",
+     "Küçük bir şehirde oturuyor."
+    ],
+    [
+     "Wir haben ein [[e|neues]] Sofa.",
+     "Yeni bir kanepemiz var."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Das ist ein klein Kind.",
+   "good": "Das ist ein klein[[e|es]] Kind.",
+   "why": "İsimden önceki sıfat mutlaka ek alır."
+  },
+  {
+   "t": "compare",
+   "bad": "Der Film ist gute.",
+   "good": "Der Film ist gut.",
+   "why": "İsimden sonra gelen sıfata ek gelmez."
+  }
+ ]
+}

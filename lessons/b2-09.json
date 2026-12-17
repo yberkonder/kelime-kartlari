@@ -1,0 +1,17 @@
+{"title":"Futur II","level":"B2","summary":"werden + Partizip II + haben/sein: gelecekte bitmiş olacak ya da geçmiş tahmini.",
+"blocks":[
+{"t":"key","items":["Yapı: [[v|werden]] + … + [[e|Partizip II + haben / sein]]","Gelecekte bir ana kadar **bitmiş olacak**","En sık: geçmiş tahmini (\"-mıştır\")"]},
+{"t":"formula","label":"Ana cümle","parts":[["Özne","s"],["werden","v"],["…","x"],["Partizip II + haben/sein","e"]],"ex":["Bis Freitag [[v|werde]] [[s|ich]] den Bericht [[e|geschrieben haben]].","Cumaya kadar raporu yazmış olacağım."]},
+{"t":"img","desc":"Bir zaman çizgisi: 'jetzt', sonra bitmiş iş işareti, sonra 'Freitag' bayrağı; üstte 'werde geschrieben haben'."},
+{"t":"h","text":"Çekim"},
+{"t":"table","head":["","werden","machen","ankommen"],"rows":[["ich","[[v|werde]]","gemacht haben","angekommen sein"],["du","[[v|wirst]]","gemacht haben","angekommen sein"],["er/sie/es","[[v|wird]]","gemacht haben","angekommen sein"],["wir / sie","[[v|werden]]","gemacht haben","angekommen sein"],["ihr","[[v|werdet]]","gemacht haben","angekommen sein"]],"caption":"haben/sein seçimi Perfekt ile aynıdır."},
+{"t":"h","text":"İki kullanım"},
+{"t":"table","head":["Anlam","İpucu","Örnek"],"rows":[["gelecekte bitmiş","bis, in …","Bis morgen [[v|wird]] er [[e|abgereist sein]]."],["geçmiş tahmini","wohl, sicher","Er [[v|wird]] es wohl [[e|vergessen haben]]."]]},
+{"t":"tip","text":"Konuşma dilinde gelecek için Perfekt yeter: Bis Freitag **habe** ich den Bericht **geschrieben**."},
+{"t":"h","text":"Yan cümle"},
+{"t":"formula","label":"werden en sonda","parts":[["…, dass","x"],["er","s"],["angekommen sein","e"],["wird","v"]],"ex":["Ich denke, dass [[s|er]] schon [[e|angekommen sein]] [[v|wird]].","Sanırım çoktan varmıştır."]},
+{"t":"h","text":"Sık yapılan hata"},
+{"t":"compare","bad":"Bis Montag werde ich das erledigen haben.","good":"Bis Montag [[v|werde]] ich das [[e|erledigt haben]].","why":"haben ile mastar değil, Partizip II kullanılır."},
+{"t":"compare","bad":"Sie wird schon angekommen haben.","good":"Sie [[v|wird]] schon [[e|angekommen sein]].","why":"ankommen sein alır."},
+{"t":"ex","items":[["In einem Jahr [[v|werden]] wir das Haus [[e|gebaut haben]].","Bir yıl sonra evi yapmış olacağız."],["Du [[v|wirst]] sicher davon [[e|gehört haben]].","Bunu mutlaka duymuşsundur."]]}
+]}

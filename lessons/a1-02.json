@@ -1,0 +1,17 @@
+{"title":"Unregelmäßige Verben im Präsens","level":"A1","summary":"Bazı fiillerde du ve er/sie/es biçiminde kökteki sesli harf değişir.",
+"blocks":[
+{"t": "key", "items": ["Değişim yalnız [[s|du]] ve [[s|er / sie / es]] biçiminde olur", "Üç kalıp: [[e|a → ä]], [[e|e → i]], [[e|e → ie]]", "**sein** ve **haben** ayrıca ezberlenir"]},
+{"t": "h", "text": "Sesli harf değişimi"},
+{"t": "table", "head": ["Kalıp", "Mastar", "ich", "du", "er / sie / es"], "rows": [["a → ä", "fahren", "fahre", "f[[e|ä]]hrst", "f[[e|ä]]hrt"], ["a → ä", "schlafen", "schlafe", "schl[[e|ä]]fst", "schl[[e|ä]]ft"], ["au → äu", "laufen", "laufe", "l[[e|äu]]fst", "l[[e|äu]]ft"], ["e → i", "sprechen", "spreche", "spr[[e|i]]chst", "spr[[e|i]]cht"], ["e → i", "essen", "esse", "[[e|i]]sst", "[[e|i]]sst"], ["e → ie", "lesen", "lese", "l[[e|ie]]st", "l[[e|ie]]st"], ["e → ie", "sehen", "sehe", "s[[e|ie]]hst", "s[[e|ie]]ht"]]},
+{"t": "tip", "text": "**wir, ihr, sie** biçiminde kök değişmez: wir fahren, ihr fahrt, sie fahren."},
+{"t": "img", "desc": "Büyük oklarla üç kalıp: a→ä (araba süren biri: fahren), e→i (yemek yiyen biri: essen), e→ie (kitap okuyan biri: lesen)."},
+{"t": "h", "text": "Özel fiiller"},
+{"t": "table", "head": ["Fiil", "du", "er / sie / es", "Türkçe"], "rows": [["nehmen", "n[[e|imm]]st", "n[[e|imm]]t", "almak"], ["geben", "g[[e|i]]bst", "g[[e|i]]bt", "vermek"], ["treffen", "tr[[e|i]]ffst", "tr[[e|i]]fft", "buluşmak"], ["helfen", "h[[e|i]]lfst", "h[[e|i]]lft", "yardım etmek"], ["wissen", "w[[e|ei]]ßt", "w[[e|ei]]ß", "bilmek"]]},
+{"t": "h", "text": "sein ve haben"},
+{"t": "table", "head": ["Özne", "sein (olmak)", "haben (sahip olmak)"], "rows": [["ich", "[[v|bin]]", "[[v|habe]]"], ["du", "[[v|bist]]", "[[v|hast]]"], ["er / sie / es", "[[v|ist]]", "[[v|hat]]"], ["wir", "[[v|sind]]", "[[v|haben]]"], ["ihr", "[[v|seid]]", "[[v|habt]]"], ["sie / Sie", "[[v|sind]]", "[[v|haben]]"]]},
+{"t": "ex", "items": [["[[s|Er]] [[v|fährt]] mit dem Bus.", "O otobüsle gidiyor."], ["[[v|Sprichst]] [[s|du]] Englisch?", "İngilizce konuşuyor musun?"], ["[[s|Sie]] [[v|liest]] ein Buch.", "O (kadın) kitap okuyor."], ["[[s|Ich]] [[v|weiß]] es nicht.", "Bilmiyorum."]]},
+{"t": "h", "text": "Sık yapılan hata"},
+{"t": "compare", "bad": "Er sprecht Deutsch.", "good": "Er spr[[e|i]]cht Deutsch.", "why": "sprechen: e → i değişir."},
+{"t": "compare", "bad": "Du fahrst nach Hause.", "good": "Du f[[e|ä]]hrst nach Hause.", "why": "fahren: du ve er biçiminde ä olur."},
+{"t": "compare", "bad": "Ihr fährt heute.", "good": "Ihr fahrt heute.", "why": "ihr biçiminde kök değişmez."}
+]}

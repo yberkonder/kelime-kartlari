@@ -1,0 +1,206 @@
+{
+ "title": "Dativ",
+ "level": "A2",
+ "summary": "Bir şeyin kime verildiğini, kime söylendiğini ya da nerede olduğunu Dativ gösterir.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "[[e|Kime?]] → **Dativ** (çoğu zaman -e hali)",
+    "Artikeller: [[der|der → dem]], [[die|die → der]], [[das|das → dem]]",
+    "Çoğulda [[e|den]] + isme [[e|-n]]",
+    "Bu edatlar hep Dativ ister: **aus, bei, mit, nach, seit, von, zu**"
+   ]
+  },
+  {
+   "t": "formula",
+   "label": "Kime ne veriyor?",
+   "parts": [
+    [
+     "Özne (Nom.)",
+     "s"
+    ],
+    [
+     "Fiil",
+     "v"
+    ],
+    [
+     "Kişi (Dat.)",
+     "e"
+    ],
+    [
+     "Şey (Akk.)",
+     "o"
+    ]
+   ],
+   "ex": [
+    "[[s|Ich]] [[v|gebe]] [[e|dem Kind]] [[o|einen Ball]].",
+    "Çocuğa bir top veriyorum."
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "Bir kadın bir çocuğa top uzatıyor: kadının üstünde 'Nominativ', çocuğun üstünde 'Dativ', topun üstünde 'Akkusativ' yazsın."
+  },
+  {
+   "t": "h",
+   "text": "Artikel tablosu"
+  },
+  {
+   "t": "table",
+   "head": [
+    "",
+    "[[der|eril]]",
+    "[[die|dişil]]",
+    "[[das|nötr]]",
+    "çoğul"
+   ],
+   "rows": [
+    [
+     "Nom.",
+     "der / ein",
+     "die / eine",
+     "das / ein",
+     "die / —"
+    ],
+    [
+     "Dat.",
+     "[[e|dem / einem]]",
+     "[[e|der / einer]]",
+     "[[e|dem / einem]]",
+     "[[e|den]] …-n / —"
+    ]
+   ]
+  },
+  {
+   "t": "tip",
+   "text": "Çoğulda isim de **-n** alır: die Kinder → [[e|den]] Kinder[[e|n]]. Çoğulu -n ya da -s ile biten isimlere ek gelmez: den Frauen, den Autos."
+  },
+  {
+   "t": "h",
+   "text": "Zamirler"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Nom.",
+    "ich",
+    "du",
+    "er / es",
+    "sie"
+   ],
+   "rows": [
+    [
+     "Dat.",
+     "mir",
+     "dir",
+     "ihm",
+     "ihr"
+    ]
+   ]
+  },
+  {
+   "t": "table",
+   "head": [
+    "Nom.",
+    "wir",
+    "ihr",
+    "sie / Sie"
+   ],
+   "rows": [
+    [
+     "Dat.",
+     "uns",
+     "euch",
+     "ihnen / Ihnen"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Dativ isteyen edatlar"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Edat",
+    "Anlam",
+    "Örnek"
+   ],
+   "rows": [
+    [
+     "mit",
+     "ile",
+     "mit [[e|dem]] Bus"
+    ],
+    [
+     "zu",
+     "-e, -a",
+     "zu [[e|der]] Schule (= zur Schule)"
+    ],
+    [
+     "bei",
+     "yanında",
+     "bei [[e|meinem]] Freund"
+    ],
+    [
+     "von",
+     "-den",
+     "von [[e|meiner]] Mutter"
+    ],
+    [
+     "aus",
+     "içinden",
+     "aus [[e|dem]] Haus"
+    ],
+    [
+     "nach",
+     "-den sonra",
+     "nach [[e|dem]] Essen"
+    ],
+    [
+     "seit",
+     "-den beri",
+     "seit [[e|einem]] Jahr"
+    ]
+   ]
+  },
+  {
+   "t": "tip",
+   "text": "Kısalmalar: zu dem → **zum**, zu der → **zur**, bei dem → **beim**, von dem → **vom**."
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "Ich fahre [[x|mit]] [[e|dem]] Zug.",
+     "Trenle gidiyorum."
+    ],
+    [
+     "Er wohnt [[x|bei]] [[e|seinen]] Eltern.",
+     "Ailesinin yanında oturuyor."
+    ],
+    [
+     "Kannst du [[e|mir]] helfen?",
+     "Bana yardım edebilir misin?"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Ich fahre mit den Bus.",
+   "good": "Ich fahre mit [[e|dem]] Bus.",
+   "why": "mit her zaman Dativ ister; Bus erildir."
+  },
+  {
+   "t": "compare",
+   "bad": "Ich spiele mit die Kinder.",
+   "good": "Ich spiele mit [[e|den]] Kinder[[e|n]].",
+   "why": "Çoğul Dativ: den + isme -n."
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "title": "Verben mit Präpositionen",
+ "level": "A2",
+ "summary": "Birçok fiil sabit bir edatla kullanılır; edat ve hal fiille birlikte ezberlenir.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "Fiil + edat + hal = tek paket: [[v|warten]] [[x|auf]] + Akk.",
+    "Edatı Türkçeden tahmin etme",
+    "Şey için [[e|worauf?]], kişi için [[e|auf wen?]]"
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "Durakta saatine bakıp otobüs bekleyen biri; altında büyük harflerle 'warten AUF + Akkusativ'."
+  },
+  {
+   "t": "h",
+   "text": "Akkusativ isteyenler"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Fiil",
+    "Türkçe",
+    "Örnek"
+   ],
+   "rows": [
+    [
+     "warten auf",
+     "-i beklemek",
+     "Ich warte [[x|auf]] [[o|den Bus]]."
+    ],
+    [
+     "denken an",
+     "-i düşünmek",
+     "Ich denke [[x|an]] [[o|dich]]."
+    ],
+    [
+     "sich freuen auf",
+     "(gelecek şeye) sevinmek",
+     "Wir freuen uns [[x|auf]] [[o|den Urlaub]]."
+    ],
+    [
+     "sich interessieren für",
+     "-le ilgilenmek",
+     "Er interessiert sich [[x|für]] [[o|Sport]]."
+    ],
+    [
+     "sprechen über",
+     "hakkında konuşmak",
+     "Sie spricht [[x|über]] [[o|ihre Arbeit]]."
+    ],
+    [
+     "sich ärgern über",
+     "-e kızmak",
+     "Ich ärgere mich [[x|über]] [[o|den Lärm]]."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Dativ isteyenler"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Fiil",
+    "Türkçe",
+    "Örnek"
+   ],
+   "rows": [
+    [
+     "träumen von",
+     "hayalini kurmak",
+     "Er träumt [[x|von]] [[e|einem Haus]]."
+    ],
+    [
+     "anfangen mit",
+     "-e başlamak",
+     "Ich fange [[x|mit]] [[e|der Arbeit]] an."
+    ],
+    [
+     "telefonieren mit",
+     "-le telefonda konuşmak",
+     "Ich telefoniere [[x|mit]] [[e|meiner Mutter]]."
+    ],
+    [
+     "fragen nach",
+     "-i sormak",
+     "Er fragt [[x|nach]] [[e|dem Weg]]."
+    ],
+    [
+     "teilnehmen an",
+     "-e katılmak",
+     "Sie nimmt [[x|an]] [[e|dem Kurs]] teil."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Soru ve cevap"
+  },
+  {
+   "t": "table",
+   "head": [
+    "",
+    "Soru",
+    "Kısa gönderme"
+   ],
+   "rows": [
+    [
+     "kişi",
+     "[[x|Auf]] wen?",
+     "auf ihn / auf sie"
+    ],
+    [
+     "şey",
+     "[[e|Wor]]auf?",
+     "[[e|dar]]auf"
+    ],
+    [
+     "kişi",
+     "[[x|Mit]] wem?",
+     "mit ihm / mit ihr"
+    ],
+    [
+     "şey",
+     "[[e|Wo]]mit?",
+     "[[e|da]]mit"
+    ]
+   ],
+   "caption": "Edat sesli harfle başlıyorsa araya r girer: worauf, darüber."
+  },
+  {
+   "t": "formula",
+   "label": "Cümle kalıbı",
+   "parts": [
+    [
+     "Özne",
+     "s"
+    ],
+    [
+     "Fiil",
+     "v"
+    ],
+    [
+     "Edat",
+     "x"
+    ],
+    [
+     "Nesne",
+     "o"
+    ]
+   ],
+   "ex": [
+    "[[s|Ich]] [[v|warte]] [[x|auf]] [[o|meinen Freund]].",
+    "Arkadaşımı bekliyorum."
+   ]
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "[[e|Worauf]] wartest du?",
+     "Neyi bekliyorsun?"
+    ],
+    [
+     "[[x|Auf]] wen wartest du?",
+     "Kimi bekliyorsun?"
+    ],
+    [
+     "Ich freue mich [[e|darauf]].",
+     "Bunu sabırsızlıkla bekliyorum."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Ich warte für den Bus.",
+   "good": "Ich warte [[x|auf]] den Bus.",
+   "why": "'-i beklemek' anlamında warten, auf ister."
+  },
+  {
+   "t": "compare",
+   "bad": "Ich denke über dich jeden Tag.",
+   "good": "Ich denke jeden Tag [[x|an]] dich.",
+   "why": "Birini aklından geçirmek: denken an."
+  }
+ ]
+}

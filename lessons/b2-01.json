@@ -1,0 +1,17 @@
+{"title":"Passiv mit Modalverben","level":"B2","summary":"Modal fiilli edilgende modal çekilir, sona Partizip II + werden gelir.",
+"blocks":[
+{"t":"key","items":["Yapı: [[v|modal]] + … + [[e|Partizip II + werden]]","Sondaki **werden** hiç çekilmez","Aktif cümlenin Akkusativ nesnesi → edilgende [[s|özne]]"]},
+{"t":"formula","label":"Ana cümle","parts":[["Özne","s"],["Modal","v"],["…","x"],["Partizip II + werden","e"]],"ex":["[[s|Das Auto]] [[v|muss]] heute [[e|repariert werden]].","Araba bugün tamir edilmeli."]},
+{"t":"img","desc":"Bir tamirhanede kaldırılmış araba; üstünde 'muss repariert werden' yazan büyük bir iş emri etiketi."},
+{"t":"h","text":"Zamanlar"},
+{"t":"table","head":["Zaman","Örnek","Türkçe"],"rows":[["Präsens","Es [[v|kann]] [[e|gelöst werden]].","Çözülebilir."],["Präteritum","Es [[v|konnte]] [[e|gelöst werden]].","Çözülebildi."],["Perfekt","Es [[v|hat]] [[e|gelöst werden können]].","Çözülebildi."],["Konjunktiv II","Es [[v|könnte]] [[e|gelöst werden]].","Çözülebilir (belki)."]]},
+{"t":"tip","text":"Perfekt'te **gekonnt** değil, mastar kullanılır: **hat … werden können**. Günlük dilde Präteritum daha yaygındır."},
+{"t":"h","text":"Yan cümle"},
+{"t":"formula","label":"Modal en sonda","parts":[["…, weil","x"],["das Auto","s"],["repariert werden","e"],["muss","v"]],"ex":["Er ist sauer, weil [[s|das Auto]] [[e|repariert werden]] [[v|muss]].","Araba tamir edilmesi gerektiği için kızgın."]},
+{"t":"h","text":"Anlamlar"},
+{"t":"table","head":["Modal","Anlam","Örnek"],"rows":[["müssen","zorunluluk","Die Rechnung [[v|muss]] [[e|bezahlt werden]]."],["können","imkân","Das [[v|kann]] online [[e|erledigt werden]]."],["dürfen","izin / yasak","Hier [[v|darf]] nicht [[e|geraucht werden]]."],["sollen","beklenti","Der Brief [[v|soll]] heute [[e|verschickt werden]]."]]},
+{"t":"h","text":"Sık yapılan hata"},
+{"t":"compare","bad":"Das Formular muss ausgefüllt.","good":"Das Formular [[v|muss]] [[e|ausgefüllt werden]].","why":"Modal edilgende sonda werden şart."},
+{"t":"compare","bad":"Die Fenster muss geputzt werden.","good":"[[s|Die Fenster]] [[v|müssen]] [[e|geputzt werden]].","why":"Modal özneye göre çekilir: çoğul → müssen."},
+{"t":"ex","items":[["Dem Mann [[v|muss]] sofort [[e|geholfen werden]].","Adama hemen yardım edilmeli."],["[[s|Die Tür]] [[v|durfte]] nicht [[e|geöffnet werden]].","Kapının açılmasına izin yoktu."]]}
+]}

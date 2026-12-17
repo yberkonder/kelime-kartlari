@@ -1,0 +1,15 @@
+{"title":"Zustandspassiv","level":"B2","summary":"sein + Partizip II işlemi değil, işlem bittikten sonraki durumu anlatır.",
+"blocks":[
+{"t":"key","items":["**werden** + Partizip II → işlem (yapılıyor)","**sein** + Partizip II → sonuç / durum (yapılmış)","Geçmişi: **war** + Partizip II"]},
+{"t":"formula","label":"Durum edilgeni","parts":[["Özne","s"],["sein","v"],["…","x"],["Partizip II","e"]],"ex":["[[s|Die Tür]] [[v|ist]] [[e|geöffnet]].","Kapı açık (açılmış durumda)."]},
+{"t":"img","desc":"Yan yana iki kare: solda bir el kapıyı açıyor ('Die Tür wird geöffnet'), sağda kapı açık duruyor ('Die Tür ist geöffnet')."},
+{"t":"h","text":"İşlem mi, durum mu?"},
+{"t":"table","head":["İşlem: werden","Durum: sein"],"rows":[["Der Tisch [[v|wird]] [[e|gedeckt]].","Der Tisch [[v|ist]] [[e|gedeckt]]."],["Sofra kuruluyor.","Sofra kurulu."],["Das Geschäft [[v|wurde]] [[e|geschlossen]].","Das Geschäft [[v|war]] [[e|geschlossen]]."],["Dükkân kapatıldı.","Dükkân kapalıydı."]]},
+{"t":"tip","text":"Test: cümleye **schon / noch** ve \"-mış durumda\" uyuyorsa **sein** kullan."},
+{"t":"h","text":"Zamanlar"},
+{"t":"table","head":["Zaman","Örnek","Türkçe"],"rows":[["Präsens","Das Zimmer [[v|ist]] [[e|reserviert]].","Oda ayırtılmış."],["Präteritum","Das Zimmer [[v|war]] [[e|reserviert]].","Oda ayırtılmıştı."],["Futur / tahmin","Das Zimmer [[v|wird]] [[e|reserviert sein]].","Oda ayırtılmış olacak."],["Modal ile","Das Zimmer [[v|muss]] [[e|reserviert sein]].","Oda ayırtılmış olmalı."]]},
+{"t":"h","text":"Sık yapılan hata"},
+{"t":"compare","bad":"Der Mechaniker arbeitet noch: Das Auto ist repariert.","good":"Der Mechaniker arbeitet noch: Das Auto [[v|wird]] [[e|repariert]].","why":"İş hâlâ sürüyorsa werden gerekir."},
+{"t":"compare","bad":"Seit Montag wird das Museum geschlossen.","good":"Seit Montag [[v|ist]] das Museum [[e|geschlossen]].","why":"seit ile süren durum: sein."},
+{"t":"ex","items":[["[[s|Das Essen]] [[v|ist]] schon [[e|gekocht]].","Yemek çoktan pişmiş."],["[[s|Alle Plätze]] [[v|sind]] [[e|besetzt]].","Bütün yerler dolu."],["[[s|Die Rechnung]] [[v|ist]] bereits [[e|bezahlt]].","Hesap zaten ödenmiş."]]}
+]}

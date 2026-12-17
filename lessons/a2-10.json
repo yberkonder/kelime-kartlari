@@ -1,0 +1,194 @@
+{
+ "title": "Konjunktiv II: Höflichkeitsformen",
+ "level": "A2",
+ "summary": "könnte, würde ve hätte kalıpları rica ve istekleri kibarlaştırır.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "[[v|Könnten Sie …?]] → …-ebilir misiniz?",
+    "[[v|Ich hätte gern …]] → … rica ediyorum",
+    "[[v|Würden Sie …?]] → …-r mısınız?",
+    "Mastar en [[e|sonda]]"
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "Kafede garsona gülümseyerek sipariş veren bir müşteri; konuşma balonunda 'Ich hätte gern einen Kaffee.'"
+  },
+  {
+   "t": "h",
+   "text": "Çekimler"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Kişi",
+    "können",
+    "werden",
+    "haben"
+   ],
+   "rows": [
+    [
+     "ich",
+     "könnte",
+     "würde",
+     "hätte"
+    ],
+    [
+     "du",
+     "könntest",
+     "würdest",
+     "hättest"
+    ],
+    [
+     "er / sie / es",
+     "könnte",
+     "würde",
+     "hätte"
+    ],
+    [
+     "wir",
+     "könnten",
+     "würden",
+     "hätten"
+    ],
+    [
+     "ihr",
+     "könntet",
+     "würdet",
+     "hättet"
+    ],
+    [
+     "sie / Sie",
+     "könnten",
+     "würden",
+     "hätten"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Kalıplar"
+  },
+  {
+   "t": "formula",
+   "label": "Kibar rica",
+   "parts": [
+    [
+     "Könnten / Würden",
+     "v"
+    ],
+    [
+     "Sie",
+     "s"
+    ],
+    [
+     "Diğer",
+     "x"
+    ],
+    [
+     "Mastar",
+     "e"
+    ]
+   ],
+   "ex": [
+    "[[v|Könnten]] [[s|Sie]] mir bitte [[e|helfen]]?",
+    "Bana yardım edebilir misiniz lütfen?"
+   ]
+  },
+  {
+   "t": "formula",
+   "label": "Sipariş, istek",
+   "parts": [
+    [
+     "Özne",
+     "s"
+    ],
+    [
+     "hätte gern",
+     "v"
+    ],
+    [
+     "İstenen (Akk.)",
+     "o"
+    ]
+   ],
+   "ex": [
+    "[[s|Ich]] [[v|hätte gern]] [[o|einen Tee]].",
+    "Bir çay rica ediyorum."
+   ]
+  },
+  {
+   "t": "table",
+   "head": [
+    "Düz",
+    "Kibar",
+    "Türkçe"
+   ],
+   "rows": [
+    [
+     "Hilf mir!",
+     "[[v|Könntest]] du mir helfen?",
+     "Bana yardım edebilir misin?"
+    ],
+    [
+     "Ich will Wasser.",
+     "Ich [[v|hätte]] gern Wasser.",
+     "Su rica ediyorum."
+    ],
+    [
+     "Machen Sie das Fenster zu!",
+     "[[v|Würden]] Sie bitte das Fenster zumachen?",
+     "Pencereyi kapatır mısınız lütfen?"
+    ],
+    [
+     "Darf ich?",
+     "[[v|Dürfte]] ich?",
+     "Müsaade eder misiniz?"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Tavsiye ve dilek"
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "Du [[v|solltest]] mehr schlafen.",
+     "Daha çok uyumalısın."
+    ],
+    [
+     "Ich [[v|würde]] gern nach Wien fahren.",
+     "Viyana'ya gitmek isterdim."
+    ],
+    [
+     "[[v|Wäre]] das möglich?",
+     "Bu mümkün olur mu?"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Könnten Sie helfen mir?",
+   "good": "Könnten Sie mir [[e|helfen]]?",
+   "why": "Mastar en sona gider."
+  },
+  {
+   "t": "compare",
+   "bad": "Ich hatte gern einen Kaffee.",
+   "good": "Ich [[v|hätte]] gern einen Kaffee.",
+   "why": "Umlaut şart: hatte geçmiş zamandır, hätte kibar istek."
+  },
+  {
+   "t": "tip",
+   "text": "Cümleye [[x|bitte]] eklemek nezaketi artırır: Könnten Sie das bitte wiederholen?"
+  }
+ ]
+}

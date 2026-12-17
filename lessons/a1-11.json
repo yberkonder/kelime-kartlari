@@ -1,0 +1,18 @@
+{"title":"Präpositionen der Zeit und des Ortes","level":"A1","summary":"Zamanda um, am, im; yerde ise Nerede? Nereye? Nereden? sorusu edatı belirler.",
+"blocks":[
+{"t": "key", "items": ["Saat **um**, gün **am**, ay ve mevsim **im**", "Nereye: **nach** (şehir, artikelsiz ülke), **zu** (kişi, kurum)", "Nereden: **aus** (memleket), **von** (bir yerden, birinden)"]},
+{"t": "h", "text": "Zaman"},
+{"t": "table", "head": ["Edat", "Ne için?", "Örnek", "Türkçe"], "rows": [["um", "saat", "um 8 Uhr", "saat 8'de"], ["am", "gün, günün bölümü", "am Montag, am Abend", "pazartesi, akşam"], ["im", "ay, mevsim", "im Mai, im Sommer", "mayısta, yazın"], ["von … bis", "aralık", "von 9 bis 17 Uhr", "9'dan 17'ye"], ["vor", "önce", "vor dem Essen", "yemekten önce"], ["nach", "sonra", "nach dem Kurs", "kurstan sonra"]]},
+{"t": "warn", "text": "İstisna: **in der Nacht** (gece). Yıl tek başına söylenir: Er ist **2010** geboren."},
+{"t": "img", "desc": "Büyük bir saat (um), takvimde işaretli bir gün (am), dört mevsim çizimi (im)."},
+{"t": "h", "text": "Yer: nerede, nereye, nereden"},
+{"t": "table", "head": ["Yer", "Wo? (nerede)", "Wohin? (nereye)", "Woher? (nereden)"], "rows": [["şehir / ülke", "in Berlin", "nach Berlin", "aus Berlin"], ["ev", "zu Hause", "nach Hause", "von zu Hause"], ["doktor", "beim Arzt", "zum Arzt", "vom Arzt"], ["sinema", "im Kino", "ins Kino", "aus dem Kino"], ["okul", "in der Schule", "in die Schule", "aus der Schule"], ["Türkiye", "in der Türkei", "in die Türkei", "aus der Türkei"]]},
+{"t": "tip", "text": "Kısaltmalar: in + dem = **im**, in + das = **ins**, bei + dem = **beim**, zu + dem = **zum**, zu + der = **zur**, von + dem = **vom**."},
+{"t": "h", "text": "Konum edatları"},
+{"t": "table", "head": ["Edat", "Anlam", "Örnek", "Türkçe"], "rows": [["in", "içinde", "in der Tasche", "çantanın içinde"], ["auf", "üstünde", "auf dem Tisch", "masanın üstünde"], ["an", "yanında, kenarında", "am Fenster", "pencerenin yanında"], ["bei", "yanında (kişi, firma)", "bei Anna", "Anna'nın yanında"]]},
+{"t": "ex", "items": [["Der Kurs beginnt [[e|um]] 9 Uhr.", "Kurs saat 9'da başlıyor."], ["[[e|Am]] Samstag fahre ich [[e|nach]] Köln.", "Cumartesi Köln'e gidiyorum."], ["Ich komme [[e|aus]] Izmir.", "İzmirliyim."]]},
+{"t": "h", "text": "Sık yapılan hata"},
+{"t": "compare", "bad": "Im Montag habe ich Kurs.", "good": "[[e|Am]] Montag habe ich Kurs.", "why": "Günlerle am kullanılır."},
+{"t": "compare", "bad": "Ich gehe nach dem Arzt.", "good": "Ich gehe [[e|zum]] Arzt.", "why": "Kişiye giderken zu."},
+{"t": "compare", "bad": "Ich bin nach Hause.", "good": "Ich bin [[e|zu]] Hause.", "why": "nach Hause eve gidiş, zu Hause evde oluş."}
+]}

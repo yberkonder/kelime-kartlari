@@ -1,0 +1,146 @@
+{
+"title": "Infinitiv mit zu",
+"level": "B1",
+"summary": "İki fiili bağlarken ikinci fiil çoğu zaman zu + mastar olarak sona gider.",
+"blocks": [
+{
+"t": "key",
+"items": [
+"[[e|zu]] + [[v|mastar]] cümlenin **sonunda**",
+"Ayrılabilen fiilde araya girer: an[[e|zu]]rufen",
+"Modal fiillerden sonra **zu yok**"
+]
+},
+{
+"t": "formula",
+"label": "Yapı",
+"parts": [
+[
+"Ana cümle",
+"x"
+],
+[
+"nesne …",
+"o"
+],
+[
+"zu",
+"e"
+],
+[
+"mastar",
+"v"
+]
+],
+"ex": [
+"Ich versuche, früh [[e|zu]] [[v|schlafen]].",
+"Erken uyumaya çalışıyorum."
+]
+},
+{
+"t": "h",
+"text": "zu isteyen kalıplar"
+},
+{
+"t": "table",
+"head": [
+"Kalıp",
+"Örnek",
+"Türkçe"
+],
+"rows": [
+[
+"versuchen",
+"Er versucht, [[e|zu]] schlafen.",
+"uyumaya çalışıyor"
+],
+[
+"vergessen",
+"Ich habe vergessen, Brot [[e|zu]] kaufen.",
+"ekmek almayı unuttum"
+],
+[
+"anfangen",
+"Sie fängt an [[e|zu]] singen.",
+"şarkı söylemeye başlıyor"
+],
+[
+"Lust haben",
+"Hast du Lust, Tennis [[e|zu]] spielen?",
+"tenis oynamak ister misin"
+],
+[
+"es ist wichtig",
+"Es ist wichtig, viel [[e|zu]] lesen.",
+"çok okumak önemli"
+]
+]
+},
+{
+"t": "img",
+"desc": "Yapılacaklar listesi: 'Ich habe vergessen, ...' başlığı altında süt almak, anneyi aramak, erken kalkmak resimleri."
+},
+{
+"t": "h",
+"text": "zu nereye girer?"
+},
+{
+"t": "table",
+"head": [
+"Fiil türü",
+"Biçim"
+],
+"rows": [
+[
+"normal",
+"[[e|zu]] lernen"
+],
+[
+"ayrılabilen",
+"auf[[e|zu]]stehen, ein[[e|zu]]kaufen"
+],
+[
+"ayrılmayan",
+"[[e|zu]] verstehen, [[e|zu]] besuchen"
+],
+[
+"iki parçalı",
+"spazieren [[e|zu]] gehen"
+]
+]
+},
+{
+"t": "h",
+"text": "zu kullanılmayanlar"
+},
+{
+"t": "warn",
+"text": "**können, müssen, wollen, sollen, dürfen, möchten**, ayrıca **lassen, sehen, hören** → **zu** almaz."
+},
+{
+"t": "compare",
+"bad": "Ich muss zu arbeiten.",
+"good": "Ich [[v|muss]] [[v|arbeiten]].",
+"why": "Modal fiilden sonra yalın mastar gelir."
+},
+{
+"t": "compare",
+"bad": "Ich versuche zu aufstehen.",
+"good": "Ich versuche, früh auf[[e|zu]]stehen.",
+"why": "Ayrılabilen fiilde zu önek ile kökün arasına girer."
+},
+{
+"t": "ex",
+"items": [
+[
+"Es ist schön, dich [[e|zu]] sehen.",
+"Seni görmek güzel."
+],
+[
+"Ich habe keine Zeit, das Zimmer auf[[e|zu]]räumen.",
+"Odayı toplamaya vaktim yok."
+]
+]
+}
+]
+}

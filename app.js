@@ -269,61 +269,61 @@ const LVL_SUB={a1:'A1 — Grundstufe',a2:'A2 — Grundstufe',b1:'B1 — Mittelst
 // [Almanca, Türkçe, ders kimliği (hazır olanlarda)]
 const GRAMMAR_BY_LEVEL={
   a1:[
-    ["Präsens und Konjugation", "Şimdiki zaman ve fiil çekimi"],
-    ["Unregelmäßige Verben im Präsens", "Şimdiki zamanda düzensiz fiiller"],
-    ["Satzbau: Verb an Position 2 und Fragen", "Cümle yapısı: fiil 2. sırada ve soru cümleleri"],
-    ["Bestimmter und unbestimmter Artikel", "Belirli ve belirsiz artikel"],
-    ["Negation: nicht und kein", "Olumsuzluk: nicht ve kein"],
-    ["Nominativ und Akkusativ", "Yalın hal ve -i hali"],
-    ["Modalverben", "Modal fiiller"],
-    ["Possessivartikel", "İyelik sözcükleri"],
-    ["Imperativ", "Emir kipi"],
-    ["Pluralbildung", "İsimlerin çoğulu"],
-    ["Präpositionen der Zeit und des Ortes", "Zaman ve yer edatları"],
+    ["Präsens und Konjugation", "Şimdiki zaman ve fiil çekimi", "a1-01"],
+    ["Unregelmäßige Verben im Präsens", "Şimdiki zamanda düzensiz fiiller", "a1-02"],
+    ["Satzbau: Verb an Position 2 und Fragen", "Cümle yapısı: fiil 2. sırada ve soru cümleleri", "a1-03"],
+    ["Bestimmter und unbestimmter Artikel", "Belirli ve belirsiz artikel", "a1-04"],
+    ["Negation: nicht und kein", "Olumsuzluk: nicht ve kein", "a1-05"],
+    ["Nominativ und Akkusativ", "Yalın hal ve -i hali", "a1-06"],
+    ["Modalverben", "Modal fiiller", "a1-07"],
+    ["Possessivartikel", "İyelik sözcükleri", "a1-08"],
+    ["Imperativ", "Emir kipi", "a1-09"],
+    ["Pluralbildung", "İsimlerin çoğulu", "a1-10"],
+    ["Präpositionen der Zeit und des Ortes", "Zaman ve yer edatları", "a1-11"],
     ["Trennbare Verben", "Ayrılabilen fiiller", "trennbar"],
-    ["Perfekt (Einführung)", "Geçmiş zamana giriş"]
+    ["Perfekt (Einführung)", "Geçmiş zamana giriş", "a1-13"]
   ],
   a2:[
-    ["Dativ", "-e hali"],
-    ["Verben mit Dativ", "-e hali alan fiiller"],
-    ["Wechselpräpositionen", "İki yönlü edatlar"],
-    ["Perfekt mit haben und sein", "haben ve sein ile geçmiş zaman"],
-    ["Präteritum von sein, haben und Modalverben", "sein, haben ve modal fiillerin di'li geçmiş zamanı"],
-    ["Reflexive Verben", "Dönüşlü fiiller"],
-    ["Komparativ und Superlativ", "Karşılaştırma ve üstünlük"],
-    ["Adjektivdeklination (Einführung)", "Sıfat çekimine giriş"],
-    ["Verben mit Präpositionen", "Edatlı fiiller"],
-    ["Konjunktiv II: Höflichkeitsformen", "Kibar rica kalıpları"],
+    ["Dativ", "-e hali", "a2-01"],
+    ["Verben mit Dativ", "-e hali alan fiiller", "a2-02"],
+    ["Wechselpräpositionen", "İki yönlü edatlar", "a2-03"],
+    ["Perfekt mit haben und sein", "haben ve sein ile geçmiş zaman", "a2-04"],
+    ["Präteritum von sein, haben und Modalverben", "sein, haben ve modal fiillerin di'li geçmiş zamanı", "a2-05"],
+    ["Reflexive Verben", "Dönüşlü fiiller", "a2-06"],
+    ["Komparativ und Superlativ", "Karşılaştırma ve üstünlük", "a2-07"],
+    ["Adjektivdeklination (Einführung)", "Sıfat çekimine giriş", "a2-08"],
+    ["Verben mit Präpositionen", "Edatlı fiiller", "a2-09"],
+    ["Konjunktiv II: Höflichkeitsformen", "Kibar rica kalıpları", "a2-10"],
     ["Konjunktionen", "Bağlaçlar", "konjunktionen"],
-    ["Modalpartikeln: doch, mal, ja", "Konuşma sözcükleri"]
+    ["Modalpartikeln: doch, mal, ja", "Konuşma sözcükleri", "a2-12"]
   ],
   b1:[
-    ["Präteritum", "Di'li geçmiş zaman"],
-    ["Plusquamperfekt", "Miş'li geçmiş zamanın hikâyesi"],
-    ["Passiv Präsens und Präteritum", "Edilgen çatı"],
-    ["Relativsätze", "İlgi cümleleri"],
-    ["Infinitiv mit zu", "zu'lu mastar"],
-    ["um … zu und damit", "Amaç bildiren yapılar"],
-    ["Konjunktiv II: Wünsche und Bedingungen", "Dilek ve koşul kipi"],
-    ["Adjektivdeklination", "Sıfat çekimi"],
-    ["Genitiv und Präpositionen mit Genitiv", "-in hali ve onu alan edatlar"],
-    ["Präpositionaladverbien: da- und wo-", "da- ve wo- sözcükleri"],
-    ["n-Deklination", "n-çekimi"],
-    ["Das Verb lassen", "lassen fiili"],
-    ["Futur I", "Gelecek zaman"]
+    ["Präteritum", "Di'li geçmiş zaman", "b1-01"],
+    ["Plusquamperfekt", "Miş'li geçmiş zamanın hikâyesi", "b1-02"],
+    ["Passiv Präsens und Präteritum", "Edilgen çatı", "b1-03"],
+    ["Relativsätze", "İlgi cümleleri", "b1-04"],
+    ["Infinitiv mit zu", "zu'lu mastar", "b1-05"],
+    ["um … zu und damit", "Amaç bildiren yapılar", "b1-06"],
+    ["Konjunktiv II: Wünsche und Bedingungen", "Dilek ve koşul kipi", "b1-07"],
+    ["Adjektivdeklination", "Sıfat çekimi", "b1-08"],
+    ["Genitiv und Präpositionen mit Genitiv", "-in hali ve onu alan edatlar", "b1-09"],
+    ["Präpositionaladverbien: da- und wo-", "da- ve wo- sözcükleri", "b1-10"],
+    ["n-Deklination", "n-çekimi", "b1-11"],
+    ["Das Verb lassen", "lassen fiili", "b1-12"],
+    ["Futur I", "Gelecek zaman", "b1-13"]
   ],
   b2:[
-    ["Passiv mit Modalverben", "Modal fiilli edilgen çatı"],
-    ["Zustandspassiv", "Durum edilgeni"],
-    ["Passiversatzformen", "Edilgen yerine geçen yapılar"],
-    ["Konjunktiv I und indirekte Rede", "Dolaylı anlatım"],
-    ["Partizipialattribute", "Sıfat-fiil öbekleri"],
-    ["Nominalisierung", "Adlaştırma"],
-    ["Funktionsverbgefüge", "Kalıplaşmış fiil-isim öbekleri"],
-    ["Subjektive Modalverben", "Tahmin bildiren modal fiiller"],
-    ["Futur II", "Gelecekte bitmiş zaman"],
-    ["Relativsätze mit Präpositionen", "Edatlı ilgi cümleleri"],
-    ["Zweiteilige Konnektoren", "İki parçalı bağlaçlar"]
+    ["Passiv mit Modalverben", "Modal fiilli edilgen çatı", "b2-01"],
+    ["Zustandspassiv", "Durum edilgeni", "b2-02"],
+    ["Passiversatzformen", "Edilgen yerine geçen yapılar", "b2-03"],
+    ["Konjunktiv I und indirekte Rede", "Dolaylı anlatım", "b2-04"],
+    ["Partizipialattribute", "Sıfat-fiil öbekleri", "b2-05"],
+    ["Nominalisierung", "Adlaştırma", "b2-06"],
+    ["Funktionsverbgefüge", "Kalıplaşmış fiil-isim öbekleri", "b2-07"],
+    ["Subjektive Modalverben", "Tahmin bildiren modal fiiller", "b2-08"],
+    ["Futur II", "Gelecekte bitmiş zaman", "b2-09"],
+    ["Relativsätze mit Präpositionen", "Edatlı ilgi cümleleri", "b2-10"],
+    ["Zweiteilige Konnektoren", "İki parçalı bağlaçlar", "b2-11"]
   ],
   c:[
     ["Nominalstil und Verbalstil", "Ad öbekli ve fiil öbekli üslup"],
@@ -370,8 +370,8 @@ const THEMES_BY_LEVEL={
     ['Argumentieren und Diskutieren','Artı-eksi tartma, itiraz etme ve uzlaşma']
   ]
 };
-const folder=(title,sub,body,open=false)=>`<details class="folder"${open?' open':''}><summary><span>${esc(title)} <span class="muted">${esc(sub)}</span></span></summary><div class="folder-body">${body}</div></details>`;
-const grammarFolders=card=>Object.entries(GRAMMAR_BY_LEVEL).map(([l,items],i)=>folder(l==='c'?'C1–C2':LNAME[l],items.length+' konu',items.map(([de,tr,id])=>id?card(id,de,tr):soonList([[de,tr]])).join(''),i===0)).join('');
+const folder=(title,sub,body,open=false,lv='')=>`<details class="folder ${lv&&'lv-'+lv}"${open?' open':''}><summary><span>${esc(title)} <span class="muted">${esc(sub)}</span></span></summary><div class="folder-body">${body}</div></details>`;
+const grammarFolders=card=>Object.entries(GRAMMAR_BY_LEVEL).map(([l,items],i)=>folder(l==='c'?'C1–C2':LNAME[l],items.length+' konu',items.map(([de,tr,id])=>(id&&card(id,de,tr))||soonList([[de,tr]])).join(''),i===0,l)).join('');
 const LES={};
 async function getLesson(id){if(!LES[id]){const r=await fetch('lessons/'+id+'.json');if(!r.ok)throw new Error('HTTP '+r.status);LES[id]=await r.json()}return LES[id]}
 const fmt=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
@@ -380,28 +380,44 @@ function lessons(){v={name:'lessons'};app.innerHTML=`<h1>Konu anlatımı</h1>${n
   ${grammarFolders((id,de,tr)=>`<button class="deck" data-lesson="${id}"><span class="name"><b>${de}</b><span class="muted">${tr}</span></span><span class="muted">Oku ›</span></button>`)}`}
 function drills(){v={name:'drills'};app.innerHTML=`<h1>Alıştırmalar</h1>${nav('drills')}
   ${[['artgame','Artikel oyunu','A1 isimleri: der, die, das'],['verbs','Fiil çekimleri','Düzensiz fiiller: Präsens, Präteritum, Perfekt']].map(([k,t,d])=>`<button class="deck" data-go="${k}"><span class="name"><b>${t}</b><span class="muted">${d}</span></span><span class="muted">Başla ›</span></button>`).join('')}
-  ${grammarFolders((id,de,tr)=>{const b=best(id);return`<button class="deck" data-quiz="${id}"><span class="name"><b>${de}</b><span class="muted">${tr} · 10 soru${b?` · en iyi: ${b.best}/10`:''}</span></span><span class="muted">Başla ›</span></button>`})}
+  ${grammarFolders((id,de,tr)=>{if(!LESSONS.some(x=>x[0]===id))return'';const b=best(id);return`<button class="deck" data-quiz="${id}"><span class="name"><b>${de}</b><span class="muted">${tr} · 10 soru${b?` · en iyi: ${b.best}/10`:''}</span></span><span class="muted">Başla ›</span></button>`})}
   <h3>Genel alıştırmalar</h3>${soonList([['Boşluk doldurma','Cümlede eksik kelimeyi bul'],['Metin eşleştirme','Kısa metinleri doğru başlık ya da cevapla eşleştir']])}`}
 function themes(){v={name:'themes'};app.innerHTML=`<h1>Temalar</h1>${nav('themes')}
   ${['a1','a2','b1'].map((l,i)=>folder(LNAME[l],LVL_SUB[l].split(' — ')[1]+' · '+THEMES_BY_LEVEL[l].length+' tema',soonList(THEMES_BY_LEVEL[l]),i===0)).join('')}`}
 function stories(){v={name:'stories'};app.innerHTML=`<h1>Hikayeler</h1>${nav('stories')}
   ${LEVELS.map(l=>folder(LNAME[l],'Hazırlanıyor','<p class="muted">Hikayeler yakında.</p>')).join('')}`}
 function exams(){v={name:'exams'};app.innerHTML=`<h1>Sınavlar</h1>${nav('exams')}${soonList([['Goethe-Zertifikat','Lesen, Hören, Schreiben, Sprechen soru tipleri'],['ÖSD','Österreichisches Sprachdiplom soru tipleri'],['TOEFL','Reading, Listening soru tipleri']])}`}
+// Metin içi işaretler: **kalın**, [[r|renkli]] (s özne, v fiil, o nesne, x diğer, e ek, der, die, das)
+const rich=s=>fmt(s).replace(/\[\[(s|v|o|x|e|der|die|das)\|(.+?)\]\]/g,'<span class="k-$1">$2</span>');
+const plain=s=>String(s).replace(/\*\*|\[\[\w+\||\]\]/g,'');
+const sayBtn=de=>`<button class="say sm" data-say="${esc(plain(de))}" aria-label="Dinle">▶</button>`;
+const exRow=([de,tr])=>`<li>${sayBtn(de)}<span><b class="de">${rich(de)}</b><span class="muted">${rich(tr)}</span></span></li>`;
+const BLOCK={
+  key:b=>`<div class="box key"><div class="box-h">⚡ Kısaca</div><ul>${b.items.map(x=>`<li>${rich(x)}</li>`).join('')}</ul></div>`,
+  h:(b,i)=>`<h3 id="s${i}" class="lh">${rich(b.text)}</h3>`,
+  p:b=>`<p>${rich(b.text)}</p>`,
+  table:b=>`<div class="scroll"><table class="gt">${b.caption?`<caption>${rich(b.caption)}</caption>`:''}<thead><tr>${b.head.map(c=>`<th>${rich(c)}</th>`).join('')}</tr></thead><tbody>${b.rows.map(r=>`<tr>${r.map(c=>`<td>${rich(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`,
+  formula:b=>`<div class="formula">${b.label?`<div class="muted">${rich(b.label)}</div>`:''}<div class="parts">${b.parts.map(([t,r])=>`<span class="part p-${esc(r)}">${rich(t)}</span>`).join('')}</div>${b.ex?`<ul class="exl">${exRow(b.ex)}</ul>`:''}</div>`,
+  ex:b=>`<ul class="exl">${b.items.map(exRow).join('')}</ul>`,
+  compare:b=>`<div class="cmp"><div class="bad">❌ <s>${rich(b.bad)}</s></div><div class="good">✅ <b>${rich(b.good)}</b></div>${b.why?`<div class="why-c">${rich(b.why)}</div>`:''}</div>`,
+  tip:b=>`<div class="box tipb"><div class="box-h">💡 İpucu</div>${rich(b.text)}</div>`,
+  warn:b=>`<div class="box warnb"><div class="box-h">⚠️ Dikkat</div>${rich(b.text)}</div>`,
+  // Görsel henüz yoksa göze batan boşluk; dosya eklenince bloğa "src" yazmak yeterli.
+  img:b=>b.src?`<img class="limg" src="${esc(b.src)}" alt="${esc(b.desc)}">`:`<div class="imgslot"><b>🖼️ GÖRSEL BURAYA</b><span>${esc(b.desc)}</span></div>`
+};
 async function lesson(){
   const id=v.lesson;let L;
   try{L=await getLesson(id)}catch(e){app.innerHTML=`<div class="bar"><button data-go="lessons">‹ Konular</button></div><p>Konu yüklenemedi: ${esc(e.message)}</p>`;return}
-  const tbl=t=>`<div class="scroll"><table class="gt"><thead><tr>${t[0].map(c=>`<th>${fmt(c)}</th>`).join('')}</tr></thead><tbody>${t.slice(1).map(r=>`<tr>${r.map(c=>`<td>${fmt(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
-  const exs=x=>`<ul class="exl">${x.map(([de,tr])=>`<li><button class="say sm" data-say="${esc(de)}" aria-label="Dinle">Dinle</button> <span>${fmt(de)}<br><span class="muted">${fmt(tr)}</span></span></li>`).join('')}</ul>`;
-  const items=id==='trennbar'
-    ?`<table class="list"><tbody>${L.items.map(i=>`<tr><td><b>${esc(i.prefix)}</b>${esc(i.de.slice(i.prefix.length))}<br><span class="muted">${esc(i.tr)}</span></td><td>${esc(i.praes)}<br><span class="muted">${esc(i.exTr)} · ${esc(i.perf)}</span></td></tr>`).join('')}</tbody></table>`
-    :`<table class="list"><tbody>${L.items.map(i=>`<tr><td><b>${esc(i.de)}</b><br><span class="muted">${esc(i.tr)}</span></td><td><span class="tag">${esc(i.type)}</span><br>${esc(i.ex)}<br><span class="muted">${esc(i.exTr)}</span></td></tr>`).join('')}</tbody></table>`;
   if(v.name!=='lesson'||v.lesson!==id)return;
-  app.innerHTML=`<div class="bar"><button data-go="lessons">‹ Konular</button><button class="main" data-quiz="${id}">Alıştırma</button></div>
-  <h2>${esc(L.title)}</h2><p class="sub">${esc(L.level)} · ${fmt(L.intro)}</p>
-  <nav class="toc">${L.sections.map((s,i)=>`<a href="#s${i}">${esc(s.h)}</a>`).join('')}<a href="#liste">Liste</a></nav>
-  ${L.sections.map((s,i)=>`<section id="s${i}"><h3>${esc(s.h)}</h3>${(s.p||[]).map(x=>`<p>${fmt(x)}</p>`).join('')}${s.table?tbl(s.table):''}${s.ex?exs(s.ex):''}</section>`).join('')}
-  <section id="liste"><h3>${id==='trennbar'?'En sık kullanılan ayrılabilen fiiller':'En sık kullanılan bağlaçlar'}</h3>${items}</section>
-  <button class="main big" data-quiz="${id}">Alıştırmaya başla (10 soru)</button>`;
+  const quizable=!!L.exercises?.length;
+  const list=!L.items?'':id==='trennbar'
+    ?`<h3 class="lh" id="liste">En sık kullanılan ayrılabilen fiiller</h3><table class="list"><tbody>${L.items.map(i=>`<tr><td><b><span class="k-e">${esc(i.prefix)}</span>${esc(i.de.slice(i.prefix.length))}</b><br><span class="muted">${esc(i.tr)}</span></td><td>${esc(i.praes)}<br><span class="muted">${esc(i.exTr)} · ${esc(i.perf)}</span></td></tr>`).join('')}</tbody></table>`
+    :`<h3 class="lh" id="liste">En sık kullanılan bağlaçlar</h3><table class="list"><tbody>${L.items.map(i=>`<tr><td><b>${esc(i.de)}</b><br><span class="muted">${esc(i.tr)}</span></td><td><span class="tag">${esc(i.type)}</span><br>${esc(i.ex)}<br><span class="muted">${esc(i.exTr)}</span></td></tr>`).join('')}</tbody></table>`;
+  app.innerHTML=`<article class="lesson lv-${esc(L.level.slice(0,2).toLowerCase())}"><div class="bar"><button data-go="lessons">‹ Konular</button>${quizable?`<button class="main" data-quiz="${id}">Alıştırma</button>`:''}</div>
+  <header><span class="lvl">${esc(L.level)}</span><h2>${esc(L.title)}</h2><p>${rich(L.summary)}</p></header>
+  <nav class="toc">${(L.blocks||[]).map((b,i)=>b.t==='h'?`<a href="#s${i}">${esc(plain(b.text))}</a>`:'').join('')}${list?'<a href="#liste">Liste</a>':''}</nav>
+  ${(L.blocks||[]).map((b,i)=>BLOCK[b.t]?.(b,i)||'').join('')}${list}
+  ${quizable?`<button class="main big" data-quiz="${id}">Alıştırmaya başla (10 soru)</button>`:''}</article>`;
 }
 async function quiz(){
   const Q=v.qz;let L;

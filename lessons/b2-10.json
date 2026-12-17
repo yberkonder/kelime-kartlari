@@ -1,0 +1,17 @@
+{"title":"Relativsätze mit Präpositionen","level":"B2","summary":"Edat ilgi zamirinin önüne gelir; hali edat, cinsiyeti isim belirler.",
+"blocks":[
+{"t":"key","items":["**Edat + ilgi zamiri** + … + [[v|fiil]] (sonda)","Cinsiyet/sayı → önceki isim; hal → edat","**alles, etwas, nichts** ve yerler: **wo(r)- / wo**"]},
+{"t":"formula","label":"Yapı","parts":[["İsim,","s"],["edat + zamir","e"],["…","x"],["fiil","v"]],"ex":["[[der|Der Mann]], [[e|mit dem]] ich [[v|arbeite]], ist nett.","Birlikte çalıştığım adam kibar."]},
+{"t":"img","desc":"İki kişi aynı masada çalışıyor; birinin üstünden ok çıkıyor: 'der Kollege, mit dem ich arbeite'."},
+{"t":"h","text":"Zamir tablosu"},
+{"t":"table","head":["Hal","[[der|eril]]","[[die|dişil]]","[[das|nötr]]","çoğul"],"rows":[["Akk. (für, ohne…)","den","die","das","die"],["Dat. (mit, von…)","dem","der","dem","[[e|denen]]"],["Gen. (wegen…)","dessen","deren","dessen","deren"]]},
+{"t":"h","text":"Fiilin edatını unutma"},
+{"t":"table","head":["Fiil + edat","Örnek"],"rows":[["warten [[e|auf]] + Akk.","der Bus, [[e|auf den]] ich warte"],["denken [[e|an]] + Akk.","die Frau, [[e|an die]] ich denke"],["träumen [[e|von]] + Dat.","das Haus, [[e|von dem]] ich träume"],["sich interessieren [[e|für]] + Akk.","das Thema, [[e|für das]] ich mich interessiere"]]},
+{"t":"h","text":"wo ve wo(r)-"},
+{"t":"table","head":["Ne zaman","Örnek"],"rows":[["yer / şehir","Berlin, [[e|wo]] ich wohne, ist groß."],["alles, etwas, nichts","Das ist alles, [[e|woran]] ich mich erinnere."],["bütün cümleye gönderme","Er kommt, [[e|worüber]] ich mich freue."]]},
+{"t":"tip","text":"Yerlerde **edat + zamir** yerine **wo** da olur: die Stadt, in der / wo ich lebe."},
+{"t":"h","text":"Sık yapılan hata"},
+{"t":"compare","bad":"Das ist der Freund, den ich mit spreche.","good":"Das ist der Freund, [[e|mit dem]] ich spreche.","why":"Edat sona atılmaz, zamirin önüne gelir."},
+{"t":"compare","bad":"die Leute, mit den ich arbeite","good":"die Leute, [[e|mit denen]] ich arbeite","why":"Çoğul Dativ: denen."},
+{"t":"ex","items":[["Die Firma, [[e|bei der]] sie arbeitet, ist bekannt.","Çalıştığı şirket tanınmış."],["Das ist der Grund, [[e|aus dem]] ich anrufe.","Aramamın sebebi bu."]]}
+]}

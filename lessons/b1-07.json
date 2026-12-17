@@ -1,0 +1,158 @@
+{
+ "title": "Konjunktiv II: Wünsche und Bedingungen",
+ "level": "B1",
+ "summary": "Gerçek olmayan durumlar ve dilekler Konjunktiv II ile anlatılır.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "Çoğu fiil: [[v|würde]] + [[e|mastar]]",
+    "sein, haben, modal: [[v|wäre, hätte, könnte]]",
+    "Dilek: **wenn … doch / nur**"
+   ]
+  },
+  {
+   "t": "table",
+   "head": [
+    "Kişi",
+    "würde",
+    "wäre",
+    "hätte"
+   ],
+   "rows": [
+    [
+     "ich",
+     "würde",
+     "wäre",
+     "hätte"
+    ],
+    [
+     "du",
+     "würdest",
+     "wärst",
+     "hättest"
+    ],
+    [
+     "er/sie/es",
+     "würde",
+     "wäre",
+     "hätte"
+    ],
+    [
+     "wir",
+     "würden",
+     "wären",
+     "hätten"
+    ],
+    [
+     "ihr",
+     "würdet",
+     "wärt",
+     "hättet"
+    ],
+    [
+     "sie/Sie",
+     "würden",
+     "wären",
+     "hätten"
+    ]
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "Piyango bileti tutan ve hayal balonunda deniz kenarında bir ev gören biri: 'Wenn ich reich wäre ...'"
+  },
+  {
+   "t": "h",
+   "text": "Koşul cümlesi"
+  },
+  {
+   "t": "formula",
+   "label": "Gerçek olmayan koşul",
+   "parts": [
+    [
+     "Wenn …",
+     "x"
+    ],
+    [
+     "hätte",
+     "v"
+    ],
+    [
+     "würde",
+     "v"
+    ],
+    [
+     "ich",
+     "s"
+    ],
+    [
+     "… mastar",
+     "e"
+    ]
+   ],
+   "ex": [
+    "Wenn ich Zeit [[v|hätte]], [[v|würde]] ich [[e|kommen]].",
+    "Vaktim olsa gelirdim."
+   ]
+  },
+  {
+   "t": "table",
+   "head": [
+    "Gerçek (olabilir)",
+    "Gerçek dışı (hayal)"
+   ],
+   "rows": [
+    [
+     "Wenn ich Zeit [[v|habe]], [[v|komme]] ich.",
+     "Wenn ich Zeit [[v|hätte]], [[v|käme]] ich."
+    ],
+    [
+     "Vaktim olursa gelirim.",
+     "Vaktim olsa gelirdim."
+    ]
+   ]
+  },
+  {
+   "t": "tip",
+   "text": "**käme** yerine konuşmada **würde … kommen** daha yaygındır."
+  },
+  {
+   "t": "h",
+   "text": "Dilek cümlesi"
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "Wenn ich [[e|doch]] mehr Zeit [[v|hätte]]!",
+     "Keşke daha çok vaktim olsa!"
+    ],
+    [
+     "Wenn er [[e|nur]] hier [[v|wäre]]!",
+     "Keşke o burada olsa!"
+    ],
+    [
+     "Ich [[v|wäre]] jetzt gern am Meer.",
+     "Şimdi deniz kenarında olmak isterdim."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Wenn ich reich würde sein, ich würde reisen.",
+   "good": "Wenn ich reich [[v|wäre]], [[v|würde]] ich [[e|reisen]].",
+   "why": "sein için würde kullanma; ana cümlede fiil virgülden hemen sonra gelir."
+  },
+  {
+   "t": "compare",
+   "bad": "Wenn ich Geld habe, würde ich ein Haus kaufen.",
+   "good": "Wenn ich Geld [[v|hätte]], [[v|würde]] ich ein Haus [[e|kaufen]].",
+   "why": "Hayalde iki cümle de Konjunktiv II olur."
+  }
+ ]
+}

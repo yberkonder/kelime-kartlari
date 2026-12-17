@@ -1,0 +1,177 @@
+{
+"title": "Futur I",
+"level": "B1",
+"summary": "werden + mastar: gelecek planı, söz ve tahmin anlatır.",
+"blocks": [
+{
+"t": "key",
+"items": [
+"[[v|werden]] + [[e|mastar]] (sonda)",
+"Zaman belliyse çoğu kez **Präsens** yeter",
+"**wohl / wahrscheinlich** ile şimdiki tahmin"
+]
+},
+{
+"t": "formula",
+"label": "Yapı",
+"parts": [
+[
+"Özne",
+"s"
+],
+[
+"werden",
+"v"
+],
+[
+"…",
+"x"
+],
+[
+"mastar",
+"e"
+]
+],
+"ex": [
+"[[s|Ich]] [[v|werde]] dich [[e|anrufen]].",
+"Seni arayacağım."
+]
+},
+{
+"t": "table",
+"head": [
+"Kişi",
+"werden",
+"Örnek"
+],
+"rows": [
+[
+"ich",
+"[[v|werde]]",
+"ich werde kommen"
+],
+[
+"du",
+"[[v|wirst]]",
+"du wirst kommen"
+],
+[
+"er/sie/es",
+"[[v|wird]]",
+"er wird kommen"
+],
+[
+"wir",
+"[[v|werden]]",
+"wir werden kommen"
+],
+[
+"ihr",
+"[[v|werdet]]",
+"ihr werdet kommen"
+],
+[
+"sie/Sie",
+"[[v|werden]]",
+"sie werden kommen"
+]
+]
+},
+{
+"t": "img",
+"desc": "Falcının kristal küresi yanında takvim: 'Morgen wird es regnen' yazılı hava durumu resmi."
+},
+{
+"t": "h",
+"text": "Ne zaman?"
+},
+{
+"t": "table",
+"head": [
+"Kullanım",
+"Örnek",
+"Türkçe"
+],
+"rows": [
+[
+"söz",
+"Ich [[v|werde]] dir [[e|helfen]].",
+"Sana yardım edeceğim."
+],
+[
+"tahmin",
+"Es [[v|wird]] morgen [[e|regnen]].",
+"Yarın yağmur yağacak."
+],
+[
+"şimdiki tahmin",
+"Er [[v|wird]] wohl zu Hause [[e|sein]].",
+"Herhalde evdedir."
+],
+[
+"niyet",
+"Ich [[v|werde]] mehr Sport [[e|machen]].",
+"Daha çok spor yapacağım."
+]
+]
+},
+{
+"t": "h",
+"text": "werden'in üç işi"
+},
+{
+"t": "table",
+"head": [
+"Yapı",
+"Anlam",
+"Örnek"
+],
+"rows": [
+[
+"werden + isim/sıfat",
+"olmak",
+"Er wird Arzt."
+],
+[
+"werden + mastar",
+"gelecek",
+"Er wird kommen."
+],
+[
+"werden + Partizip II",
+"edilgen",
+"Er wird gefragt."
+]
+]
+},
+{
+"t": "h",
+"text": "Sık yapılan hata"
+},
+{
+"t": "compare",
+"bad": "Ich will bald 30.",
+"good": "Ich [[v|werde]] bald 30.",
+"why": "will istemek demektir; olmak / gelecek için werden."
+},
+{
+"t": "compare",
+"bad": "Ich werde kommen morgen.",
+"good": "Ich [[v|werde]] morgen [[e|kommen]].",
+"why": "Mastar cümlenin sonunda durur."
+},
+{
+"t": "ex",
+"items": [
+[
+"Nächstes Jahr [[v|werde]] ich nach Österreich [[e|fahren]].",
+"Gelecek yıl Avusturya'ya gideceğim."
+],
+[
+"Du [[v|wirst]] das schon [[e|schaffen]].",
+"Bunu başaracaksın, merak etme."
+]
+]
+}
+]
+}

@@ -1,0 +1,169 @@
+{
+"title": "Das Verb lassen",
+"level": "B1",
+"summary": "lassen: yaptırmak, izin vermek ya da bırakmak demektir.",
+"blocks": [
+{
+"t": "key",
+"items": [
+"lassen + [[v|mastar]] (**zu yok**)",
+"Anlamlar: **yaptırmak**, **izin vermek**, **bırakmak**",
+"er/sie/es: [[v|lässt]]"
+]
+},
+{
+"t": "table",
+"head": [
+"Kişi",
+"Präsens",
+"Präteritum"
+],
+"rows": [
+[
+"ich",
+"[[v|lasse]]",
+"[[v|ließ]]"
+],
+[
+"du",
+"[[v|lässt]]",
+"[[v|ließest]]"
+],
+[
+"er/sie/es",
+"[[v|lässt]]",
+"[[v|ließ]]"
+],
+[
+"wir",
+"[[v|lassen]]",
+"[[v|ließen]]"
+],
+[
+"ihr",
+"[[v|lasst]]",
+"[[v|ließt]]"
+],
+[
+"sie/Sie",
+"[[v|lassen]]",
+"[[v|ließen]]"
+]
+]
+},
+{
+"t": "formula",
+"label": "Yapı",
+"parts": [
+[
+"Özne",
+"s"
+],
+[
+"lassen",
+"v"
+],
+[
+"nesne",
+"o"
+],
+[
+"mastar",
+"v"
+]
+],
+"ex": [
+"[[s|Ich]] [[v|lasse]] [[o|mein Auto]] [[v|reparieren]].",
+"Arabamı tamir ettiriyorum."
+]
+},
+{
+"t": "img",
+"desc": "Kuaför koltuğunda oturan biri: 'Ich lasse mir die Haare schneiden'; yanında kendi saçını kesen biri: 'Ich schneide mir die Haare'."
+},
+{
+"t": "h",
+"text": "Anlamları"
+},
+{
+"t": "table",
+"head": [
+"Anlam",
+"Örnek",
+"Türkçe"
+],
+"rows": [
+[
+"yaptırmak",
+"Ich [[v|lasse]] mir die Haare schneiden.",
+"Saçımı kestiriyorum."
+],
+[
+"izin vermek",
+"Er [[v|lässt]] das Kind spielen.",
+"Çocuğun oynamasına izin veriyor."
+],
+[
+"bırakmak",
+"Ich [[v|lasse]] den Schlüssel zu Hause.",
+"Anahtarı evde bırakıyorum."
+],
+[
+"öneri",
+"[[v|Lass]] uns gehen!",
+"Hadi gidelim!"
+]
+]
+},
+{
+"t": "h",
+"text": "Perfekt"
+},
+{
+"t": "table",
+"head": [
+"Kullanım",
+"Örnek"
+],
+"rows": [
+[
+"mastarla",
+"Ich [[v|habe]] das Auto reparieren [[e|lassen]]."
+],
+[
+"tek başına",
+"Ich [[v|habe]] den Schlüssel zu Hause [[e|gelassen]]."
+]
+]
+},
+{
+"t": "h",
+"text": "Sık yapılan hata"
+},
+{
+"t": "compare",
+"bad": "Ich habe mein Auto reparieren gelassen.",
+"good": "Ich habe mein Auto reparieren [[e|lassen]].",
+"why": "Başka mastar varsa gelassen değil lassen."
+},
+{
+"t": "compare",
+"bad": "Ich schneide meine Haare beim Friseur.",
+"good": "Ich [[v|lasse]] mir beim Friseur die Haare [[v|schneiden]].",
+"why": "İşi başkası yapıyorsa lassen gerekir."
+},
+{
+"t": "ex",
+"items": [
+[
+"Wir [[v|lassen]] die Wohnung streichen.",
+"Evi boyatıyoruz."
+],
+[
+"[[v|Lass]] mich in Ruhe!",
+"Beni rahat bırak!"
+]
+]
+}
+]
+}

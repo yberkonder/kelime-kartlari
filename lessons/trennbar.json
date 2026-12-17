@@ -2,43 +2,59 @@
  "id": "trennbar",
  "title": "Ayrılabilen fiiller",
  "level": "A1–B1",
- "intro": "Ayrılabilen fiiller (trennbare Verben), bir ön ek ile ana fiilden oluşan ve cümlede ikiye ayrılan fiillerdir: Ich stehe um 7 Uhr auf. Günlük hayatta çok sık kullanılırlar; kelime sırasını ve Perfekt biçimini doğru kurmak için bu kuralları bilmek gerekir.",
- "sections": [
+ "summary": "Ayrılabilen fiilde ön ek cümlenin sonuna gider, fiilin kalanı 2. sırada durur.",
+ "blocks": [
   {
-   "h": "Ayrılabilen fiil nedir?",
-   "p": [
-    "Almancada bazı fiiller **ön ek + ana fiil** şeklinde oluşur: **auf** + stehen = **aufstehen** (kalkmak). Bu fiillerde ön ek cümlede fiilden **ayrılır** ve cümlenin sonuna gider. Türkçede buna benzer bir durum yoktur, bu yüzden dikkat etmek gerekir.",
-    "Vurgu her zaman **ön ek üzerindedir**: **AUF**stehen, **AN**rufen, **EIN**kaufen. Bu, ayrılabilen fiili tanımanın en kolay yoludur.",
-    "Sözlükte fiil bütün hâlinde yazılır (aufstehen), ama cümlede çekimli parça ikinci sırada, ön ek ise sonda durur."
-   ],
-   "ex": [
-    [
-     "Ich stehe um 7 Uhr auf.",
-     "Saat 7'de kalkarım."
-    ],
-    [
-     "Er ruft mich an.",
-     "O beni arar."
-    ],
-    [
-     "Wir kaufen heute ein.",
-     "Bugün alışveriş yapıyoruz."
-    ]
+   "t": "key",
+   "items": [
+    "[[e|Ön ek]] fiilden ayrılır ve cümlenin **sonuna** gider",
+    "Vurgu ön ekteyse ayrılır: **AUF**stehen",
+    "Modal fiille ve yan cümlede **ayrılmaz**",
+    "Perfekt: **ge** ortaya girer: auf[[e|ge]]standen"
    ]
   },
   {
-   "h": "Ayrılabilen ön ekler",
-   "p": [
-    "En sık kullanılan ayrılabilen ön ekler: **ab, an, auf, aus, ein, mit, nach, vor, zu, zurück, weg, fern, statt, los, teil, um, her, hin**.",
-    "**her-** ve **hin-** ile başlayan fiiller de ayrılır (herkommen, hingehen). **her** konuşana doğru, **hin** konuşandan uzağa doğru hareketi anlatır.",
-    "Ön ek fiilin anlamını değiştirir: **fahren** (gitmek, araçla) → **abfahren** (hareket etmek), **losfahren** (yola çıkmak)."
-   ],
-   "table": [
+   "t": "formula",
+   "label": "Cümle çerçevesi (Satzklammer)",
+   "parts": [
+    [
+     "Özne",
+     "s"
+    ],
+    [
+     "Fiil",
+     "v"
+    ],
+    [
+     "Diğer",
+     "x"
+    ],
     [
      "Ön ek",
-     "Örnek fiil",
-     "Anlam"
-    ],
+     "e"
+    ]
+   ],
+   "ex": [
+    "[[s|Ich]] [[v|stehe]] um 7 Uhr [[e|auf]].",
+    "Saat 7'de kalkarım."
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "Ortadan ikiye ayrılan bir 'aufstehen' kelimesi: 'stehe' cümlede 2. sıraya, 'auf' okla cümlenin en sonuna gidiyor."
+  },
+  {
+   "t": "h",
+   "text": "Ön ekler"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Ön ek",
+    "Örnek fiil",
+    "Anlam"
+   ],
+   "rows": [
     [
      "ab",
      "abfahren",
@@ -109,284 +125,224 @@
      "losfahren",
      "yola çıkmak"
     ]
-   ]
+   ],
+   "caption": "Ayrılan ön ekler"
   },
   {
-   "h": "Ayrılmayan ön ekler ve karşılaştırma",
-   "p": [
-    "**be-, ge-, er-, ver-, zer-, ent-, emp-, miss-** ön ekleri **asla ayrılmaz**. Bu ön eklerde vurgu ön ekte değil, **fiil gövdesindedir**: beKOMmen, verSTEhen.",
-    "Kural: Vurgu ön ekteyse ayrılır, değilse ayrılmaz. Benzer görünen iki fiile bakın: **ankommen** (varmak, ayrılır) ve **bekommen** (almak, ayrılmaz)."
+   "t": "tip",
+   "text": "**um, her, hin, teil** de ayrılan fiiller yapar (umsteigen, teilnehmen). **her** konuşana doğru, **hin** konuşandan uzağa: herkommen, hingehen."
+  },
+  {
+   "t": "table",
+   "head": [
+    "Ayrılan (vurgu ön ekte)",
+    "Ayrılmayan (vurgu gövdede)"
    ],
-   "ex": [
+   "rows": [
     [
-     "Der Zug kommt an.",
-     "Tren varır. (ayrılır)"
-    ],
-    [
-     "Ich bekomme ein Geschenk.",
-     "Bir hediye alırım. (ayrılmaz)"
-    ],
-    [
-     "Ich verstehe dich nicht.",
-     "Seni anlamıyorum. (ayrılmaz)"
-    ]
-   ],
-   "table": [
-    [
-     "Ayrılabilen",
-     "Ayrılmayan"
-    ],
-    [
-     "ANkommen: Er kommt an.",
+     "ANkommen: Er kommt [[e|an]].",
      "beKOMmen: Er bekommt Geld."
     ],
     [
-     "AUFstehen: Ich stehe auf.",
+     "AUFstehen: Ich stehe [[e|auf]].",
      "verSTEhen: Ich verstehe."
     ],
     [
-     "EINladen: Ich lade dich ein.",
+     "EINladen: Ich lade dich [[e|ein]].",
      "erLAUben: Ich erlaube es."
     ],
     [
-     "ABholen: Ich hole dich ab.",
+     "ABholen: Ich hole dich [[e|ab]].",
      "entSCHEIden: Ich entscheide mich."
     ],
     [
-     "MITnehmen: Ich nehme es mit.",
-     "emPFEHlen: Ich empfehle das Buch."
+     "MITnehmen: Ich nehme es [[e|mit]].",
+     "empFEHlen: Ich empfehle das Buch."
     ]
    ]
   },
   {
-   "h": "Präsens: Cümle çerçevesi (Satzklammer)",
-   "p": [
-    "Şimdiki zamanda (Präsens) çekimli fiil **2. sırada**, ön ek ise **cümlenin sonunda** durur. Fiil ile ön ek arasında cümlenin geri kalanı yer alır; buna **Satzklammer** (cümle çerçevesi/parantezi) denir.",
-    "Soru cümlesinde de ön ek sonda kalır: **Stehst du früh auf?** Sorgu sözcüklü cümlede: **Wann stehst du auf?**",
-    "**Sık yapılan hata:** Ön eki fiilin yanında bırakmak: ✗ *Ich aufstehe um 7 Uhr.* ✓ *Ich stehe um 7 Uhr auf.*"
+   "t": "warn",
+   "text": "**be-, ge-, er-, ver-, zer-, ent-, emp-, miss-** asla ayrılmaz."
+  },
+  {
+   "t": "h",
+   "text": "Cümlede yeri"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Yapı",
+    "Örnek",
+    "Türkçe"
    ],
-   "ex": [
+   "rows": [
     [
-     "Ich rufe dich morgen an.",
-     "Seni yarın ararım."
+     "Präsens",
+     "Der Zug [[v|kommt]] um 8 Uhr [[e|an]].",
+     "Tren saat 8'de varır."
     ],
     [
-     "Wann kommt der Zug an?",
-     "Tren ne zaman varır?"
+     "W-sorusu",
+     "Wann [[v|stehst]] du [[e|auf]]?",
+     "Ne zaman kalkarsın?"
     ],
     [
-     "Holst du mich ab?",
+     "evet/hayır",
+     "[[v|Holst]] du mich [[e|ab]]?",
      "Beni almaya gelir misin?"
-    ]
-   ],
-   "table": [
-    [
-     "1. sıra",
-     "2. sıra (fiil)",
-     "Orta",
-     "Son (ön ek)"
     ],
     [
-     "Ich",
-     "stehe",
-     "um 7 Uhr",
-     "auf."
+     "emir",
+     "[[v|Ruf]] mich später [[e|an]]!",
+     "Beni sonra ara!"
     ],
     [
-     "Er",
-     "ruft",
-     "mich heute",
-     "an."
-    ],
-    [
-     "Wir",
-     "kaufen",
-     "im Supermarkt",
-     "ein."
-    ],
-    [
-     "Der Zug",
-     "fährt",
-     "um 9 Uhr",
-     "ab."
-    ]
-   ]
-  },
-  {
-   "h": "Modalverb ile kullanım",
-   "p": [
-    "Cümlede **können, müssen, wollen, dürfen, sollen, mögen** gibi bir modal fiil varsa, modal fiil çekimlenir ve 2. sırada durur. Ana fiil **bütün hâlinde, mastar olarak sonda** gelir. Yani ön ek **ayrılmaz**.",
-    "Aynı kural yardımcı fiil olan **werden** için de geçerlidir.",
-    "**Sık yapılan hata:** ✗ *Ich muss früh auf stehen.* ✓ *Ich muss früh aufstehen.*"
-   ],
-   "ex": [
-    [
-     "Ich muss früh aufstehen.",
+     "modal fiil",
+     "Ich [[v|muss]] früh [[e|aufstehen]].",
      "Erken kalkmam gerekiyor."
     ],
     [
-     "Kannst du mich morgen anrufen?",
-     "Beni yarın arayabilir misin?"
-    ],
-    [
-     "Wir wollen am Samstag ausgehen.",
-     "Cumartesi dışarı çıkmak istiyoruz."
+     "yan cümle",
+     "..., weil ich früh [[e|aufstehe]].",
+     "... erken kalktığım için."
     ]
    ]
   },
   {
-   "h": "Perfekt: ge ortada",
-   "p": [
-    "Ayrılabilen fiillerde Partizip II (participle) oluşturulurken **ge-** ön ekle fiil gövdesinin **arasına** girer: **auf + ge + standen = aufgestanden**, **ein + ge + kauft = eingekauft**.",
-    "Yardımcı fiil: Çoğu fiil **haben** ile kurulur (angerufen, eingekauft). Hareket ve durum değişikliği bildiren fiiller **sein** ile kurulur (aufgestanden, angekommen, abgefahren, eingeschlafen).",
-    "Perfekt cümlesinde yardımcı fiil 2. sırada, Partizip II sonda durur. Ön ek artık ayrılmaz çünkü fiil tek parça hâlindedir.",
-    "Ayrılmayan fiillerde **ge- yoktur**: bekommen → **bekommen**, verstehen → **verstanden**, erklären → **erklärt**."
-   ],
-   "ex": [
+   "t": "ex",
+   "items": [
     [
-     "Ich bin heute früh aufgestanden.",
-     "Bugün erken kalktım."
+     "[[v|Macht]] bitte das Fenster [[e|zu]]!",
+     "Lütfen pencereyi kapatın!"
     ],
     [
-     "Sie hat mich gestern angerufen.",
-     "O dün beni aradı."
+     "[[v|Steigen]] Sie in Köln [[e|um]]!",
+     "Köln'de aktarma yapın!"
     ],
     [
-     "Wir sind um 9 Uhr angekommen.",
-     "Saat 9'da vardık."
-    ],
-    [
-     "Er hat einen Brief bekommen.",
-     "O bir mektup aldı."
-    ]
-   ],
-   "table": [
-    [
-     "Mastar",
-     "Partizip II",
-     "Yardımcı fiil"
-    ],
-    [
-     "aufstehen",
-     "aufgestanden",
-     "sein"
-    ],
-    [
-     "ankommen",
-     "angekommen",
-     "sein"
-    ],
-    [
-     "einkaufen",
-     "eingekauft",
-     "haben"
-    ],
-    [
-     "anrufen",
-     "angerufen",
-     "haben"
-    ],
-    [
-     "mitbringen",
-     "mitgebracht",
-     "haben"
-    ],
-    [
-     "bekommen (ayrılmaz)",
-     "bekommen",
-     "haben"
-    ],
-    [
-     "verstehen (ayrılmaz)",
-     "verstanden",
-     "haben"
-    ]
-   ]
-  },
-  {
-   "h": "Yan cümlede (Nebensatz)",
-   "p": [
-    "**weil, dass, ob, wenn** gibi bağlaçlarla kurulan yan cümlede çekimli fiil **en sona** gider. Ayrılabilen fiillerde bu durumda ön ek **tekrar fiille birleşir** ve fiil tek parça olarak sonda durur.",
-    "Perfekt'te sıra: Partizip II + yardımcı fiil (weil ich früh aufgestanden bin).",
-    "**Sık yapılan hata:** ✗ *..., weil ich stehe früh auf.* ✓ *..., weil ich früh aufstehe.*"
-   ],
-   "ex": [
-    [
-     "Ich bin müde, weil ich jeden Tag früh aufstehe.",
-     "Her gün erken kalktığım için yorgunum."
-    ],
-    [
-     "Ich weiß, dass der Zug um 8 Uhr ankommt.",
-     "Trenin saat 8'de vardığını biliyorum."
-    ],
-    [
-     "Ruf mich an, wenn du ankommst.",
+     "Ruf mich an, wenn du [[e|ankommst]].",
      "Varınca beni ara."
     ],
     [
-     "Ich weiß nicht, ob er schon abgefahren ist.",
+     "Ich weiß nicht, ob er schon [[e|abgefahren]] ist.",
      "Onun çoktan hareket edip etmediğini bilmiyorum."
     ]
    ]
   },
   {
-   "h": "Emir kipi (Imperativ)",
-   "p": [
-    "Emir cümlesinde fiil başta, **ön ek yine sonda** durur: **Steh auf!** (sen), **Steht auf!** (siz, ihr), **Stehen Sie auf!** (nezaket biçimi).",
-    "Emirde ayrılan ön ek cümle sonuna gider; arada tamamlayıcılar olabilir."
+   "t": "h",
+   "text": "Perfekt ve zu"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Mastar",
+    "Partizip II",
+    "zu ile"
    ],
-   "ex": [
+   "rows": [
     [
-     "Steh auf!",
-     "Kalk!"
+     "aufstehen",
+     "ist auf[[e|ge]]standen",
+     "auf[[e|zu]]stehen"
     ],
     [
-     "Ruf mich später an!",
-     "Beni sonra ara!"
+     "ankommen",
+     "ist an[[e|ge]]kommen",
+     "an[[e|zu]]kommen"
     ],
     [
-     "Macht bitte das Fenster zu!",
-     "Lütfen pencereyi kapatın!"
+     "einkaufen",
+     "hat ein[[e|ge]]kauft",
+     "ein[[e|zu]]kaufen"
     ],
     [
-     "Steigen Sie in Köln um!",
-     "Köln'de aktarma yapın!"
+     "anrufen",
+     "hat an[[e|ge]]rufen",
+     "an[[e|zu]]rufen"
+    ],
+    [
+     "mitbringen",
+     "hat mit[[e|ge]]bracht",
+     "mit[[e|zu]]bringen"
+    ],
+    [
+     "bekommen (ayrılmaz)",
+     "hat bekommen",
+     "zu bekommen"
+    ],
+    [
+     "verstehen (ayrılmaz)",
+     "hat verstanden",
+     "zu verstehen"
     ]
    ]
   },
   {
-   "h": "zu + mastar (zu-Infinitiv)",
-   "p": [
-    "**zu**, ayrılabilen fiillerde ön ek ile fiilin **arasına** girer ve her şey **tek kelime** olur: **an + zu + rufen = anzurufen**, **auf + zu + stehen = aufzustehen**, **ein + zu + kaufen = einzukaufen**.",
-    "**Sık yapılan hata:** ✗ *zu anrufen* ✓ *anzurufen*"
-   ],
-   "ex": [
+   "t": "tip",
+   "text": "Hareket ve durum değişimi **sein** ile (ist angekommen, ist eingeschlafen), çoğu diğer fiil **haben** ile kurulur."
+  },
+  {
+   "t": "ex",
+   "items": [
     [
-     "Ich habe keine Zeit, dich anzurufen.",
-     "Seni aramaya vaktim yok."
+     "Ich [[v|bin]] heute früh [[e|aufgestanden]].",
+     "Bugün erken kalktım."
     ],
     [
-     "Es ist wichtig, früh aufzustehen.",
+     "Sie [[v|hat]] mich gestern [[e|angerufen]].",
+     "O dün beni aradı."
+    ],
+    [
+     "Es ist wichtig, früh [[e|aufzustehen]].",
      "Erken kalkmak önemlidir."
     ],
     [
-     "Vergiss nicht, das Licht auszumachen!",
+     "Vergiss nicht, das Licht [[e|auszumachen]]!",
      "Işığı kapatmayı unutma!"
     ]
    ]
   },
   {
-   "h": "Sık yapılan hatalar",
-   "p": [
-    "**1. Ön eki unutmak:** ✗ *Ich rufe dich morgen.* ✓ *Ich rufe dich morgen an.* Ön ek anlamı değiştirir; unutulursa cümle eksik kalır.",
-    "**2. Ön eki fiille birlikte bırakmak (Präsens):** ✗ *Ich aufstehe.* ✓ *Ich stehe auf.*",
-    "**3. Modal fiille ayırmak:** ✗ *Ich muss auf stehen.* ✓ *Ich muss aufstehen.*",
-    "**4. Perfekt'te yanlış ge-:** ✗ *geaufgestanden, geangerufen* ✓ *aufgestanden, angerufen.* ge- ön ekin ardına girer.",
-    "**5. zu'yu yanlış yerleştirmek:** ✗ *zu anrufen* ✓ *anzurufen.*",
-    "**6. Yan cümlede ayırmak:** ✗ *weil ich stehe früh auf* ✓ *weil ich früh aufstehe.*",
-    "**7. Ayrılmayan fiili ayırmak:** ✗ *Ich komme ein Geschenk be.* ✓ *Ich bekomme ein Geschenk.*",
-    "**İpucu:** Sözlükte ve kelime listesinde ayrılabilen fiilleri hep ön ekle birlikte öğrenin ve Perfekt biçimini (ist aufgestanden) de ekleyin."
-   ]
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Ich aufstehe um 7 Uhr.",
+   "good": "Ich stehe um 7 Uhr [[e|auf]].",
+   "why": "Ön ek sona gider."
+  },
+  {
+   "t": "compare",
+   "bad": "Ich rufe dich morgen.",
+   "good": "Ich rufe dich morgen [[e|an]].",
+   "why": "Ön ek unutulursa anlam değişir."
+  },
+  {
+   "t": "compare",
+   "bad": "Ich muss früh auf stehen.",
+   "good": "Ich muss früh [[e|aufstehen]].",
+   "why": "Modal fiille ayrılmaz, bitişik yazılır."
+  },
+  {
+   "t": "compare",
+   "bad": "..., weil ich stehe früh auf.",
+   "good": "..., weil ich früh [[e|aufstehe]].",
+   "why": "Yan cümlede fiil sonda ve tek parça."
+  },
+  {
+   "t": "compare",
+   "bad": "Ich habe geangerufen.",
+   "good": "Ich habe an[[e|ge]]rufen.",
+   "why": "ge- ön ekten sonra gelir."
+  },
+  {
+   "t": "compare",
+   "bad": "Ich habe keine Zeit, zu anrufen.",
+   "good": "Ich habe keine Zeit, anzurufen.",
+   "why": "zu araya girer, tek kelime olur."
   }
  ],
  "items": [

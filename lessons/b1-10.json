@@ -1,0 +1,153 @@
+{
+"title": "Präpositionaladverbien: da- und wo-",
+"level": "B1",
+"summary": "Edat + eşya için da- (ona, onunla) ve wo- (neye, neyle) kullanılır.",
+"blocks": [
+{
+"t": "key",
+"items": [
+"**Eşya / olay** → [[e|da]] + edat: **damit, darauf**",
+"Soru: [[e|wo]] + edat: **womit? worauf?**",
+"**Kişi** → edat + zamir: **mit ihm, mit wem?**"
+]
+},
+{
+"t": "table",
+"head": [
+"Edat",
+"da-",
+"wo-",
+"Fiil örneği"
+],
+"rows": [
+[
+"mit",
+"da[[e|mit]]",
+"wo[[e|mit]]",
+"anfangen mit"
+],
+[
+"für",
+"da[[e|für]]",
+"wo[[e|für]]",
+"sich interessieren für"
+],
+[
+"auf",
+"da[[e|rauf]]",
+"wo[[e|rauf]]",
+"warten auf"
+],
+[
+"an",
+"da[[e|ran]]",
+"wo[[e|ran]]",
+"denken an"
+],
+[
+"über",
+"da[[e|rüber]]",
+"wo[[e|rüber]]",
+"sprechen über"
+],
+[
+"von",
+"da[[e|von]]",
+"wo[[e|von]]",
+"träumen von"
+]
+]
+},
+{
+"t": "tip",
+"text": "Edat **ünlü** ile başlıyorsa araya **r** girer: da**r**auf, wo**r**an."
+},
+{
+"t": "img",
+"desc": "İki kare: solda otobüs bekleyen biri 'Ich warte darauf'; sağda arkadaşını bekleyen biri 'Ich warte auf ihn'."
+},
+{
+"t": "h",
+"text": "Eşya mı, kişi mi?"
+},
+{
+"t": "table",
+"head": [
+"",
+"Soru",
+"Cevap"
+],
+"rows": [
+[
+"eşya",
+"[[e|Worauf]] wartest du?",
+"Auf den Bus. Ich warte [[e|darauf]]."
+],
+[
+"kişi",
+"[[e|Auf wen]] wartest du?",
+"Auf Tom. Ich warte [[e|auf ihn]]."
+]
+]
+},
+{
+"t": "h",
+"text": "Cümleyi önceden haber verme"
+},
+{
+"t": "formula",
+"label": "da- + yan cümle",
+"parts": [
+[
+"Ich freue mich",
+"x"
+],
+[
+"darauf",
+"e"
+],
+[
+"dass du",
+"s"
+],
+[
+"kommst",
+"v"
+]
+],
+"ex": [
+"Ich freue mich [[e|darauf]], dass du [[v|kommst]].",
+"Geleceğine seviniyorum."
+]
+},
+{
+"t": "h",
+"text": "Sık yapılan hata"
+},
+{
+"t": "compare",
+"bad": "Mit was schreibst du?",
+"good": "[[e|Womit]] schreibst du?",
+"why": "Yazı dilinde eşya için wo- kullanılır."
+},
+{
+"t": "compare",
+"bad": "Mein Chef? Ich spreche oft darüber.",
+"good": "Mein Chef? Ich spreche oft [[e|über ihn]].",
+"why": "Kişi için da- kullanılmaz."
+},
+{
+"t": "ex",
+"items": [
+[
+"Ich interessiere mich [[e|dafür]].",
+"Bununla ilgileniyorum."
+],
+[
+"[[e|Woran]] denkst du?",
+"Ne düşünüyorsun?"
+]
+]
+}
+]
+}

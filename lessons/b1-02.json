@@ -1,0 +1,179 @@
+{
+ "title": "Plusquamperfekt",
+ "level": "B1",
+ "summary": "Geçmişteki bir olaydan daha önce olanı Plusquamperfekt anlatır.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "**Geçmişin geçmişi:** önce olan iş",
+    "[[v|hatte / war]] + [[e|Partizip II]]",
+    "En çok **nachdem** ile kullanılır"
+   ]
+  },
+  {
+   "t": "formula",
+   "label": "Yapı",
+   "parts": [
+    [
+     "Özne",
+     "s"
+    ],
+    [
+     "hatte / war",
+     "v"
+    ],
+    [
+     "…",
+     "x"
+    ],
+    [
+     "Partizip II",
+     "e"
+    ]
+   ],
+   "ex": [
+    "[[s|Ich]] [[v|hatte]] schon [[e|gegessen]].",
+    "Ben çoktan yemek yemiştim."
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "Zaman çizgisi: solda '1. Zug fährt ab' (Plusquamperfekt), ortada '2. Ich komme an' (Präteritum), sağda 'şimdi'."
+  },
+  {
+   "t": "h",
+   "text": "hatte mi, war mı?"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Kişi",
+    "haben",
+    "sein"
+   ],
+   "rows": [
+    [
+     "ich",
+     "[[v|hatte]] gemacht",
+     "[[v|war]] gegangen"
+    ],
+    [
+     "du",
+     "[[v|hattest]] gemacht",
+     "[[v|warst]] gegangen"
+    ],
+    [
+     "er/sie/es",
+     "[[v|hatte]] gemacht",
+     "[[v|war]] gegangen"
+    ],
+    [
+     "wir",
+     "[[v|hatten]] gemacht",
+     "[[v|waren]] gegangen"
+    ],
+    [
+     "ihr",
+     "[[v|hattet]] gemacht",
+     "[[v|wart]] gegangen"
+    ],
+    [
+     "sie/Sie",
+     "[[v|hatten]] gemacht",
+     "[[v|waren]] gegangen"
+    ]
+   ]
+  },
+  {
+   "t": "tip",
+   "text": "Seçim Perfekt ile aynı: hareket ve durum değişimi (**gehen, kommen, aufstehen**) ve **sein, bleiben** → **war**."
+  },
+  {
+   "t": "h",
+   "text": "nachdem cümlesi"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Cümle",
+    "Zaman"
+   ],
+   "rows": [
+    [
+     "nachdem … (önce olan)",
+     "**Plusquamperfekt**"
+    ],
+    [
+     "ana cümle (sonra olan)",
+     "**Präteritum**"
+    ]
+   ]
+  },
+  {
+   "t": "formula",
+   "label": "nachdem ile",
+   "parts": [
+    [
+     "Nachdem",
+     "x"
+    ],
+    [
+     "er",
+     "s"
+    ],
+    [
+     "gegessen",
+     "e"
+    ],
+    [
+     "hatte",
+     "v"
+    ],
+    [
+     "ging",
+     "v"
+    ],
+    [
+     "er",
+     "s"
+    ],
+    [
+     "ins Bett",
+     "x"
+    ]
+   ],
+   "ex": [
+    "Nachdem er [[e|gegessen]] [[v|hatte]], [[v|ging]] er ins Bett.",
+    "Yemek yedikten sonra yattı."
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Nachdem ich aß, ging ich raus.",
+   "good": "Nachdem ich [[e|gegessen]] [[v|hatte]], ging ich raus.",
+   "why": "nachdem cümlesi ana cümleden bir zaman geride olur."
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "Als ich ankam, [[v|war]] der Zug schon [[e|abgefahren]].",
+     "Ben vardığımda tren çoktan kalkmıştı."
+    ],
+    [
+     "Sie [[v|hatte]] den Film schon [[e|gesehen]].",
+     "Filmi daha önce görmüştü."
+    ],
+    [
+     "Er war müde, weil er schlecht [[e|geschlafen]] [[v|hatte]].",
+     "Kötü uyuduğu için yorgundu."
+    ]
+   ]
+  }
+ ]
+}

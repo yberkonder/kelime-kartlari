@@ -1,0 +1,18 @@
+{"title":"Bestimmter und unbestimmter Artikel","level":"A1","summary":"Her ismin bir artikeli vardır: belli olana der/die/das, belli olmayana ein/eine.",
+"blocks":[
+{"t": "key", "items": ["[[der|der]] eril, [[die|die]] dişil, [[das|das]] nötr", "Yeni, belirsiz şey → **ein / eine**; bilinen şey → **der / die / das**", "İsimler **büyük harfle** yazılır ve artikeliyle ezberlenir"]},
+{"t": "h", "text": "Artikel tablosu"},
+{"t": "table", "head": ["", "[[der|eril]]", "[[die|dişil]]", "[[das|nötr]]", "çoğul"], "rows": [["belirli", "[[der|der]]", "[[die|die]]", "[[das|das]]", "die"], ["belirsiz", "[[der|ein]]", "[[die|eine]]", "[[das|ein]]", "—"], ["örnek", "[[der|der Tisch]]", "[[die|die Lampe]]", "[[das|das Buch]]", "die Bücher"]], "caption": "Yalın hal (Nominativ)"},
+{"t": "img", "desc": "Yan yana üç renkli nesne: mavi masa 'der Tisch', kırmızı lamba 'die Lampe', yeşil kitap 'das Buch'."},
+{"t": "h", "text": "Ne zaman hangisi?"},
+{"t": "formula", "label": "İlk söyleyiş → sonraki", "parts": [["ein / eine", "e"], ["isim", "x"], ["sonra: der / die / das", "e"]], "ex": ["Das ist [[der|ein]] Hund. [[der|Der]] Hund ist klein.", "Bu bir köpek. Köpek küçük."]},
+{"t": "ex", "items": [["Das ist [[die|eine]] Tasche.", "Bu bir çanta."], ["[[die|Die]] Tasche ist neu.", "Çanta yeni."], ["Hier sind Kinder.", "Burada çocuklar var."]]},
+{"t": "h", "text": "Artikel ipuçları"},
+{"t": "table", "head": ["İpucu", "Artikel", "Örnek"], "rows": [["erkek kişiler, günler, aylar", "[[der|der]]", "der Vater, der Montag, der Mai"], ["kadın kişiler", "[[die|die]]", "die Mutter, die Frau"], ["-ung, -heit, -keit, -ion", "[[die|die]]", "die Wohnung, die Information"], ["-chen, -lein", "[[das|das]]", "das Mädchen, das Brötchen"]]},
+{"t": "warn", "text": "Artikel her zaman anlamdan tahmin edilemez: **das Mädchen** (kız) nötrdür. Her ismi artikeliyle öğren."},
+{"t": "tip", "text": "Meslek söylerken artikel kullanılmaz: Ich bin **Lehrer**."},
+{"t": "h", "text": "Sık yapılan hata"},
+{"t": "compare", "bad": "Ich bin ein Student.", "good": "Ich bin Student.", "why": "Meslek ve durum bildirirken ein gelmez."},
+{"t": "compare", "bad": "Das ist Buch.", "good": "Das ist [[das|ein]] Buch.", "why": "Tekil isim genelde artikelsiz kalmaz."},
+{"t": "compare", "bad": "Die Mädchen ist nett.", "good": "[[das|Das]] Mädchen ist nett.", "why": "-chen ile biten isimler das alır."}
+]}

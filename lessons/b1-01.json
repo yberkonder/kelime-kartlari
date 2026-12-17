@@ -1,0 +1,188 @@
+{
+"title": "Präteritum",
+"level": "B1",
+"summary": "Yazılı anlatımda (hikâye, haber) geçmiş zaman Präteritum ile kurulur.",
+"blocks": [
+{
+"t": "key",
+"items": [
+"**Yazı dili:** hikâye, haber, biyografi → **Präteritum**",
+"**Konuşma:** çoğunlukla Perfekt; ama [[v|war, hatte, konnte]] hep Präteritum",
+"**ich** ve **er/sie/es** aynı biçimdedir (kişi eki almaz: ich/er machte, ich/er ging)"
+]
+},
+{
+"t": "formula",
+"label": "Düzenli fiil",
+"parts": [
+[
+"Özne",
+"s"
+],
+[
+"Kök",
+"v"
+],
+[
+"-te + kişi eki",
+"e"
+]
+],
+"ex": [
+"[[s|Er]] [[v|lern]][[e|te]] Deutsch.",
+"Almanca öğrendi."
+]
+},
+{
+"t": "img",
+"desc": "Eski bir masal kitabı açık duruyor; sayfada 'Es war einmal ...' yazıyor, yanında konuşan iki kişinin balonunda Perfekt cümlesi var."
+},
+{
+"t": "h",
+"text": "Çekim ekleri"
+},
+{
+"t": "table",
+"head": [
+"Kişi",
+"Düzenli: machen",
+"Düzensiz: gehen",
+"Karışık: bringen"
+],
+"rows": [
+[
+"ich",
+"mach[[e|te]]",
+"[[v|ging]]",
+"brach[[e|te]]"
+],
+[
+"du",
+"mach[[e|test]]",
+"ging[[e|st]]",
+"brach[[e|test]]"
+],
+[
+"er/sie/es",
+"mach[[e|te]]",
+"[[v|ging]]",
+"brach[[e|te]]"
+],
+[
+"wir",
+"mach[[e|ten]]",
+"ging[[e|en]]",
+"brach[[e|ten]]"
+],
+[
+"ihr",
+"mach[[e|tet]]",
+"ging[[e|t]]",
+"brach[[e|tet]]"
+],
+[
+"sie/Sie",
+"mach[[e|ten]]",
+"ging[[e|en]]",
+"brach[[e|ten]]"
+]
+]
+},
+{
+"t": "tip",
+"text": "Kök **-t / -d** ile bitiyorsa araya **e** girer: arbeit**ete**, red**ete**."
+},
+{
+"t": "h",
+"text": "Sık kullanılan düzensizler"
+},
+{
+"t": "table",
+"head": [
+"Mastar",
+"Präteritum",
+"Türkçe"
+],
+"rows": [
+[
+"kommen",
+"[[v|kam]]",
+"geldi"
+],
+[
+"sehen",
+"[[v|sah]]",
+"gördü"
+],
+[
+"geben",
+"[[v|gab]]",
+"verdi"
+],
+[
+"finden",
+"[[v|fand]]",
+"buldu"
+],
+[
+"nehmen",
+"[[v|nahm]]",
+"aldı"
+],
+[
+"fahren",
+"[[v|fuhr]]",
+"(araçla) gitti"
+],
+[
+"werden",
+"[[v|wurde]]",
+"oldu"
+],
+[
+"denken",
+"[[v|dachte]]",
+"düşündü"
+]
+],
+"caption": "er/sie/es biçimi"
+},
+{
+"t": "h",
+"text": "Sık yapılan hata"
+},
+{
+"t": "compare",
+"bad": "Er gingte nach Hause.",
+"good": "Er [[v|ging]] nach Hause.",
+"why": "Düzensiz fiil -te almaz; kök değişir."
+},
+{
+"t": "compare",
+"bad": "Ich kamte spät.",
+"good": "Ich [[v|kam]] spät.",
+"why": "ich ve er biçiminde düzensiz fiile ek gelmez."
+},
+{
+"t": "h",
+"text": "Örnekler"
+},
+{
+"t": "ex",
+"items": [
+[
+"Es [[v|war]] einmal ein König.",
+"Bir zamanlar bir kral varmış."
+],
+[
+"Sie [[v|öffnete]] die Tür und [[v|sah]] den Hund.",
+"Kapıyı açtı ve köpeği gördü."
+],
+[
+"Wir [[v|hatten]] keine Zeit.",
+"Vaktimiz yoktu."
+]
+]
+}
+]
+}

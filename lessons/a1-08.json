@@ -1,0 +1,18 @@
+{"title":"Possessivartikel","level":"A1","summary":"İyelik sözcüğünün kökü sahibine, eki ise arkasındaki isme göre belirlenir.",
+"blocks":[
+{"t": "key", "items": ["Kök → **kimin?** [[s|mein, dein, sein, ihr]]", "Ek → **ismin artikeli**: [[die|meine]], [[der|mein]] / [[der|meinen]]", "**ein / kein** gibi çekilir"]},
+{"t": "h", "text": "Kim, hangi sözcük?"},
+{"t": "table", "head": ["Kişi", "İyelik", "Türkçe"], "rows": [["ich", "mein", "benim"], ["du", "dein", "senin"], ["er / es", "sein", "onun (erkek / nötr)"], ["sie", "ihr", "onun (kadın)"], ["wir", "unser", "bizim"], ["ihr", "euer", "sizin"], ["sie / Sie", "ihr / Ihr", "onların / Sizin"]]},
+{"t": "img", "desc": "Bir aile resmi: baba kendi arabasını gösteriyor (sein Auto), anne kendi çantasını (ihre Tasche), çocuklar köpeklerini (ihr Hund)."},
+{"t": "h", "text": "Ekler"},
+{"t": "table", "head": ["", "[[der|eril]]", "[[die|dişil]]", "[[das|nötr]]", "çoğul"], "rows": [["Nom.", "mein", "mein[[e|e]]", "mein", "mein[[e|e]]"], ["Akk.", "mein[[e|en]]", "mein[[e|e]]", "mein", "mein[[e|e]]"]]},
+{"t": "formula", "label": "İki adım", "parts": [["Sahibi: mein-", "s"], ["İsme göre ek", "e"], ["İsim", "x"]], "ex": ["Das ist [[die|meine]] Schwester.", "Bu benim kız kardeşim."]},
+{"t": "warn", "text": "**euer** ek alınca ortadaki e düşer: [[die|eure]] Mutter, [[der|euren]] Vater."},
+{"t": "h", "text": "sein mi, ihr mi?"},
+{"t": "table", "head": ["Sahibi", "[[der|der Hund]]", "[[die|die Katze]]"], "rows": [["er (Tom)", "sein Hund", "seine Katze"], ["sie (Lisa)", "ihr Hund", "ihre Katze"]]},
+{"t": "ex", "items": [["Wo ist [[der|dein]] Schlüssel?", "Anahtarın nerede?"], ["Ich besuche [[der|meinen]] Bruder.", "Erkek kardeşimi ziyaret ediyorum."], ["Ist das [[die|Ihre]] Tasche?", "Bu sizin çantanız mı?"], ["[[die|Unsere]] Wohnung ist klein.", "Dairemiz küçük."]]},
+{"t": "h", "text": "Sık yapılan hata"},
+{"t": "compare", "bad": "Lisa und sein Bruder sind hier.", "good": "Lisa und [[e|ihr]] Bruder sind hier.", "why": "Sahibi kadın (Lisa) olduğu için ihr."},
+{"t": "compare", "bad": "Das ist mein Mutter.", "good": "Das ist mein[[e|e]] Mutter.", "why": "Mutter dişildir, -e gerekir."},
+{"t": "compare", "bad": "Ich suche mein Schlüssel.", "good": "Ich suche mein[[e|en]] Schlüssel.", "why": "Eril isim Akkusativ'de -en alır."}
+]}

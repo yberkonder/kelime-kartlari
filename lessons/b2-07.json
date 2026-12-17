@@ -1,0 +1,15 @@
+{"title":"Funktionsverbgefüge","level":"B2","summary":"Anlamı isim taşır, fiil yalnız yardımcıdır; kalıp olarak ezberlenir.",
+"blocks":[
+{"t":"key","items":["[[o|İsim]] + [[v|yardımcı fiil]] = tek anlam","Çoğu zaman basit bir fiilin resmî hali","Fiil ve edat **değiştirilemez**"]},
+{"t":"formula","label":"Yapı","parts":[["Özne","s"],["Fiil","v"],["…","x"],["(edat) + İsim","o"]],"ex":["[[s|Wir]] [[v|treffen]] heute [[o|eine Entscheidung]].","Bugün bir karar veriyoruz."]},
+{"t":"img","desc":"Bir toplantı masası; ortada büyük bir damga vurulan kâğıt: 'eine Entscheidung treffen' = 'entscheiden'."},
+{"t":"h","text":"En sık kalıplar"},
+{"t":"table","head":["Kalıp","Basit hali","Türkçe"],"rows":[["eine Entscheidung [[v|treffen]]","entscheiden","karar vermek"],["eine Frage [[v|stellen]]","fragen","soru sormak"],["Antwort [[v|geben]]","antworten","cevap vermek"],["Hilfe [[v|leisten]]","helfen","yardım etmek"],["Kritik [[v|üben]] an + Dat.","kritisieren","eleştirmek"]]},
+{"t":"h","text":"Edatlı kalıplar"},
+{"t":"table","head":["Kalıp","Türkçe","Örnek"],"rows":[["zur Verfügung [[v|stehen]]","hizmete hazır olmak","Ich stehe zur Verfügung."],["in Frage [[v|kommen]]","söz konusu olmak","Das kommt nicht in Frage."],["in Anspruch [[v|nehmen]]","yararlanmak","Er nimmt Hilfe in Anspruch."],["zum Ausdruck [[v|bringen]]","ifade etmek","Sie bringt ihren Dank zum Ausdruck."]]},
+{"t":"tip","text":"**bringen** başlatır, **kommen** olur, **sein** sürer: in Gang bringen → in Gang kommen → in Gang sein."},
+{"t":"h","text":"Sık yapılan hata"},
+{"t":"compare","bad":"Ich mache eine Entscheidung.","good":"Ich [[v|treffe]] eine Entscheidung.","why":"Türkçe/İngilizce etkisi: karar ile treffen."},
+{"t":"compare","bad":"Darf ich eine Frage fragen?","good":"Darf ich eine Frage [[v|stellen]]?","why":"Frage ile fragen değil, stellen kullanılır."},
+{"t":"ex","items":[["[[s|Die Polizei]] [[v|nimmt]] [[o|Kontakt]] zu den Zeugen auf.","Polis tanıklarla temasa geçiyor."],["[[s|Das neue Gesetz]] [[v|tritt]] im Mai [[o|in Kraft]].","Yeni yasa mayısta yürürlüğe giriyor."]]}
+]}

@@ -1,0 +1,18 @@
+{"title":"Präsens und Konjugation","level":"A1","summary":"Almancada fiil, özneye göre son ek alır: kök + ek.",
+"blocks":[
+{"t": "key", "items": ["Mastardan **-en** atılır, kök kalır: [[v|komm]][[e|en]] → [[v|komm]]", "Köke özneye göre ek gelir: [[e|-e, -st, -t, -en, -t, -en]]", "Özne **söylenmek zorunda**: [[s|Ich]] komme."]},
+{"t": "formula", "label": "Fiil çekimi", "parts": [["Özne", "s"], ["Fiil kökü", "v"], ["Ek", "e"]], "ex": ["[[s|Du]] [[v|lern]][[e|st]] Deutsch.", "Almanca öğreniyorsun."]},
+{"t": "h", "text": "Çekim tablosu"},
+{"t": "table", "head": ["Özne", "Türkçe", "kommen", "wohnen"], "rows": [["[[s|ich]]", "ben", "komm[[e|e]]", "wohn[[e|e]]"], ["[[s|du]]", "sen", "komm[[e|st]]", "wohn[[e|st]]"], ["[[s|er / sie / es]]", "o", "komm[[e|t]]", "wohn[[e|t]]"], ["[[s|wir]]", "biz", "komm[[e|en]]", "wohn[[e|en]]"], ["[[s|ihr]]", "siz", "komm[[e|t]]", "wohn[[e|t]]"], ["[[s|sie / Sie]]", "onlar / Siz", "komm[[e|en]]", "wohn[[e|en]]"]]},
+{"t": "tip", "text": "**wir** ve **sie / Sie** biçimi mastarla aynıdır: kommen, wohnen."},
+{"t": "img", "desc": "Altı kişi zamiri için küçük çizimler: ich (kendini gösteren), du, er/sie, wir, ihr, sie; her birinin altında kommen fiilinin çekimi."},
+{"t": "h", "text": "Küçük yazım farkları"},
+{"t": "table", "head": ["Kök sonu", "Kural", "Örnek"], "rows": [["-t, -d", "araya **e** girer", "du arbeit[[e|est]], er find[[e|et]]"], ["-s, -ß, -z", "du yalnız **-t** alır", "du heiß[[e|t]], du tanz[[e|t]]"]]},
+{"t": "h", "text": "Kullanım"},
+{"t": "table", "head": ["Anlam", "Örnek", "Türkçe"], "rows": [["şu an", "Ich [[v|koche]] gerade.", "Şu an yemek yapıyorum."], ["alışkanlık", "Er [[v|spielt]] oft Fußball.", "O sık sık futbol oynar."], ["gelecek", "Morgen [[v|komme]] ich.", "Yarın geliyorum."]]},
+{"t": "ex", "items": [["[[s|Ich]] [[v|heiße]] Deniz.", "Adım Deniz."], ["Wo [[v|wohnst]] [[s|du]]?", "Nerede oturuyorsun?"], ["[[s|Wir]] [[v|lernen]] Deutsch.", "Almanca öğreniyoruz."], ["[[s|Sie]] [[v|arbeitet]] in Berlin.", "O (kadın) Berlin'de çalışıyor."]]},
+{"t": "h", "text": "Sık yapılan hata"},
+{"t": "compare", "bad": "Komme aus der Türkei.", "good": "[[s|Ich]] komme aus der Türkei.", "why": "Türkçedeki gibi özne atlanmaz."},
+{"t": "compare", "bad": "Er kommst aus Izmir.", "good": "Er komm[[e|t]] aus Izmir.", "why": "er / sie / es için ek -t'dir."},
+{"t": "compare", "bad": "Ich bin wohnen in Ankara.", "good": "Ich [[v|wohne]] in Ankara.", "why": "Şimdiki zaman için sein eklenmez; fiil tek başına çekilir."}
+]}

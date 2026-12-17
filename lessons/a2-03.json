@@ -1,0 +1,229 @@
+{
+ "title": "Wechselpräpositionen",
+ "level": "A2",
+ "summary": "Dokuz edat, hareket yönü anlatırken Akkusativ, bulunulan yeri anlatırken Dativ alır.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "[[o|Wohin?]] (nereye?) → **Akkusativ**",
+    "[[e|Wo?]] (nerede?) → **Dativ**",
+    "9 edat: **an, auf, hinter, in, neben, über, unter, vor, zwischen**"
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "Yan yana iki resim: solda kedi masanın altına koşuyor (Wohin? → unter den Tisch), sağda masanın altında uyuyor (Wo? → unter dem Tisch)."
+  },
+  {
+   "t": "h",
+   "text": "Dokuz edat"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Edat",
+    "Anlam"
+   ],
+   "rows": [
+    [
+     "in",
+     "içinde, içine"
+    ],
+    [
+     "an",
+     "(dikey yüzeyde, kenarda) -de, -e"
+    ],
+    [
+     "auf",
+     "üstünde, üstüne (temas var)"
+    ],
+    [
+     "über",
+     "üzerinde (temas yok)"
+    ],
+    [
+     "unter",
+     "altında"
+    ],
+    [
+     "vor",
+     "önünde"
+    ],
+    [
+     "hinter",
+     "arkasında"
+    ],
+    [
+     "neben",
+     "yanında"
+    ],
+    [
+     "zwischen",
+     "arasında"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Wohin mi, Wo mu?"
+  },
+  {
+   "t": "formula",
+   "label": "Hareket → Akkusativ",
+   "parts": [
+    [
+     "Özne",
+     "s"
+    ],
+    [
+     "Fiil",
+     "v"
+    ],
+    [
+     "Edat",
+     "x"
+    ],
+    [
+     "Hedef (Akk.)",
+     "o"
+    ]
+   ],
+   "ex": [
+    "[[s|Ich]] [[v|gehe]] [[x|in]] [[o|die Küche]].",
+    "Mutfağa gidiyorum."
+   ]
+  },
+  {
+   "t": "formula",
+   "label": "Yer → Dativ",
+   "parts": [
+    [
+     "Özne",
+     "s"
+    ],
+    [
+     "Fiil",
+     "v"
+    ],
+    [
+     "Edat",
+     "x"
+    ],
+    [
+     "Yer (Dat.)",
+     "e"
+    ]
+   ],
+   "ex": [
+    "[[s|Ich]] [[v|bin]] [[x|in]] [[e|der Küche]].",
+    "Mutfaktayım."
+   ]
+  },
+  {
+   "t": "table",
+   "head": [
+    "Artikel",
+    "Wohin? (Akk.)",
+    "Wo? (Dat.)"
+   ],
+   "rows": [
+    [
+     "[[der|der]]",
+     "in [[o|den]] Park",
+     "in [[e|dem]] Park (im)"
+    ],
+    [
+     "[[die|die]]",
+     "in [[o|die]] Schule",
+     "in [[e|der]] Schule"
+    ],
+    [
+     "[[das|das]]",
+     "in [[o|das]] Kino (ins)",
+     "in [[e|dem]] Kino (im)"
+    ],
+    [
+     "çoğul",
+     "in [[o|die]] Berge",
+     "in [[e|den]] Bergen"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Fiil çiftleri"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Koymak (Akk.)",
+    "Durmak (Dat.)",
+    "Anlam"
+   ],
+   "rows": [
+    [
+     "stellen",
+     "stehen",
+     "dik koymak / dik durmak"
+    ],
+    [
+     "legen",
+     "liegen",
+     "yatırmak / yatık durmak"
+    ],
+    [
+     "setzen",
+     "sitzen",
+     "oturtmak / oturmak"
+    ],
+    [
+     "hängen",
+     "hängen",
+     "asmak / asılı olmak"
+    ]
+   ]
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "Ich lege das Buch auf [[o|den]] Tisch.",
+     "Kitabı masaya koyuyorum."
+    ],
+    [
+     "Das Buch liegt auf [[e|dem]] Tisch.",
+     "Kitap masada duruyor."
+    ],
+    [
+     "Er hängt das Bild an [[o|die]] Wand.",
+     "Resmi duvara asıyor."
+    ],
+    [
+     "Das Bild hängt an [[e|der]] Wand.",
+     "Resim duvarda asılı."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Ich bin in die Schule.",
+   "good": "Ich bin in [[e|der]] Schule.",
+   "why": "Hareket yok, yer bildiriyor: Dativ."
+  },
+  {
+   "t": "compare",
+   "bad": "Ich stelle die Flasche auf dem Tisch.",
+   "good": "Ich stelle die Flasche auf [[o|den]] Tisch.",
+   "why": "Şişe yer değiştiriyor (Wohin?): Akkusativ."
+  },
+  {
+   "t": "warn",
+   "text": "Ölçü hareketin olup olmaması değil, **yer değiştirip değiştirmediği**: Ich jogge [[e|im]] Park (parkın içinde koşuyorum → Dativ)."
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{"title":"Imperativ","level":"A1","summary":"Emir cümlesinde fiil başa gelir; kime söylendiğine göre üç biçim vardır.",
+"blocks":[
+{"t": "key", "items": ["**du**: yalnız kök → [[v|Komm]]!", "**ihr**: fiil + -t → [[v|Kommt]]!", "**Sie**: fiil + Sie → [[v|Kommen Sie]]!"]},
+{"t": "h", "text": "Üç biçim"},
+{"t": "table", "head": ["Mastar", "du", "ihr", "Sie"], "rows": [["kommen", "[[v|Komm]]!", "[[v|Kommt]]!", "[[v|Kommen]] [[s|Sie]]!"], ["warten", "[[v|Warte]]!", "[[v|Wartet]]!", "[[v|Warten]] [[s|Sie]]!"], ["nehmen", "[[v|Nimm]]!", "[[v|Nehmt]]!", "[[v|Nehmen]] [[s|Sie]]!"], ["fahren", "[[v|Fahr]]!", "[[v|Fahrt]]!", "[[v|Fahren]] [[s|Sie]]!"], ["aufstehen", "[[v|Steh]] [[e|auf]]!", "[[v|Steht]] [[e|auf]]!", "[[v|Stehen]] [[s|Sie]] [[e|auf]]!"]]},
+{"t": "formula", "label": "du biçimi nasıl yapılır?", "parts": [["du kommst", "x"], ["du ve -st sil", "e"], ["Komm!", "v"]], "ex": ["[[v|Komm]] bitte her!", "Lütfen buraya gel!"]},
+{"t": "img", "desc": "Sınıfta üç sahne: öğretmen tek öğrenciye 'Komm!', iki öğrenciye 'Kommt!', takım elbiseli bir yetişkine 'Kommen Sie!' diyor."},
+{"t": "h", "text": "Dikkat edilecekler"},
+{"t": "table", "head": ["Kural", "du emri", "Türkçe"], "rows": [["e → i / ie değişimi **kalır**", "[[v|Lies]]! [[v|Gib]] mir das!", "Oku! Onu bana ver!"], ["a → ä değişimi **olmaz**", "[[v|Schlaf]] gut!", "İyi uyu!"], ["kök -t, -d: -e gelir", "[[v|Arbeite]]!", "Çalış!"]]},
+{"t": "table", "head": ["Kime", "sein", "haben"], "rows": [["du", "[[v|Sei]] ruhig!", "[[v|Hab]] keine Angst!"], ["ihr", "[[v|Seid]] ruhig!", "[[v|Habt]] keine Angst!"], ["Sie", "[[v|Seien]] Sie ruhig!", "[[v|Haben]] Sie keine Angst!"]], "caption": "sein ve haben"},
+{"t": "tip", "text": "**bitte** ve **mal** emri yumuşatır: [[v|Warte]] **bitte** kurz! (Lütfen biraz bekle!)"},
+{"t": "h", "text": "Günlük emirler"},
+{"t": "ex", "items": [["[[v|Mach]] die Tür [[e|zu]]!", "Kapıyı kapat!"], ["[[v|Öffnet]] die Bücher!", "Kitapları açın!"], ["[[v|Sprechen]] Sie bitte langsam!", "Lütfen yavaş konuşun!"]]},
+{"t": "h", "text": "Sık yapılan hata"},
+{"t": "compare", "bad": "Du komm hier!", "good": "[[v|Komm]] her!", "why": "du emrinde du söylenmez."},
+{"t": "compare", "bad": "Nehm den Bus!", "good": "[[v|Nimm]] den Bus!", "why": "nehmen: e → i değişimi emirde de kalır."},
+{"t": "compare", "bad": "Kommen bitte!", "good": "[[v|Kommen]] Sie bitte!", "why": "Sie biçiminde Sie mutlaka söylenir."}
+]}

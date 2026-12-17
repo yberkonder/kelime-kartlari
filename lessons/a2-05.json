@@ -1,0 +1,191 @@
+{
+ "title": "Präteritum von sein, haben und Modalverben",
+ "level": "A2",
+ "summary": "sein, haben ve modal fiillerde geçmişi konuşurken de genellikle Präteritum kullanılır.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "[[v|war]] = idim, [[v|hatte]] = vardı",
+    "Modallar: [[e|-te]] eki, **umlaut yok** (können → konnte)",
+    "ich ve er / sie / es biçimi **aynı**"
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "Eski bir çocukluk fotoğrafı ile bugünkü hali yan yana: solda 'Früher war ich klein', sağda 'Heute bin ich groß'."
+  },
+  {
+   "t": "h",
+   "text": "sein ve haben"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Kişi",
+    "sein",
+    "haben"
+   ],
+   "rows": [
+    [
+     "ich",
+     "[[v|war]]",
+     "[[v|hatte]]"
+    ],
+    [
+     "du",
+     "[[v|warst]]",
+     "[[v|hattest]]"
+    ],
+    [
+     "er / sie / es",
+     "[[v|war]]",
+     "[[v|hatte]]"
+    ],
+    [
+     "wir",
+     "[[v|waren]]",
+     "[[v|hatten]]"
+    ],
+    [
+     "ihr",
+     "[[v|wart]]",
+     "[[v|hattet]]"
+    ],
+    [
+     "sie / Sie",
+     "[[v|waren]]",
+     "[[v|hatten]]"
+    ]
+   ]
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "[[s|Ich]] [[v|war]] gestern krank.",
+     "Dün hastaydım."
+    ],
+    [
+     "[[v|Hattet]] [[s|ihr]] Zeit?",
+     "Vaktiniz var mıydı?"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Modal fiiller"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Mastar",
+    "ich / er",
+    "du",
+    "wir / sie"
+   ],
+   "rows": [
+    [
+     "können",
+     "konnte",
+     "konntest",
+     "konnten"
+    ],
+    [
+     "müssen",
+     "musste",
+     "musstest",
+     "mussten"
+    ],
+    [
+     "dürfen",
+     "durfte",
+     "durftest",
+     "durften"
+    ],
+    [
+     "wollen",
+     "wollte",
+     "wolltest",
+     "wollten"
+    ],
+    [
+     "sollen",
+     "sollte",
+     "solltest",
+     "sollten"
+    ],
+    [
+     "mögen",
+     "mochte",
+     "mochtest",
+     "mochten"
+    ]
+   ],
+   "caption": "ihr biçimi: konntet, musstet, durftet, wolltet, solltet, mochtet"
+  },
+  {
+   "t": "formula",
+   "label": "Modal + mastar",
+   "parts": [
+    [
+     "Özne",
+     "s"
+    ],
+    [
+     "Modal",
+     "v"
+    ],
+    [
+     "Diğer",
+     "x"
+    ],
+    [
+     "Mastar",
+     "e"
+    ]
+   ],
+   "ex": [
+    "[[s|Er]] [[v|musste]] gestern [[e|arbeiten]].",
+    "Dün çalışmak zorundaydı."
+   ]
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "Als Kind [[v|wollte]] ich Pilot [[e|werden]].",
+     "Çocukken pilot olmak istiyordum."
+    ],
+    [
+     "Wir [[v|durften]] nicht [[e|fernsehen]].",
+     "Televizyon izlememize izin yoktu."
+    ],
+    [
+     "Ich [[v|konnte]] nicht [[e|kommen]].",
+     "Gelemedim."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Ich könnte gestern nicht kommen.",
+   "good": "Ich [[v|konnte]] gestern nicht kommen.",
+   "why": "Geçmişte umlaut yok; könnte 'yapabilirdim / -ebilir misin' anlamındadır."
+  },
+  {
+   "t": "compare",
+   "bad": "Er musstet arbeiten.",
+   "good": "Er [[v|musste]] arbeiten.",
+   "why": "er / sie / es biçimi ich ile aynıdır, -t almaz."
+  },
+  {
+   "t": "tip",
+   "text": "**möchte** fiilinin geçmişi yoktur; yerine **wollte** kullan: Ich wollte einen Kaffee."
+  }
+ ]
+}

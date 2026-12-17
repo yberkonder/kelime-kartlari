@@ -1,0 +1,18 @@
+{"title":"Perfekt (Einführung)","level":"A1","summary":"Konuşurken geçmiş zaman: haben veya sein 2. sırada, Partizip II en sonda.",
+"blocks":[
+{"t": "key", "items": ["[[v|haben / sein]] + ... + [[v|Partizip II]] (sonda)", "Çoğu fiil **haben** alır", "Hareket ve durum değişimi **sein** alır"]},
+{"t": "formula", "label": "Perfekt cümlesi", "parts": [["Özne", "s"], ["haben / sein", "v"], ["Diğer", "x"], ["Partizip II", "v"]], "ex": ["[[s|Ich]] [[v|habe]] Pizza [[v|gegessen]].", "Pizza yedim."]},
+{"t": "h", "text": "Partizip II"},
+{"t": "table", "head": ["Tür", "Yapısı", "Mastar", "Partizip II"], "rows": [["düzenli", "ge- … -t", "machen", "[[e|ge]]mach[[e|t]]"], ["düzensiz", "ge- … -en", "lesen", "[[e|ge]]les[[e|en]]"], ["ayrılabilen", "ön ek + ge", "einkaufen", "ein[[e|ge]]kauf[[e|t]]"], ["-ieren", "ge yok", "studieren", "studier[[e|t]]"], ["be-, ver-, er-", "ge yok", "besuchen", "besuch[[e|t]]"]]},
+{"t": "img", "desc": "Bir zaman çizgisi: 'gestern' tarafında yemek yemiş biri ve 'Ich habe gegessen'; 'heute' tarafında aynı kişi."},
+{"t": "h", "text": "haben mi, sein mi?"},
+{"t": "table", "head": ["Yardımcı", "Ne zaman?", "Örnek", "Türkçe"], "rows": [["[[v|haben]]", "çoğu fiil", "Ich habe gearbeitet.", "Çalıştım."], ["[[v|sein]]", "A'dan B'ye hareket", "Ich bin gegangen.", "Gittim."], ["[[v|sein]]", "durum değişimi", "Er ist aufgewacht.", "Uyandı."], ["[[v|sein]]", "sein, bleiben", "Ich bin geblieben.", "Kaldım."]]},
+{"t": "table", "head": ["sein alan fiil", "Partizip II", "Türkçe"], "rows": [["gehen", "ist gegangen", "gitmek"], ["kommen", "ist gekommen", "gelmek"], ["fahren", "ist gefahren", "(araçla) gitmek"], ["fliegen", "ist geflogen", "uçmak"], ["aufstehen", "ist aufgestanden", "kalkmak"]]},
+{"t": "h", "text": "Sık kullanılanlar"},
+{"t": "table", "head": ["Mastar", "Partizip II", "Mastar", "Partizip II"], "rows": [["essen", "gegessen", "sehen", "gesehen"], ["trinken", "getrunken", "schreiben", "geschrieben"], ["schlafen", "geschlafen", "sprechen", "gesprochen"]]},
+{"t": "ex", "items": [["Was [[v|hast]] du gestern [[v|gemacht]]?", "Dün ne yaptın?"], ["Wir [[v|sind]] nach Bursa [[v|gefahren]].", "Bursa'ya gittik."], ["Er [[v|hat]] lange [[v|geschlafen]].", "Uzun süre uyudu."]]},
+{"t": "h", "text": "Sık yapılan hata"},
+{"t": "compare", "bad": "Ich habe gegangen.", "good": "Ich [[v|bin]] gegangen.", "why": "gehen hareket bildirir, sein alır."},
+{"t": "compare", "bad": "Ich habe gegessen Pizza.", "good": "Ich habe Pizza [[v|gegessen]].", "why": "Partizip II sona gider."},
+{"t": "compare", "bad": "Ich habe gestudiert.", "good": "Ich habe [[v|studiert]].", "why": "-ieren fiilleri ge- almaz."}
+]}

@@ -1,0 +1,16 @@
+{"title":"Partizipialattribute","level":"B2","summary":"İlgi cümlesi, ismin önünde sıfat gibi çekilen bir Partizip'e sıkıştırılır.",
+"blocks":[
+{"t":"key","items":["**Partizip I** (mastar + d) → süren, aktif: **-en / -an**","**Partizip II** → bitmiş, çoğu zaman edilgen: **-mış**","İsimden önce gelir ve **sıfat çekimi eki** alır"]},
+{"t":"formula","label":"Sıralama","parts":[["Artikel","x"],["Tamlayıcı","o"],["Partizip + ek","e"],["İsim","s"]],"ex":["das [[o|im Garten]] [[e|spielende]] [[s|Kind]]","bahçede oynayan çocuk"]},
+{"t":"img","desc":"Bahçede oynayan bir çocuk ve yanında tamir edilmiş bir bisiklet; altlarında 'das spielende Kind' ve 'das reparierte Fahrrad'."},
+{"t":"h","text":"İki Partizip"},
+{"t":"table","head":["Tür","Örnek","İlgi cümlesi"],"rows":[["Partizip I","der [[e|schlafende]] Hund","der Hund, der schläft"],["Partizip II (edilgen)","das [[e|gestohlene]] Auto","das Auto, das gestohlen wurde"],["Partizip II (sein'lı)","der [[e|angekommene]] Zug","der Zug, der angekommen ist"],["zu + Partizip I","die [[e|zu lösende]] Aufgabe","die Aufgabe, die gelöst werden muss"]]},
+{"t":"h","text":"Cümleyi dönüştür"},
+{"t":"table","head":["Adım","Sonuç"],"rows":[["İlgi cümlesi","die Frau, die laut lacht"],["İlgi zamiri ve çekimli fiil gider","die … laut …"],["Fiil → Partizip + ek","die laut [[e|lachende]] Frau"]]},
+{"t":"tip","text":"Okurken: önce artikeli ve ismi bul (**das … Kind**), sonra aradakini oku."},
+{"t":"h","text":"Sık yapılan hata"},
+{"t":"compare","bad":"die lachend Frau","good":"die [[e|lachende]] Frau","why":"İsimden önce sıfat eki şart."},
+{"t":"compare","bad":"das reparierende Fahrrad","good":"das [[e|reparierte]] Fahrrad","why":"Bisiklet tamir etmez, tamir edilmiş: Partizip II."},
+{"t":"warn","text":"Nesne almayan fiillerde Partizip II ancak yer/durum değişimi varsa sıfat olur: **angekommen** evet, **der geschlafene Hund** denmez."},
+{"t":"ex","items":[["Die [[o|von der Firma]] [[e|angebotene]] Stelle ist interessant.","Şirketin sunduğu pozisyon ilginç."],["Die [[e|steigenden]] Preise machen uns Sorgen.","Artan fiyatlar bizi endişelendiriyor."]]}
+]}

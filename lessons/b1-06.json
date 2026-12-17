@@ -1,0 +1,144 @@
+{
+"title": "um … zu und damit",
+"level": "B1",
+"summary": "İkisi de amaç bildirir: özne aynıysa um … zu, farklıysa damit.",
+"blocks": [
+{
+"t": "key",
+"items": [
+"**Aynı özne** → [[e|um … zu]] + mastar",
+"**Farklı özne** → [[e|damit]] + yan cümle (fiil sonda)",
+"Soru: **Wozu? / Warum?** (ne amaçla?)"
+]
+},
+{
+"t": "formula",
+"label": "um … zu (aynı özne)",
+"parts": [
+[
+"Ana cümle",
+"x"
+],
+[
+"um",
+"e"
+],
+[
+"nesne",
+"o"
+],
+[
+"zu",
+"e"
+],
+[
+"mastar",
+"v"
+]
+],
+"ex": [
+"Ich spare, [[e|um]] ein Auto [[e|zu]] [[v|kaufen]].",
+"Araba almak için para biriktiriyorum."
+]
+},
+{
+"t": "formula",
+"label": "damit (farklı özne)",
+"parts": [
+[
+"Ana cümle",
+"x"
+],
+[
+"damit",
+"e"
+],
+[
+"özne",
+"s"
+],
+[
+"…",
+"x"
+],
+[
+"fiil",
+"v"
+]
+],
+"ex": [
+"Ich rufe an, [[e|damit]] [[s|du]] Bescheid [[v|weißt]].",
+"Haberin olsun diye arıyorum."
+]
+},
+{
+"t": "h",
+"text": "Farkı gör"
+},
+{
+"t": "img",
+"desc": "İki kare: solda koşan adam 'um fit zu bleiben'; sağda çocuğuna mont giydiren anne 'damit das Kind nicht friert'."
+},
+{
+"t": "h",
+"text": "Hangisini seçeyim?"
+},
+{
+"t": "table",
+"head": [
+"Durum",
+"Yapı",
+"Örnek"
+],
+"rows": [
+[
+"Ben çalışıyorum, ben kazanacağım",
+"[[e|um … zu]]",
+"Ich lerne, um die Prüfung zu bestehen."
+],
+[
+"Ben açıklıyorum, sen anlayacaksın",
+"[[e|damit]]",
+"Ich erkläre es, damit du es verstehst."
+]
+]
+},
+{
+"t": "tip",
+"text": "**damit** aynı özneyle de doğrudur, ama **um … zu** daha doğaldır."
+},
+{
+"t": "warn",
+"text": "**wollen** ve **möchten** amaç cümlesinde kullanılmaz; amaç anlamı zaten vardır."
+},
+{
+"t": "h",
+"text": "Sık yapılan hata"
+},
+{
+"t": "compare",
+"bad": "Ich gebe dir Geld, um du einkaufen kannst.",
+"good": "Ich gebe dir Geld, [[e|damit]] [[s|du]] einkaufen kannst.",
+"why": "Özne değişiyor; um … zu olmaz."
+},
+{
+"t": "compare",
+"bad": "Ich lerne Deutsch, für in Berlin arbeiten.",
+"good": "Ich lerne Deutsch, [[e|um]] in Berlin [[e|zu]] arbeiten.",
+"why": "Fiille amaç için für kullanılmaz."
+},
+{
+"t": "ex",
+"items": [
+[
+"Er steht früh auf, [[e|um]] pünktlich [[e|zu]] sein.",
+"Vaktinde olmak için erken kalkıyor."
+],
+[
+"Sie spricht langsam, [[e|damit]] alle sie verstehen.",
+"Herkes onu anlasın diye yavaş konuşuyor."
+]
+]
+}
+]
+}

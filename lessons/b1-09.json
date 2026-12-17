@@ -1,0 +1,168 @@
+{
+"title": "Genitiv und Präpositionen mit Genitiv",
+"level": "B1",
+"summary": "Genitiv aitlik bildirir ve bazı edatlardan sonra gelir.",
+"blocks": [
+{
+"t": "key",
+"items": [
+"**Kimin / neyin?** → Genitiv",
+"Eril ve nötr: **des** + isim **-(e)s**; dişil ve çoğul: **der**",
+"**wegen, trotz, während, statt** + Genitiv"
+]
+},
+{
+"t": "table",
+"head": [
+"",
+"[[der|eril]]",
+"[[die|dişil]]",
+"[[das|nötr]]",
+"çoğul"
+],
+"rows": [
+[
+"belirli",
+"des Mann[[e|es]]",
+"der Frau",
+"des Kind[[e|es]]",
+"der Kinder"
+],
+[
+"belirsiz",
+"eines Mann[[e|es]]",
+"einer Frau",
+"eines Kind[[e|es]]",
+"—"
+]
+]
+},
+{
+"t": "formula",
+"label": "Sıra: sahip olunan önce",
+"parts": [
+[
+"İsim",
+"x"
+],
+[
+"des / der",
+"e"
+],
+[
+"sahip",
+"x"
+]
+],
+"ex": [
+"das Auto [[e|des]] Vaters",
+"babanın arabası"
+]
+},
+{
+"t": "img",
+"desc": "Bir araba ve yanında baba; araba üstünde 'das Auto', babanın üstünde 'des Vaters', ikisini bağlayan ok."
+},
+{
+"t": "h",
+"text": "-s mi, -es mi?"
+},
+{
+"t": "table",
+"head": [
+"İsim",
+"Genitiv"
+],
+"rows": [
+[
+"tek heceli (Kind)",
+"des Kind[[e|es]]"
+],
+[
+"-s, -ß, -z ile biten (Haus)",
+"des Haus[[e|es]]"
+],
+[
+"çok heceli (Lehrer)",
+"des Lehrer[[e|s]]"
+],
+[
+"özel isim",
+"Annas Buch"
+]
+]
+},
+{
+"t": "h",
+"text": "Genitiv isteyen edatlar"
+},
+{
+"t": "table",
+"head": [
+"Edat",
+"Türkçe",
+"Örnek"
+],
+"rows": [
+[
+"wegen",
+"yüzünden",
+"wegen [[e|des]] Regens"
+],
+[
+"trotz",
+"-e rağmen",
+"trotz [[e|der]] Kälte"
+],
+[
+"während",
+"sırasında",
+"während [[e|des]] Unterrichts"
+],
+[
+"statt",
+"yerine",
+"statt [[e|eines]] Briefes"
+],
+[
+"innerhalb",
+"içinde (süre)",
+"innerhalb [[e|einer]] Woche"
+]
+]
+},
+{
+"t": "tip",
+"text": "Konuşmada sık sık **von + Dativ** duyarsın: **das Auto von meinem Vater**."
+},
+{
+"t": "h",
+"text": "Sık yapılan hata"
+},
+{
+"t": "compare",
+"bad": "Das ist das Haus des Mann.",
+"good": "Das ist das Haus des Mann[[e|es]].",
+"why": "Eril ve nötr isim de ek alır."
+},
+{
+"t": "compare",
+"bad": "Der Vater Auto ist neu.",
+"good": "Das Auto [[e|des]] Vaters ist neu.",
+"why": "Türkçe sıra Almancaya taşınmaz."
+},
+{
+"t": "ex",
+"items": [
+[
+"Trotz [[e|des]] Regens gehen wir spazieren.",
+"Yağmura rağmen yürüyüşe çıkıyoruz."
+],
+[
+"Das ist die Tasche [[e|meiner]] Schwester.",
+"Bu kız kardeşimin çantası."
+]
+]
+}
+]
+}

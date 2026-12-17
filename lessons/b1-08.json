@@ -1,0 +1,200 @@
+{
+"title": "Adjektivdeklination",
+"level": "B1",
+"summary": "İsmin önündeki sıfat, artikel türüne, cinsiyete ve hale göre ek alır.",
+"blocks": [
+{
+"t": "key",
+"items": [
+"İsmin **önünde** sıfat ek alır; **ist**'ten sonra almaz",
+"Artikel cinsiyeti gösteriyorsa sıfat **-e / -en** alır",
+"Göstermiyorsa **sıfat gösterir** (-er, -es …)"
+]
+},
+{
+"t": "img",
+"desc": "Aynı sıfatla üç nesne: 'der rote Apfel', 'ein roter Apfel', 'roter Wein'; ekler büyük ve renkli yazılsın."
+},
+{
+"t": "formula",
+"label": "Sıra",
+"parts": [
+[
+"artikel",
+"x"
+],
+[
+"sıfat + ek",
+"e"
+],
+[
+"isim",
+"x"
+]
+],
+"ex": [
+"der alt[[e|e]] Mann",
+"yaşlı adam"
+]
+},
+{
+"t": "h",
+"text": "der, die, das sonrası"
+},
+{
+"t": "table",
+"head": [
+"Hal",
+"[[der|eril]]",
+"[[die|dişil]]",
+"[[das|nötr]]",
+"çoğul"
+],
+"rows": [
+[
+"Nom.",
+"der gut[[e|e]]",
+"die gut[[e|e]]",
+"das gut[[e|e]]",
+"die gut[[e|en]]"
+],
+[
+"Akk.",
+"den gut[[e|en]]",
+"die gut[[e|e]]",
+"das gut[[e|e]]",
+"die gut[[e|en]]"
+],
+[
+"Dat.",
+"dem gut[[e|en]]",
+"der gut[[e|en]]",
+"dem gut[[e|en]]",
+"den gut[[e|en]]"
+],
+[
+"Gen.",
+"des gut[[e|en]]",
+"der gut[[e|en]]",
+"des gut[[e|en]]",
+"der gut[[e|en]]"
+]
+]
+},
+{
+"t": "h",
+"text": "ein, kein, mein sonrası"
+},
+{
+"t": "table",
+"head": [
+"Hal",
+"[[der|eril]]",
+"[[die|dişil]]",
+"[[das|nötr]]",
+"çoğul"
+],
+"rows": [
+[
+"Nom.",
+"ein gut[[e|er]]",
+"eine gut[[e|e]]",
+"ein gut[[e|es]]",
+"keine gut[[e|en]]"
+],
+[
+"Akk.",
+"einen gut[[e|en]]",
+"eine gut[[e|e]]",
+"ein gut[[e|es]]",
+"keine gut[[e|en]]"
+],
+[
+"Dat.",
+"einem gut[[e|en]]",
+"einer gut[[e|en]]",
+"einem gut[[e|en]]",
+"keinen gut[[e|en]]"
+],
+[
+"Gen.",
+"eines gut[[e|en]]",
+"einer gut[[e|en]]",
+"eines gut[[e|en]]",
+"keiner gut[[e|en]]"
+]
+]
+},
+{
+"t": "h",
+"text": "Artikelsiz"
+},
+{
+"t": "table",
+"head": [
+"Hal",
+"[[der|eril]]",
+"[[die|dişil]]",
+"[[das|nötr]]",
+"çoğul"
+],
+"rows": [
+[
+"Nom.",
+"gut[[e|er]]",
+"gut[[e|e]]",
+"gut[[e|es]]",
+"gut[[e|e]]"
+],
+[
+"Akk.",
+"gut[[e|en]]",
+"gut[[e|e]]",
+"gut[[e|es]]",
+"gut[[e|e]]"
+],
+[
+"Dat.",
+"gut[[e|em]]",
+"gut[[e|er]]",
+"gut[[e|em]]",
+"gut[[e|en]]"
+],
+[
+"Gen.",
+"gut[[e|en]]",
+"gut[[e|er]]",
+"gut[[e|en]]",
+"gut[[e|er]]"
+]
+]
+},
+{
+"t": "tip",
+"text": "**Dativ** ve **Genitiv**'de artikel (der, ein, kein …) varsa sıfat hep **-en** alır."
+},
+{
+"t": "compare",
+"bad": "Ich habe ein neu Auto.",
+"good": "Ich habe ein neu[[e|es]] Auto.",
+"why": "ein nötrü göstermez; -es sıfata gelir."
+},
+{
+"t": "ex",
+"items": [
+[
+"Ich trinke kalt[[e|es]] Wasser.",
+"Soğuk su içiyorum."
+],
+[
+"Er wohnt in einem klein[[e|en]] Dorf.",
+"Küçük bir köyde oturuyor."
+],
+[
+"Der neu[[e|e]] Kollege ist nett.",
+"Yeni iş arkadaşı hoş biri."
+]
+]
+}
+]
+}

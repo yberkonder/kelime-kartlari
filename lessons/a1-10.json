@@ -1,0 +1,17 @@
+{"title":"Pluralbildung","level":"A1","summary":"Almancada çoğul eki isimden isime değişir; her ismi çoğuluyla öğrenmek gerekir.",
+"blocks":[
+{"t": "key", "items": ["Çoğulda artikel hep [[die|die]]", "Beş ana kalıp: [[e|-e, -er, -(e)n, -s, eksiz]]", "Bazı isimlerde sesli harf de değişir: a → ä, o → ö, u → ü"]},
+{"t": "h", "text": "Kalıplar"},
+{"t": "table", "head": ["Ek", "Tekil", "Çoğul", "Türkçe"], "rows": [["-e", "der Tag", "die Tag[[e|e]]", "gün"], ["¨-e", "der Stuhl", "die St[[e|ü]]hl[[e|e]]", "sandalye"], ["¨-er", "das Buch", "die B[[e|ü]]ch[[e|er]]", "kitap"], ["-er", "das Kind", "die Kind[[e|er]]", "çocuk"], ["-n", "die Lampe", "die Lampe[[e|n]]", "lamba"], ["-en", "die Frau", "die Frau[[e|en]]", "kadın"], ["-s", "das Auto", "die Auto[[e|s]]", "araba"], ["—", "der Lehrer", "die Lehrer", "öğretmen"], ["¨", "der Apfel", "die [[e|Ä]]pfel", "elma"]]},
+{"t": "img", "desc": "Solda tek elma, sandalye, kitap; sağda çok sayıda elma, sandalye, kitap; altlarında Apfel/Äpfel, Stuhl/Stühle, Buch/Bücher yazsın."},
+{"t": "h", "text": "Tahmin ipuçları"},
+{"t": "table", "head": ["İsim nasıl?", "Genelde", "Örnek"], "rows": [["-e ile biten dişil", "-n", "die Tasche → die Taschen"], ["-ung, -heit, -keit", "-en", "die Wohnung → die Wohnungen"], ["-er, -el, -en (eril, nötr)", "eksiz (bazen ¨)", "das Zimmer → die Zimmer"], ["-a, -o, -i, -y", "-s", "das Sofa → die Sofas"], ["-chen, -lein", "eksiz", "das Mädchen → die Mädchen"], ["-in", "-nen", "die Lehrerin → die Lehrerinnen"]]},
+{"t": "tip", "text": "Sözlükte **der Stuhl, ¨-e** yazıyorsa çoğul **die Stühle** demektir."},
+{"t": "h", "text": "Kullanım"},
+{"t": "formula", "label": "Sayı + çoğul", "parts": [["Özne", "s"], ["Fiil", "v"], ["Sayı", "x"], ["Çoğul isim", "e"]], "ex": ["[[s|Ich]] [[v|habe]] zwei Brüder.", "İki erkek kardeşim var."]},
+{"t": "ex", "items": [["[[die|Die]] Kinder spielen.", "Çocuklar oynuyor."], ["Ich kaufe fünf Äpfel.", "Beş elma alıyorum."], ["Hier sind keine Stühle.", "Burada sandalye yok."]]},
+{"t": "h", "text": "Sık yapılan hata"},
+{"t": "compare", "bad": "Ich habe zwei Bruder.", "good": "Ich habe zwei Br[[e|ü]]der.", "why": "Türkçede sayıdan sonra tekil gelir, Almancada çoğul."},
+{"t": "compare", "bad": "Die Kinder spielt.", "good": "Die Kinder spiel[[e|en]].", "why": "Çoğul özne çoğul fiil ister."},
+{"t": "compare", "bad": "Zwei Buchs, bitte.", "good": "Zwei B[[e|ü]]ch[[e|er]], bitte.", "why": "Her isme -s eklenmez."}
+]}

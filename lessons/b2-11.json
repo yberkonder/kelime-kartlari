@@ -1,0 +1,15 @@
+{"title":"Zweiteilige Konnektoren","level":"B2","summary":"İki parça birlikte tek anlam kurar; fiilin yeri parçaya göre değişir.",
+"blocks":[
+{"t":"key","items":["**sowohl … als auch** = hem … hem","**weder … noch** = ne … ne","**je … desto / umso** = ne kadar … o kadar"]},
+{"t":"table","head":["Bağlaç","Türkçe","Örnek"],"rows":[["sowohl … als auch","hem … hem","Er spricht sowohl Deutsch als auch Englisch."],["nicht nur … sondern auch","sadece … değil, aynı zamanda","Sie ist nicht nur klug, sondern auch nett."],["entweder … oder","ya … ya da","Wir fahren entweder heute oder morgen."],["weder … noch","ne … ne","Ich habe weder Zeit noch Geld."],["zwar … aber","gerçi … ama","Das ist zwar teuer, aber gut."],["einerseits … andererseits","bir yandan … öte yandan","Einerseits will ich, andererseits nicht."]]},
+{"t":"img","desc":"Bir terazi ve iki kefede iki parça: 'weder … noch' için iki kefe de boş, 'sowohl … als auch' için ikisi de dolu."},
+{"t":"h","text":"je … desto"},
+{"t":"formula","label":"İki cümle","parts":[["Je + komparatif","e"],["… fiil (sonda),","v"],["desto + komparatif","e"],["fiil","v"],["özne","s"]],"ex":["[[e|Je mehr]] ich [[v|lerne]], [[e|desto besser]] [[v|spreche]] [[s|ich]].","Ne kadar çok öğrenirsem o kadar iyi konuşurum."]},
+{"t":"warn","text":"**je** tarafı yan cümledir (fiil sonda). **desto** tarafında komparatiften hemen sonra fiil gelir."},
+{"t":"h","text":"Cümle birleştirirken"},
+{"t":"table","head":["Parça","Fiil yeri","Örnek"],"rows":[["entweder","ardından özne ya da fiil","Entweder [[v|kommst]] du, oder ich gehe."],["weder / noch","noch + fiil","Er ruft weder an, noch [[v|schreibt]] er."],["zwar … aber","aber yeri saymaz","Zwar [[v|regnet]] es, aber wir [[v|gehen]]."]]},
+{"t":"h","text":"Sık yapılan hata"},
+{"t":"compare","bad":"Ich habe weder keine Zeit noch kein Geld.","good":"Ich habe [[e|weder]] Zeit [[e|noch]] Geld.","why":"weder … noch zaten olumsuz."},
+{"t":"compare","bad":"Je mehr ich lerne, desto ich spreche besser.","good":"Je mehr ich lerne, [[e|desto besser]] [[v|spreche]] ich.","why":"desto + komparatif, hemen ardından fiil."},
+{"t":"ex","items":[["[[e|Je früher]], [[e|desto besser]].","Ne kadar erken, o kadar iyi."],["Er ist [[e|nicht nur]] Arzt, [[e|sondern auch]] Autor.","O sadece doktor değil, aynı zamanda yazar."]]}
+]}

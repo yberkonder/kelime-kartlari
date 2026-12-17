@@ -1,0 +1,15 @@
+{"title":"Nominalisierung","level":"B2","summary":"Fiil veya sıfat isme çevrilir; yazı dili kısalır ve resmîleşir.",
+"blocks":[
+{"t":"key","items":["İsimleşen kelime **büyük harfle** yazılır","Mastar → her zaman [[das|das]]: **das Lesen**","**-ung, -heit, -keit** → her zaman [[die|die]]"]},
+{"t":"table","head":["Yol","Kök","İsim"],"rows":[["mastar","rauchen","[[das|das Rauchen]]"],["-ung","prüfen","[[die|die Prüfung]]"],["-tion","produzieren","[[die|die Produktion]]"],["-heit / -keit","frei / möglich","[[die|die Freiheit / die Möglichkeit]]"],["kök","beginnen","[[der|der Beginn]]"]]},
+{"t":"img","desc":"Solda uzun bir cümle ('Nachdem er angekommen war …'), bir huniden geçip sağda kısa hali ('Nach seiner Ankunft …') çıkıyor."},
+{"t":"h","text":"Yan cümle → isim"},
+{"t":"table","head":["Bağlaç","Edat","Örnek"],"rows":[["weil","wegen","weil es regnet → [[e|wegen des Regens]]"],["nachdem","nach","nachdem er angekommen ist → [[e|nach seiner Ankunft]]"],["bevor","vor","bevor wir abfahren → [[e|vor der Abfahrt]]"],["obwohl","trotz","obwohl er krank ist → [[e|trotz seiner Krankheit]]"],["wenn","bei","wenn es brennt → [[e|bei Brand]]"]]},
+{"t":"h","text":"Diğer öğeler nereye?"},
+{"t":"table","head":["Cümlede","İsimde","Örnek"],"rows":[["nesne (Akk.)","Genitiv","die Stadt planen → die Planung [[o|der Stadt]]"],["özne","Genitiv","die Preise steigen → der Anstieg [[s|der Preise]]"],["zarf","sıfat","schnell antworten → eine [[e|schnelle]] Antwort"]]},
+{"t":"tip","text":"**beim / zum + mastar** çok kullanılır: beim Kochen (yemek yaparken), zum Lesen (okumak için)."},
+{"t":"h","text":"Sık yapılan hata"},
+{"t":"compare","bad":"Beim lesen höre ich Musik.","good":"Beim [[e|Lesen]] höre ich Musik.","why":"İsimleşen fiil büyük yazılır."},
+{"t":"compare","bad":"Wegen er ist krank, bleibt er zu Hause.","good":"[[e|Wegen seiner Krankheit]] bleibt er zu Hause.","why":"wegen cümle değil, isim alır."},
+{"t":"ex","items":[["[[das|Das Rauchen]] ist hier verboten.","Burada sigara içmek yasak."],["Nach [[e|der Prüfung]] der Unterlagen melden wir uns.","Belgeleri inceledikten sonra size döneceğiz."]]}
+]}

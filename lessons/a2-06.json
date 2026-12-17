@@ -1,0 +1,195 @@
+{
+ "title": "Reflexive Verben",
+ "level": "A2",
+ "summary": "Dönüşlü fiillerde eylem özneye döner ve fiil yanında mich, dich, sich gibi bir zamir ister.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "[[v|Fiil]] + [[e|sich]]: sich waschen, sich freuen",
+    "er / sie / es / sie / Sie → hep [[e|sich]]",
+    "Başka bir nesne varsa: [[e|mir / dir]] (Dativ)"
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "Aynanın önünde iki resim: kendini yıkayan adam (Ich wasche mich) ve çocuğunu yıkayan adam (Ich wasche das Kind)."
+  },
+  {
+   "t": "h",
+   "text": "Zamirler"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Kişi",
+    "Akk.",
+    "Dat."
+   ],
+   "rows": [
+    [
+     "ich",
+     "[[e|mich]]",
+     "[[e|mir]]"
+    ],
+    [
+     "du",
+     "[[e|dich]]",
+     "[[e|dir]]"
+    ],
+    [
+     "er / sie / es",
+     "[[e|sich]]",
+     "[[e|sich]]"
+    ],
+    [
+     "wir",
+     "[[e|uns]]",
+     "[[e|uns]]"
+    ],
+    [
+     "ihr",
+     "[[e|euch]]",
+     "[[e|euch]]"
+    ],
+    [
+     "sie / Sie",
+     "[[e|sich]]",
+     "[[e|sich]]"
+    ]
+   ]
+  },
+  {
+   "t": "formula",
+   "label": "Temel cümle",
+   "parts": [
+    [
+     "Özne",
+     "s"
+    ],
+    [
+     "Fiil",
+     "v"
+    ],
+    [
+     "Dönüşlü zamir",
+     "e"
+    ],
+    [
+     "Diğer",
+     "x"
+    ]
+   ],
+   "ex": [
+    "[[s|Ich]] [[v|freue]] [[e|mich]] sehr.",
+    "Çok seviniyorum."
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Sık kullanılan fiiller"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Fiil",
+    "Türkçe",
+    "Örnek"
+   ],
+   "rows": [
+    [
+     "sich freuen",
+     "sevinmek",
+     "Er freut [[e|sich]]."
+    ],
+    [
+     "sich beeilen",
+     "acele etmek",
+     "Beeil [[e|dich]]!"
+    ],
+    [
+     "sich setzen",
+     "oturmak",
+     "Setzen Sie [[e|sich]]!"
+    ],
+    [
+     "sich fühlen",
+     "hissetmek",
+     "Ich fühle [[e|mich]] gut."
+    ],
+    [
+     "sich treffen",
+     "buluşmak",
+     "Wir treffen [[e|uns]] um acht."
+    ],
+    [
+     "sich anziehen",
+     "giyinmek",
+     "Sie zieht [[e|sich]] an."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Akkusativ mi, Dativ mi?"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Cümle",
+    "Neden"
+   ],
+   "rows": [
+    [
+     "Ich wasche [[e|mich]].",
+     "tek nesne: kendim"
+    ],
+    [
+     "Ich wasche [[e|mir]] [[o|die Hände]].",
+     "asıl nesne eller → zamir Dativ"
+    ],
+    [
+     "Du putzt [[e|dir]] [[o|die Zähne]].",
+     "asıl nesne dişler → zamir Dativ"
+    ]
+   ]
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "Ich interessiere [[e|mich]] für Musik.",
+     "Müzikle ilgileniyorum."
+    ],
+    [
+     "Wir haben [[e|uns]] beeilt.",
+     "Acele ettik."
+    ],
+    [
+     "Ich ziehe [[e|mir]] eine Jacke an.",
+     "Üstüme bir ceket giyiyorum."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Ich freue sich.",
+   "good": "Ich freue [[e|mich]].",
+   "why": "sich yalnız 3. kişi ve Sie içindir."
+  },
+  {
+   "t": "compare",
+   "bad": "Ich wasche mich die Hände.",
+   "good": "Ich wasche [[e|mir]] die Hände.",
+   "why": "Cümlede Akkusativ nesne zaten var."
+  },
+  {
+   "t": "tip",
+   "text": "Perfekt'te dönüşlü fiiller **haben** alır: Ich habe mich geduscht."
+  }
+ ]
+}

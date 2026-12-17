@@ -1,0 +1,205 @@
+{
+ "title": "Komparativ und Superlativ",
+ "level": "A2",
+ "summary": "Sıfata -er ekleyince 'daha', am …-sten kalıbıyla 'en' anlamı çıkar.",
+ "blocks": [
+  {
+   "t": "key",
+   "items": [
+    "daha: sıfat + [[e|-er]] (kleiner)",
+    "en: [[e|am]] …[[e|-sten]] (am kleinsten)",
+    "-den daha: Komparativ + [[x|als]]",
+    "kadar: [[x|so … wie]]"
+   ]
+  },
+  {
+   "t": "img",
+   "desc": "Boyları farklı üç kişi yan yana: altlarında sırayla 'groß', 'größer', 'am größten' yazsın."
+  },
+  {
+   "t": "h",
+   "text": "Kurallar"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Sıfat",
+    "Komparativ",
+    "Superlativ"
+   ],
+   "rows": [
+    [
+     "klein",
+     "klein[[e|er]]",
+     "am klein[[e|sten]]"
+    ],
+    [
+     "schnell",
+     "schnell[[e|er]]",
+     "am schnell[[e|sten]]"
+    ],
+    [
+     "alt",
+     "[[e|ä]]lter",
+     "am [[e|ä]]ltesten"
+    ],
+    [
+     "groß",
+     "gr[[e|ö]]ßer",
+     "am gr[[e|ö]]ßten"
+    ],
+    [
+     "jung",
+     "j[[e|ü]]nger",
+     "am j[[e|ü]]ngsten"
+    ],
+    [
+     "teuer",
+     "teurer",
+     "am teuersten"
+    ]
+   ],
+   "caption": "Bazı tek heceli sıfatlarda a, o, u → ä, ö, ü olur."
+  },
+  {
+   "t": "h",
+   "text": "Düzensizler: ezberle"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Sıfat",
+    "Komparativ",
+    "Superlativ"
+   ],
+   "rows": [
+    [
+     "gut",
+     "besser",
+     "am besten"
+    ],
+    [
+     "viel",
+     "mehr",
+     "am meisten"
+    ],
+    [
+     "gern",
+     "lieber",
+     "am liebsten"
+    ],
+    [
+     "hoch",
+     "höher",
+     "am höchsten"
+    ],
+    [
+     "nah",
+     "näher",
+     "am nächsten"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "text": "Karşılaştırma cümlesi"
+  },
+  {
+   "t": "formula",
+   "label": "Daha …",
+   "parts": [
+    [
+     "Özne",
+     "s"
+    ],
+    [
+     "Fiil",
+     "v"
+    ],
+    [
+     "Komparativ",
+     "e"
+    ],
+    [
+     "als",
+     "x"
+    ],
+    [
+     "Diğeri",
+     "o"
+    ]
+   ],
+   "ex": [
+    "[[s|Ali]] [[v|ist]] [[e|älter]] [[x|als]] [[o|Mehmet]].",
+    "Ali, Mehmet'ten büyük."
+   ]
+  },
+  {
+   "t": "formula",
+   "label": "… kadar",
+   "parts": [
+    [
+     "Özne",
+     "s"
+    ],
+    [
+     "Fiil",
+     "v"
+    ],
+    [
+     "so + sıfat",
+     "e"
+    ],
+    [
+     "wie",
+     "x"
+    ],
+    [
+     "Diğeri",
+     "o"
+    ]
+   ],
+   "ex": [
+    "[[s|Ali]] [[v|ist]] [[e|so groß]] [[x|wie]] [[o|Mehmet]].",
+    "Ali, Mehmet kadar uzun."
+   ]
+  },
+  {
+   "t": "ex",
+   "items": [
+    [
+     "Der Zug ist [[e|schneller]] als der Bus.",
+     "Tren otobüsten hızlı."
+    ],
+    [
+     "Ich trinke [[e|lieber]] Tee als Kaffee.",
+     "Çayı kahveye tercih ederim."
+    ],
+    [
+     "Im Juli ist es [[e|am wärmsten]].",
+     "Hava en çok temmuzda sıcak olur."
+    ]
+   ]
+  },
+  {
+   "t": "tip",
+   "text": "İsimden önce: **der / die / das** + …[[e|-ste]]: der höchste Berg, die schönste Stadt."
+  },
+  {
+   "t": "h",
+   "text": "Sık yapılan hata"
+  },
+  {
+   "t": "compare",
+   "bad": "Er ist größer wie ich.",
+   "good": "Er ist größer [[x|als]] ich.",
+   "why": "Fark varsa als; eşitlikte so … wie."
+  },
+  {
+   "t": "compare",
+   "bad": "Sie ist mehr schön.",
+   "good": "Sie ist schön[[e|er]].",
+   "why": "Almancada 'mehr + sıfat' ile üstünlük kurulmaz."
+  }
+ ]
+}

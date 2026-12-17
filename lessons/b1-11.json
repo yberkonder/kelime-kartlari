@@ -1,0 +1,127 @@
+{
+"title": "n-Deklination",
+"level": "B1",
+"summary": "Bazı eril isimler Nominativ dışında her halde -(e)n alır.",
+"blocks": [
+{
+"t": "key",
+"items": [
+"Yalnız bazı [[der|eril]] isimler",
+"Nom. dışında hep [[e|-n / -en]]",
+"Çoğu **canlı**: insan, hayvan, meslek"
+]
+},
+{
+"t": "table",
+"head": [
+"Hal",
+"der Junge",
+"der Student"
+],
+"rows": [
+[
+"Nom.",
+"der Junge",
+"der Student"
+],
+[
+"Akk.",
+"den Junge[[e|n]]",
+"den Student[[e|en]]"
+],
+[
+"Dat.",
+"dem Junge[[e|n]]",
+"dem Student[[e|en]]"
+],
+[
+"Gen.",
+"des Junge[[e|n]]",
+"des Student[[e|en]]"
+]
+]
+},
+{
+"t": "img",
+"desc": "Bir çocuk dört karede: 'der Junge', 'Ich sehe den Jungen', 'Ich helfe dem Jungen', 'der Ball des Jungen'; -n harfi büyük."
+},
+{
+"t": "h",
+"text": "Hangi isimler?"
+},
+{
+"t": "table",
+"head": [
+"İpucu",
+"Örnekler"
+],
+"rows": [
+[
+"-e ile biten eril canlı",
+"der Junge, der Kollege, der Kunde"
+],
+[
+"-ent, -ant",
+"der Student, der Praktikant"
+],
+[
+"-ist, -at",
+"der Tourist, der Soldat"
+],
+[
+"milliyet (-e)",
+"der Türke, der Franzose"
+],
+[
+"diğer",
+"der Mensch, der Nachbar, der Herr"
+]
+]
+},
+{
+"t": "tip",
+"text": "**Herr**: tekilde Nom. dışında [[e|Herrn]], çoğulda **Herren**."
+},
+{
+"t": "warn",
+"text": "**der Name** özeldir: den Namen, dem Namen, des Namen[[e|s]]."
+},
+{
+"t": "h",
+"text": "Sık yapılan hata"
+},
+{
+"t": "compare",
+"bad": "Ich kenne den Student.",
+"good": "Ich kenne den Student[[e|en]].",
+"why": "Student n-çekimine girer."
+},
+{
+"t": "compare",
+"bad": "Ich spreche mit Herr Kaya.",
+"good": "Ich spreche mit [[e|Herrn]] Kaya.",
+"why": "mit Dativ ister; Herr → Herrn."
+},
+{
+"t": "h",
+"text": "Örnekler"
+},
+{
+"t": "ex",
+"items": [
+[
+"Ich helfe meinem Nachbar[[e|n]].",
+"Komşuma yardım ediyorum."
+],
+[
+"Der Verkäufer berät den Kunde[[e|n]].",
+"Satıcı müşteriye bilgi veriyor."
+],
+[
+"Wie ist der Name Ihres Kollege[[e|n]]?",
+"İş arkadaşınızın adı ne?"
+]
+]
+}
+]
+}

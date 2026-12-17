@@ -1,0 +1,154 @@
+{
+"title": "Passiv Präsens und Präteritum",
+"level": "B1",
+"summary": "Passiv'de işi yapan değil, yapılan iş önemlidir: werden + Partizip II.",
+"blocks": [
+{
+"t": "key",
+"items": [
+"[[v|werden]] + [[e|Partizip II]] (sonda)",
+"Aktif cümlenin **Akkusativ** nesnesi → pasifin **öznesi**",
+"İşi yapan söylenecekse: **von** + Dativ"
+]
+},
+{
+"t": "formula",
+"label": "Pasif yapı",
+"parts": [
+[
+"Özne",
+"s"
+],
+[
+"werden",
+"v"
+],
+[
+"…",
+"x"
+],
+[
+"Partizip II",
+"e"
+]
+],
+"ex": [
+"[[s|Das Haus]] [[v|wird]] heute [[e|geputzt]].",
+"Ev bugün temizleniyor."
+]
+},
+{
+"t": "img",
+"desc": "İki kare: solda 'Der Mechaniker repariert das Auto' (tamirci ön planda), sağda 'Das Auto wird repariert' (araba ön planda, tamirci silik)."
+},
+{
+"t": "h",
+"text": "werden çekimi"
+},
+{
+"t": "table",
+"head": [
+"Kişi",
+"Präsens",
+"Präteritum"
+],
+"rows": [
+[
+"ich",
+"[[v|werde]]",
+"[[v|wurde]]"
+],
+[
+"du",
+"[[v|wirst]]",
+"[[v|wurdest]]"
+],
+[
+"er/sie/es",
+"[[v|wird]]",
+"[[v|wurde]]"
+],
+[
+"wir",
+"[[v|werden]]",
+"[[v|wurden]]"
+],
+[
+"ihr",
+"[[v|werdet]]",
+"[[v|wurdet]]"
+],
+[
+"sie/Sie",
+"[[v|werden]]",
+"[[v|wurden]]"
+]
+],
+"caption": "+ Partizip II: gefragt, abgeholt, operiert …"
+},
+{
+"t": "h",
+"text": "Aktiften pasife"
+},
+{
+"t": "table",
+"head": [
+"",
+"Cümle"
+],
+"rows": [
+[
+"Aktif",
+"[[s|Der Koch]] [[v|kocht]] [[o|den Reis]]."
+],
+[
+"Pasif",
+"[[s|Der Reis]] [[v|wird]] (vom Koch) [[e|gekocht]]."
+],
+[
+"Aktif (geçmiş)",
+"[[s|Man]] [[v|baute]] [[o|die Brücke]] 1990."
+],
+[
+"Pasif (geçmiş)",
+"[[s|Die Brücke]] [[v|wurde]] 1990 [[e|gebaut]]."
+]
+]
+},
+{
+"t": "tip",
+"text": "**man** pasifte kaybolur; **von man** denmez."
+},
+{
+"t": "warn",
+"text": "**Dativ** Dativ kalır: Man hilft **mir**. → **Mir** wird geholfen."
+},
+{
+"t": "h",
+"text": "Sık yapılan hata"
+},
+{
+"t": "compare",
+"bad": "Das Auto ist gerade repariert.",
+"good": "Das Auto [[v|wird]] gerade [[e|repariert]].",
+"why": "Süren eylem için werden; sein + Partizip bitmiş durumu anlatır."
+},
+{
+"t": "ex",
+"items": [
+[
+"Hier [[v|wird]] Deutsch [[e|gesprochen]].",
+"Burada Almanca konuşulur."
+],
+[
+"Der Patient [[v|wurde]] gestern [[e|operiert]].",
+"Hasta dün ameliyat edildi."
+],
+[
+"Ich [[v|werde]] von meinem Bruder [[e|abgeholt]].",
+"Beni kardeşim alıyor."
+]
+]
+}
+]
+}
