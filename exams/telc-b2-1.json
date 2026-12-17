@@ -1,0 +1,414 @@
+{
+ "lv1": {
+  "group": "lv",
+  "title": "Leseverstehen Teil 1",
+  "instr": "Lesen Sie zuerst die zehn Überschriften (a–j) und dann die fünf Texte (1–5). Welche Überschrift passt am besten zu welchem Text? Jede Überschrift kann nur einmal verwendet werden.",
+  "nr": 1,
+  "options": [
+   "Vier Tage arbeiten: Was Betriebe nach einem Jahr berichten",
+   "Wenn die Nachbarschaft zur Werkstatt wird",
+   "Weniger Licht, mehr Leben in der Nacht",
+   "Studium im Alter: Nicht für den Beruf, sondern aus Neugier",
+   "Warum Städte ihre Dächer bepflanzen",
+   "Handschrift fördert das Gedächtnis",
+   "Online-Handel: Rücksendungen sollen Geld kosten",
+   "Lange Pendelwege belasten die Gesundheit",
+   "Ernte im Regal: Anbau ohne Acker",
+   "Ehrenamt: Vereine finden kaum noch Nachwuchs"
+  ],
+  "showOptions": true,
+  "questions": [
+   {
+    "q": "Seit die Gemeinde Lindau-Feld nach Mitternacht jede zweite Straßenlaterne ausschaltet und die übrigen dimmt, hat sich einiges verändert. Die Stromrechnung ist deutlich gesunken, doch darum ging es den Initiatoren nur am Rande. Biologen der nahen Hochschule zählen wieder mehr Nachtfalter, und auch die Fledermäuse sind zurückgekehrt. Manche Anwohner befürchteten anfangs mehr Einbrüche. Die Polizei kann das bisher nicht bestätigen. Der Bürgermeister betont, dass an Kreuzungen und Zebrastreifen weiterhin die ganze Nacht volles Licht brennt, damit niemand gefährdet wird. Inzwischen wollen zwei Nachbarorte dem Beispiel folgen und ihre Beleuchtung ebenfalls überprüfen.",
+    "a": 2,
+    "why": "Lambalar söndürülünce/kısılınca gece kelebekleri ve yarasalar geri döndü: daha az ışık, gecede daha çok canlı."
+   },
+   {
+    "q": "Wer zu Vorlesungsbeginn in einen Hörsaal für Geschichte blickt, sieht immer häufiger graue Haare. Viele Universitäten bieten Programme für Menschen an, die ihr Berufsleben längst hinter sich haben. Ein Abschlusszeugnis erhalten sie meist nicht, und das stört die wenigsten. Manche besuchen nur eine Vorlesung pro Woche, andere haben fast einen vollen Stundenplan. Die 71-jährige Renate K. etwa war früher Buchhalterin und beschäftigt sich nun mit dem Mittelalter. Sie wolle endlich verstehen, was sie schon immer interessiert habe. Verwerten müsse sie dieses Wissen zum Glück nirgends mehr.",
+    "a": 3,
+    "why": "Emekliler diploma almadan, sadece merak için okuyor: 'Verwerten müsse sie dieses Wissen ... nirgends mehr'."
+   },
+   {
+    "q": "Ein Softwarehaus, eine Schreinerei und eine Arztpraxis haben vor zwölf Monaten die Arbeitswoche auf vier Tage verkürzt. Nun ziehen sie Bilanz. In der IT-Firma sank die Zahl der Krankmeldungen, während die Aufträge wie geplant erledigt wurden. Die Schreinerei ist zufrieden, weil sich auf offene Stellen plötzlich wieder Bewerber melden. Alle drei hatten die neue Regelung zunächst nur auf Probe eingeführt. Nur die Praxis hat ihre Zweifel: Die längeren Arbeitstage empfanden viele Angestellte als anstrengend, und die Patienten beschwerten sich über die Öffnungszeiten am Freitag.",
+    "a": 0,
+    "why": "Üç işletme on iki ay önce haftayı kısalttı, şimdi bilanço çıkarıyor."
+   },
+   {
+    "q": "Salat, der in übereinandergestapelten Regalen unter künstlichem Licht wächst, klingt nach Zukunftsroman, ist am Stadtrand von Kassel aber Alltag. Die Pflanzen stehen nicht in Erde, ihre Wurzeln hängen in einer Nährlösung. Dadurch braucht die Anlage nur einen Bruchteil des Wassers, das auf einem Feld nötig wäre, und die Ernte hängt nicht vom Wetter ab. Geerntet wird deshalb auch im Januar, und Supermärkte der Region bekommen die Ware noch am selben Tag. Der Haken ist der hohe Energieverbrauch. Ob sich das Verfahren auch für Getreide oder Kartoffeln lohnt, bezweifeln Fachleute deshalb.",
+    "a": 8,
+    "why": "Marul üst üste raflarda, topraksız, yapay ışıkta yetişiyor: tarlasız üretim."
+   },
+   {
+    "q": "Bohrmaschine, Nähmaschine, Fahrradständer: Im Hinterhof der Gartenstraße 8 muss niemand alles selbst besitzen. Die Bewohner haben einen leeren Kellerraum eingerichtet, in dem jeder die Geräte der anderen benutzen darf. Mittwochabends ist außerdem jemand da, der beim Reparieren hilft. Der pensionierte Elektriker zeigt, wie man ein Kabel austauscht, eine Studentin erklärt, wie man Hosen kürzt. Eine Liste an der Tür zeigt, wer gerade was ausgeliehen hat. Gekostet hat das Ganze wenig. Der wichtigste Gewinn sei, sagen die Mieter, dass man sich jetzt überhaupt kennt.",
+    "a": 1,
+    "why": "Bodrumda ortak aletler ve tamir yardımı: komşuluk atölyeye dönüşüyor."
+   }
+  ]
+ },
+ "lv2": {
+  "group": "lv",
+  "title": "Leseverstehen Teil 2",
+  "instr": "Lesen Sie den Text und die Aufgaben 6–10. Entscheiden Sie bei jeder Aufgabe, welche Lösung (a, b oder c) richtig ist.",
+  "nr": 6,
+  "text": "Die Kunst, nichts zu tun\n\nAls die Grafikerin Jana Wolters im vergangenen Herbst beschloss, jeden Tag eine halbe Stunde lang gar nichts zu tun, hielt sie das für die leichteste Aufgabe ihres Lebens. Kein Telefon, kein Buch, keine Musik, nur ein Stuhl am Fenster. Nach vier Minuten stand sie auf, um die Spülmaschine auszuräumen. „Ich hatte nicht gemerkt, wie sehr ich jede Lücke fülle“, sagt die 38-Jährige heute. „An der Bushaltestelle, in der Schlange, sogar beim Zähneputzen: Immer lief irgendetwas.“\n\nSie hatte sich für ausgeglichen gehalten, für jemanden, der gut mit sich allein sein kann. Die folgenden Wochen belehrten sie eines Besseren. Sie stellte einen Küchenwecker, um nicht ständig auf die Uhr zu sehen, und legte das Telefon in eine Schublade im Flur. Trotzdem ertappte sie sich dabei, wie sie im Kopf Einkaufslisten schrieb oder E-Mails formulierte, die erst am nächsten Morgen fällig waren.\n\nMit diesem Problem ist sie nicht allein. Psychologen beobachten seit Jahren, dass viele Menschen Leerlauf als unangenehm empfinden und ihm ausweichen, sobald sie können. Das Smartphone macht die Flucht bequem. Dabei spricht einiges dafür, dass das Gehirn gerade dann wichtige Arbeit leistet, wenn wir ihm keine Aufgabe geben. Bestimmte Hirnregionen werden in Ruhephasen besonders aktiv. Vermutlich werden dabei Erlebnisse sortiert und lose Gedanken miteinander verknüpft. Das würde erklären, warum vielen die besten Einfälle unter der Dusche oder beim Spazierengehen kommen und nicht am Schreibtisch.\n\nDer Freiburger Arbeitspsychologe Martin Reuss warnt allerdings davor, aus dem Nichtstun ein neues Projekt zu machen. „Sobald jemand seine Pausen misst und bewertet, um am Montag produktiver zu sein, hat er das Prinzip nicht verstanden“, meint er. Erholung lasse sich schlecht erzwingen. Wer sich vornehme, jetzt sofort entspannt und kreativ zu werden, erreiche meist das Gegenteil. Reuss hält auch wenig von teuren Wochenendkursen, in denen man das Abschalten lernen soll. Ein Spaziergang ohne Kopfhörer koste nichts und erfülle denselben Zweck.\n\nSchwer fällt das Abschalten offenbar besonders jenen, die von sich selbst viel verlangen. Reuss berichtet von Klienten, die sich schon schuldig fühlen, wenn sie am Sonntagnachmittag eine Stunde auf dem Sofa liegen. Ruhe gelte vielen als etwas, das man sich erst verdienen müsse, nachdem alles erledigt sei. Da aber nie alles erledigt sei, werde die Pause immer weiter verschoben. Er rät deshalb, klein anzufangen: fünf Minuten auf einer Parkbank, eine Busfahrt, bei der man einfach nur aus dem Fenster schaut.\n\nIn manchen Firmen ist die Botschaft angekommen, wenn auch auf unterschiedliche Weise. Ein Versicherungsunternehmen hat einen Ruheraum mit Liegen eingerichtet, der allerdings die meiste Zeit leer steht. Offenbar möchte niemand dabei gesehen werden, wie er am helllichten Tag die Augen schließt. Erfolgreicher war ein kleines Planungsbüro in Münster: Dort finden zwischen zwölf und ein Uhr keine Besprechungen statt, und die Chefin geht selbst regelmäßig ohne Handy in den Park. Seitdem, berichten die Angestellten, traue man sich, wirklich Pause zu machen.\n\nAuch Kinder, so meinen viele Pädagogen, brauchen Zeiten, in denen niemand ein Programm für sie plant. Wer sich beschwert, ihm sei langweilig, beginnt nicht selten eine halbe Stunde später, aus Kartons eine Ritterburg zu bauen. Eltern müssten diese unbequeme halbe Stunde allerdings aushalten, ohne sofort mit einem Bildschirm zu helfen.\n\nIst Langeweile also grundsätzlich gesund? So einfach ist es nicht. Wer unfreiwillig und dauerhaft unterfordert ist, etwa an einem eintönigen Arbeitsplatz oder nach dem Verlust des Jobs, leidet darunter oft erheblich. Wohltuend ist der Leerlauf vor allem dann, wenn er frei gewählt ist und ein Ende hat.\n\nJana Wolters hält inzwischen durch. Besonders entspannt fühle sie sich nicht jedes Mal, gibt sie zu. Manchmal kämen beim Sitzen Sorgen hoch, die sie tagsüber erfolgreich verdrängt habe. Trotzdem will sie weitermachen. Neulich habe sie zwanzig Minuten lang einer Krähe zugesehen, die versuchte, eine Nuss zu öffnen. „Früher hätte ich den Vogel nicht einmal bemerkt.“",
+  "questions": [
+   {
+    "q": "Zu Beginn ihres Versuchs stellte Jana Wolters fest, dass …",
+    "a": 1,
+    "why": "Dört dakika sonra kalktı; her boşluğu bir şeyle doldurduğunu fark etti.",
+    "opts": [
+     "ihr die Zeit für eine halbe Stunde Pause fehlte.",
+     "sie Pausen gewohnheitsmäßig mit Beschäftigung füllte.",
+     "ihr die Aufgabe leichter fiel als erwartet."
+    ]
+   },
+   {
+    "q": "Was sagt der Text über die Arbeit des Gehirns in Ruhephasen?",
+    "a": 2,
+    "why": "'Vermutlich werden dabei Erlebnisse sortiert und lose Gedanken miteinander verknüpft.'",
+    "opts": [
+     "Das Gehirn schaltet dabei weitgehend ab.",
+     "Es ist bewiesen, dass gute Ideen nur in Ruhephasen entstehen.",
+     "Wahrscheinlich werden dabei Eindrücke geordnet und verbunden."
+    ]
+   },
+   {
+    "q": "Martin Reuss ist der Meinung, dass …",
+    "a": 0,
+    "why": "Dinlenme zorla olmaz; hemen rahatlamayı hedefleyen tersini elde eder.",
+    "opts": [
+     "man Erholung nicht durch Leistungsdruck herbeiführen kann.",
+     "man seine Pausen genau kontrollieren sollte.",
+     "spezielle Kurse beim Abschalten am besten helfen."
+    ]
+   },
+   {
+    "q": "Im Planungsbüro in Münster …",
+    "a": 1,
+    "why": "Öğle arasında toplantı yok ve şef de telefonsuz parka gidiyor: örnek olmak işe yaradı.",
+    "opts": [
+     "wird ein Ruheraum kaum genutzt.",
+     "hilft es, dass die Vorgesetzte selbst Pausen vorlebt.",
+     "müssen alle Angestellten mittags in den Park gehen."
+    ]
+   },
+   {
+    "q": "Wie beurteilt Jana Wolters ihre tägliche halbe Stunde heute?",
+    "a": 2,
+    "why": "Her seferinde rahatlamıyor, kaygılar çıkıyor ama yine de devam etmek istiyor.",
+    "opts": [
+     "Sie fühlt sich danach jedes Mal erholt.",
+     "Sie will damit aufhören, weil dabei Sorgen auftauchen.",
+     "Sie ist nicht immer angenehm, aber trotzdem lohnend."
+    ]
+   }
+  ]
+ },
+ "lv3": {
+  "group": "lv",
+  "title": "Leseverstehen Teil 3",
+  "instr": "Lesen Sie zuerst die zehn Situationen (11–20) und dann die zwölf Anzeigen (a–l). Welche Anzeige passt zu welcher Situation? Sie können jede Anzeige nur einmal verwenden. Manchmal gibt es keine Lösung. Markieren Sie dann x.",
+  "nr": 11,
+  "cards": [
+   {
+    "k": "a",
+    "h": "Sprachtandem am Abend",
+    "t": "Sie lernen Deutsch und sprechen eine andere Sprache als Muttersprache? Wir vermitteln kostenlos Gesprächspartner.\nTreffen nach Absprache, meist ab 19 Uhr."
+   },
+   {
+    "k": "b",
+    "h": "Weiterbildung Buchhaltung",
+    "t": "Kompaktkurs mit Zertifikat, sechs Samstage, je 9–16 Uhr.\nVorkenntnisse nicht erforderlich. Kosten: 480 Euro."
+   },
+   {
+    "k": "c",
+    "h": "Rechtsberatung für Mieter",
+    "t": "Ärger mit der Nebenkostenabrechnung oder der Kündigung? Unsere Juristen prüfen Ihre Unterlagen.\nFür Mitglieder des Mietervereins ohne Zusatzkosten."
+   },
+   {
+    "k": "d",
+    "h": "Gartenglück gesucht",
+    "t": "Älteres Ehepaar stellt Teil seines großen Gartens zur Verfügung: Beete zum Selberpflanzen.\nKeine Miete, dafür ab und zu Hilfe beim Rasenmähen."
+   },
+   {
+    "k": "e",
+    "h": "Fit in der Mittagspause",
+    "t": "Rückentraining für Berufstätige, 30 Minuten, dienstags und donnerstags um 12.30 Uhr.\nAuf Wunsch kommen wir auch in Ihren Betrieb."
+   },
+   {
+    "k": "f",
+    "h": "Reparaturtreff Fahrrad",
+    "t": "Jeden ersten Samstag im Monat: Werkzeug und Fachleute sind da, schrauben müssen Sie selbst.\nSpenden willkommen."
+   },
+   {
+    "k": "g",
+    "h": "Bewerbungswerkstatt",
+    "t": "Einzeltermine: Wir überarbeiten mit Ihnen Lebenslauf und Anschreiben und üben das Vorstellungsgespräch.\n45 Euro pro Stunde."
+   },
+   {
+    "k": "h",
+    "h": "Leih-Oma und Leih-Opa",
+    "t": "Unser Verein bringt Familien mit kleinen Kindern und erfahrene Seniorinnen und Senioren zusammen,\ndie gern einige Stunden pro Woche betreuen."
+   },
+   {
+    "k": "i",
+    "h": "Zimmer gegen Hilfe",
+    "t": "Wohnen für wenig Geld: Seniorin bietet Studentin oder Student ein möbliertes Zimmer.\nGegenleistung: Einkaufen und Unterstützung im Haushalt."
+   },
+   {
+    "k": "j",
+    "h": "Chor ohne Noten",
+    "t": "Singen Sie gern, haben aber nie ein Instrument gelernt? Wir proben mittwochs um 20 Uhr.\nKein Vorsingen, keine Vorkenntnisse."
+   },
+   {
+    "k": "k",
+    "h": "Umweltschutz praktisch",
+    "t": "Ferienwoche für Jugendliche von 14 bis 17 Jahren: Waldpflege, Gewässeruntersuchung, Übernachtung im Zelt."
+   },
+   {
+    "k": "l",
+    "h": "Technik ohne Stress",
+    "t": "Geduldige Studierende erklären Ihnen Smartphone, Tablet und Online-Banking.\nHausbesuche möglich, 15 Euro pro Stunde."
+   }
+  ],
+  "x": true,
+  "questions": [
+   {
+    "q": "Ihre Nachbarin, eine Rentnerin, traut sich nicht, ihr neues Handy zu benutzen. Zum Kurs fahren kann sie nicht, weil sie schlecht zu Fuß ist.",
+    "a": 11,
+    "why": "Evde ziyaret mümkün, telefon anlatılıyor (l)."
+   },
+   {
+    "q": "Ein Bekannter wird seit Monaten zu keinem Gespräch eingeladen. Er möchte seine Unterlagen verbessern lassen.",
+    "a": 6,
+    "why": "Özgeçmiş ve ön yazı birlikte düzeltiliyor (g)."
+   },
+   {
+    "q": "Sie möchten eigenes Gemüse anbauen, haben aber weder Balkon noch Garten.",
+    "a": 3,
+    "why": "Bahçenin bir kısmı ekim için veriliyor (d)."
+   },
+   {
+    "q": "Ihre Freundin hat zwei kleine Kinder und braucht an zwei Nachmittagen jemanden, der auf sie aufpasst.",
+    "a": 7,
+    "why": "Yaşlılar haftada birkaç saat çocuk bakıyor (h)."
+   },
+   {
+    "q": "Ein Kollege möchte seinem Rücken etwas Gutes tun, hat aber nach Feierabend nie Zeit.",
+    "a": 4,
+    "why": "Öğle arasında sırt egzersizi (e)."
+   },
+   {
+    "q": "Ihr Cousin sucht für seinen neunjährigen Sohn ein Ferienprogramm in der Natur.",
+    "a": 12,
+    "why": "Doğa haftası (k) yalnızca 14–17 yaş; uygun ilan yok."
+   },
+   {
+    "q": "Eine Studentin aus Ihrem Deutschkurs sucht eine günstige Unterkunft und ist bereit, im Alltag mit anzupacken.",
+    "a": 8,
+    "why": "Yardım karşılığı ucuz oda (i)."
+   },
+   {
+    "q": "Ein Freund hat eine hohe Nachzahlung von seinem Vermieter erhalten und glaubt, dass die Rechnung falsch ist.",
+    "a": 2,
+    "why": "Ek gider hesabı hukukçularca inceleniyor (c)."
+   },
+   {
+    "q": "Ihr Bruder möchte sein kaputtes Fahrrad abgeben und am nächsten Tag repariert abholen.",
+    "a": 12,
+    "why": "f ilanında kendin tamir etmen gerekiyor; uygun ilan yok."
+   },
+   {
+    "q": "Eine Kollegin möchte sich beruflich in Buchführung weiterbilden, kann aber nur am Wochenende.",
+    "a": 1,
+    "why": "Altı cumartesi süren muhasebe kursu (b)."
+   }
+  ]
+ },
+ "sb1": {
+  "group": "sb",
+  "title": "Sprachbausteine Teil 1",
+  "instr": "Lesen Sie den folgenden Brief und entscheiden Sie, welches Wort (a, b oder c) in die jeweilige Lücke passt (Aufgaben 21–30).",
+  "nr": 21,
+  "text": "Sehr geehrte Damen und Herren,\n\nvor drei Wochen habe ich in Ihrem Online-Shop einen Schreibtisch bestellt, (21) ____ Lieferung mir für den 2. Dezember zugesagt worden war. An diesem Tag habe ich mir extra freigenommen und vergeblich (22) ____ den Fahrer gewartet. Eine Nachricht, (23) ____ sich der Termin verschiebt, habe ich nicht erhalten.\n\nErst nachdem ich mehrmals bei Ihrem Kundendienst angerufen (24) ____, wurde das Paket am 9. Dezember geliefert. Leider musste ich feststellen, dass die Tischplatte stark zerkratzt ist. (25) ____ fehlen vier Schrauben, ohne die sich das Möbelstück nicht aufbauen lässt.\n\nIch bitte Sie daher, mir innerhalb von zehn Tagen eine neue Platte und die fehlenden Teile (26) ____. Sollte dies nicht möglich sein, (27) ____ ich vom Kauf zurücktreten und mein Geld zurückverlangen. Außerdem erwarte ich, dass Sie mir (28) ____ den verlorenen Urlaubstag wenigstens die Versandkosten erstatten.\n\nIch bin seit vielen Jahren Ihr Kunde und war bisher stets zufrieden. Umso mehr (29) ____ mich dieser Vorfall. Fotos der Schäden habe ich diesem Schreiben (30) ____.\n\nMit freundlichen Grüßen\nKerem Yildiz",
+  "questions": [
+   {
+    "q": "Lücke 21",
+    "a": 1,
+    "why": "Öncül 'der Schreibtisch' (maskulin), sahiplik: dessen Lieferung.",
+    "opts": [
+     "deren",
+     "dessen",
+     "dem"
+    ]
+   },
+   {
+    "q": "Lücke 22",
+    "a": 2,
+    "why": "warten auf + Akkusativ.",
+    "opts": [
+     "für",
+     "nach",
+     "auf"
+    ]
+   },
+   {
+    "q": "Lücke 23",
+    "a": 0,
+    "why": "eine Nachricht, dass … (içerik cümlesi).",
+    "opts": [
+     "dass",
+     "ob",
+     "damit"
+    ]
+   },
+   {
+    "q": "Lücke 24",
+    "a": 2,
+    "why": "nachdem + Plusquamperfekt: angerufen hatte.",
+    "opts": [
+     "war",
+     "wurde",
+     "hatte"
+    ]
+   },
+   {
+    "q": "Lücke 25",
+    "a": 1,
+    "why": "İkinci bir kusur ekleniyor: Außerdem.",
+    "opts": [
+     "Trotzdem",
+     "Außerdem",
+     "Stattdessen"
+    ]
+   },
+   {
+    "q": "Lücke 26",
+    "a": 0,
+    "why": "Ich bitte Sie, … zu schicken (zu + Infinitiv).",
+    "opts": [
+     "zu schicken",
+     "schicken",
+     "geschickt"
+    ]
+   },
+   {
+    "q": "Lücke 27",
+    "a": 2,
+    "why": "Ana cümlede Infinitiv (zurücktreten) var: yalnız würde uyar.",
+    "opts": [
+     "wäre",
+     "hätte",
+     "würde"
+    ]
+   },
+   {
+    "q": "Lücke 28",
+    "a": 0,
+    "why": "Kaybedilen izin günü için tazminat olarak: für.",
+    "opts": [
+     "für",
+     "trotz",
+     "statt"
+    ]
+   },
+   {
+    "q": "Lücke 29",
+    "a": 1,
+    "why": "Etwas ärgert mich (özne olay, nesne kişi). 'beklagen' ve 'bedauern' kişiyi nesne almaz: 'ich bedauere/beklage etwas'.",
+    "opts": [
+     "beklagt",
+     "ärgert",
+     "bedauert"
+    ]
+   },
+   {
+    "q": "Lücke 30",
+    "a": 2,
+    "why": "einem Schreiben Fotos beifügen.",
+    "opts": [
+     "zugehört",
+     "hinzugekommen",
+     "beigefügt"
+    ]
+   }
+  ]
+ },
+ "sb2": {
+  "group": "sb",
+  "title": "Sprachbausteine Teil 2",
+  "instr": "Lesen Sie den folgenden Text und entscheiden Sie, welches Wort aus dem Kasten (a–o) in die Lücken 31–40 passt. Sie können jedes Wort im Kasten nur einmal verwenden. Nicht alle Wörter passen in den Text.",
+  "nr": 31,
+  "text": "Tauschen statt kaufen\n\n(31) ____ einigen Jahren treffen sich in vielen Städten Menschen, um Kleidung zu tauschen. Die Idee ist einfach: Wer kommt, hat eine Tasche mit aussortierten Sachen (32) ____ und nimmt mit, was ihm gefällt. Bezahlt wird nichts. Angenommen werden (33) ____ Hosen, Jacken und Schuhe als auch Taschen und Schmuck.\n\nDie Veranstalter wollen nicht nur beim Sparen helfen, (34) ____ auch zum Nachdenken anregen. Viele Kleidungsstücke werden nämlich kaum getragen, (35) ____ sie noch völlig in Ordnung sind. (36) ____ man ein T-Shirt länger benutzt, schont man Wasser und Energie.\n\nGanz ohne Regeln geht es (37) ____ nicht. Die Sachen müssen sauber und unbeschädigt sein, (38) ____ andere noch Freude daran haben. Manche Besucher sind zunächst skeptisch, (39) ____ sie befürchten, nur alte Ware vorzufinden. Wer einmal dabei war, kommt jedoch meist wieder. In Bremen gibt es inzwischen (40) ____ einen festen Laden, der dreimal pro Woche geöffnet hat.",
+  "options": [
+   "ALLERDINGS",
+   "BEVOR",
+   "DABEI",
+   "DAMIT",
+   "DENN",
+   "INDEM",
+   "JE",
+   "OB",
+   "OBWOHL",
+   "SEIT",
+   "SOGAR",
+   "SONDERN",
+   "SOWOHL",
+   "WEDER",
+   "WOFÜR"
+  ],
+  "showOptions": true,
+  "questions": [
+   {
+    "q": "Lücke 31",
+    "a": 9,
+    "why": "seit + süre: yıllardır."
+   },
+   {
+    "q": "Lücke 32",
+    "a": 2,
+    "why": "etwas dabeihaben = yanında getirmek."
+   },
+   {
+    "q": "Lücke 33",
+    "a": 12,
+    "why": "sowohl … als auch."
+   },
+   {
+    "q": "Lücke 34",
+    "a": 11,
+    "why": "nicht nur …, sondern auch."
+   },
+   {
+    "q": "Lücke 35",
+    "a": 8,
+    "why": "Zıtlık, fiil sonda: sağlam oldukları halde."
+   },
+   {
+    "q": "Lücke 36",
+    "a": 5,
+    "why": "Araç/yöntem: bir tişörtü daha uzun kullanarak."
+   },
+   {
+    "q": "Lücke 37",
+    "a": 0,
+    "why": "Kısıtlama: yine de kurallar var."
+   },
+   {
+    "q": "Lücke 38",
+    "a": 3,
+    "why": "Amaç: başkaları sevinsin diye."
+   },
+   {
+    "q": "Lücke 39",
+    "a": 4,
+    "why": "Sebep, fiil ikinci sırada: denn."
+   },
+   {
+    "q": "Lücke 40",
+    "a": 10,
+    "why": "'Hatta' sabit bir dükkan bile var."
+   }
+  ]
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "lv1": {
+  "group": "lv",
+  "title": "Lesen Teil 1",
+  "instr": "Lesen Sie die beiden Texte und die Aufgaben 1 bis 5.\nSind die Aussagen Richtig oder Falsch?",
+  "nr": 1,
+  "cards": [
+   {
+    "k": "a",
+    "h": "Notiz 1",
+    "t": "Hallo Paul,\nich muss heute länger arbeiten und komme erst um 8 Uhr nach Hause. Kannst du bitte Milch und Eier kaufen? Brot haben wir noch. Die Suppe steht im Kühlschrank.\nBis später\nLena"
+   },
+   {
+    "k": "b",
+    "h": "Notiz 2",
+    "t": "Lieber Tom,\nam Samstag habe ich Geburtstag. Ich feiere nicht bei mir zu Hause, sondern im Stadtpark. Wir fangen um 3 Uhr an. Bring bitte Saft oder Wasser mit. Kuchen mache ich selbst.\nViele Grüße\nMaria"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Lena kommt heute später nach Hause.",
+    "a": 0,
+    "why": "Lena 'Ich muss heute länger arbeiten' diyor; eve ancak saat 8'de geliyor.",
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ]
+   },
+   {
+    "q": "Paul soll Brot kaufen.",
+    "a": 1,
+    "why": "'Brot haben wir noch' yazıyor; Paul süt ve yumurta alacak.",
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ]
+   },
+   {
+    "q": "Das Essen steht im Kühlschrank.",
+    "a": 0,
+    "why": "'Die Suppe steht im Kühlschrank' yazıyor.",
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ]
+   },
+   {
+    "q": "Maria feiert ihren Geburtstag zu Hause.",
+    "a": 1,
+    "why": "'nicht bei mir zu Hause, sondern im Stadtpark' yazıyor.",
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ]
+   },
+   {
+    "q": "Tom soll etwas zu trinken mitbringen.",
+    "a": 0,
+    "why": "'Bring bitte Saft oder Wasser mit' yazıyor.",
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ]
+   }
+  ]
+ },
+ "lv2": {
+  "group": "lv",
+  "title": "Lesen Teil 2",
+  "instr": "Lesen Sie die Texte und die Aufgaben 6 bis 10.\nWo finden Sie Informationen? Kreuzen Sie an: a oder b?",
+  "nr": 6,
+  "questions": [
+   {
+    "q": "Sie möchten am Sonntag mit dem Zug nach Hamburg fahren. Wann fährt ein Zug?",
+    "a": 1,
+    "why": "b tren saatlerini gösteriyor; a sadece otobüs.",
+    "opts": [
+     "a",
+     "b"
+    ],
+    "cards": [
+     {
+      "k": "a",
+      "h": "www.stadtbus-info.de",
+      "t": "Alle Busse in der Stadt\nPläne für Montag bis Sonntag\nMonatskarten online"
+     },
+     {
+      "k": "b",
+      "h": "www.zug-plan.de",
+      "t": "Züge in ganz Deutschland\nAbfahrt und Ankunft\nauch am Wochenende"
+     }
+    ]
+   },
+   {
+    "q": "Sie suchen eine Wohnung mit zwei Zimmern. Sie möchten mieten.",
+    "a": 0,
+    "why": "a kiralık daire; b ev satışı.",
+    "opts": [
+     "a",
+     "b"
+    ],
+    "cards": [
+     {
+      "k": "a",
+      "h": "www.miet-markt.de",
+      "t": "Wohnungen zur Miete\n1 bis 4 Zimmer\njeden Tag neue Angebote"
+     },
+     {
+      "k": "b",
+      "h": "www.haus-kauf.de",
+      "t": "Häuser und Wohnungen kaufen\nBeratung zum Kredit"
+     }
+    ]
+   },
+   {
+    "q": "Sie möchten am Abend Deutsch lernen. Sie arbeiten am Tag.",
+    "a": 0,
+    "why": "a'da akşam kursu var (18.30–20.00); b sadece sabah.",
+    "opts": [
+     "a",
+     "b"
+    ],
+    "cards": [
+     {
+      "k": "a",
+      "h": "Sprachschule Stern",
+      "t": "Deutschkurse für Anfänger\nDienstag und Donnerstag\n18.30 bis 20 Uhr"
+     },
+     {
+      "k": "b",
+      "h": "Sprachschule Sonne",
+      "t": "Deutschkurse für Anfänger\nMontag bis Freitag\n9 bis 12 Uhr"
+     }
+    ]
+   },
+   {
+    "q": "Ihr Fahrrad ist kaputt. Wer kann es reparieren?",
+    "a": 0,
+    "why": "a bisiklet tamiri yapıyor; b sadece satış ve kiralama.",
+    "opts": [
+     "a",
+     "b"
+    ],
+    "cards": [
+     {
+      "k": "a",
+      "h": "Radwerkstatt Kurz",
+      "t": "Wir reparieren Ihr Fahrrad\nschnell und günstig\nMo–Sa geöffnet"
+     },
+     {
+      "k": "b",
+      "h": "Rad-Welt",
+      "t": "Neue Fahrräder kaufen\noder für einen Tag leihen\ngroße Auswahl"
+     }
+    ]
+   },
+   {
+    "q": "Sie möchten am Wochenende wissen: Regnet es in Berlin?",
+    "a": 1,
+    "why": "Hava durumu b'de.",
+    "opts": [
+     "a",
+     "b"
+    ],
+    "cards": [
+     {
+      "k": "a",
+      "h": "www.berlin-erleben.de",
+      "t": "Museen, Kinos, Konzerte\nProgramm für das Wochenende in Berlin"
+     },
+     {
+      "k": "b",
+      "h": "www.wetter-heute.de",
+      "t": "Sonne oder Regen?\nDas Wetter für alle Städte\nfür 7 Tage"
+     }
+    ]
+   }
+  ]
+ },
+ "lv3": {
+  "group": "lv",
+  "title": "Lesen Teil 3",
+  "instr": "Lesen Sie die Texte und die Aufgaben 11 bis 15.\nSind die Aussagen Richtig oder Falsch?",
+  "nr": 11,
+  "questions": [
+   {
+    "q": "Sie können hier am Samstagnachmittag Brot kaufen.",
+    "a": 1,
+    "why": "Cumartesi sadece 13'e kadar açık, öğleden sonra kapalı.",
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ],
+    "text": "Bäckerei\nMontag bis Freitag: 7–18 Uhr\nSamstag: 7–13 Uhr"
+   },
+   {
+    "q": "Heute müssen Sie die Treppe nehmen.",
+    "a": 0,
+    "why": "Asansör bozuk, merdiveni kullanın deniyor.",
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ],
+    "text": "Der Aufzug ist heute kaputt.\nBitte benutzen Sie die Treppe."
+   },
+   {
+    "q": "Kinder unter 6 Jahren bezahlen im Schwimmbad nichts.",
+    "a": 0,
+    "why": "6 yaş altı ücretsiz.",
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ],
+    "text": "Schwimmbad\nErwachsene: 5 Euro\nKinder ab 6 Jahren: 3 Euro\nKinder unter 6 Jahren: frei"
+   },
+   {
+    "q": "Sie können heute beim Arzt anrufen und einen Termin bekommen.",
+    "a": 1,
+    "why": "Muayenehane bu hafta tatilde; telefonla ancak pazartesiden itibaren ulaşılabiliyor.",
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ],
+    "text": "Praxis Dr. Weber\nWir haben Urlaub. Heute und die ganze Woche ist niemand hier.\nTelefonisch erreichen Sie uns erst wieder ab Montag."
+   },
+   {
+    "q": "Hier dürfen Sie Ihr Auto nicht parken.",
+    "a": 0,
+    "why": "'Parken verboten', sadece itfaiye için.",
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ],
+    "text": "Parken verboten!\nEinfahrt für die Feuerwehr"
+   }
+  ]
+ }
+}

@@ -379,6 +379,7 @@ const best=id=>conf().drills?.[id];
 function lessons(){v={name:'lessons'};app.innerHTML=`<h1>Konu anlatımı</h1>${nav('lessons')}
   ${grammarFolders((id,de,tr)=>`<button class="deck" data-lesson="${id}"><span class="name"><b>${de}</b><span class="muted">${tr}</span></span><span class="muted">Oku ›</span></button>`)}`}
 function drills(){v={name:'drills'};app.innerHTML=`<h1>Alıştırmalar</h1>${nav('drills')}
+  ${practice()}<h3>Oyunlar ve konu alıştırmaları</h3>
   ${[['artgame','Artikel oyunu','A1 isimleri: der, die, das'],['verbs','Fiil çekimleri','Düzensiz fiiller: Präsens, Präteritum, Perfekt']].map(([k,t,d])=>`<button class="deck" data-go="${k}"><span class="name"><b>${t}</b><span class="muted">${d}</span></span><span class="muted">Başla ›</span></button>`).join('')}
   ${grammarFolders((id,de,tr)=>{const b=best(id);return`<button class="deck" data-quiz="${id}"><span class="name"><b>${de}</b><span class="muted">${tr} · 10 soru${b?` · en iyi: ${b.best}/10`:''}</span></span><span class="muted">Başla ›</span></button>`})}
   <h3>Genel alıştırmalar</h3>${soonList([['Boşluk doldurma','Cümlede eksik kelimeyi bul'],['Metin eşleştirme','Kısa metinleri doğru başlık ya da cevapla eşleştir']])}`}
@@ -417,40 +418,42 @@ C2:[[LV,'80 Min.',[row('Teil 1','Textlogik, 5 görev'),row('Teil 2','Detailverst
   ['Hörverstehen und Schreiben','60 Min.',[row('Zusammenfassung','Dinlediğini özetleyip yazma')]],
   [SA,'90 Min.',[row('Aufsatz','Erörterung, Stellungnahme vb.')]],
   [M,'ca. 15 Min. + 20 Min. hazırlık',[row('Teil 1','Vortrag'),row('Teil 2','Vertiefendes Gespräch')]]]};
+const PRACTICE=[LV,'Lesen',SB];
+for(const [lv,list] of Object.entries(TELC))for(const [name,,rows] of list)rows.forEach((r,i)=>{
+  const part=r[0]||(PRACTICE.includes(name)?(name===SB?'sb':'lv')+(i+1):'');r[0]=part&&`${lv.toLowerCase()}:${part}`});
 const telcRow=([k,t,d])=>k
   ?`<button class="deck" data-exam="${k}"><span class="name"><b>${t}</b><span class="muted">${d}</span></span><span class="soon">Çöz</span></button>`
   :`<div class="deck off"><span class="name"><b>${t}</b><span class="muted">${d}</span></span><span class="soon">Yakında</span></div>`;
-const telc=(k)=>folder('telc Deutsch','A1 – C2',Object.entries(TELC).map(([lv,list])=>folder(lv,lv==='B1'?'Örnek sınav 1':'',
-  list.map(([t,time,rows])=>folder(t,time,rows.map(telcRow).join(''),k&&rows.some(r=>r[0]===k))).join(''),k&&lv==='B1',lv.toLowerCase())).join(''),!!k);
+const telc=(k)=>folder('telc Deutsch','A1 – C2',Object.entries(TELC).map(([lv,list])=>folder(lv,'Örnek sınav 1',
+  list.map(([t,time,rows])=>folder(t,time,rows.map(telcRow).join(''),k&&rows.some(r=>r[0]===k))).join(''),k?.startsWith(lv.toLowerCase()+':'),lv.toLowerCase())).join(''),!!k);
+// Alıştırmalar sekmesindeki sınav pratiği: seviye filtresi + okuma ve dil bilgisi bölümleri.
+const practiceLevel=()=>{try{return TELC[localStorage.getItem('exlv')]?localStorage.getItem('exlv'):'B1'}catch{return 'B1'}};
+function practice(){const cur=practiceLevel();return `<h3>Sınav pratiği (telc formatı)</h3><div class="lvf">${Object.keys(TELC).map(l=>`<button data-lvf="${l}"${l===cur?' class="on"':''}>${l}</button>`).join('')}</div>`
+  +TELC[cur].filter(([n])=>PRACTICE.includes(n)).map(([n,,rows])=>`<h4>${n}</h4>${rows.map(telcRow).join('')}`).join('')
+  +(TELC[cur].some(([n])=>n===SB)?'':`<p class="muted">${cur} sınavında Sprachbausteine bölümü yok.</p>`)}
 // Örnek sınav bölümü: eşleştirme (ortak options), çoktan seçmeli (soruda opts), dinleme, yazma, konuşma.
-let EXD=null;
+// Örnek sınav: k = "seviye:bölüm". Okuma ve dil bilgisi kağıt görünümünde (exam.js), diğerleri aşağıda.
+const EXD={};
 async function exam(){
-  const X=v.ex,back='<div class="bar"><button data-go="exams">‹ Sınavlar</button></div>';
-  try{if(!EXD){const r=await fetch('exams/telc-b1-1.json');if(!r.ok)throw new Error('HTTP '+r.status);EXD=await r.json()}}
+  const X=v.ex,[lv,part]=X.k.split(':');
+  const back=`<div class="bar exbar"><button data-go="${X.from}">‹ ${X.from==='drills'?'Alıştırmalar':'Sınavlar'}</button><div class="inktools"></div></div>`;
+  try{if(!EXD[lv]){const r=await fetch(`exams/telc-${lv}-1.json`);if(!r.ok)throw new Error('HTTP '+r.status);EXD[lv]=await r.json()}
+    if(!EXD[lv][part])throw new Error('bölüm yok')}
   catch(e){app.innerHTML=`${back}<p>Sınav yüklenemedi: ${esc(e.message)}</p>`;return}
   if(v.name!=='exam'||v.ex!==X)return;
-  const p=EXD[X.k],pre=s=>`<div class="extext">${esc(s)}</div>`;
-  const field=(q,i)=>q.opts
-    ?`<div class="opts">${q.opts.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${esc(o)}</label>`).join('')}</div>`
-    :`<select data-q="${i}"><option value="">Seç…</option>${p.options.map((o,j)=>`<option value="${j}">${esc(o)}</option>`).join('')}</select>`;
-  app.innerHTML=`${back}<h2>${esc(p.title)}</h2><p class="sub">${esc(p.info)}</p>
+  const p=EXD[lv][part],pre=s=>`<div class="extext">${esc(s)}</div>`;
+  const head=`${lv.toUpperCase()} · ${lv[0]==='a'?'Lesen':lv==='c2'?'80 Minuten Leseverstehen':'90 Minuten Leseverstehen und Sprachbausteine'}`;
+  const body=p.group?Exam.paper(p,head):`<h2>${esc(p.title)}</h2><p class="sub">${esc(p.info)}</p>
   ${p.text?pre(p.text):''}
   ${(p.audio||[]).map((a,i)=>`<div class="exaudio"><button data-say="${esc(a)}">▶ Dinle ${p.audio.length>1?i+1:''}</button><details><summary class="muted">Metni göster</summary><p>${esc(a)}</p></details></div>`).join('')}
-  ${(p.questions||[]).map((q,i)=>`<div class="exq"><p><b>${i+1}.</b> ${esc(q.q)}</p>${field(q,i)}<div class="why" hidden></div></div>`).join('')}
+  ${(p.questions||[]).map((q,i)=>`<div class="exq"><p><b>${i+1}.</b> ${esc(q.q)}</p><div class="opts">${q.opts.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${esc(o)}</label>`).join('')}</div><div class="why" hidden></div></div>`).join('')}
   ${p.questions?'<p id="exscore"></p><button class="main" id="excheck">Kontrol et</button>':''}
   ${p.write?`<textarea rows="12" lang="de" placeholder="E-postanı buraya yaz…"></textarea><h3>Kendini kontrol et</h3>${p.check.map(c=>`<label class="chk"><input type="checkbox"> ${esc(c)}</label>`).join('')}`:''}
   ${p.model?`<details class="folder"><summary><span>${p.write?'Örnek cevap':'Kalıp cümleler'}</span></summary><div class="folder-body">${pre(p.model)}</div></details>`:''}`;
+  app.innerHTML=`${back}<div class="paper">${body}</div>`;
+  Exam.ink(app.querySelector('.paper'),app.querySelector('.inktools'),X.k);
 }
-function examCheck(){
-  const p=EXD[v.ex.k];let ok=0;
-  app.querySelectorAll('.exq').forEach((el,i)=>{
-    const q=p.questions[i],val=el.querySelector('select')?.value??el.querySelector('input:checked')?.value??'';
-    const good=val!==''&&+val===q.a,w=el.querySelector('.why');if(good)ok++;
-    w.hidden=false;w.className='why '+(good?'ok':'bad');
-    w.innerHTML=`<b>${good?'Doğru.':'Yanlış.'}</b> ${good?'':'Cevap: '+esc((q.opts||p.options)[q.a])+'. '}${esc(q.why||'')}`;
-  });
-  app.querySelector('#exscore').innerHTML=`<b>${ok} / ${p.questions.length} doğru</b>`;
-}
+function examCheck(){const [lv,part]=v.ex.k.split(':');Exam.check(app,EXD[lv][part])}
 function exams(){const k=v.ex?.k;v={name:'exams'};app.innerHTML=`<h1>Sınavlar</h1>${nav('exams')}${telc(k)}${soonList([['Goethe-Zertifikat','Lesen, Hören, Schreiben, Sprechen soru tipleri'],['ÖSD','Österreichisches Sprachdiplom soru tipleri'],['TOEFL','Reading, Listening soru tipleri']])}`}
 // Metin içi işaretler: **kalın**, [[r|renkli]] (s özne, v fiil, o nesne, x diğer, e ek, der, die, das)
 const rich=s=>fmt(s).replace(/\[\[(s|v|o|x|e|der|die|das)\|(.+?)\]\]/g,'<span class="k-$1">$2</span>');
@@ -616,7 +619,8 @@ function say(t){try{const u=new SpeechSynthesisUtterance(t);u.lang='de-DE';const
 app.addEventListener('click',async e=>{
   const b=e.target.closest('button');if(!b)return;const ds=b.dataset;
   if(ds.say!=null){say(ds.say);return}
-  if(ds.exam){v={name:'exam',ex:{k:ds.exam}};window.scrollTo(0,0);exam();return}
+  if(ds.lvf){try{localStorage.setItem('exlv',ds.lvf)}catch{}const y=scrollY;drills();window.scrollTo(0,y);return}
+  if(ds.exam){v={name:'exam',ex:{k:ds.exam,from:v.name==='drills'?'drills':'exams'}};window.scrollTo(0,0);exam();return}
   if(b.id==='excheck'){examCheck();return}
   if(ds.go||ds.open)tlHide();
   if(ds.ch){const i=document.getElementById('ans');i.setRangeText(ds.ch,i.selectionStart,i.selectionEnd,'end');i.focus();return}
@@ -635,7 +639,7 @@ app.addEventListener('click',async e=>{
   if(ds.filter!=null){v={name:'browse',deck:v.deck,filter:+ds.filter,q:''};window.scrollTo(0,0);browse();return}
   if(ds.bfilter!=null){v.filter=ds.bfilter==='all'?null:+ds.bfilter;browse();return}
   if(ds.studyf!=null){const f=+ds.studyf,queue=deckCards(v.deck).filter(c=>lastRating(prog(c.id))===f);if(!queue.length){toast('Bu grupta kart yok.');return}undo=null;v={name:'study',deck:v.deck,studyFilter:f,queue:mixUp(queue),qi:0,cur:null};window.scrollTo(0,0);study();return}
-  if(ds.go){window.scrollTo(0,0);const keep={deck:v.deck,q:v.q,lesson:v.lesson,ex:ds.go==='exams'?v.ex:undefined};v={name:ds.go,...(['exams','overview','study','browse','opts','login','lesson'].includes(ds.go)?keep:{})};if(ds.go==='study'){v.cards=null;v.cur=null;shown=0;undo=null}render()}
+  if(ds.go){window.scrollTo(0,0);const keep={deck:v.deck,q:v.q,lesson:v.lesson,ex:ds.go==='exams'&&v.ex?.from==='exams'?v.ex:undefined};v={name:ds.go,...(['exams','overview','study','browse','opts','login','lesson'].includes(ds.go)?keep:{})};if(ds.go==='study'){v.cards=null;v.cur=null;shown=0;undo=null}render()}
   else if(ds.open){v={name:'overview',deck:ds.open};render()}
   else if(ds.add){v={name:'edit',deck:v.deck};render()}
   else if(ds.edit){v={name:'edit',deck:v.deck,card:ds.edit};render()}
@@ -745,7 +749,7 @@ app.addEventListener('pointercancel',e=>{if(!sw||e.pointerId!==sw.id)return;swRe
 
 // Sol kenardan sağa çekince geri (ana ekrana eklenen uygulamada iOS bunu kendisi yapmıyor).
 let edge=null;
-app.addEventListener('touchstart',e=>{const t=e.touches[0];edge=e.touches.length===1&&t.clientX<32&&!e.target.closest('.card.swipeable,input,textarea')?{x:t.clientX,y:t.clientY}:null},{passive:true});
+app.addEventListener('touchstart',e=>{const t=e.touches[0];edge=e.touches.length===1&&t.clientX<32&&t.touchType!=='stylus'&&!e.target.closest('.card.swipeable,input,textarea,.paper.finger')?{x:t.clientX,y:t.clientY}:null},{passive:true});
 app.addEventListener('touchend',e=>{
   if(!edge)return;const t=e.changedTouches[0],dx=t.clientX-edge.x,dy=t.clientY-edge.y;edge=null;
   const b=app.querySelector('.bar button');

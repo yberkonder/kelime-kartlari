@@ -1,0 +1,497 @@
+{
+ "lv1": {
+  "group": "lv",
+  "title": "Leseverstehen Teil 1",
+  "instr": "Lesen Sie den folgenden Text. Welche der Sätze a–h gehören in die Lücken 1–6? Es gibt jeweils nur eine richtige Lösung. Zwei Sätze können nicht zugeordnet werden.",
+  "nr": 1,
+  "text": "Die Stadt als Lernort für Vögel\n\nWer frühmorgens in einer Großstadt unterwegs ist, hört Amseln, die erstaunlich laut und hoch singen. Lange hielt man das für eine Laune der Natur. Erst systematische Messungen in mehreren europäischen Ländern, bei denen Aufnahmen aus Wohnvierteln mit solchen aus Wäldern verglichen wurden, haben gezeigt, dass dahinter ein Muster steckt. Inzwischen ist gut belegt, dass viele Singvögel ihren Gesang an die Geräuschkulisse der Stadt anpassen. (1) ____ Wer als Vogel dagegen nur in tiefen Lagen singt, wird schlicht überhört.\n\nDer Nutzen liegt auf der Hand. Gesang dient dazu, ein Revier zu markieren und Partnerinnen anzulocken. Kommt die Botschaft nicht an, bleibt ein Männchen womöglich allein, auch wenn es kräftig und gesund ist. Schon wenige Meter Reichweite können darüber entscheiden, ob ein Nachbar den Anspruch auf eine Hecke respektiert oder ob es zum Kampf kommt.\n\nAllerdings ist die höhere Tonlage nicht die einzige Strategie. Manche Arten verlegen ihren Gesang in Zeiten, in denen weniger Verkehr herrscht. (2) ____ Der Preis dafür ist freilich hoch, denn wer nachts singt, schläft weniger und verbraucht Energie, die später bei der Aufzucht der Jungen fehlt.\n\nLange war umstritten, ob solche Veränderungen angeboren oder erlernt sind. (3) ____ Jungvögel aus der Stadt, die in ruhiger Umgebung von Menschen aufgezogen wurden, sangen anfangs ähnlich wie ihre Artgenossen vom Land. Erst im Kontakt mit erwachsenen Vorbildern und Lärm entwickelten sie ihre typischen Muster.\n\nOffenbar verfügen die Tiere also über eine Anlage, die ihnen Spielraum lässt, während die konkrete Ausgestaltung von der Umgebung abhängt. Ähnlich wie Kinder eine Sprache übernehmen, die sie täglich hören, greifen junge Vögel vor allem das auf, was sie deutlich wahrnehmen können. Strophen, die im Motorenlärm untergehen, werden seltener nachgeahmt und geraten nach einigen Jahren in Vergessenheit.\n\nFür den Naturschutz hat diese Erkenntnis praktische Folgen. (4) ____ Wer also Lärmquellen verringert, hilft nicht nur den Tieren, die heute in den Parks leben, sondern auch den kommenden Generationen, die dort ihre Lieder lernen.\n\nDoch nicht jede Art ist so anpassungsfähig. (5) ____ Sie verschwinden still aus den Innenstädten, ohne dass es vielen Menschen auffällt. Übrig bleiben einige wenige Allrounder, die mit fast allem zurechtkommen. Sie fressen, was abfällt, brüten in Mauernischen oder Blumenkästen und lassen sich von Passanten kaum stören. Wer nur auf sie achtet, gewinnt leicht den Eindruck, die Natur werde schon irgendwie mit der Stadt fertig.\n\nForscherinnen warnen deshalb davor, aus der Flexibilität der Amsel voreilige Schlüsse zu ziehen. (6) ____ Eine Stadt, in der morgens noch gesungen wird, ist noch lange keine artenreiche Stadt.",
+  "options": [
+   "So ist etwa das Rotkehlchen in lauten Vierteln auffallend häufig nachts zu hören.",
+   "Vögel, deren Stimme sich kaum verändern lässt oder die auf leise Signale angewiesen sind, haben in lauten Gegenden schlechte Karten.",
+   "Weil der Verkehr vor allem tiefe Frequenzen erzeugt, setzen sich höhere Töne besser durch.",
+   "Aus diesem Grund haben viele Städte das Füttern von Vögeln in Parks inzwischen verboten.",
+   "Dass einzelne Gewinner gut zurechtkommen, sagt wenig über den Zustand der Vogelwelt insgesamt aus.",
+   "Antworten darauf lieferten Versuche, bei denen Küken unter kontrollierten Bedingungen heranwuchsen.",
+   "Wenn das Singen erlernt wird, prägt der Lärm nämlich bereits die Jüngsten.",
+   "Auf dem Land hingegen hat die Zahl der Singvögel in den letzten Jahren deutlich zugenommen."
+  ],
+  "showOptions": true,
+  "questions": [
+   {
+    "q": "Lücke 1",
+    "a": 2,
+    "why": "Sonraki cümle 'nur in tiefen Lagen singt, wird überhört' — yüksek tonların daha iyi duyulduğunu açıklayan cümle."
+   },
+   {
+    "q": "Lücke 2",
+    "a": 0,
+    "why": "Önceki cümle 'daha az trafik olan saatlerde ötmek'; Rotkehlchen gece ötüyor, sonrasında 'wer nachts singt' geliyor."
+   },
+   {
+    "q": "Lücke 3",
+    "a": 5,
+    "why": "'angeboren oder erlernt' sorusuna 'Antworten darauf' ile bağlanıyor; ardından yavru kuş deneyleri anlatılıyor."
+   },
+   {
+    "q": "Lücke 4",
+    "a": 6,
+    "why": "Sonuç: ötüş öğreniliyorsa gürültü daha yavruları etkiler; 'Wer also Lärmquellen verringert' bunu sürdürüyor."
+   },
+   {
+    "q": "Lücke 5",
+    "a": 1,
+    "why": "'Sie verschwinden still' zamiri, uyum sağlayamayan kuşlara ('Vögel, deren Stimme…') gönderme yapıyor."
+   },
+   {
+    "q": "Lücke 6",
+    "a": 4,
+    "why": "'voreilige Schlüsse' uyarısının açıklaması: birkaç kazanan genel durum hakkında az şey söyler."
+   }
+  ]
+ },
+ "lv2": {
+  "group": "lv",
+  "title": "Leseverstehen Teil 2",
+  "instr": "Lesen Sie die folgenden Abschnitte a–e. In welchem Abschnitt finden Sie die Informationen 7–12? Jeder Abschnitt kann mehrmals gewählt werden.",
+  "nr": 7,
+  "cards": [
+   {
+    "k": "a",
+    "h": "Der erste Eindruck",
+    "t": "Wer Vorlesungen ausschließlich als Video anbietet, spart zunächst Räume. Studierende schätzen, dass sie Stellen wiederholen und das Tempo selbst bestimmen können. In Befragungen äußern sie sich meist zufrieden. Allerdings sagt Zufriedenheit nicht unbedingt etwas darüber aus, wie viel tatsächlich behalten wird: Was flüssig vorgetragen wird, erscheint leicht verstanden, auch wenn es das nicht ist."
+   },
+   {
+    "k": "b",
+    "h": "Was Aufzeichnungen verschieben",
+    "t": "Sind alle Sitzungen jederzeit abrufbar, wird das Ansehen gern aufgeschoben. In den Wochen vor der Prüfung häufen sich dann die Klicks, oft bei doppelter Abspielgeschwindigkeit. Feste Termine für kurze Zwischentests können dem entgegenwirken, weil sie dazu zwingen, den Stoff über das Semester zu verteilen."
+   },
+   {
+    "k": "c",
+    "h": "Blick auf die Lehrenden",
+    "t": "Für Dozierende ist die Umstellung mit erheblichem Mehraufwand verbunden, zumindest im ersten Durchgang. Ein gutes Video lässt sich nicht einfach aus dem Hörsaal abfilmen. Hinzu kommt, dass Rückmeldungen aus dem Publikum fehlen: Stirnrunzeln oder Unruhe, die früher anzeigten, dass eine Erklärung misslungen war, bleiben unsichtbar."
+   },
+   {
+    "k": "d",
+    "h": "Wer profitiert",
+    "t": "Für Studierende mit Kindern, mit Nebenjobs oder mit langen Anfahrtswegen eröffnet das digitale Angebot Möglichkeiten, die es vorher nicht gab. Weniger günstig sieht es für jene aus, die zu Hause weder einen ruhigen Arbeitsplatz noch eine stabile Verbindung haben. Die Technik beseitigt Ungleichheiten also nicht, sie verlagert sie."
+   },
+   {
+    "k": "e",
+    "h": "Ein Mittelweg",
+    "t": "An mehreren Fakultäten wird inzwischen die Wissensvermittlung ins Video verlegt, während die Präsenzzeit für Diskussionen und Übungen reserviert bleibt. Die Ergebnisse sind ermutigend, sofern die Studierenden vorbereitet erscheinen. Tun sie das nicht, wird aus dem Seminar rasch eine zweite Vorlesung, und der Vorteil ist dahin."
+   }
+  ],
+  "questions": [
+   {
+    "q": "In welchem Abschnitt wird erklärt, warum man den eigenen Lernerfolg überschätzen kann?",
+    "a": 0,
+    "why": "(a): akıcı anlatılan şey anlaşılmış gibi görünür."
+   },
+   {
+    "q": "In welchem Abschnitt wird ein Mittel gegen das Aufschieben genannt?",
+    "a": 1,
+    "why": "(b): sabit tarihli kısa ara testler."
+   },
+   {
+    "q": "In welchem Abschnitt geht es darum, dass Signale zum Verständnis der Zuhörenden verloren gehen?",
+    "a": 2,
+    "why": "(c): kaş çatma, huzursuzluk artık görülmüyor."
+   },
+   {
+    "q": "In welchem Abschnitt wird gesagt, dass Benachteiligungen nicht verschwinden, sondern eine andere Form annehmen?",
+    "a": 3,
+    "why": "(d): 'sie verlagert sie'."
+   },
+   {
+    "q": "In welchem Abschnitt wird eine Bedingung dafür genannt, dass ein Lehrkonzept funktioniert?",
+    "a": 4,
+    "why": "(e): öğrenciler hazırlıklı gelirse ('sofern')."
+   },
+   {
+    "q": "In welchem Abschnitt wird darauf hingewiesen, dass die Arbeitsbelastung anfangs steigt?",
+    "a": 2,
+    "why": "(c): ilk turda ciddi ek iş yükü."
+   }
+  ]
+ },
+ "lv3": {
+  "group": "lv",
+  "title": "Leseverstehen Teil 3",
+  "instr": "Lesen Sie den folgenden Text. Welche der Aussagen 13–23 sind richtig, falsch bzw. nicht im Text enthalten? Welche Überschrift passt am besten zum Text (Aufgabe 24)?",
+  "nr": 13,
+  "text": "Vom Wert der Langeweile\n\nKaum ein Gefühl hat einen so schlechten Ruf wie die Langeweile. Sie gilt als Zeichen dafür, dass jemand nichts mit sich anzufangen weiß, und wer Kinder hat, kennt den vorwurfsvollen Satz „Mir ist langweilig“, auf den Eltern oft mit hektischem Programm reagieren. Dabei lohnt es sich, genauer hinzusehen. Denn die Forschung der vergangenen Jahre zeichnet ein Bild, das weder die alte Verachtung noch die neuerdings modische Verklärung rechtfertigt.\n\nSchon der Umstand, dass viele Sprachen eigene Wörter für diesen Zustand kennen, deutet darauf hin, dass es sich nicht um eine Randerscheinung handelt. Philosophen haben in ihm mal ein Laster, mal das Vorrecht derer gesehen, die nicht um ihr Überleben kämpfen müssen. Beides greift vermutlich zu kurz, denn gelangweilt wird in Werkhallen ebenso wie in Chefetagen.\n\nDie Psychologie beschreibt Langeweile heute überwiegend als Signal. Sie meldet, dass die gegenwärtige Beschäftigung die Aufmerksamkeit nicht binden kann oder keinen Sinn zu haben scheint. So verstanden ähnelt sie dem Hunger: unangenehm, aber nützlich, weil sie zu einer Veränderung drängt. Welche Veränderung das ist, legt das Signal allerdings nicht fest. Manche Menschen greifen zum Instrument, andere zur Chipstüte. Aus der bloßen Tatsache, dass sich jemand langweilt, lässt sich also nicht ableiten, ob etwas Gutes oder etwas Schädliches folgen wird.\n\nGerade dieser Punkt wird in populären Ratgebern gern übergangen. Dort heißt es, Langeweile mache kreativ. Als Beleg dient häufig ein Versuch, bei dem Testpersonen zunächst eine eintönige Aufgabe erledigen mussten, etwa Telefonnummern abschreiben, und anschließend möglichst viele Verwendungen für einen Plastikbecher nennen sollten. Die Gelangweilten fanden mehr Ideen als die Vergleichsgruppe. Spätere Untersuchungen kamen jedoch zu uneinheitlichen Ergebnissen: Mal zeigte sich der Effekt, mal blieb er aus, mal kehrte er sich um. Vorsicht ist daher angebracht. Plausibel ist, dass Eintönigkeit dann anregend wirkt, wenn jemand ohnehin Freude am Grübeln und Spielen mit Gedanken hat.\n\nFolgenreicher als die Frage nach der Kreativität ist vermutlich eine andere: Wie gehen Menschen mit dem unangenehmen Zustand um? Das Smartphone bietet hier eine Lösung an, die in Sekunden verfügbar ist. An der Haltestelle, in der Warteschlange, selbst in der Werbepause wird gewischt und getippt. Kurzfristig verschwindet die Leere. Einige Forschende vermuten jedoch, dass gerade dadurch die Schwelle sinkt, ab der etwas als langweilig empfunden wird: Wer ständig neue Reize gewohnt ist, erlebt eine ruhige Viertelstunde bald als Zumutung. Bewiesen ist dieser Zusammenhang bislang nicht. Die vorliegenden Studien zeigen, dass intensive Handynutzung und häufige Langeweile gemeinsam auftreten; was dabei Ursache und was Wirkung ist, bleibt offen.\n\nWie unangenehm das Nichtstun sein kann, illustriert ein oft zitiertes Experiment. Versuchspersonen sollten eine Viertelstunde lang allein in einem kargen Raum sitzen und nachdenken. Sie hatten die Möglichkeit, sich selbst einen leichten Stromstoß zu versetzen, den sie zuvor als so unangenehm bezeichnet hatten, dass sie Geld bezahlen würden, um ihn zu vermeiden. Dennoch drückte ein erheblicher Teil der Teilnehmer den Knopf, Männer deutlich häufiger als Frauen. Offenbar war selbst ein schmerzhafter Reiz manchen lieber als gar keiner.\n\nAllzu weit reichende Folgerungen verbietet allerdings der Rahmen des Versuchs. Eine leere Laborsituation, in der das eigene Telefon abgegeben werden muss und niemand weiß, was noch kommt, ist mit einem ruhigen Abend auf dem Balkon schwer zu vergleichen. Neugier auf den Apparat dürfte ebenfalls eine Rolle gespielt haben. Dass Menschen grundsätzlich unfähig seien, mit ihren Gedanken allein zu sein, belegt das Ergebnis also nicht. Es zeigt aber, wie rasch erzwungene Untätigkeit als Belastung empfunden werden kann.\n\nWas folgt daraus für die Erziehung? Wohl nicht, dass man Kinder absichtlich langweilen sollte. Stundenlange Unterforderung im Unterricht etwa führt erfahrungsgemäß weniger zu schöpferischen Einfällen als zu Störungen und Widerwillen gegen die Schule. Etwas anderes ist es, wenn ein Kind an einem freien Nachmittag nicht sofort unterhalten wird. Hier entsteht ein Spielraum, den es selbst füllen muss und auch kann, sofern Material, Platz und ein gewisses Zutrauen vorhanden sind. Entscheidend ist demnach weniger die Langeweile selbst als die Freiheit, auf sie eigenständig zu antworten.\n\nÄhnliches gilt am Arbeitsplatz. Wer monotone Tätigkeiten ausführt, etwa bei der Überwachung von Bildschirmen, macht mit der Zeit mehr Fehler. Betriebe versuchen dem durch Aufgabenwechsel und Pausen zu begegnen. Weniger beachtet wird, dass auch hoch qualifizierte Beschäftigte sich langweilen können, wenn sie in Sitzungen sitzen, deren Zweck niemand erklären kann. Nicht die Schwierigkeit einer Tätigkeit schützt vor Langeweile, sondern vor allem der erkennbare Sinn.\n\nAllerdings lässt sich der Sinn nicht einfach verordnen. Ein Plakat mit dem Leitbild des Unternehmens ändert wenig, solange die Einzelnen nicht erkennen, wozu ihr Beitrag gebraucht wird. Eher hilft es, wenn Vorgesetzte offen sagen, welche Aufgaben notwendig, aber eintönig sind, und gemeinsam überlegt wird, wie man sie verteilt. Auch ein kleiner Entscheidungsspielraum, etwa über die Reihenfolge der Arbeitsschritte, kann das Gefühl verringern, bloß die Zeit abzusitzen.\n\nMan muss die Langeweile also weder bekämpfen noch feiern. Sinnvoller erscheint es, sie einen Augenblick auszuhalten und zu fragen, worauf sie hinweist. Die Antwort kann banal sein, etwa dass man müde ist. Sie kann aber auch unbequem sein: dass eine Arbeit, ein Studium oder eine Gewohnheit ihren Sinn verloren hat. Wer das Signal jedes Mal sofort übertönt, wird diese Antwort kaum zu hören bekommen.",
+  "questions": [
+   {
+    "q": "Der Verfasser hält die derzeit beliebte Begeisterung für die Langeweile für ebenso unbegründet wie ihre Geringschätzung.",
+    "a": 0,
+    "why": "'weder die alte Verachtung noch die ... modische Verklärung rechtfertigt'.",
+    "opts": [
+     "richtig",
+     "falsch",
+     "nicht im Text"
+    ]
+   },
+   {
+    "q": "Aus dem Gefühl der Langeweile ergibt sich, welche Handlung als Nächstes folgt.",
+    "a": 1,
+    "why": "Sinyal hangi değişikliğin olacağını belirlemiyor.",
+    "opts": [
+     "richtig",
+     "falsch",
+     "nicht im Text"
+    ]
+   },
+   {
+    "q": "Der Versuch mit dem Plastikbecher ist in späteren Studien nicht durchgehend bestätigt worden.",
+    "a": 0,
+    "why": "'uneinheitlichen Ergebnissen'.",
+    "opts": [
+     "richtig",
+     "falsch",
+     "nicht im Text"
+    ]
+   },
+   {
+    "q": "Ältere Menschen langweilen sich seltener als jüngere.",
+    "a": 2,
+    "why": "Metinde yaşa göre karşılaştırma yok.",
+    "opts": [
+     "richtig",
+     "falsch",
+     "nicht im Text"
+    ]
+   },
+   {
+    "q": "Es ist wissenschaftlich erwiesen, dass Smartphones dazu führen, dass man sich schneller langweilt.",
+    "a": 1,
+    "why": "'Bewiesen ist dieser Zusammenhang bislang nicht'.",
+    "opts": [
+     "richtig",
+     "falsch",
+     "nicht im Text"
+    ]
+   },
+   {
+    "q": "Im Experiment hatten die Personen, die den Knopf drückten, den Stromstoß vorher als angenehm eingestuft.",
+    "a": 1,
+    "why": "Önceden rahatsız edici demişlerdi; kaçınmak için para öderlerdi.",
+    "opts": [
+     "richtig",
+     "falsch",
+     "nicht im Text"
+    ]
+   },
+   {
+    "q": "Die Versuchspersonen erhielten für ihre Teilnahme eine Bezahlung.",
+    "a": 2,
+    "why": "Katılım ücreti hakkında bilgi yok; yalnızca şoktan kaçınmak için ödeyeceklerini söylemişlerdi.",
+    "opts": [
+     "richtig",
+     "falsch",
+     "nicht im Text"
+    ]
+   },
+   {
+    "q": "Unterforderung in der Schule führt nach Ansicht des Autors eher zu Problemen als zu Ideen.",
+    "a": 0,
+    "why": "'weniger zu schöpferischen Einfällen als zu Störungen und Widerwillen'.",
+    "opts": [
+     "richtig",
+     "falsch",
+     "nicht im Text"
+    ]
+   },
+   {
+    "q": "Damit Kinder einen freien Nachmittag selbst gestalten können, müssen bestimmte Voraussetzungen erfüllt sein.",
+    "a": 0,
+    "why": "'sofern Material, Platz und ein gewisses Zutrauen vorhanden sind'.",
+    "opts": [
+     "richtig",
+     "falsch",
+     "nicht im Text"
+    ]
+   },
+   {
+    "q": "Die meisten Betriebe haben durch Aufgabenwechsel die Fehlerzahl halbiert.",
+    "a": 2,
+    "why": "Görev değişimi deneniyor; hata oranındaki sonuç hakkında veri yok.",
+    "opts": [
+     "richtig",
+     "falsch",
+     "nicht im Text"
+    ]
+   },
+   {
+    "q": "Anspruchsvolle Berufe bieten einen sicheren Schutz vor Langeweile.",
+    "a": 1,
+    "why": "Zorluk değil, görünen anlam koruyor.",
+    "opts": [
+     "richtig",
+     "falsch",
+     "nicht im Text"
+    ]
+   },
+   {
+    "q": "Welche Überschrift passt am besten zum Text?",
+    "a": 1,
+    "why": "Metin sıkıntıyı ne düşman ne mucize, dinlenmesi gereken bir sinyal olarak sunuyor.",
+    "opts": [
+     "Langeweile: der sichere Weg zu mehr Kreativität",
+     "Ein Signal, das man ernst nehmen sollte",
+     "Wie das Smartphone die Langeweile besiegt hat"
+    ]
+   }
+  ]
+ },
+ "sb1": {
+  "group": "sb",
+  "title": "Sprachbausteine",
+  "instr": "Lesen Sie den folgenden Text. Entscheiden Sie, welche Wörter (a, b, c oder d) in die Lücken 25–46 passen.",
+  "nr": 25,
+  "text": "Gärten für alle\n\nIn vielen Städten entstehen (25) ____ einigen Jahren Gemeinschaftsgärten. Das Interesse (26) ____ ihnen ist groß. Es handelt sich um Flächen, (27) ____ von Nachbarn gemeinsam bepflanzt werden. Dabei geht es nicht nur um frisches Gemüse, (28) ____ auch um Begegnung. Viele Gärten (29) ____ inzwischen als Treffpunkte für Menschen, die sich sonst kaum kennenlernen würden.\n\n(30) ____ die Idee überzeugend klingt, ist ihre Umsetzung nicht immer einfach. Zunächst muss eine Stadt ein Grundstück (31) ____ Verfügung stellen. Häufig (32) ____ dabei unterschätzt, wie lange Genehmigungen dauern. Und (33) ____ zentraler ein Grundstück liegt, (34) ____ stärker ist es begehrt. Wer fragt, (35) ____ es liegt, dass manche Projekte scheitern, erhält oft dieselbe Antwort: Am Anfang helfen viele begeistert mit, (36) ____ dass jemand dauerhaft (37) ____ übernehmen möchte.\n\nErfolgreiche Initiativen (38) ____ deshalb als Beispiel dafür, wie wichtig klare Absprachen sind. Ohne verlässliche Regeln (39) ____ ein solches Projekt auf Dauer kaum möglich. (40) ____ sich die Beteiligten an diese Regeln halten, können Konflikte früh entschärft werden. Einen gewissen organisatorischen Aufwand muss man dabei (41) ____ Kauf nehmen. Hilfreich sind außerdem Partner, mit (42) ____ man Werkzeuge oder Wasseranschlüsse teilen kann, etwa Schulen oder Vereine.\n\nNicht alle Probleme einer Großstadt (43) ____ sich mit Hochbeeten lösen. Ein Garten ersetzt (44) ____ keine Grünplanung, aber er kann sie sinnvoll ergänzen. (45) ____ immer heißerer Sommer zählt jede unversiegelte Fläche. Gemeinschaftsgärten können so auch zu einem angenehmeren Stadtklima (46) ____.",
+  "questions": [
+   {
+    "q": "Lücke 25",
+    "a": 1,
+    "why": "'seit einigen Jahren' + Präsens: geçmişten beri süren durum.",
+    "opts": [
+     "bei",
+     "seit",
+     "vor",
+     "ab"
+    ]
+   },
+   {
+    "q": "Lücke 26",
+    "a": 3,
+    "why": "'Interesse an' + Dativ.",
+    "opts": [
+     "von",
+     "mit",
+     "um",
+     "an"
+    ]
+   },
+   {
+    "q": "Lücke 27",
+    "a": 0,
+    "why": "Relativpronomen, çoğul Nominativ: Flächen, die … bepflanzt werden.",
+    "opts": [
+     "die",
+     "deren",
+     "dessen",
+     "der"
+    ]
+   },
+   {
+    "q": "Lücke 28",
+    "a": 2,
+    "why": "'nicht nur …, sondern auch'.",
+    "opts": [
+     "außer",
+     "aber",
+     "sondern",
+     "jedoch"
+    ]
+   },
+   {
+    "q": "Lücke 29",
+    "a": 3,
+    "why": "'dienen als' = … işlevi görmek.",
+    "opts": [
+     "helfen",
+     "sorgen",
+     "führen",
+     "dienen"
+    ]
+   },
+   {
+    "q": "Lücke 30",
+    "a": 1,
+    "why": "Yan cümle + karşıtlık; fiil sonda.",
+    "opts": [
+     "Dennoch",
+     "Obwohl",
+     "Weil",
+     "Trotz"
+    ]
+   },
+   {
+    "q": "Lücke 31",
+    "a": 0,
+    "why": "'zur Verfügung stellen'.",
+    "opts": [
+     "zur",
+     "auf",
+     "über",
+     "an"
+    ]
+   },
+   {
+    "q": "Lücke 32",
+    "a": 2,
+    "why": "Passiv: 'wird … unterschätzt'.",
+    "opts": [
+     "hat",
+     "kann",
+     "wird",
+     "ist"
+    ]
+   },
+   {
+    "q": "Lücke 33",
+    "a": 0,
+    "why": "'je …, desto …'.",
+    "opts": [
+     "je",
+     "als",
+     "wie",
+     "so"
+    ]
+   },
+   {
+    "q": "Lücke 34",
+    "a": 1,
+    "why": "'je …, desto …'.",
+    "opts": [
+     "wie",
+     "desto",
+     "dann",
+     "als"
+    ]
+   },
+   {
+    "q": "Lücke 35",
+    "a": 3,
+    "why": "'es liegt an' → 'woran es liegt'.",
+    "opts": [
+     "womit",
+     "wovon",
+     "wofür",
+     "woran"
+    ]
+   },
+   {
+    "q": "Lücke 36",
+    "a": 2,
+    "why": "'ohne dass' = kimse kalıcı sorumluluk almadan. 'bevor/indem dass' olmaz; 'außer dass' anlamı tutmuyor.",
+    "opts": [
+     "bevor",
+     "indem",
+     "ohne",
+     "außer"
+    ]
+   },
+   {
+    "q": "Lücke 37",
+    "a": 0,
+    "why": "'Verantwortung übernehmen'.",
+    "opts": [
+     "Verantwortung",
+     "Abschied",
+     "Einfluss",
+     "Rücksicht"
+    ]
+   },
+   {
+    "q": "Lücke 38",
+    "a": 1,
+    "why": "'als etwas gelten'.",
+    "opts": [
+     "sehen",
+     "gelten",
+     "nennen",
+     "halten"
+    ]
+   },
+   {
+    "q": "Lücke 39",
+    "a": 2,
+    "why": "Irrealis: 'Ohne …, wäre … nicht möglich'.",
+    "opts": [
+     "habe",
+     "hätte",
+     "wäre",
+     "sein"
+    ]
+   },
+   {
+    "q": "Lücke 40",
+    "a": 3,
+    "why": "Koşul bağlacı; fiil sonda.",
+    "opts": [
+     "Infolge",
+     "Hingegen",
+     "Stattdessen",
+     "Sofern"
+    ]
+   },
+   {
+    "q": "Lücke 41",
+    "a": 0,
+    "why": "'in Kauf nehmen'.",
+    "opts": [
+     "in",
+     "zu",
+     "auf",
+     "nach"
+    ]
+   },
+   {
+    "q": "Lücke 42",
+    "a": 1,
+    "why": "Dativ çoğul relative: 'mit denen'.",
+    "opts": [
+     "welcher",
+     "denen",
+     "derer",
+     "dessen"
+    ]
+   },
+   {
+    "q": "Lücke 43",
+    "a": 2,
+    "why": "'sich … lösen lassen'.",
+    "opts": [
+     "sind",
+     "gehören",
+     "lassen",
+     "haben"
+    ]
+   },
+   {
+    "q": "Lücke 44",
+    "a": 3,
+    "why": "'zwar …, aber'.",
+    "opts": [
+     "nicht",
+     "weder",
+     "kaum",
+     "zwar"
+    ]
+   },
+   {
+    "q": "Lücke 45",
+    "a": 1,
+    "why": "'Angesichts' + Genitiv = … göz önünde.",
+    "opts": [
+     "Zugunsten",
+     "Angesichts",
+     "Anstelle",
+     "Mittels"
+    ]
+   },
+   {
+    "q": "Lücke 46",
+    "a": 0,
+    "why": "'zu etwas beitragen'.",
+    "opts": [
+     "beitragen",
+     "bewirken",
+     "fördern",
+     "ermöglichen"
+    ]
+   }
+  ]
+ }
+}

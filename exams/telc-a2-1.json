@@ -1,0 +1,222 @@
+{
+ "lv1": {
+  "group": "lv",
+  "title": "Lesen Teil 1",
+  "instr": "Sie sind in einem Kaufhaus. Lesen Sie die Aufgaben 1 bis 5 und die Informationstafel.\nIn welchen Stock gehen Sie? Kreuzen Sie an: a, b oder c.",
+  "nr": 1,
+  "cards": [
+   {
+    "k": "4",
+    "h": "4. Stock",
+    "t": "Restaurant · Toiletten · Reisebüro · Fundbüro"
+   },
+   {
+    "k": "3",
+    "h": "3. Stock",
+    "t": "Küche und Haushalt: Töpfe, Pfannen, Geschirr · Lampen · Bettwäsche"
+   },
+   {
+    "k": "2",
+    "h": "2. Stock",
+    "t": "Kinder- und Babykleidung · Spielwaren · Kinderwagen"
+   },
+   {
+    "k": "1",
+    "h": "1. Stock",
+    "t": "Damen- und Herrenmode · Sportkleidung · Koffer und Taschen"
+   },
+   {
+    "k": "EG",
+    "h": "Erdgeschoss",
+    "t": "Information · Geldwechsel · Parfümerie · Zeitungen · Blumen"
+   },
+   {
+    "k": "UG",
+    "h": "Untergeschoss",
+    "t": "Lebensmittel (Obst, Gemüse, Getränke) · Uhren- und Schlüsselservice · Fotoautomat"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sie brauchen eine neue Pfanne.",
+    "a": 0,
+    "why": "Pfannen: Küche, 3. kat.",
+    "opts": [
+     "3. Stock",
+     "1. Stock",
+     "anderer Stock"
+    ]
+   },
+   {
+    "q": "Sie suchen ein Geschenk für ein Baby: eine kleine Jacke.",
+    "a": 1,
+    "why": "Babykleidung 2. katta.",
+    "opts": [
+     "1. Stock",
+     "2. Stock",
+     "anderer Stock"
+    ]
+   },
+   {
+    "q": "Sie möchten Geld wechseln.",
+    "a": 2,
+    "why": "Geldwechsel zemin katta (EG), verilen iki kat değil.",
+    "opts": [
+     "2. Stock",
+     "4. Stock",
+     "anderer Stock"
+    ]
+   },
+   {
+    "q": "Ihre Uhr ist stehen geblieben. Sie brauchen eine neue Batterie.",
+    "a": 2,
+    "why": "Uhren-Service bodrum katta (UG).",
+    "opts": [
+     "Erdgeschoss",
+     "3. Stock",
+     "anderer Stock"
+    ]
+   },
+   {
+    "q": "Sie haben Hunger und möchten etwas Warmes essen.",
+    "a": 0,
+    "why": "Restaurant 4. katta; bodrumda sadece paketli gıda var.",
+    "opts": [
+     "4. Stock",
+     "Untergeschoss",
+     "anderer Stock"
+    ]
+   }
+  ]
+ },
+ "lv2": {
+  "group": "lv",
+  "title": "Lesen Teil 2",
+  "instr": "Lesen Sie den Zeitungstext und die Aufgaben 6 bis 10.\nSind die Aussagen Richtig oder Falsch?",
+  "nr": 6,
+  "text": "Mit dem Rad durch den Park\n\nMurat Demir (48) war zwölf Jahre lang Busfahrer. Heute arbeitet er in einem Büro. Aber das Fahren fehlt ihm. Deshalb hat er eine neue Idee: Er fährt alte Menschen mit einer Fahrrad-Rikscha spazieren. Vorne ist Platz für zwei Personen, hinten sitzt Herr Demir und fährt.\n\nDie Fahrgäste wohnen in einem Seniorenheim. Viele können nicht mehr weit laufen. Bezahlen müssen die Fahrgäste nichts. Herr Demir macht die Arbeit in seiner Freizeit, immer am Dienstag und am Freitag am Nachmittag.\n\nBesonders gern fährt Frau Schulz (86) mit. „Am schönsten ist der Weg am Fluss. Das Wasser möchte ich immer wieder sehen“, sagt sie. Auch im Winter gibt es Fahrten. Dann bekommen die Gäste warme Decken.\n\nHerr Demir sucht noch Helfer. Wer gern Rad fährt, kann sich beim Seniorenheim melden.",
+  "questions": [
+   {
+    "q": "Herr Demir hat früher als Busfahrer gearbeitet.",
+    "a": 0,
+    "why": "Önce 12 yıl otobüs şoförlüğü yapmış.",
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ]
+   },
+   {
+    "q": "Die Fahrt mit der Fahrrad-Rikscha kostet für die alten Menschen wenig Geld.",
+    "a": 1,
+    "why": "'Bezahlen müssen die Fahrgäste nichts' — tamamen ücretsiz.",
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ]
+   },
+   {
+    "q": "Herr Demir fährt jeden Tag.",
+    "a": 1,
+    "why": "Sadece salı ve cuma öğleden sonra.",
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ]
+   },
+   {
+    "q": "Frau Schulz sieht bei den Fahrten gern den Fluss.",
+    "a": 0,
+    "why": "En çok nehir kıyısındaki yolu seviyor.",
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ]
+   },
+   {
+    "q": "Im Winter macht Herr Demir keine Fahrten.",
+    "a": 1,
+    "why": "Kışın da gidiyor, yolcular battaniye alıyor.",
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ]
+   }
+  ]
+ },
+ "lv3": {
+  "group": "lv",
+  "title": "Lesen Teil 3",
+  "instr": "Lesen Sie die Anzeigen a bis h und die Aufgaben 11 bis 15.\nWelche Anzeige passt zu welcher Situation? Für eine Aufgabe gibt es keine Lösung. Markieren Sie diese mit x.",
+  "nr": 11,
+  "x": true,
+  "cards": [
+   {
+    "k": "a",
+    "h": "Zeit für Ihren Hund",
+    "t": "Sie sind mittags nicht zu Hause?\nRentnerin geht mit Ihrem Hund spazieren,\nMontag bis Freitag."
+   },
+   {
+    "k": "b",
+    "h": "Holzwerkstatt Peters",
+    "t": "Alte Möbel kaputt?\nWir reparieren Stühle und Tische."
+   },
+   {
+    "k": "c",
+    "h": "Auto-Verleih Nord",
+    "t": "Transporter schon ab 49 Euro pro Tag.\nFührerschein Klasse B genügt."
+   },
+   {
+    "k": "d",
+    "h": "Nachhilfe",
+    "t": "Studentin hilft Schülern der Klassen 5 bis 10\nin Mathematik und Englisch."
+   },
+   {
+    "k": "e",
+    "h": "Sportverein Blau-Weiß",
+    "t": "Schwimmkurse für Kinder ab 5 Jahren,\nmittwochs 15 Uhr."
+   },
+   {
+    "k": "f",
+    "h": "Hundeschule",
+    "t": "Ihr Hund hört nicht?\nKurse am Samstag auf unserem Platz."
+   },
+   {
+    "k": "g",
+    "h": "Privat zu verkaufen",
+    "t": "Wir ziehen ins Ausland!\nSofa, 2 Jahre alt, für nur 40 Euro.\nBitte selbst abholen."
+   },
+   {
+    "k": "h",
+    "h": "Möbelhaus König",
+    "t": "Neue Sofas und Betten in Top-Qualität.\nSofas ab 900 Euro."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ihr Sohn ist 14 Jahre alt und hat Probleme in Mathematik.",
+    "a": 3,
+    "why": "d: 5–10. sınıf öğrencilerine matematik desteği; 14 yaşındaki oğul (8.–9. sınıf) buna uyuyor."
+   },
+   {
+    "q": "Sie möchten ein gebrauchtes Sofa kaufen. Es soll nicht viel kosten.",
+    "a": 6,
+    "why": "g: 40 Euroluk ikinci el kanepe. h'deki kanepeler yeni ve pahalı."
+   },
+   {
+    "q": "Sie arbeiten am Vormittag und suchen für Ihren Hund jemanden, der mittags mit ihm spazieren geht.",
+    "a": 0,
+    "why": "a: emekli hanım öğlenleri köpek gezdiriyor. f ise cumartesi eğitim kursu."
+   },
+   {
+    "q": "Sie möchten am Wochenende schwimmen lernen.",
+    "a": 8,
+    "why": "Yüzme kursu ilanı e sadece çocuklar ve hafta içi; uygun ilan yok."
+   },
+   {
+    "q": "Sie ziehen um und brauchen für einen Tag ein großes Auto.",
+    "a": 2,
+    "why": "c: günlük minibüs kiralama."
+   }
+  ]
+ }
+}

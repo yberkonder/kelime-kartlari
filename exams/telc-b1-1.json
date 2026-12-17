@@ -40,7 +40,11 @@
     "a": 7,
     "why": "Eski telefonlar çevreye yarar sağlıyor."
    }
-  ]
+  ],
+  "showOptions": true,
+  "group": "lv",
+  "nr": 1,
+  "instr": "Lesen Sie zuerst die zehn Überschriften (a–j). Lesen Sie dann die fünf Texte (1–5) und entscheiden Sie, welche Überschrift am besten passt. Jede Überschrift kann nur einmal benutzt werden."
  },
  "lv2": {
   "title": "Leseverstehen Teil 2",
@@ -97,27 +101,14 @@
     ],
     "why": "Öğleden önce vakti olan insanlar arıyor."
    }
-  ]
+  ],
+  "group": "lv",
+  "nr": 6,
+  "instr": "Lesen Sie den Text und die Aufgaben 6–10. Welche Lösung (a, b oder c) ist jeweils richtig?"
  },
  "lv3": {
   "title": "Leseverstehen Teil 3",
   "info": "Her durum için uygun ilanı seç. Her ilan bir kez kullanılır. Uygun ilan yoksa \"x\".",
-  "text": "a) Fahrschule Blitz: Theorie- und Fahrstunden am Abend und am Samstag.\nb) Tierpension Waldhof: Wir betreuen Ihren Hund oder Ihre Katze, während Sie verreisen.\nc) Suche Nachmieter für 1-Zimmer-Wohnung, möbliert, 5 Minuten zur Universität, ab 1. März.\nd) Volkshochschule: „Kochen für Anfänger“, donnerstags 18–21 Uhr.\ne) Malermeister Öz streicht Wohnungen und Treppenhäuser. Kostenloses Angebot.\nf) Café Linde sucht Aushilfe für Samstag und Sonntag, auch ohne Erfahrung.\ng) Umzugshilfe: Zwei Studenten mit Transporter tragen Ihre Möbel. 25 Euro pro Stunde.\nh) Lauftreff im Stadtpark: jeden Sonntag um 9 Uhr, alle Niveaus, kostenlos.\ni) Computerklinik: Wir retten Ihre Daten und reparieren Laptops, oft am selben Tag.\nj) Tausche Spanisch gegen Deutsch: Studentin aus Peru sucht Gesprächspartner.\nk) Ferienhaus an der Ostsee, 6 Betten, großer Garten, Hunde erlaubt.\nl) Secondhandladen „Zweite Runde“: Kinderkleidung und Spielzeug kaufen und verkaufen.",
-  "options": [
-   "a) Fahrschule Blitz",
-   "b) Tierpension Waldhof",
-   "c) Suche Nachmieter für 1-Zimmer-Wo",
-   "d) Volkshochschule",
-   "e) Malermeister Öz streicht Wohnung",
-   "f) Café Linde sucht Aushilfe für Sa",
-   "g) Umzugshilfe",
-   "h) Lauftreff im Stadtpark",
-   "i) Computerklinik",
-   "j) Tausche Spanisch gegen Deutsch",
-   "k) Ferienhaus an der Ostsee, 6 Bett",
-   "l) Secondhandladen „Zweite Runde“",
-   "x) Uygun ilan yok"
-  ],
   "questions": [
    {
     "q": "Sie fliegen zwei Wochen in den Urlaub und können Ihre Katze nicht mitnehmen.",
@@ -169,7 +160,61 @@
     "a": 12,
     "why": "Çamaşır makinesi tamiri ilanı yok."
    }
-  ]
+  ],
+  "cards": [
+   {
+    "k": "a",
+    "t": "Fahrschule Blitz: Theorie- und Fahrstunden am Abend und am Samstag."
+   },
+   {
+    "k": "b",
+    "t": "Tierpension Waldhof: Wir betreuen Ihren Hund oder Ihre Katze, während Sie verreisen."
+   },
+   {
+    "k": "c",
+    "t": "Suche Nachmieter für 1-Zimmer-Wohnung, möbliert, 5 Minuten zur Universität, ab 1. März."
+   },
+   {
+    "k": "d",
+    "t": "Volkshochschule: „Kochen für Anfänger“, donnerstags 18–21 Uhr."
+   },
+   {
+    "k": "e",
+    "t": "Malermeister Öz streicht Wohnungen und Treppenhäuser. Kostenloses Angebot."
+   },
+   {
+    "k": "f",
+    "t": "Café Linde sucht Aushilfe für Samstag und Sonntag, auch ohne Erfahrung."
+   },
+   {
+    "k": "g",
+    "t": "Umzugshilfe: Zwei Studenten mit Transporter tragen Ihre Möbel. 25 Euro pro Stunde."
+   },
+   {
+    "k": "h",
+    "t": "Lauftreff im Stadtpark: jeden Sonntag um 9 Uhr, alle Niveaus, kostenlos."
+   },
+   {
+    "k": "i",
+    "t": "Computerklinik: Wir retten Ihre Daten und reparieren Laptops, oft am selben Tag."
+   },
+   {
+    "k": "j",
+    "t": "Tausche Spanisch gegen Deutsch: Studentin aus Peru sucht Gesprächspartner."
+   },
+   {
+    "k": "k",
+    "t": "Ferienhaus an der Ostsee, 6 Betten, großer Garten, Hunde erlaubt."
+   },
+   {
+    "k": "l",
+    "t": "Secondhandladen „Zweite Runde“: Kinderkleidung und Spielzeug kaufen und verkaufen."
+   }
+  ],
+  "x": true,
+  "group": "lv",
+  "nr": 11,
+  "instr": "Lesen Sie die Situationen 11–20 und die Anzeigen a–l. Finden Sie für jede Situation die passende Anzeige. Sie können jede Anzeige nur einmal benutzen. Wenn Sie zu einer Situation keine Anzeige finden, markieren Sie ein x."
  },
  "sb1": {
   "title": "Sprachbausteine Teil 1",
@@ -276,7 +321,10 @@
     ],
     "why": "sich darauf freuen, … zu + Infinitiv; ayrılabilen fiilde zu ortaya girer."
    }
-  ]
+  ],
+  "group": "sb",
+  "nr": 21,
+  "instr": "Lesen Sie den Brief und entscheiden Sie, welches Wort (a, b oder c) in die jeweilige Lücke passt."
  },
  "sb2": {
   "title": "Sprachbausteine Teil 2",
@@ -350,7 +398,11 @@
     "a": 6,
     "why": "noch = üstüne."
    }
-  ]
+  ],
+  "showOptions": true,
+  "group": "sb",
+  "nr": 31,
+  "instr": "Lesen Sie den Text und entscheiden Sie, welches Wort aus dem Kasten (a–o) in die Lücken 31–40 passt. Sie können jedes Wort im Kasten nur einmal verwenden. Nicht alle Wörter passen in den Text."
  },
  "hv1": {
   "title": "Hörverstehen Teil 1",

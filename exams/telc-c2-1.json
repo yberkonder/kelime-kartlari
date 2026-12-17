@@ -1,0 +1,240 @@
+{
+ "lv1": {
+  "group": "lv",
+  "title": "Leseverstehen Teil 1",
+  "instr": "Lesen Sie den folgenden Text. Welche der Sätze a–g gehören in die Lücken 1–5? Es gibt jeweils nur eine richtige Lösung. Zwei Sätze können nicht zugeordnet werden.",
+  "nr": 1,
+  "text": "Vom Verschwinden der Ränder\n\nWer in alten Büchern blättert, die durch mehrere Hände gegangen sind, stößt auf Unterstreichungen, Ausrufezeichen und mitunter wütende Bemerkungen am Seitenrand. Solche Spuren galten Bibliothekaren lange als Beschädigung. (1) ____ Plötzlich interessiert weniger, was ein Autor geschrieben hat, als vielmehr, was seine Leser daraus gemacht haben.\n\nGanze Forschungsvorhaben widmen sich seither der Frage, wer was angestrichen hat, mit welchem Stift und vermutlich in welchem Lebensalter. Ein zerlesenes Kochbuch oder ein Lehrbuch voller Fragezeichen erzählt dabei oft mehr als eine tadellos erhaltene Erstausgabe, die niemand je aufgeschlagen hat.\n\nDie Randnotiz ist eine eigentümliche Textsorte. Sie wendet sich an niemanden und rechnet doch mit einem Gegenüber. (2) ____ Gerade diese Unbefangenheit macht sie für die Forschung wertvoll: Was in Rezensionen diplomatisch verpackt wird, steht hier unverblümt.\n\nMit dem Lesen am Bildschirm scheint diese Praxis an ein Ende zu kommen. Zwar erlauben die meisten Programme das Markieren und Kommentieren. (3) ____ Sie liegen auf fremden Servern, sind an ein Gerät oder ein Konto gebunden und überdauern selten den nächsten Systemwechsel.\n\nEin Buch kann man dagegen nach Jahrzehnten aus dem Regal ziehen und begegnet darin einem früheren Ich, dessen Empörung oder Begeisterung einem inzwischen fremd vorkommt. Dass eine Datei dies in vergleichbarer Weise leisten wird, darf man bezweifeln.\n\nFreilich wäre es verfehlt, daraus eine Klage über den Untergang der Lesekultur abzuleiten. (4) ____ Wer heute in einer gemeinsam bearbeiteten Datei einen Einwand hinterlässt, erhält womöglich binnen Minuten eine Erwiderung. Der Monolog am Rand ist zum Gespräch geworden.\n\nVerloren geht dabei allerdings etwas, das sich schwer benennen lässt. Die alte Notiz durfte vorläufig, ungerecht und auch töricht sein, weil kaum jemand sie je zu Gesicht bekam. (5) ____ Man formuliert abgewogener, vielleicht klüger, aber eben nicht mehr für sich allein.",
+  "options": [
+   "Der Schreibende tadelt, stimmt zu oder höhnt, als säße der Verfasser mit am Tisch, ohne je eine Antwort befürchten zu müssen.",
+   "Inzwischen hat sich der Blick gewandelt.",
+   "Wo dagegen andere mitlesen, stellt sich unweigerlich die Rücksicht auf die Wirkung ein.",
+   "Nur gehören die so entstandenen Anmerkungen dem Leser in einem eingeschränkten Sinn.",
+   "Folgerichtig haben etliche Bibliotheken begonnen, sämtliche Randnotizen sorgfältig auszuradieren.",
+   "Annotiert wird keineswegs weniger als früher, nur anders.",
+   "Dass digitale Texte grundsätzlich oberflächlicher gelesen werden, ist damit endgültig bewiesen."
+  ],
+  "showOptions": true,
+  "questions": [
+   {
+    "q": "Lücke 1",
+    "a": 1,
+    "why": "'galten lange als Beschädigung' → 'bakış artık değişti'; ardından 'Plötzlich interessiert…'."
+   },
+   {
+    "q": "Lücke 2",
+    "a": 0,
+    "why": "'rechnet doch mit einem Gegenüber' → a: yazar masadaymış gibi eleştiriyor ama cevap korkusu yok; 'diese Unbefangenheit' buna gönderme."
+   },
+   {
+    "q": "Lücke 3",
+    "a": 3,
+    "why": "'Zwar … Nur …' karşıtlığı; sonraki 'Sie liegen auf fremden Servern' = Anmerkungen."
+   },
+   {
+    "q": "Lücke 4",
+    "a": 5,
+    "why": "Ağıt yakmak yanlış olur, çünkü not almak azalmadı, biçim değiştirdi; ortak dosya örneği geliyor."
+   },
+   {
+    "q": "Lücke 5",
+    "a": 2,
+    "why": "'kaum jemand sie je zu Gesicht bekam' ile 'Wo dagegen andere mitlesen' karşıtlığı."
+   }
+  ]
+ },
+ "lv2": {
+  "group": "lv",
+  "title": "Leseverstehen Teil 2",
+  "instr": "Lesen Sie den folgenden Text und lösen Sie die Aufgaben 6–15. Markieren Sie jeweils die richtige Antwort (a, b oder c).",
+  "nr": 6,
+  "text": "Die Vermessung des Ungefähren\n\nEs gehört zu den Gepflogenheiten öffentlicher Debatten, nach Zahlen zu rufen, sobald eine Frage strittig wird. Wie gut ist eine Schule, wie leistungsfähig ein Krankenhaus, wie lebenswert eine Stadt? Die Antwort soll bitte messbar ausfallen, denn die Zahl verspricht, was das Argument allein nicht leisten kann: ein Ende des Streits. Wer eine Rangliste vorlegt, muss scheinbar nichts mehr begründen. Gegen diesen Reflex zu polemisieren, ist wohlfeil und in gebildeten Kreisen beinahe ebenso verbreitet wie der Reflex selbst. Schwieriger ist es, zu sagen, was an ihm berechtigt ist und wo er in die Irre führt.\n\nBerechtigt ist zunächst das Misstrauen, aus dem er entspringt. Bevor Leistungen verglichen wurden, urteilte man ja nicht etwa weiser, sondern meist nach Ruf, Herkunft und Gewohnheit. Das angesehene Gymnasium war angesehen, weil es angesehen war. Gegen solche sich selbst bestätigenden Urteile war die Erhebung von Daten ein demokratisches Werkzeug: Sie erlaubte es Außenstehenden, Behauptungen zu prüfen, die zuvor nur Eingeweihte hatten aufstellen dürfen. Wer das heute vergisst und die gute alte Zeit des fachlichen Ermessens beschwört, verklärt einen Zustand, in dem Ermessen oft Willkür hieß.\n\nHinzu kommt, dass Zahlen dort helfen, wo die eigene Anschauung versagt. Kein Arzt überblickt aus der Erinnerung, wie es allen Patienten ergangen ist, die er in zehn Jahren behandelt hat; die gelungenen Fälle bleiben ihm, die stillschweigend abgewanderten nicht. Erst die Zählung zeigt, dass ein bewährtes Verfahren womöglich weniger bewirkt als angenommen. Erfahrung ist unentbehrlich, aber sie ist ein schlechter Buchhalter.\n\nDie Schwierigkeit beginnt dort, wo die Messung nicht mehr beschreibt, sondern belohnt. Ein Krankenhaus, dessen Sterberate veröffentlicht wird, kann seine Behandlung verbessern. Es kann aber auch, und das ist billiger, besonders gefährdete Patienten an andere Häuser verweisen. Die Zahl wird dann besser, die Versorgung schlechter. Dazu bedarf es keiner Schurken. Es genügt, dass Menschen, deren Stellen und Budgets an einer Kennziffer hängen, in zweifelhaften Fällen die für die Kennziffer günstigere Entscheidung treffen. Der britische Ökonom Charles Goodhart hat diesen Zusammenhang für die Geldpolitik beschrieben; in verkürzter Form lautet seine Einsicht, dass ein Maß aufhört, ein gutes Maß zu sein, sobald es zum Ziel wird.\n\nWeniger beachtet wird eine zweite, leisere Wirkung. Kennzahlen verändern nicht nur das Verhalten, sondern auch die Wahrnehmung dessen, was überhaupt zählt. Eine Universität, die nach Drittmitteln und Veröffentlichungen beurteilt wird, muss die Lehre nicht ausdrücklich geringschätzen. Es reicht, dass über sie nichts Vergleichbares zu berichten ist. Was nicht in der Tabelle steht, verschwindet allmählich aus den Sitzungen, den Berufungsgesprächen und schließlich aus dem Ehrgeiz der Beteiligten. Niemand hat dies beschlossen, und eben deshalb lässt es sich so schwer rückgängig machen.\n\nMan unterschätze auch nicht, wie bereitwillig die Vermessenen selbst mitspielen. Wer oben in einer Liste steht, lässt das auf seine Briefbögen drucken, auch wenn er ihr Zustandekommen am Vortag noch belächelt hat. Wer unten steht, bestreitet die Methode und arbeitet gleichwohl daran, im nächsten Jahr besser abzuschneiden. So gewinnt die Rangfolge eine Wirklichkeit, die von der Zustimmung zu ihr ganz unabhängig ist.\n\nNun liegt die Antwort nahe, man müsse eben mehr und Besseres messen. Fehlt die Lehre, so erhebe man die Zufriedenheit der Studierenden; wird die Zufriedenheit durch milde Noten erkauft, so erfasse man auch die Noten. Dieser Weg hat eine innere Logik, aber kein Ende. Jede zusätzliche Kennziffer soll eine Lücke schließen, die die vorige gerissen hat, und eröffnet neue Möglichkeiten, ihr formal zu genügen. Zugleich wächst der Aufwand: Ärztinnen dokumentieren, statt zu untersuchen, Lehrer füllen Raster aus, statt Aufsätze zu lesen. Irgendwann misst die Organisation vor allem, wie gut sie sich messen lässt.\n\nDer entgegengesetzte Ausweg, das Messen ganz aufzugeben, ist freilich keiner. Er würde nicht das Urteil befreien, sondern lediglich jene, die sich ihm ungern stellen. Sinnvoller scheint mir, den Status der Zahl zu ändern. Als Anlass für eine Frage ist sie vorzüglich: Warum fallen an dieser Schule so viele Schüler durch? Als Ersatz für die Antwort taugt sie nichts, denn die hohe Quote kann von schlechtem Unterricht zeugen oder davon, dass die Schule Kinder aufnimmt, die andere abweisen. Um das zu unterscheiden, muss jemand hingehen, zuhören und am Ende ein Urteil fällen, für das er mit seinem Namen einsteht.\n\nGerade davor schrecken Institutionen zurück. Ein Urteil kann angefochten werden, und wer urteilt, macht sich angreifbar. Die Rangliste dagegen hat keinen Autor. Ihre Attraktivität verdankt sie womöglich weniger ihrer Genauigkeit als dem Umstand, dass sie Verantwortung auf ein Verfahren abwälzt, das niemand zur Rede stellen kann. Wer den Zahlen ihren Platz zuweisen will, wird deshalb nicht bei der Statistik ansetzen dürfen. Er müsste eine Kultur fördern, in der ein begründetes, aber fehlbares Urteil mehr gilt als eine unangreifbare Ziffer. Ob eine nervöse Öffentlichkeit dazu die Geduld aufbringt, ist allerdings eine Frage, die ich lieber nicht in Prozent beantworten möchte.",
+  "questions": [
+   {
+    "q": "Nach Ansicht des Verfassers ist der Ruf nach Zahlen in Debatten attraktiv, weil Zahlen …",
+    "a": 1,
+    "why": "'was das Argument allein nicht leisten kann: ein Ende des Streits'.",
+    "opts": [
+     "die Argumente der Beteiligten verständlicher machen.",
+     "den Eindruck erwecken, eine Auseinandersetzung abschließen zu können.",
+     "von gebildeten Kreisen besonders geschätzt werden."
+    ]
+   },
+   {
+    "q": "Die verbreitete Kritik am Zahlenglauben hält der Autor für …",
+    "a": 2,
+    "why": "'wohlfeil' = ucuz/kolay; zor olan haklı yanını ayırt etmek.",
+    "opts": [
+     "unberechtigt, weil sie nur selten geäußert wird.",
+     "mutig, aber folgenlos.",
+     "leicht zu haben und allein wenig erhellend."
+    ]
+   },
+   {
+    "q": "Die Erhebung von Daten war nach dem Text ein demokratisches Werkzeug, weil sie …",
+    "a": 0,
+    "why": "Dışarıdakiler iddiaları denetleyebildi.",
+    "opts": [
+     "auch Nichtfachleuten die Überprüfung von Behauptungen ermöglichte.",
+     "das fachliche Ermessen der Eingeweihten stärkte.",
+     "den Ruf angesehener Schulen bestätigte."
+    ]
+   },
+   {
+    "q": "Das Beispiel des Krankenhauses soll zeigen, dass …",
+    "a": 1,
+    "why": "Kötü niyet gerekmeden, ödüllendirilen ölçü davranışı saptırıyor.",
+    "opts": [
+     "veröffentlichte Sterberaten meist gefälscht werden.",
+     "Anreize zu Fehlentscheidungen führen können, ohne dass böse Absicht nötig wäre.",
+     "gefährdete Patienten in spezialisierten Häusern besser versorgt werden."
+    ]
+   },
+   {
+    "q": "Die „zweite, leisere Wirkung“ von Kennzahlen besteht darin, dass …",
+    "a": 2,
+    "why": "Tabloda olmayan şey yavaş yavaş gündemden düşüyor.",
+    "opts": [
+     "die Lehre von den Universitäten offen abgewertet wird.",
+     "Berufungsgespräche nicht mehr stattfinden.",
+     "Nichterfasstes allmählich an Bedeutung verliert."
+    ]
+   },
+   {
+    "q": "Dass sich diese Wirkung schwer rückgängig machen lässt, erklärt der Autor damit, dass …",
+    "a": 0,
+    "why": "'Niemand hat dies beschlossen, und eben deshalb …'.",
+    "opts": [
+     "ihr keine bewusste Entscheidung zugrunde liegt.",
+     "sie gesetzlich festgeschrieben ist.",
+     "die Beteiligten sie ausdrücklich befürworten."
+    ]
+   },
+   {
+    "q": "Den Versuch, Mängel durch zusätzliche Kennzahlen zu beheben, beurteilt der Autor als …",
+    "a": 1,
+    "why": "'innere Logik, aber kein Ende'.",
+    "opts": [
+     "in sich widersprüchlich und daher von vornherein unsinnig.",
+     "zwar folgerichtig, aber ohne absehbaren Abschluss.",
+     "aufwendig, aber letztlich erfolgreich."
+    ]
+   },
+   {
+    "q": "Auf das Messen vollständig zu verzichten, würde nach Meinung des Autors vor allem …",
+    "a": 2,
+    "why": "'lediglich jene [befreien], die sich ihm ungern stellen'.",
+    "opts": [
+     "das fachliche Urteil von Zwängen befreien.",
+     "den Dokumentationsaufwand kaum verringern.",
+     "denen nützen, die einer Beurteilung lieber entgehen."
+    ]
+   },
+   {
+    "q": "Eine hohe Durchfallquote ist für den Autor …",
+    "a": 0,
+    "why": "Soru sormak için iyi bir vesile, cevabın yerini tutmaz.",
+    "opts": [
+     "ein Grund nachzuforschen, aber noch kein Befund über die Qualität.",
+     "ein verlässlicher Hinweis auf schlechten Unterricht.",
+     "ohne jeden Aussagewert."
+    ]
+   },
+   {
+    "q": "Die Beliebtheit von Ranglisten beruht nach Vermutung des Autors vor allem darauf, dass sie …",
+    "a": 1,
+    "why": "Sorumluluğu kimsenin hesap soramayacağı bir yönteme yüklüyor.",
+    "opts": [
+     "genauer sind als persönliche Urteile.",
+     "es erlauben, sich der persönlichen Verantwortung zu entziehen.",
+     "von namentlich bekannten Fachleuten erstellt werden."
+    ]
+   }
+  ]
+ },
+ "lv3": {
+  "group": "lv",
+  "title": "Leseverstehen Teil 3",
+  "instr": "Lesen Sie die fünf Texte a–e zum Thema „Nächtliche Beleuchtung“. In welchem Text finden Sie die Aussagen 16–25? Jeder Text kann mehrmals gewählt werden.",
+  "nr": 16,
+  "cards": [
+   {
+    "k": "a",
+    "h": "Die Astronomin",
+    "t": "Meine Studierenden kennen die Milchstraße zum großen Teil nur von Fotografien. Für die Forschung weichen wir eben auf abgelegene Standorte aus, das ist lästig, aber machbar. Schwerer wiegt für mich, dass eine Erfahrung, die Menschen aller Zeiten geteilt haben, beiläufig abhandengekommen ist. Niemand hat den Sternenhimmel abschaffen wollen. Er ist als Nebenfolge von Millionen für sich genommen vernünftiger Lampen verschwunden. Gerade darum halte ich Appelle an Einzelne für wenig aussichtsreich und verbindliche Grenzwerte für unumgänglich."
+   },
+   {
+    "k": "b",
+    "h": "Der Stadtkämmerer",
+    "t": "Als wir vorschlugen, die Straßenlaternen nach Mitternacht zu dimmen, ging es uns offen gestanden um die Stromrechnung. Dass wir nun als Vorkämpfer des Insektenschutzes gefeiert werden, nehme ich gern hin, verdient haben wir es nicht. Überrascht hat mich der Widerstand. Die Unfall- und Einbruchszahlen haben sich im ersten Jahr nicht nennenswert verändert, dennoch beschweren sich Anwohner, sie fühlten sich unsicher. Mit Statistik ist dem nicht beizukommen. Wir installieren jetzt an einigen Wegen Sensoren, die das Licht hochfahren, sobald jemand kommt."
+   },
+   {
+    "k": "c",
+    "h": "Die Biologin",
+    "t": "Für nachtaktive Insekten ist eine helle Lampe eine Falle: Sie umkreisen sie bis zur Erschöpfung. Weniger bekannt ist, dass auch Pflanzen betroffen sind, weil Bestäuber ausbleiben. Ich warne allerdings davor, die neuen Leuchtdioden pauschal als Lösung zu feiern. Sie verbrauchen zwar wenig Strom, aber eben deshalb wird nun vieles angestrahlt, was früher dunkel blieb, vom Garagentor bis zum Zierstrauch. Was an Energie je Lampe gespart wird, geht durch die schiere Menge wieder verloren. Entscheidend sind Farbe, Richtung und Dauer des Lichts."
+   },
+   {
+    "k": "d",
+    "h": "Der Lichtplaner",
+    "t": "Die Debatte wird mir zu sehr als Entweder-oder geführt. Dunkelheit ist kein Wert an sich, ebenso wenig Helligkeit. Ein Platz, auf dem man Gesichter erkennt, lädt zum Verweilen ein; ein gleißend ausgeleuchteter vertreibt die Menschen. Die meisten Anlagen, die ich überprüfe, sind nicht zu schwach, sondern schlecht ausgerichtet und schicken einen guten Teil ihres Lichts in den Himmel oder in Schlafzimmer. Mit Abschirmungen und wärmeren Farben ließe sich viel erreichen, ohne dass irgendjemand auf etwas verzichten müsste."
+   },
+   {
+    "k": "e",
+    "h": "Die Nachtschwester",
+    "t": "Wer um drei Uhr früh zu Fuß zum Dienst geht, sieht die Sache anders als jemand, der tagsüber darüber befindet. Ich habe nichts gegen Sterne. Aber auf meinem Weg durch den Park möchte ich sehen, wer mir entgegenkommt. Ob die Kriminalität dort statistisch gestiegen ist, interessiert mich in dem Moment wenig. Was mich ärgert, ist, dass man uns erst informiert hat, als die Lampen schon aus waren. Hätte man gefragt, wann und wo Menschen unterwegs sind, ließe sich vermutlich eine Regelung finden, mit der alle leben können."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Eine Maßnahme hat einen Nutzen, der ursprünglich gar nicht beabsichtigt war.",
+    "a": 1,
+    "why": "(b): amaç elektrik faturasıydı, böcek koruması yan fayda."
+   },
+   {
+    "q": "Sparsamere Technik kann dazu führen, dass insgesamt mehr beleuchtet wird.",
+    "a": 2,
+    "why": "(c): LED az tüketince her şey aydınlatılıyor."
+   },
+   {
+    "q": "Ohne verbindliche Vorschriften wird sich das Problem kaum lösen lassen.",
+    "a": 0,
+    "why": "(a): 'verbindliche Grenzwerte für unumgänglich'."
+   },
+   {
+    "q": "Die Betroffenen hätten rechtzeitig in die Planung einbezogen werden sollen.",
+    "a": 4,
+    "why": "(e): lambalar söndükten sonra bilgilendirildiler."
+   },
+   {
+    "q": "Verbesserungen wären möglich, ohne dass jemand Einbußen hinnehmen müsste.",
+    "a": 3,
+    "why": "(d): 'ohne dass irgendjemand auf etwas verzichten müsste'."
+   },
+   {
+    "q": "Auf ein Unsicherheitsgefühl wird mit einer technischen Lösung reagiert.",
+    "a": 1,
+    "why": "(b): güvensizlik şikâyetine karşı sensör takılıyor."
+   },
+   {
+    "q": "Ein Verlust ist eingetreten, ohne dass ihn jemand gewollt hätte.",
+    "a": 0,
+    "why": "(a): kimse yıldızlı göğü yok etmek istemedi."
+   },
+   {
+    "q": "Die meisten Mängel liegen nicht an der Stärke, sondern an der Ausrichtung des Lichts.",
+    "a": 3,
+    "why": "(d): 'nicht zu schwach, sondern schlecht ausgerichtet'."
+   },
+   {
+    "q": "Die Folgen künstlichen Lichts reichen über die unmittelbar angelockten Tiere hinaus.",
+    "a": 2,
+    "why": "(c): tozlaştırıcı eksikliğinden bitkiler de etkileniyor."
+   },
+   {
+    "q": "Wer selbst nachts unterwegs ist, beurteilt die Frage anders als diejenigen, die über sie entscheiden.",
+    "a": 4,
+    "why": "(e): gündüz karar veren ile gece yürüyen farklı bakıyor."
+   }
+  ]
+ }
+}
