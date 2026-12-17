@@ -45,7 +45,8 @@ h3{font-size:15px;margin:20px 0 4px;color:var(--gray);font-weight:600}
 .legend{display:flex;gap:14px;font-size:13px;margin:4px 0}
 .soon{font-size:13px;color:var(--gray);border:1px solid var(--line);border-radius:999px;padding:2px 10px}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:8px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:8px;position:sticky;top:0;z-index:10;background:var(--bg);margin:calc(-16px - env(safe-area-inset-top)) 0 4px;padding:calc(16px + env(safe-area-inset-top)) 0 8px}
+section,.lesson .lh{scroll-margin-top:calc(80px + env(safe-area-inset-top))!important}
 .ov{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}
 .ov div{background:var(--well);border-radius:16px;padding:14px;text-align:center}.ov b{display:block;font-size:30px}.ov b.n{color:var(--new)}.ov b.l{color:var(--lrn)}.ov b.r{color:var(--rev)}
 .ov span{font-size:13px;color:var(--gray)}

@@ -568,7 +568,7 @@ app.addEventListener('click',async e=>{
   if(ds.filter!=null){v={name:'browse',deck:v.deck,filter:+ds.filter,q:''};window.scrollTo(0,0);browse();return}
   if(ds.bfilter!=null){v.filter=ds.bfilter==='all'?null:+ds.bfilter;browse();return}
   if(ds.studyf!=null){const f=+ds.studyf,queue=deckCards(v.deck).filter(c=>lastRating(prog(c.id))===f);if(!queue.length){toast('Bu grupta kart yok.');return}undo=null;v={name:'study',deck:v.deck,studyFilter:f,queue:mixUp(queue),qi:0,cur:null};window.scrollTo(0,0);study();return}
-  if(ds.go){const keep={deck:v.deck,q:v.q,lesson:v.lesson};v={name:ds.go,...(['overview','study','browse','opts','login','lesson'].includes(ds.go)?keep:{})};if(ds.go==='study'){v.cards=null;v.cur=null;shown=0;undo=null}render()}
+  if(ds.go){window.scrollTo(0,0);const keep={deck:v.deck,q:v.q,lesson:v.lesson};v={name:ds.go,...(['overview','study','browse','opts','login','lesson'].includes(ds.go)?keep:{})};if(ds.go==='study'){v.cards=null;v.cur=null;shown=0;undo=null}render()}
   else if(ds.open){v={name:'overview',deck:ds.open};render()}
   else if(ds.add){v={name:'edit',deck:v.deck};render()}
   else if(ds.edit){v={name:'edit',deck:v.deck,card:ds.edit};render()}
@@ -675,6 +675,15 @@ app.addEventListener('pointerup',e=>{
   }else{swReset(s);sw=null}
 });
 app.addEventListener('pointercancel',e=>{if(!sw||e.pointerId!==sw.id)return;swReset(sw);sw=null;});
+
+// Sol kenardan sağa çekince geri (ana ekrana eklenen uygulamada iOS bunu kendisi yapmıyor).
+let edge=null;
+app.addEventListener('touchstart',e=>{const t=e.touches[0];edge=e.touches.length===1&&t.clientX<32&&!e.target.closest('.card.swipeable,input,textarea')?{x:t.clientX,y:t.clientY}:null},{passive:true});
+app.addEventListener('touchend',e=>{
+  if(!edge)return;const t=e.changedTouches[0],dx=t.clientX-edge.x,dy=t.clientY-edge.y;edge=null;
+  const b=app.querySelector('.bar button');
+  if(dx>70&&Math.abs(dy)<dx/2&&b?.textContent.startsWith('‹'))b.click();
+},{passive:true});
 
 // --- Seçince çeviri: kelimeye basılı tut ya da cümle seç, altta çevirisi çıkar.
 // Önce A1 sözlüğüne bakar (anında), yoksa MyMemory çeviri servisine sorar; sonuçlar cihazda saklanır.
