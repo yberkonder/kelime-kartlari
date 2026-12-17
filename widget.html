@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kelime Kartları widget kurulumu</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111214);--well:light-dark(#f3f4f6,#1c1e22);--ink:light-dark(#121316,#f2f3f5);--gray:light-dark(#5d626b,#a3a8b2);--ok:light-dark(#1e7b4f,#6fd9a3)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 -apple-system,system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:30px;line-height:1.1;margin:0 0 8px}h2{font-size:20px;margin:28px 0 8px}
+ol{padding-left:22px}li{margin:8px 0}b{font-weight:700}
+button{font:inherit;font-weight:700;width:100%;min-height:56px;border-radius:14px;border:0;background:var(--ink);color:var(--bg);margin:12px 0}
+button.done{background:var(--ok)}
+pre{background:var(--well);border-radius:12px;padding:12px;max-height:160px;overflow:auto;font-size:12px;white-space:pre-wrap;word-break:break-word}
+.muted{color:var(--gray);font-size:15px}
+</style>
+</head>
+<body><main>
+<h1>Widget kurulumu</h1>
+<p class="muted">iPhone'da Scriptable uygulamasıyla Ana Ekran ve Kilit Ekranı'na "kaç kart bekliyor" widget'ı.</p>
+
+<h2>1. Kodu kopyala</h2>
+<button id="copy">Kodu kopyala</button>
+<pre id="code">Yükleniyor…</pre>
+
+<h2>2. Scriptable'a yapıştır</h2>
+<ol>
+<li><b>Scriptable</b> uygulamasını aç, sağ üstteki <b>+</b>'ya dokun.</li>
+<li>Boş sayfaya basılı tut, <b>Yapıştır</b>'a dokun.</li>
+<li>En üstteki "Untitled Script" yazısına dokun, adını <b>Kartlar</b> yap, <b>Done</b>'a bas.</li>
+</ol>
+
+<h2>3. Bir kez çalıştır ve giriş yap</h2>
+<ol>
+<li>Scriptable'da <b>Kartlar</b>'a dokun (ya da sağ alttaki ▶ düğmesine bas).</li>
+<li>Açılan kutuya uygulamadaki <b>e-posta</b> ve <b>şifreni</b> yaz, <b>Giriş yap</b>'a dokun.</li>
+<li>"Hazır" mesajı ve widget'ın önizlemesi çıkar. Şifren saklanmaz; telefonda sadece oturum anahtarı tutulur.</li>
+</ol>
+
+<h2>4. Ana Ekran'a ekle</h2>
+<ol>
+<li>Ana Ekran'da boş bir yere basılı tut, sol üstteki <b>Düzenle</b> ya da <b>+</b>'ya dokun.</li>
+<li><b>Scriptable</b>'ı ara, boyutu seç (küçük, orta ya da büyük), <b>Widget Ekle</b>.</li>
+<li>Eklenen widget'a dokun (titrerken), <b>Script</b> satırından <b>Kartlar</b>'ı seç.</li>
+</ol>
+
+<h2>5. Kilit Ekranı'na ekle</h2>
+<ol>
+<li>Kilit Ekranı'na basılı tut, <b>Özelleştir</b> → <b>Kilit Ekranı</b>.</li>
+<li>Saatin altındaki kutuya dokun, <b>Scriptable</b>'ı seç: yuvarlak (sayı) ya da dikdörtgen (sayı ve sıradaki kelime).</li>
+<li>Eklenen widget'a dokun, <b>Script</b> satırından <b>Kartlar</b>'ı seç.</li>
+<li>İstersen saatin üstündeki tek satıra da aynısını ekle: "Almanca: 18 kart bekliyor".</li>
+</ol>
+<p class="muted">Widget yaklaşık yarım saatte bir yenilenir (iPhone ne zaman izin verirse). Widget'a dokunmak uygulamayı açar.</p>
+</main>
+<script>
+{
+const pre=document.getElementById('code'),btn=document.getElementById('copy');let code='';
+fetch('kartlar-widget.js',{cache:'no-store'}).then(r=>r.text()).then(t=>{code=t;pre.textContent=t}).catch(()=>{pre.textContent='Kod yüklenemedi. İnternet bağlantını kontrol et.'});
+btn.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(code);btn.textContent='Kopyalandı ✓';btn.classList.add('done')}
+  catch(e){const r=document.createRange();r.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(r);btn.textContent='Kod seçildi: Kopyala\'ya dokun'}
+});
+}
+</script>
+</body></html>
