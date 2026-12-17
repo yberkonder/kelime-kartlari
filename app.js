@@ -266,44 +266,72 @@ const soonList=(items)=>items.map(([n,d])=>`<div class="deck off"><span class="n
 // --- Konu anlatımı, alıştırmalar ve temalar (A1 / A2 / B1)
 const LESSONS=[['trennbar','Trennbare Verben (Ayrılabilen Fiiller)','aufstehen → Ich stehe um 7 Uhr auf.'],['konjunktionen','Konnektoren (Bağlaçlar)','und, aber, weil, dass, deshalb…']];
 const LVL_SUB={a1:'A1 — Grundstufe',a2:'A2 — Grundstufe',b1:'B1 — Mittelstufe'};
+// [Almanca, Türkçe, ders kimliği (hazır olanlarda)]
 const GRAMMAR_BY_LEVEL={
-  a1:{
-    active:[['trennbar','Trennbare Verben (Ayrılabilen Fiiller)','aufstehen → Ich stehe um 7 Uhr auf.']],
-    soon:[
-      ['Satzbau (Cümle Yapısı)','Aussagesatz, Negation (nicht / kein), Ja/Nein ve W-Fragen'],
-      ['Verben & Zeiten (Fiiller ve Zamanlar)','Präsens, sein/haben, ünlü değişimli fiiller, Modalverben'],
-      ['Nomen & Artikel (İsimler ve Artikeller)','der/die/das, ein/eine, kein/keine, çoğul ve büyük harf'],
-      ['Kasus (İsmin Halleri)','Nominativ, Akkusativ ve Dativ (kişi zamirleri dahil)'],
-      ['Präpositionen (Edatlar)','Akkusativ (für, ohne, um…) ve Dativ (mit, bei, seit, zu…)'],
-      ['Zeit & Uhrzeit (Zaman ve Saatler)','Saatler, günler, aylar, mevsimler, wann / wie lange'],
-      ['Possessivartikel & Imperativ','mein, dein, sein… iyelik artikelleri ve emir kipi (du, ihr, Sie)'],
-      ['Vergangenheit – Einstieg (Geçmişe Giriş)','Präteritum (war, hatte) ve Perfekt temelleri']
-    ]
-  },
-  a2:{
-    active:[['konjunktionen','Konnektoren (Bağlaçlar)','und, aber, weil, dass, deshalb…']],
-    soon:[
-      ['Vergangenheitsformen (Geçmiş Zamanlar)','Perfekt (haben/sein) ve Präteritum (sein, haben, werden, modal)'],
-      ['Wechselpräpositionen (Çift Yönlü Edatlar)','an, auf, in, neben, über, unter, vor, zwischen (wo? / wohin?)'],
-      ['Adjektive & Steigerung (Sıfatlar ve Karşılaştırma)','Sıfat çekimi temelleri, Komparativ ve Superlativ'],
-      ['Pronomen & Indefinitpronomen','man, es, etwas/nichts, jemand/niemand, welcher, dieser'],
-      ['Zukunft & Höflichkeit (Gelecek ve Kibarlık)','werden ile gelecek, Konjunktiv II giriş (könntest, würde)'],
-      ['Orts- und Zeitangaben (Yer ve Zaman)','in, an, auf, bei, zu, nach, aus (şehir, ülke, kurum, adres)']
-    ]
-  },
-  b1:{
-    active:[],
-    soon:[
-      ['Komplexe Satzstrukturen (Karmaşık Cümleler)','dass, weil, obwohl, während, bevor, nachdem, seitdem, sodass, um…zu'],
-      ['Relativsätze (İlgi Cümleleri)','der, die, das tüm hallerde ve edatlı ilgi cümleleri (mit dem, in der)'],
-      ['Passiv (Edilgen Çatı)','Vorgangspassiv (werden + Partizip II) ve Zustandspassiv (sein)'],
-      ['Konjunktiv II','Kibar ricalar, tavsiyeler (sollte, müsste, könnte) ve koşul cümleleri'],
-      ['Adjektivdeklination (Tam Sıfat Çekimi)','Belirli, belirsiz ve artikelsiz çekim (Nom., Akk., Dat.)'],
-      ['Genitiv & Genitivpräpositionen','Genitiv kullanımı ve wegen, trotz, während, statt edatları'],
-      ['Indirekte Fragen & Temporalsätze','ob ve W- dolaylı soruları; als, wenn, wann ayrımı'],
-      ['Verben mit Präpositionen & wo-/da-','warten auf, sich freuen über/auf, denken an; worauf / darauf']
-    ]
-  }
+  a1:[
+    ["Präsens und Konjugation", "Şimdiki zaman ve fiil çekimi"],
+    ["Unregelmäßige Verben im Präsens", "Şimdiki zamanda düzensiz fiiller"],
+    ["Satzbau: Verb an Position 2 und Fragen", "Cümle yapısı: fiil 2. sırada ve soru cümleleri"],
+    ["Bestimmter und unbestimmter Artikel", "Belirli ve belirsiz artikel"],
+    ["Negation: nicht und kein", "Olumsuzluk: nicht ve kein"],
+    ["Nominativ und Akkusativ", "Yalın hal ve -i hali"],
+    ["Modalverben", "Modal fiiller"],
+    ["Possessivartikel", "İyelik sözcükleri"],
+    ["Imperativ", "Emir kipi"],
+    ["Pluralbildung", "İsimlerin çoğulu"],
+    ["Präpositionen der Zeit und des Ortes", "Zaman ve yer edatları"],
+    ["Trennbare Verben", "Ayrılabilen fiiller", "trennbar"],
+    ["Perfekt (Einführung)", "Geçmiş zamana giriş"]
+  ],
+  a2:[
+    ["Dativ", "-e hali"],
+    ["Verben mit Dativ", "-e hali alan fiiller"],
+    ["Wechselpräpositionen", "İki yönlü edatlar"],
+    ["Perfekt mit haben und sein", "haben ve sein ile geçmiş zaman"],
+    ["Präteritum von sein, haben und Modalverben", "sein, haben ve modal fiillerin di'li geçmiş zamanı"],
+    ["Reflexive Verben", "Dönüşlü fiiller"],
+    ["Komparativ und Superlativ", "Karşılaştırma ve üstünlük"],
+    ["Adjektivdeklination (Einführung)", "Sıfat çekimine giriş"],
+    ["Verben mit Präpositionen", "Edatlı fiiller"],
+    ["Konjunktiv II: Höflichkeitsformen", "Kibar rica kalıpları"],
+    ["Konjunktionen", "Bağlaçlar", "konjunktionen"],
+    ["Modalpartikeln: doch, mal, ja", "Konuşma sözcükleri"]
+  ],
+  b1:[
+    ["Präteritum", "Di'li geçmiş zaman"],
+    ["Plusquamperfekt", "Miş'li geçmiş zamanın hikâyesi"],
+    ["Passiv Präsens und Präteritum", "Edilgen çatı"],
+    ["Relativsätze", "İlgi cümleleri"],
+    ["Infinitiv mit zu", "zu'lu mastar"],
+    ["um … zu und damit", "Amaç bildiren yapılar"],
+    ["Konjunktiv II: Wünsche und Bedingungen", "Dilek ve koşul kipi"],
+    ["Adjektivdeklination", "Sıfat çekimi"],
+    ["Genitiv und Präpositionen mit Genitiv", "-in hali ve onu alan edatlar"],
+    ["Präpositionaladverbien: da- und wo-", "da- ve wo- sözcükleri"],
+    ["n-Deklination", "n-çekimi"],
+    ["Das Verb lassen", "lassen fiili"],
+    ["Futur I", "Gelecek zaman"]
+  ],
+  b2:[
+    ["Passiv mit Modalverben", "Modal fiilli edilgen çatı"],
+    ["Zustandspassiv", "Durum edilgeni"],
+    ["Passiversatzformen", "Edilgen yerine geçen yapılar"],
+    ["Konjunktiv I und indirekte Rede", "Dolaylı anlatım"],
+    ["Partizipialattribute", "Sıfat-fiil öbekleri"],
+    ["Nominalisierung", "Adlaştırma"],
+    ["Funktionsverbgefüge", "Kalıplaşmış fiil-isim öbekleri"],
+    ["Subjektive Modalverben", "Tahmin bildiren modal fiiller"],
+    ["Futur II", "Gelecekte bitmiş zaman"],
+    ["Relativsätze mit Präpositionen", "Edatlı ilgi cümleleri"],
+    ["Zweiteilige Konnektoren", "İki parçalı bağlaçlar"]
+  ],
+  c:[
+    ["Nominalstil und Verbalstil", "Ad öbekli ve fiil öbekli üslup"],
+    ["Erweiterte Partizipialattribute", "Genişletilmiş sıfat-fiil öbekleri"],
+    ["Textkohärenz und Konnektoren", "Metin bütünlüğü ve bağlayıcılar"],
+    ["Register und Stil", "Dil düzeyi ve üslup"],
+    ["Redewendungen und Idiome", "Deyimler ve kalıp ifadeler"]
+  ]
 };
 const THEMES_BY_LEVEL={
   a1:[
@@ -343,15 +371,16 @@ const THEMES_BY_LEVEL={
   ]
 };
 const folder=(title,sub,body,open=false)=>`<details class="folder"${open?' open':''}><summary><span>${esc(title)} <span class="muted">${esc(sub)}</span></span></summary><div class="folder-body">${body}</div></details>`;
+const grammarFolders=card=>Object.entries(GRAMMAR_BY_LEVEL).map(([l,items],i)=>folder(l==='c'?'C1–C2':LNAME[l],items.length+' konu',items.map(([de,tr,id])=>id?card(id,de,tr):soonList([[de,tr]])).join(''),i===0)).join('');
 const LES={};
 async function getLesson(id){if(!LES[id]){const r=await fetch('lessons/'+id+'.json');if(!r.ok)throw new Error('HTTP '+r.status);LES[id]=await r.json()}return LES[id]}
 const fmt=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
 const best=id=>conf().drills?.[id];
 function lessons(){v={name:'lessons'};app.innerHTML=`<h1>Konu anlatımı</h1>${nav('lessons')}
-  ${['a1','a2','b1'].map((l,i)=>{const g=GRAMMAR_BY_LEVEL[l];const body=g.active.map(([id,t,d])=>`<button class="deck" data-lesson="${id}"><span class="name"><b>${t}</b><span class="muted">${esc(d)}</span></span><span class="muted">Oku ›</span></button>`).join('')+soonList(g.soon);return folder(LNAME[l],LVL_SUB[l].split(' — ')[1]+' · '+(g.active.length+g.soon.length)+' konu',body,i===0)}).join('')}`}
+  ${grammarFolders((id,de,tr)=>`<button class="deck" data-lesson="${id}"><span class="name"><b>${de}</b><span class="muted">${tr}</span></span><span class="muted">Oku ›</span></button>`)}`}
 function drills(){v={name:'drills'};app.innerHTML=`<h1>Alıştırmalar</h1>${nav('drills')}
   ${[['artgame','Artikel oyunu','A1 isimleri: der, die, das'],['verbs','Fiil çekimleri','Düzensiz fiiller: Präsens, Präteritum, Perfekt']].map(([k,t,d])=>`<button class="deck" data-go="${k}"><span class="name"><b>${t}</b><span class="muted">${d}</span></span><span class="muted">Başla ›</span></button>`).join('')}
-  ${['a1','a2','b1'].map((l,i)=>{const g=GRAMMAR_BY_LEVEL[l];const body=g.active.map(([id,t])=>{const b=best(id);return`<button class="deck" data-quiz="${id}"><span class="name"><b>${t}</b><span class="muted">10 soru${b?` · en iyi: ${b.best}/10`:''}</span></span><span class="muted">Başla ›</span></button>`}).join('')+soonList(g.soon);return folder(LNAME[l],LVL_SUB[l].split(' — ')[1]+' · '+(g.active.length+g.soon.length)+' konu',body,i===0)}).join('')}
+  ${grammarFolders((id,de,tr)=>{const b=best(id);return`<button class="deck" data-quiz="${id}"><span class="name"><b>${de}</b><span class="muted">${tr} · 10 soru${b?` · en iyi: ${b.best}/10`:''}</span></span><span class="muted">Başla ›</span></button>`})}
   <h3>Genel alıştırmalar</h3>${soonList([['Boşluk doldurma','Cümlede eksik kelimeyi bul'],['Metin eşleştirme','Kısa metinleri doğru başlık ya da cevapla eşleştir']])}`}
 function themes(){v={name:'themes'};app.innerHTML=`<h1>Temalar</h1>${nav('themes')}
   ${['a1','a2','b1'].map((l,i)=>folder(LNAME[l],LVL_SUB[l].split(' — ')[1]+' · '+THEMES_BY_LEVEL[l].length+' tema',soonList(THEMES_BY_LEVEL[l]),i===0)).join('')}`}
