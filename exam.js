@@ -54,13 +54,10 @@ const dist = ([px, py], [ax, ay], [bx, by]) => {
   return Math.hypot(px - ax - t * dx, py - ay - t * dy);
 };
 
-function ink(sheet, bar, key) {
+function ink(sheet, bar, load, store) {
   const NS = 'http://www.w3.org/2000/svg';
   const svg = document.createElementNS(NS, 'svg'); svg.setAttribute('class', 'ink'); sheet.append(svg);
-  // shortcut: çizimler kağıt genişliğine göre saklanır; yazı kayacağı için başka genişlikte gösterilmez.
-  const store = `ink:${key}:${Math.round(sheet.clientWidth)}`;
-  let strokes = [], undo = [], redo = [], cur = null, before = null;
-  try { strokes = JSON.parse(localStorage.getItem(store)) || []; } catch {}
+  let strokes = load(), undo = [], redo = [], cur = null, before = null;
   const d = s => 'M' + s.p.map(q => q.join(' ')).join('L') + (s.p.length === 1 ? 'l.1 0' : '');
   const path = s => {
     const e = document.createElementNS(NS, 'path');
@@ -69,13 +66,13 @@ function ink(sheet, bar, key) {
     return e;
   };
   const draw = () => svg.replaceChildren(...strokes.map(path));
-  const save = () => { try { localStorage.setItem(store, JSON.stringify(strokes)); } catch {} };
+  const save = () => store(strokes);
   const commit = prev => { undo.push(prev); redo = []; save(); tools(); };
 
   const tools = () => {
     const t = ui.tool, c = COLORS[t];
     const b = (k, txt, on, off) => `<button data-ink="${k}"${on ? ' class="on"' : ''}${off ? ' disabled' : ''}>${txt}</button>`;
-    bar.innerHTML = b('t:', 'Seç', !t) + b('t:pen', '✏️ Kalem', t === 'pen') + b('t:hl', '🖍️ Fosforlu', t === 'hl') + b('t:er', '🧽 Silgi', t === 'er')
+    bar.innerHTML = b('t:', '✋ Kaydır', !t) + b('t:pen', '✏️ Kalem', t === 'pen') + b('t:hl', '🖍️ Fosforlu', t === 'hl') + b('t:er', '🧽 Silgi', t === 'er')
       + b('undo', '↶', false, !undo.length) + b('redo', '↷', false, !redo.length) + b('clear', '🗑', false, !strokes.length)
       + (c ? c.map((col, i) => `<button class="dot${ui.color[t] === i ? ' on' : ''}" data-ink="c:${i}" style="--c:${col}" aria-label="renk ${i + 1}"></button>`).join('') + b('thick', ui.thick ? 'Kalın' : 'İnce') : '')
       + (t ? b('finger', '☝️ Parmakla', ui.finger) : '');
@@ -94,14 +91,14 @@ function ink(sheet, bar, key) {
     tools();
   };
 
-  const at = e => { const r = svg.getBoundingClientRect(); return [Math.round((e.clientX - r.left) * 10) / 10, Math.round((e.clientY - r.top) * 10) / 10]; };
+  const at = e => { const r = svg.getBoundingClientRect(), k = r.width / sheet.clientWidth || 1; return [Math.round((e.clientX - r.left) / k * 10) / 10, Math.round((e.clientY - r.top) / k * 10) / 10]; };
   const draws = type => ui.tool && (type !== 'touch' || ui.finger);
   const erase = q => {
     const left = strokes.filter(s => !s.p.some((a, i) => dist(q, a, s.p[i + 1] || a) < 10 + s.w / 2));
     if (left.length !== strokes.length) { strokes = left; draw(); }
   };
   // Cevap yuvarlakları ve düğmeler, kalem seçiliyken de dokunulabilir kalır.
-  const tap = t => t.closest?.('button,summary,textarea,input,select,.bub,.mc>span') || t.parentElement?.closest('button,.bub,.mc>span');
+  const tap = t => t.closest?.('button,summary,textarea,input,select,label,a,.bub,.mc>span') || t.parentElement?.closest('button,.bub,.mc>span');
   sheet.addEventListener('pointerdown', e => {
     if (!draws(e.pointerType) || cur || e.button > 0 || tap(e.target)) return;
     e.preventDefault(); sheet.setPointerCapture(e.pointerId);

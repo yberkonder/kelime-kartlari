@@ -118,7 +118,16 @@ section{scroll-margin-top:12px}section h3{font-size:20px;color:var(--ink);margin
 .bar.exbar{flex-wrap:wrap;justify-content:flex-start}.inktools{display:flex;gap:4px;overflow-x:auto;width:100%;scrollbar-width:none}.inktools button{flex:none;min-height:40px;min-width:40px;padding:0 9px;font-size:14px}
 .inktools .dot{width:40px;padding:0;background:radial-gradient(circle,var(--c) 0 10px,transparent 11px)}.inktools .dot.on{background:radial-gradient(circle,var(--c) 0 10px,var(--line) 11px)}
 .paper{position:relative;color-scheme:light;background:var(--bg);color:var(--ink);padding:14px 12px 24px;border:1px solid #d9d9d9;border-radius:4px}
-.paper.inking{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}.paper.finger{touch-action:none}
+.sheet.inking{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}.sheet.finger{touch-action:none}
+.hold{overflow:hidden}
+/* Sabit genişlik ve ekrana bağlı olmayan ölçüler: döndürünce satırlar ve çizimler yerinde kalır. */
+.sheet{position:relative;width:688px;display:flow-root;transform-origin:0 0;padding-bottom:40px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.sheet .card{min-height:440px}.sheet .word{font-size:58px}
+.pdfpage{display:block;width:100%;height:auto;background:#fff}
+.pager{display:flex;gap:6px;align-items:center;margin-left:auto}.pager input{width:72px}.pager button{min-width:44px}
+.bar.exbar .cnts{margin-left:auto}
+.bookrow{display:flex;gap:8px;align-items:center}.bookrow .deck{flex:1;min-width:0}.bookrow .name{overflow-wrap:anywhere}
+.upload{display:block;margin-top:16px}.upload input{padding:10px}
 .ink{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:hidden}.ink path{fill:none;stroke-linecap:round;stroke-linejoin:round}.ink path.hl{opacity:.45;mix-blend-mode:multiply;stroke-linecap:butt}
 .ph{font-size:13px;font-weight:700;letter-spacing:.06em;color:#777;border-bottom:1px solid #bbb;padding-bottom:6px}.pt{font-size:21px;margin:16px 0 6px}.pt span{color:#8a8a8a}.pi{font-style:italic;margin:0 0 16px;line-height:1.5}
 .pcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px 10px;margin:18px 0}.pcard{position:relative;border:1.5px solid #222;padding:12px 10px;font-size:14px;line-height:1.4;white-space:pre-line;text-align:center}.pcard h4{margin:0 0 6px;font-size:15px}.pk{position:absolute;top:-13px;left:-2px;background:var(--bg);font-weight:800;font-size:13px;padding:0 4px}

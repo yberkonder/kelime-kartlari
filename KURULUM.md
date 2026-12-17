@@ -23,3 +23,7 @@ Uygulama adresi: https://yberkonder.github.io/kelime-kartlari/
 - **Güncelleme:** bir dosyayı değiştirirsen `sw.js` içindeki `VERSION` değerini de artır (`kartlar-v1` → `kartlar-v2`). Telefon yeni sürümü ikinci açılışta alır.
 - **Widget için** kelime listesi: https://yberkonder.github.io/kelime-kartlari/words.json
 - `supabase.sql`, veritabanını sıfırdan kurmak gerekirse diye duruyor.
+
+## Kitaplarım
+
+Supabase > SQL Editor > New query içine `books.sql` dosyasını yapıştırıp bir kez **Run**'a bas. Bu yapılmadan kitap yüklenmez.

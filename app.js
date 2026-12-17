@@ -40,7 +40,9 @@ const soon=()=>{clearTimeout(timer);timer=setTimeout(sync,1500)};
 // Yerelde gönderilmemiş değişiklik daha yeniyse o kalır, değilse sunucudaki.
 const merge=(l,r)=>!l||r.upd>l.upd||(!l.dirty&&r.upd>=l.upd);
 async function sync(){
-  if(!sb||!user||syncing||!navigator.onLine)return;syncing=true;syncErr=null;
+  if(!sb||!user||!navigator.onLine)return;
+  if(syncing){soon();return}
+  syncing=true;syncErr=null;const fresh=[];
   try{
     const dirty=Object.values(S.items).filter(i=>i.dirty);
     for(let k=0;k<dirty.length;k+=500){
@@ -50,20 +52,22 @@ async function sync(){
       for(const i of part)if(S.items[i.id]?.upd===i.upd)S.items[i.id].dirty=false;
       save();
     }
+    await pushWork();
     for(;;){
       let q=sb.from('items').select('id,kind,data,upd,del,srv');
       if(S.lastSrv)q=q.gt('srv',S.lastSrv);
       const{data,error}=await q.order('srv').limit(1000);if(error)throw error;
-      for(const r of data){if(merge(S.items[r.id],r))S.items[r.id]={id:r.id,kind:r.kind,data:r.data,upd:r.upd,del:r.del,dirty:false};S.lastSrv=r.srv}
+      for(const r of data){if(isWork(r.id)){if(pullWork(r))fresh.push(r.id)}else if(merge(S.items[r.id],r))S.items[r.id]={id:r.id,kind:r.kind,data:r.data,upd:r.upd,del:r.del,dirty:false};S.lastSrv=r.srv}
       if(data.length<1000)break;
     }
     S.lastSync=Date.now();save();purgeOld();
   }catch(e){syncErr=e.message||String(e)}
   finally{syncing=false}
-  if(!['study','edit','opts','login','quiz','lesson','artgame','verbs','verbq'].includes(v.name))render();
+  // Çalışma ekranları yalnız ekrandaki çizim/cevap başka cihazda değiştiyse yenilenir.
+  if(fresh.some(id=>shownKeys.includes(id))||v.name==='books'||!['study','edit','opts','login','quiz','lesson','artgame','verbs','verbq','exam','book','books'].includes(v.name))render();
 }
 addEventListener('online',sync);
-document.addEventListener('visibilitychange',()=>document.visibilityState==='visible'&&sync());
+document.addEventListener('visibilitychange',()=>sync());
 
 // --- Desteler
 const LNAME={a1:'A1',a2:'A2',b1:'B1',b2:'B2',c1:'C1',c2:'C2'};
@@ -89,7 +93,7 @@ let v={name:'home'},toastT,undo=null,shown=0;
 const toast=m=>{document.querySelector('.toast')?.remove();const d=document.createElement('div');d.className='toast';d.textContent=m;document.body.append(d);clearTimeout(toastT);toastT=setTimeout(()=>d.remove(),3500)};
 const wordHTML=w=>(w.art?`<span class="${esc(w.art)}">${esc(w.art)}</span> `:'')+esc(w.de);
 const cnt=c=>`<span class="cn n">${c.neu}</span><span class="cn l">${c.learn}</span><span class="cn r">${c.rev}</span>`;
-const nav=tab=>`<nav class="tabs">${[['home','Kartlar'],['lessons','Konu anlatımı'],['drills','Alıştırmalar'],['themes','Temalar'],['stories','Hikayeler'],['exams','Sınavlar']].map(([k,n])=>`<button data-go="${k}" class="${tab===k?'on':''}">${n}</button>`).join('')}</nav>`;
+const nav=tab=>`<nav class="tabs">${[['home','Kartlar'],['books','Kitaplarım'],['lessons','Konu anlatımı'],['drills','Alıştırmalar'],['themes','Temalar'],['stories','Hikayeler'],['exams','Sınavlar']].map(([k,n])=>`<button data-go="${k}" class="${tab===k?'on':''}">${n}</button>`).join('')}</nav>`;
 const ago=ms=>{const m=Math.round((Date.now()-ms)/6e4);return m<1?'az önce':m<60?m+' dk önce':m<1440?Math.round(m/60)+' sa önce':Math.round(m/1440)+' gün önce'};
 function syncLine(){
   if(!sb)return`<div class="sync"><span class="muted">Eşitleme kapalı: kartlar sadece bu cihazda.</span></div>`;
@@ -98,7 +102,7 @@ function syncLine(){
   const st=syncing?'Eşitleniyor…':syncErr?'Eşitlenemedi: '+syncErr:!navigator.onLine?`Çevrimdışı${pend?` · ${pend} değişiklik bekliyor`:''}`:S.lastSync?'Eşitlendi, '+ago(S.lastSync):'Henüz eşitlenmedi';
   return`<div class="sync"><span class="muted">${esc(st)}</span><button data-go="login">Hesap</button></div>`;
 }
-function render(){({home,overview,study,browse,edit,login,opts,drills,themes,stories,exams,lessons,lesson,quiz,stats,artgame,verbs,verbq,exam}[v.name]||home)()}
+function render(){shownKeys=[];({books,book,home,overview,study,browse,edit,login,opts,drills,themes,stories,exams,lessons,lesson,quiz,stats,artgame,verbs,verbq,exam}[v.name]||home)()}
 
 function deckRow(id,extra=''){
   const cards=deckCards(id),c=counts(cards,prog,Date.now(),conf(),doneToday(cards,dayOf(Date.now(),conf())));
@@ -139,12 +143,16 @@ function overview(){
   <div class="row"><button data-go="browse">Kartlara göz at</button>${id.startsWith('lvl-')||id==='mix'?'':'<button data-add="1">Kart ekle</button><button id="deldeck">Desteyi sil</button>'}</div>`;
 }
 function studyBody(top,w,now,C,open){
+  cardBody(top,w,now,C,open);sheetOn(`card:${w.id}:${open?'arka':'on'}`);
+  if(w.rev&&!open)document.getElementById('ans').focus();
+}
+function cardBody(top,w,now,C,open){
   const p=prog(w.id),labs=label(p,now,C);
   if(w.rev&&!open){
     app.innerHTML=top+`<div class="card"><div class="mean">${esc(w.tr)}</div>${w.pos?`<div class="muted pos">${esc(w.pos)}</div>`:''}
     <form id="typeform" class="type">${typeInput(w.art?'Artikeliyle yaz':'Almancasını yaz')}<button class="main">Kontrol et</button></form></div>
     <div class="rate one"><button id="show">Bilmiyorum, cevabı göster</button></div>`;
-    document.getElementById('ans').focus();return;
+    return;
   }
   app.innerHTML=top+`<div class="card ${p?.leech?'leech':''} ${open?'swipeable':''}">
     <div class="sbadge" aria-hidden="true"></div>
@@ -436,7 +444,7 @@ function practice(){const cur=practiceLevel();return `<h3>Sınav pratiği (telc 
 const EXD={};
 async function exam(){
   const X=v.ex,[lv,part]=X.k.split(':');
-  const back=`<div class="bar exbar"><button data-go="${X.from}">‹ ${X.from==='drills'?'Alıştırmalar':'Sınavlar'}</button><div class="inktools"></div></div>`;
+  const back=`<div class="bar exbar"><button data-go="${X.from}">‹ ${X.from==='drills'?'Alıştırmalar':'Sınavlar'}</button></div>`;
   try{if(!EXD[lv]){const r=await fetch(`exams/telc-${lv}-1.json`);if(!r.ok)throw new Error('HTTP '+r.status);EXD[lv]=await r.json()}
     if(!EXD[lv][part])throw new Error('bölüm yok')}
   catch(e){app.innerHTML=`${back}<p>Sınav yüklenemedi: ${esc(e.message)}</p>`;return}
@@ -450,8 +458,8 @@ async function exam(){
   ${p.questions?'<p id="exscore"></p><button class="main" id="excheck">Kontrol et</button>':''}
   ${p.write?`<textarea rows="12" lang="de" placeholder="E-postanı buraya yaz…"></textarea><h3>Kendini kontrol et</h3>${p.check.map(c=>`<label class="chk"><input type="checkbox"> ${esc(c)}</label>`).join('')}`:''}
   ${p.model?`<details class="folder"><summary><span>${p.write?'Örnek cevap':'Kalıp cümleler'}</span></summary><div class="folder-body">${pre(p.model)}</div></details>`:''}`;
-  app.innerHTML=`${back}<div class="paper">${body}</div>`;
-  Exam.ink(app.querySelector('.paper'),app.querySelector('.inktools'),X.k);
+  app.innerHTML=`${back}<div class="paper">${body}</div>${p.questions||p.write?'<p><button id="exreset">Cevapları sıfırla</button></p>':''}`;
+  sheetOn(X.k);restoreExam();
 }
 function examCheck(){const [lv,part]=v.ex.k.split(':');Exam.check(app,EXD[lv][part])}
 function exams(){const k=v.ex?.k;v={name:'exams'};app.innerHTML=`<h1>Sınavlar</h1>${nav('exams')}${telc(k)}${soonList([['Goethe-Zertifikat','Lesen, Hören, Schreiben, Sprechen soru tipleri'],['ÖSD','Österreichisches Sprachdiplom soru tipleri'],['TOEFL','Reading, Listening soru tipleri']])}`}
@@ -486,23 +494,28 @@ async function lesson(){
   <nav class="toc">${(L.blocks||[]).map((b,i)=>b.t==='h'?`<a href="#s${i}">${esc(plain(b.text))}</a>`:'').join('')}${list?'<a href="#liste">Liste</a>':''}</nav>
   ${(L.blocks||[]).map((b,i)=>BLOCK[b.t]?.(b,i)||'').join('')}${list}
   ${quizable?`<button class="main big" data-quiz="${id}">Alıştırmaya başla (10 soru)</button>`:''}</article>`;
+  sheetOn('les:'+id);
 }
 async function quiz(){
   const Q=v.qz;let L;
   try{L=await getLesson(Q.id)}catch(e){app.innerHTML=`<div class="bar"><button data-go="drills">‹ Alıştırmalar</button></div><p>Sorular yüklenemedi: ${esc(e.message)}</p>`;return}
+  const key='ans:qz:'+Q.id;shownKeys=[key];
+  if(!Q.qs&&!Q.only&&!Q.fresh){const a=dget(key);if(a?.qs.every(i=>L.exercises[i]))Object.assign(Q,a)}
   if(!Q.qs){const pool=Q.only||L.exercises.map((_,i)=>i);Q.qs=shuffle(pool,Date.now()%2147483646+1).slice(0,10);Q.i=0;Q.score=0;Q.wrong=[]}
+  const keep=()=>{const{qs,i,score,wrong,picked,order,saved,only}=Q;dput(key,{qs,i,score,wrong,picked,order,saved,only})};
   const back=`<div class="bar"><button data-go="${Q.from||'drills'}">‹ ${Q.from==='lesson'?'Konu':'Alıştırmalar'}</button><span class="muted">${Math.min(Q.i+1,Q.qs.length)} / ${Q.qs.length}</span></div>`;
   if(Q.i>=Q.qs.length){
     const d={...(conf().drills||{})},prev=d[Q.id]?.best||0;
     if(!Q.saved&&!Q.only){d[Q.id]={best:Math.max(prev,Q.score),last:Q.score};put('cfg','cfg',{...(S.items.cfg?.data||{}),drills:d});Q.saved=1}
     app.innerHTML=back+`<div class="card"><div class="word">${Q.score} / ${Q.qs.length}</div><p>${Q.score===Q.qs.length?'Hepsi doğru, harika!':Q.score>=7?'Çok iyi. Yanlışlarına bir kez daha bak.':'Konu anlatımına göz atıp tekrar dene.'}</p>
       <div class="row">${Q.wrong.length?'<button class="main" id="qwrong">Yanlışları tekrar et</button>':''}<button id="qagain">Yeni 10 soru</button><button data-lesson="${Q.id}">Konu anlatımı</button></div></div>`;
-    return;
+    keep();sheetOn(`qz:${Q.id}:sonuc`);return;
   }
   const e=L.exercises[Q.qs[Q.i]],order=Q.order||(Q.order=shuffle([0,1,2,3],Q.qs[Q.i]+Q.i*7+1)),picked=Q.picked;
   app.innerHTML=back+`<div class="qcard"><p class="q">${fmt(e.q).replace(/___/g,'<span class="blank">___</span>')}</p>
   <div class="opts">${order.map(k=>`<button data-opt="${k}" class="${picked==null?'':k===e.a?'ok':k===picked?'bad':'dim'}" ${picked==null?'':'disabled'}>${fmt(e.opts[k])}</button>`).join('')}</div>
   ${picked!=null?`<div class="why ${picked===e.a?'ok':'bad'}"><b>${picked===e.a?'Doğru!':'Yanlış.'}</b> ${e.tr?`<span class="muted">${fmt(e.tr)}</span><br>`:''}${fmt(e.why)}</div><button class="main big" id="qnext">Devam</button>`:''}</div>`;
+  keep();sheetOn(`qz:${Q.id}:${Q.qs[Q.i]}`);
 }
 function pick(k){
   const Q=v.qz,e=LES[Q.id].exercises[Q.qs[Q.i]];if(Q.picked!=null)return;
@@ -563,20 +576,25 @@ function stats(){
 // --- Artikel oyunu
 function artgame(){
   const pool=(WORDS.a1||[]).filter(w=>w.pos==='isim'&&['der','die','das'].includes(w.art));
-  v={name:'artgame',qs:mixUp(pool).slice(0,20),i:0,score:0,pick:null,wrong:[]};artDraw();
+  const a=dget('ans:art'),byId=ids=>ids.map(id=>pool.find(w=>w.id===id)).filter(Boolean);
+  v=a&&a.i<a.qs.length&&byId(a.qs).length===a.qs.length?{name:'artgame',qs:byId(a.qs),i:a.i,score:a.score,pick:a.pick,wrong:byId(a.wrong)}
+    :{name:'artgame',qs:mixUp(pool).slice(0,20),i:0,score:0,pick:null,wrong:[]};
+  artDraw();
 }
 function artDraw(){
   const w=v.qs[v.i],back='<button data-go="drills">‹ Alıştırmalar</button>';
+  dput('ans:art',{qs:v.qs.map(x=>x.id),i:v.i,score:v.score,pick:v.pick,wrong:v.wrong.map(x=>x.id)});shownKeys=['ans:art'];
   if(!w){
     const best=Math.max(conf().art||0,v.score);
     if(best>(conf().art||0))put('cfg','cfg',{...(S.items.cfg?.data||{}),art:best});
-    app.innerHTML=`<div class="bar">${back}</div><div class="card"><div class="word">${v.score} / ${v.qs.length}</div><p class="muted">En iyi: ${best}</p>${v.wrong.map(x=>`<div>${wordHTML(x)}</div>`).join('')}<button class="main" data-go="artgame">Tekrar oyna</button></div>`;return;
+    app.innerHTML=`<div class="bar">${back}</div><div class="card"><div class="word">${v.score} / ${v.qs.length}</div><p class="muted">En iyi: ${best}</p>${v.wrong.map(x=>`<div>${wordHTML(x)}</div>`).join('')}<button class="main" data-go="artgame">Tekrar oyna</button></div>`;sheetOn('art:sonuc');return;
   }
   const done=v.pick!=null,ok=v.pick===w.art;
   app.innerHTML=`<div class="bar">${back}<span class="muted">${v.i+1} / ${v.qs.length} · ${v.score} doğru</span></div>
   <div class="card"><div class="word">${done?wordHTML(w):esc(w.de)}</div><div class="muted">${esc(w.tr)}</div>${done?`<b class="${ok?'das':'die'}">${ok?'Doğru!':'Yanlış.'}</b>`:''}</div>
   <div class="rate">${['der','die','das'].map(a=>`<button data-art="${a}" class="${a}" ${done?'disabled':''}>${a}</button>`).join('')}</div>
   ${done&&!ok?'<button class="main big" id="artnext">Devam</button>':''}`;
+  sheetOn('art:'+w.id);
 }
 function artPick(a){
   if(v.pick!=null)return;const w=v.qs[v.i];v.pick=a;
@@ -601,15 +619,19 @@ async function verbs(){
   if(v.name!=='verbs')return;
   app.innerHTML=`<div class="bar"><button data-go="drills">‹ Alıştırmalar</button><button class="main" id="vqstart">Alıştırma (10 soru)</button></div><h2>Düzensiz fiiller</h2>
   ${VERBS.map(f=>folder(f.inf,f.tr,`<div class="scroll"><table class="gt"><tr><th></th>${TENSE.map(t=>`<th>${t[1]}</th>`).join('')}</tr>${PRON.map((p,i)=>`<tr><th>${p}</th>${TENSE.map(([k])=>`<td>${esc(f[k][i])}</td>`).join('')}</tr>`).join('')}</table></div>`)).join('')}`;
+  sheetOn('verbs');
 }
 async function verbq(){
   try{await loadVerbs()}catch(e){toast('Fiiller yüklenemedi: '+e.message);return}
+  if(!v.qs){const a=dget('ans:vq');if(a&&a.i<a.qs.length)Object.assign(v,a)}
   if(!v.qs){const r=n=>Math.floor(Math.random()*n);v.qs=mixUp(VERBS).slice(0,10).map(f=>{const [k,t]=TENSE[r(3)],i=r(6);return{f,t,i,ans:f[k][i]}});v.i=0;v.score=0}
   const back='<button data-go="verbs">‹ Fiiller</button>',q=v.qs[v.i];
-  if(!q){app.innerHTML=`<div class="bar">${back}</div><div class="card"><div class="word">${v.score} / ${v.qs.length}</div><button class="main" id="vqstart">Yeni 10 soru</button></div>`;return}
+  dput('ans:vq',{qs:v.qs,i:v.i,score:v.score,res:v.res||null});shownKeys=['ans:vq'];
+  if(!q){app.innerHTML=`<div class="bar">${back}</div><div class="card"><div class="word">${v.score} / ${v.qs.length}</div><button class="main" id="vqstart">Yeni 10 soru</button></div>`;sheetOn('vq:sonuc');return}
   app.innerHTML=`<div class="bar">${back}<span class="muted">${v.i+1} / ${v.qs.length}</span></div>
   <div class="card"><div class="word">${esc(q.f.inf)}</div><div class="muted">${esc(q.f.tr)}</div><p><b>${q.t}</b> · ${PRON[q.i]} …</p>
   ${v.res?resHTML(v.res)+'<button class="main" id="vqnext">Devam</button>':`<form id="typeform" class="type">${typeInput(q.t==='Perfekt'?'Yardımcı fiil + Partizip II':'Çekimli hali')}<button class="main">Kontrol et</button></form>`}</div>`;
+  sheetOn(`vq:${q.f.inf}:${q.t}:${q.i}`);
   document.getElementById('ans')?.focus();
 }
 
@@ -621,7 +643,11 @@ app.addEventListener('click',async e=>{
   if(ds.say!=null){say(ds.say);return}
   if(ds.lvf){try{localStorage.setItem('exlv',ds.lvf)}catch{}const y=scrollY;drills();window.scrollTo(0,y);return}
   if(ds.exam){v={name:'exam',ex:{k:ds.exam,from:v.name==='drills'?'drills':'exams'}};window.scrollTo(0,0);exam();return}
-  if(b.id==='excheck'){examCheck();return}
+  if(b.id==='excheck'){examCheck();saveExam(true);return}
+  if(b.id==='exreset'){if(confirm('Bu sayfadaki cevaplar silinsin mi? (Çizimler kalır.)')){dput('ans:'+v.ex.k,null,{del:true});exam()}return}
+  if(ds.book){v={name:'book',book:ds.book};window.scrollTo(0,0);book();return}
+  if(ds.bookdel){delBook(ds.bookdel);return}
+  if(ds.page){turnPage(+ds.page);return}
   if(ds.go||ds.open)tlHide();
   if(ds.ch){const i=document.getElementById('ans');i.setRangeText(ds.ch,i.selectionStart,i.selectionEnd,'end');i.focus();return}
   if(ds.dir){put('cfg','cfg',{...(S.items.cfg?.data||{}),dir:ds.dir});overview();return}
@@ -634,7 +660,7 @@ app.addEventListener('click',async e=>{
   if(ds.opt!=null){pick(+ds.opt);return}
   if(b.id==='qnext'){const Q=v.qz;Q.i++;Q.picked=null;Q.order=null;window.scrollTo(0,0);quiz();return}
   if(b.id==='qwrong'){v.qz={id:v.qz.id,from:v.qz.from,only:v.qz.wrong};quiz();return}
-  if(b.id==='qagain'){v.qz={id:v.qz.id,from:v.qz.from};quiz();return}
+  if(b.id==='qagain'){v.qz={id:v.qz.id,from:v.qz.from,fresh:1};quiz();return}
   if(ds.auth){v={name:'login',mode:ds.auth,deck:v.deck};login();return}
   if(ds.filter!=null){v={name:'browse',deck:v.deck,filter:+ds.filter,q:''};window.scrollTo(0,0);browse();return}
   if(ds.bfilter!=null){v.filter=ds.bfilter==='all'?null:+ds.bfilter;browse();return}
@@ -652,7 +678,11 @@ app.addEventListener('click',async e=>{
   else if(b.id==='syncnow'){await sync();login()}
   else if(b.id==='logout'){await sb.auth.signOut();user=null;home()}
 });
+app.addEventListener('input',e=>{if(v.name==='exam'&&e.target.closest('.paper'))saveExam()});
 app.addEventListener('change',e=>{
+  if(e.target.id==='bookfile'){const f=e.target.files[0];if(f)addBook(f);return}
+  if(e.target.id==='pageno'){turnPage(+e.target.value||1);return}
+  if(v.name==='exam'){if(e.target.closest('.paper'))saveExam();return}
   const d=e.target.dataset||{};
   if(d.pos!=null||d.posall!=null){
     const off=posOff(),on=e.target.checked;
@@ -692,7 +722,7 @@ app.addEventListener('submit',async e=>{
     if(error){btn.disabled=false;btn.textContent=up?'Hesabımı oluştur':'Giriş yap';toast(/confirm/i.test(error.message)?'Önce e-postadaki onay bağlantısına dokun.':/invalid/i.test(error.message)?'E-posta ya da şifre yanlış.':/already/i.test(error.message)?'Bu e-postayla zaten bir hesap var. Giriş yap.':error.message);return}
     if(!data.session){v={name:'login',step:'sent'};login();return}
     if(S.uid!==data.user.id){S.lastSrv=null;S.uid=data.user.id;save()}   // başka hesap: baştan çek
-    user=data.user;v={name:'home'};home();sync();toast(up?'Hesabın oluşturuldu, giriş yapıldı.':'Giriş yapıldı.');
+    claim(data.user.id);user=data.user;v={name:'home'};home();sync();toast(up?'Hesabın oluşturuldu, giriş yapıldı.':'Giriş yapıldı.');
   }
 });
 addEventListener('keydown',e=>{
@@ -710,6 +740,7 @@ let sw=null;
 const swReset=s=>{s.el.style.transition='transform .2s ease-out';s.el.style.transform='';s.el.classList.remove('dragging','sw-r','sw-l','sw-u');s.badge.textContent='';};
 app.addEventListener('pointerdown',e=>{
   if(sw||v.name!=='study'||!v.cur?.open||e.target.closest('button'))return;
+  const ink=e.target.closest('.sheet.inking');if(ink&&(e.pointerType!=='touch'||ink.classList.contains('finger')))return;
   const el=e.target.closest('.card.swipeable');if(!el)return;
   sw={el,badge:el.querySelector('.sbadge'),id:e.pointerId,x0:e.clientX,y0:e.clientY,dx:0,dy:0,locked:false};
   el.style.transition='none';el.classList.add('dragging');
@@ -749,7 +780,7 @@ app.addEventListener('pointercancel',e=>{if(!sw||e.pointerId!==sw.id)return;swRe
 
 // Sol kenardan sağa çekince geri (ana ekrana eklenen uygulamada iOS bunu kendisi yapmıyor).
 let edge=null;
-app.addEventListener('touchstart',e=>{const t=e.touches[0];edge=e.touches.length===1&&t.clientX<32&&t.touchType!=='stylus'&&!e.target.closest('.card.swipeable,input,textarea,.paper.finger')?{x:t.clientX,y:t.clientY}:null},{passive:true});
+app.addEventListener('touchstart',e=>{const t=e.touches[0];edge=e.touches.length===1&&t.clientX<32&&t.touchType!=='stylus'&&!e.target.closest('.card.swipeable,input,textarea,.sheet.finger')?{x:t.clientX,y:t.clientY}:null},{passive:true});
 app.addEventListener('touchend',e=>{
   if(!edge)return;const t=e.changedTouches[0],dx=t.clientX-edge.x,dy=t.clientY-edge.y;edge=null;
   const b=app.querySelector('.bar button');
@@ -820,8 +851,167 @@ function onSelect(){
 document.addEventListener('selectionchange',()=>{clearTimeout(tlT);tlT=setTimeout(onSelect,300)});
 tl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.say!=null)say(b.dataset.say);if(b.classList.contains('tl-add')&&tlCard){addCard(tlCard);b.disabled=true;b.textContent='Eklendi'}if(b.classList.contains('tl-x')){getSelection()?.removeAllRanges();tlHide()}});
 
+// Cihazlar arası eşitlenen çalışmalar (çizimler, cevaplar) ve "Kitaplarım".
+// Çizimler büyüdüğü için localStorage yerine IndexedDB'de durur; sunucuda items tablosuna kind='cfg' olarak gider.
+const D={};                       // anahtar: "kullanıcı|kimlik"
+const isWork=id=>/^(ink|ans|book):/.test(id);
+let idb=null;
+const DB_READY=new Promise(done=>{
+  try{
+    const open=indexedDB.open('kartlar-work',1);
+    open.onupgradeneeded=()=>open.result.createObjectStore('d');
+    open.onerror=()=>done();
+    open.onsuccess=()=>{
+      idb=open.result;
+      const cur=idb.transaction('d').objectStore('d').openCursor();
+      cur.onsuccess=()=>{const c=cur.result;if(c){D[c.key]=c.value;c.continue()}else done()};
+      cur.onerror=()=>done();
+    };
+  }catch(e){done()}
+});
+function dsave(r){
+  const k=r.owner+'|'+r.id;D[k]=r;
+  if(!idb){toast('Cihaza kaydedilemedi: depo açılamadı.');return}
+  const t=idb.transaction('d','readwrite');t.objectStore('d').put(r,k);
+  t.onabort=()=>toast('Cihaza kaydedilemedi: '+(t.error?.message||'yer yok'));
+}
+const owner=()=>S.uid||'';
+const dget=id=>{const r=D[owner()+'|'+id];return r&&!r.del?r.data:null};
+function dput(id,data,{upd=Date.now(),del=false}={}){
+  if(!del&&JSON.stringify(dget(id))===JSON.stringify(data))return;
+  dsave({id,owner:owner(),data,upd,del,dirty:true});soon();
+}
+const dlist=prefix=>Object.values(D).filter(r=>r.owner===owner()&&!r.del&&r.id.startsWith(prefix));
+// Giriş yapılmadan yapılan çalışmalar ilk giren hesaba geçer.
+function claim(uid){
+  for(const r of Object.values(D))if(r.owner===''){
+    if(!D[uid+'|'+r.id])dsave({...r,owner:uid,dirty:true});
+    delete D['|'+r.id];idb?.transaction('d','readwrite').objectStore('d').delete('|'+r.id);
+  }
+}
+// Eski sürümün cihazda bıraktığı çizimleri (ink:sayfa:genişlik) bir kez taşır; sunucudaki daha yeniyse o kazanır.
+function migrateInk(){
+  const old={};
+  try{for(const k of Object.keys(localStorage)){const m=k.match(/^ink:(.+):(\d+)$/);if(m&&(!old[m[1]]||+m[2]>old[m[1]].w))old[m[1]]={w:+m[2],k}}}catch(e){return}
+  for(const [page,{k}] of Object.entries(old)){
+    const id='ink:'+page;if(D[owner()+'|'+id])continue;
+    try{const s=JSON.parse(localStorage.getItem(k));if(s?.length)dput(id,s,{upd:1})}catch(e){}
+  }
+}
+async function pushWork(){
+  const dirty=Object.values(D).filter(r=>r.dirty&&r.owner===user.id);
+  for(let k=0;k<dirty.length;k+=20){
+    const part=dirty.slice(k,k+20);
+    const{error}=await sb.from('items').upsert(part.map(r=>({user_id:user.id,id:r.id,kind:'cfg',data:{v:r.data},upd:r.upd,del:r.del})),{onConflict:'user_id,id'});
+    if(error)throw error;
+    for(const r of part)if(D[r.owner+'|'+r.id]?.upd===r.upd)dsave({...r,dirty:false});
+  }
+}
+// Sunucudan gelen satır; ekranda gerçekten bir şey değiştiyse true döner.
+function pullWork(r){
+  const l=D[user.id+'|'+r.id];
+  if(!merge(l,r))return false;
+  const data=r.data?.v??null;
+  dsave({id:r.id,owner:user.id,data,upd:r.upd,del:r.del,dirty:false});
+  return !l||l.del!==r.del||JSON.stringify(l.data)!==JSON.stringify(data);
+}
+
+// --- Kalem: başlık çubuğunun altındaki her şeyi sabit genişlikte bir "kağıda" alır, üstüne çizim katmanı koyar.
+let shownKeys=[],sheetRO=null;
+function sheetOn(key){
+  const bar=app.querySelector('.bar');if(!bar)return;
+  const sheet=document.createElement('div');sheet.className='sheet';
+  while(bar.nextSibling)sheet.append(bar.nextSibling);
+  const hold=document.createElement('div');hold.className='hold';hold.append(sheet);bar.after(hold);
+  const tools=document.createElement('div');tools.className='inktools';bar.classList.add('exbar');bar.append(tools);
+  // Dar ekranda satırlar yeniden dizilmez, kağıt komple küçülür: çizimler yazının üstünden kaymaz.
+  const fit=()=>{const s=Math.min(1,hold.clientWidth/sheet.offsetWidth)||1;sheet.style.transform=s<1?`scale(${s})`:'';hold.style.height=sheet.offsetHeight*s+'px'};
+  sheetRO?.disconnect();sheetRO=new ResizeObserver(fit);sheetRO.observe(sheet);sheetRO.observe(hold);fit();
+  const id='ink:'+key;shownKeys.push(id);
+  Exam.ink(sheet,tools,()=>dget(id)||[],strokes=>dput(id,strokes));
+}
+
+// --- Sınav cevapları
+const exFields=()=>[...app.querySelectorAll('.paper input,.paper textarea')];
+function saveExam(done){
+  const id='ans:'+v.ex.k,f=exFields().map(el=>el.type==='radio'||el.type==='checkbox'?el.checked:el.value);
+  dput(id,{f,done:done??!!dget(id)?.done});
+}
+function restoreExam(){
+  const a=dget('ans:'+v.ex.k);shownKeys.push('ans:'+v.ex.k);
+  if(!a)return;
+  exFields().forEach((el,i)=>{if(el.type==='radio'||el.type==='checkbox')el.checked=!!a.f[i];else el.value=a.f[i]||''});
+  if(a.done&&app.querySelector('#excheck'))examCheck();
+}
+
+// --- Kitaplarım (PDF). Dosyalar Supabase Storage'da "books/<kullanıcı>/<kitap>.pdf"; erişim kuralı books.sql'de.
+const PDFJS='https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/';
+const bookPath=id=>`${user.id}/${id}.pdf`, bookCacheKey=id=>`/book/${user.id}/${id}`;
+const bookErr=e=>/bucket not found/i.test(e.message)?'Kitap alanı kurulmamış: Supabase\'de books.sql dosyasını çalıştır.':/size|too large|exceeded/i.test(e.message)?'Dosya çok büyük (sınır 50 MB).':e.message;
+function books(){
+  v={name:'books'};
+  const head=`<h1>Kitaplarım</h1>${nav('books')}`;
+  if(!sb||!user){app.innerHTML=`${head}<p class="muted">Kitaplar hesabına özeldir. Görmek ve yüklemek için giriş yap.</p><button class="main big" data-auth="in">Giriş yap</button>`;return}
+  const list=dlist('book:').sort((a,b)=>a.data.name.localeCompare(b.data.name,'tr'));
+  app.innerHTML=`${head}${list.map(r=>`<div class="bookrow"><button class="deck" data-book="${esc(r.id.slice(5))}"><span class="name"><b>${esc(r.data.name)}</b><span class="muted">${(r.data.size/1048576).toFixed(1)} MB${r.data.page>1?` · ${r.data.page}. sayfada kaldın`:''}</span></span><span class="muted">Aç ›</span></button><button data-bookdel="${esc(r.id.slice(5))}" aria-label="Kitabı sil">🗑</button></div>`).join('')||'<p class="muted">Henüz kitap yok.</p>'}
+  <label class="upload">PDF yükle (en çok 50 MB)<input type="file" id="bookfile" accept="application/pdf"></label>`;
+}
+async function addBook(file){
+  if(file.size>50*1048576){toast('Dosya çok büyük (sınır 50 MB).');return}
+  if(!navigator.onLine){toast('Yüklemek için internet gerekli.');return}
+  const id=rid();toast('Yükleniyor…');
+  const{error}=await sb.storage.from('books').upload(bookPath(id),file,{contentType:'application/pdf'});
+  if(error){toast(bookErr(error));return}
+  try{await (await caches.open('books')).put(bookCacheKey(id),new Response(file))}catch(e){}
+  dput('book:'+id,{name:file.name.replace(/\.pdf$/i,''),size:file.size,page:1});
+  toast('Kitap eklendi.');if(v.name==='books')books();
+}
+async function delBook(id){
+  if(!confirm('Bu kitap ve üstündeki çizimler tüm cihazlardan silinsin mi?'))return;
+  const{error}=await sb.storage.from('books').remove([bookPath(id)]);
+  if(error){toast('Silinemedi: '+bookErr(error));return}
+  try{await (await caches.open('books')).delete(bookCacheKey(id))}catch(e){}
+  for(const r of dlist(`ink:book:${id}:`))dput(r.id,null,{del:true});
+  dput('book:'+id,null,{del:true});books();
+}
+let pdf=null,pdfId=null,pdfTurn=0;
+async function openPdf(id){
+  if(pdfId===user.id+id)return pdf;
+  const lib=await import(PDFJS+'legacy/build/pdf.min.mjs');
+  lib.GlobalWorkerOptions.workerSrc=PDFJS+'legacy/build/pdf.worker.min.mjs';
+  let cache=null,res=null;
+  try{cache=await caches.open('books');res=await cache.match(bookCacheKey(id))}catch(e){}
+  if(!res){
+    const{data,error}=await sb.storage.from('books').download(bookPath(id));
+    if(error)throw error;
+    res=new Response(data);try{await cache?.put(bookCacheKey(id),res.clone())}catch(e){}
+  }
+  const doc=await lib.getDocument({data:await res.arrayBuffer(),cMapUrl:PDFJS+'cmaps/',cMapPacked:true,standardFontDataUrl:PDFJS+'standard_fonts/'}).promise;
+  pdf?.destroy();pdf=doc;pdfId=user.id+id;return doc;
+}
+async function book(){
+  const id=v.book,turn=++pdfTurn,back='<button data-go="books">‹ Kitaplarım</button>';
+  const meta=user&&dget('book:'+id);if(!meta){books();return}
+  if(!app.querySelector('.pdfpage'))app.innerHTML=`<div class="bar">${back}</div><p class="muted">Kitap açılıyor…</p>`;
+  const stale=()=>turn!==pdfTurn||v.name!=='book'||v.book!==id;
+  try{
+    const doc=await openPdf(id);if(stale())return;
+    const n=Math.min(Math.max(1,v.page||meta.page||1),doc.numPages),page=await doc.getPage(n);
+    const base=page.getViewport({scale:1}),vp=page.getViewport({scale:688/base.width*Math.min(2.5,devicePixelRatio||1)});
+    const c=document.createElement('canvas');c.className='pdfpage';c.width=vp.width;c.height=vp.height;
+    await page.render({canvasContext:c.getContext('2d'),viewport:vp}).promise;if(stale())return;
+    v.page=n;shownKeys=['book:'+id];
+    app.innerHTML=`<div class="bar">${back}<span class="pager"><button data-page="${n-1}" ${n>1?'':'disabled'} aria-label="Önceki sayfa">‹</button><input id="pageno" type="number" inputmode="numeric" min="1" max="${doc.numPages}" value="${n}" aria-label="Sayfa"><span class="muted">/ ${doc.numPages}</span><button data-page="${n+1}" ${n<doc.numPages?'':'disabled'} aria-label="Sonraki sayfa">›</button></span></div>`;
+    app.append(c);sheetOn(`book:${id}:${n}`);
+    dput('book:'+id,{...meta,page:n});
+  }catch(e){
+    if(!stale())app.innerHTML=`<div class="bar">${back}</div><p>Kitap açılamadı: ${esc(bookErr(e))}</p>`;
+  }
+}
+const turnPage=n=>{v.page=n;window.scrollTo(0,0);book()};
+
 save();purgeOld();
-loadData().then(()=>{render();if(sb)sb.auth.getSession().then(({data})=>{user=data.session?.user||null;if(user)sync();else if(v.name==='home')home()})});
+Promise.all([loadData(),DB_READY]).then(()=>{migrateInk();render();if(sb)sb.auth.getSession().then(({data})=>{user=data.session?.user||null;if(user){S.uid=user.id;claim(user.id);save();if(v.name==='books')books();sync();}else if(v.name==='home')home()})});
 if('serviceWorker' in navigator&&isSecureContext){
   let reloaded=false;
   navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!reloaded){reloaded=true;location.reload()}});
