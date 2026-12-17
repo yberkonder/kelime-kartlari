@@ -386,7 +386,16 @@ function themes(){v={name:'themes'};app.innerHTML=`<h1>Temalar</h1>${nav('themes
   ${['a1','a2','b1'].map((l,i)=>folder(LNAME[l],LVL_SUB[l].split(' — ')[1]+' · '+THEMES_BY_LEVEL[l].length+' tema',soonList(THEMES_BY_LEVEL[l]),i===0)).join('')}`}
 function stories(){v={name:'stories'};app.innerHTML=`<h1>Hikayeler</h1>${nav('stories')}
   ${LEVELS.map(l=>folder(LNAME[l],'Hazırlanıyor','<p class="muted">Hikayeler yakında.</p>')).join('')}`}
-function exams(){v={name:'exams'};app.innerHTML=`<h1>Sınavlar</h1>${nav('exams')}${soonList([['Goethe-Zertifikat','Lesen, Hören, Schreiben, Sprechen soru tipleri'],['ÖSD','Österreichisches Sprachdiplom soru tipleri'],['TOEFL','Reading, Listening soru tipleri']])}`}
+// telc Deutsch B1 bölümleri: [başlık, süre, [[Teil/görev, hedef, soru tipi]]]
+const TELC=[['Schriftliche Prüfung',[
+  ['1 Leseverstehen','90 Min. (Sprachbausteine ile)',[['Teil 1','Globalverstehen','5 Zuordnungsaufgaben'],['Teil 2','Detailverstehen','5 Multiple-Choice-Aufgaben'],['Teil 3','Selektives Verstehen','10 Zuordnungsaufgaben']]],
+  ['2 Sprachbausteine','90 Min. (Leseverstehen ile)',[['Teil 1','Grammatik','10 Multiple-Choice-Aufgaben'],['Teil 2','Lexik','10 Zuordnungsaufgaben']]],
+  ['3 Hörverstehen','ca. 30 Min.',[['Teil 1','Globalverstehen','5 Richtig-Falsch-Aufgaben'],['Teil 2','Detailverstehen','10 Richtig-Falsch-Aufgaben'],['Teil 3','Selektives Verstehen','5 Richtig-Falsch-Aufgaben']]],
+  ['4 Schriftlicher Ausdruck','30 Min.',[['E-Mail','Informell oder halbformell','Schreibaufgabe mit 4 Leitpunkten']]]]],
+ ['Mündliche Prüfung',[
+  ['5 Mündlicher Ausdruck','ca. 15 Min. + 20 Min. Vorbereitung',[['Teil 1','Einander kennenlernen',''],['Teil 2','Über ein Thema sprechen',''],['Teil 3','Gemeinsam etwas planen','']]]]]];
+const telc=()=>folder('telc Deutsch B1','',TELC.map(([g,list])=>`<h3>${g}</h3>${list.map(([t,time,teile])=>folder(t,time,teile.map(([n,goal,type])=>`<div class="deck off"><span class="name"><b>${n}: ${goal}</b><span class="muted">${type||'Prüfungsgespräch mit zwei Teilnehmenden'}</span></span><span class="soon">Yakında</span></div>`).join(''))).join('')}`).join(''));
+function exams(){v={name:'exams'};app.innerHTML=`<h1>Sınavlar</h1>${nav('exams')}${telc()}${soonList([['Goethe-Zertifikat','Lesen, Hören, Schreiben, Sprechen soru tipleri'],['ÖSD','Österreichisches Sprachdiplom soru tipleri'],['TOEFL','Reading, Listening soru tipleri']])}`}
 // Metin içi işaretler: **kalın**, [[r|renkli]] (s özne, v fiil, o nesne, x diğer, e ek, der, die, das)
 const rich=s=>fmt(s).replace(/\[\[(s|v|o|x|e|der|die|das)\|(.+?)\]\]/g,'<span class="k-$1">$2</span>');
 const plain=s=>String(s).replace(/\*\*|\[\[\w+\||\]\]/g,'');
