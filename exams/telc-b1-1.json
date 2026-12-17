@@ -1,0 +1,613 @@
+{
+ "lv1": {
+  "title": "Leseverstehen Teil 1",
+  "info": "Her metne en uygun başlığı seç. Her başlık en fazla bir kez kullanılır.",
+  "options": [
+   "Fahrräder für alle: Stadt startet Leihsystem",
+   "Weniger Müll durch Reparieren",
+   "Bibliothek bleibt jetzt auch sonntags offen",
+   "Immer mehr Menschen arbeiten von zu Hause",
+   "Schulen kochen wieder selbst",
+   "Autofreie Innenstadt: Händler sind dagegen",
+   "Kostenlose Deutschkurse für Senioren",
+   "Alte Handys helfen der Umwelt",
+   "Schlafen Jugendliche zu wenig?",
+   "Neue Jobs im Tourismus"
+  ],
+  "questions": [
+   {
+    "q": "Jeden ersten Samstag im Monat treffen sich im Stadtteilzentrum Leute mit kaputten Toastern, Lampen und Hosen. Freiwillige helfen ihnen, die Dinge wieder in Ordnung zu bringen. So muss weniger weggeworfen werden, und nebenbei lernt man die Nachbarn kennen.",
+    "a": 1,
+    "why": "Kaputte şeyler tamir ediliyor, daha az çöp çıkıyor."
+   },
+   {
+    "q": "Ab April können Einwohner und Gäste an zwanzig Stationen ein Rad ausleihen und es an einer anderen Station wieder abgeben. Die ersten dreißig Minuten sind gratis. Danach kostet jede halbe Stunde einen Euro.",
+    "a": 0,
+    "why": "Leihsystem = bisiklet kiralama sistemi."
+   },
+   {
+    "q": "Lange kam das Mittagessen in Plastikboxen von einer großen Firma. Seit diesem Schuljahr steht an drei Grundschulen wieder ein Koch in der Küche. Die Kinder essen jetzt mehr Gemüse, sagen die Lehrerinnen.",
+    "a": 4,
+    "why": "Okullar yemeği yeniden kendisi pişiriyor."
+   },
+   {
+    "q": "Wer um sieben Uhr aufstehen muss, aber erst um Mitternacht einschlafen kann, ist im Unterricht müde. Ärzte raten deshalb, die Schule später zu beginnen. Viele Vierzehn- bis Siebzehnjährige bekommen nämlich nicht genug Ruhe.",
+    "a": 8,
+    "why": "Gençler az uyuyor."
+   },
+   {
+    "q": "In vielen Schubladen liegen Telefone, die niemand mehr benutzt. Dabei stecken darin wertvolle Metalle. Wer sein altes Gerät zur Sammelstelle bringt, sorgt dafür, dass weniger neue Rohstoffe aus der Erde geholt werden müssen.",
+    "a": 7,
+    "why": "Eski telefonlar çevreye yarar sağlıyor."
+   }
+  ]
+ },
+ "lv2": {
+  "title": "Leseverstehen Teil 2",
+  "info": "Metni oku, doğru şıkkı seç.",
+  "text": "Ein Garten mitten in der Stadt\n\nWo früher ein leerer Parkplatz war, wachsen heute Tomaten, Kartoffeln und Kräuter. Vor vier Jahren hatte die Erzieherin Nadia Krüger die Idee, aus dem grauen Platz hinter ihrem Haus einen Gemeinschaftsgarten zu machen. „Ich wohne im fünften Stock und habe nicht einmal einen Balkon“, erzählt sie. „Aber ich wollte, dass meine Tochter sieht, wie eine Möhre wächst.“\n\nAm Anfang war es schwierig. Die Stadt erlaubte den Garten zuerst nur für ein Jahr, und der Boden war so schlecht, dass die Pflanzen in großen Holzkisten wachsen mussten. Geld gab es auch kaum. Eine Bäckerei spendete alte Eimer, ein Handwerker aus der Straße baute kostenlos die ersten Kisten.\n\nHeute machen rund sechzig Personen mit. Jeder kann kommen, einen Mitgliedsbeitrag gibt es nicht. Wer mithilft, darf auch ernten. Einmal in der Woche, immer freitags, wird gemeinsam gekocht. Dabei sitzen Studenten neben Rentnern, und man spricht Deutsch, Türkisch, Arabisch oder Polnisch.\n\nNicht alle waren begeistert. Einige Nachbarn hatten Angst vor Lärm, andere wollten den Parkplatz zurück. Inzwischen kommen manche von ihnen selbst zum Essen.\n\nIm nächsten Jahr möchte Krüger mit Schulklassen arbeiten. Dafür sucht sie noch Menschen, die vormittags Zeit haben.",
+  "questions": [
+   {
+    "q": "Nadia Krüger hat den Garten angefangen, weil …",
+    "a": 1,
+    "opts": [
+     "sie ihren Balkon zu klein fand.",
+     "ihr Kind Pflanzen erleben sollte.",
+     "sie als Erzieherin einen neuen Arbeitsplatz suchte."
+    ],
+    "why": "Kızı bir havucun nasıl büyüdüğünü görsün istedi."
+   },
+   {
+    "q": "Zu Beginn …",
+    "a": 2,
+    "opts": [
+     "bezahlte die Stadt die Holzkisten.",
+     "durfte der Garten beliebig lange bleiben.",
+     "konnte man nicht direkt in den Boden pflanzen."
+    ],
+    "why": "Toprak kötüydü, bitkiler kasalarda yetiştirildi."
+   },
+   {
+    "q": "Wer im Garten mitmacht, …",
+    "a": 0,
+    "opts": [
+     "muss dafür nichts bezahlen.",
+     "muss jeden Freitag kochen.",
+     "muss in der Straße wohnen."
+    ],
+    "why": "Üyelik ücreti yok."
+   },
+   {
+    "q": "Einige Nachbarn …",
+    "a": 2,
+    "opts": [
+     "haben wegen des Lärms die Polizei gerufen.",
+     "parken heute wieder auf dem Platz.",
+     "haben ihre Meinung offenbar geändert."
+    ],
+    "why": "Başta karşıydılar, şimdi bazıları yemeğe geliyor."
+   },
+   {
+    "q": "Für das nächste Jahr braucht Krüger …",
+    "a": 1,
+    "opts": [
+     "mehr Geld von den Schulen.",
+     "Helfer, die am Vormittag kommen können.",
+     "einen größeren Platz für Kinder."
+    ],
+    "why": "Öğleden önce vakti olan insanlar arıyor."
+   }
+  ]
+ },
+ "lv3": {
+  "title": "Leseverstehen Teil 3",
+  "info": "Her durum için uygun ilanı seç. Her ilan bir kez kullanılır. Uygun ilan yoksa \"x\".",
+  "text": "a) Fahrschule Blitz: Theorie- und Fahrstunden am Abend und am Samstag.\nb) Tierpension Waldhof: Wir betreuen Ihren Hund oder Ihre Katze, während Sie verreisen.\nc) Suche Nachmieter für 1-Zimmer-Wohnung, möbliert, 5 Minuten zur Universität, ab 1. März.\nd) Volkshochschule: „Kochen für Anfänger“, donnerstags 18–21 Uhr.\ne) Malermeister Öz streicht Wohnungen und Treppenhäuser. Kostenloses Angebot.\nf) Café Linde sucht Aushilfe für Samstag und Sonntag, auch ohne Erfahrung.\ng) Umzugshilfe: Zwei Studenten mit Transporter tragen Ihre Möbel. 25 Euro pro Stunde.\nh) Lauftreff im Stadtpark: jeden Sonntag um 9 Uhr, alle Niveaus, kostenlos.\ni) Computerklinik: Wir retten Ihre Daten und reparieren Laptops, oft am selben Tag.\nj) Tausche Spanisch gegen Deutsch: Studentin aus Peru sucht Gesprächspartner.\nk) Ferienhaus an der Ostsee, 6 Betten, großer Garten, Hunde erlaubt.\nl) Secondhandladen „Zweite Runde“: Kinderkleidung und Spielzeug kaufen und verkaufen.",
+  "options": [
+   "a) Fahrschule Blitz",
+   "b) Tierpension Waldhof",
+   "c) Suche Nachmieter für 1-Zimmer-Wo",
+   "d) Volkshochschule",
+   "e) Malermeister Öz streicht Wohnung",
+   "f) Café Linde sucht Aushilfe für Sa",
+   "g) Umzugshilfe",
+   "h) Lauftreff im Stadtpark",
+   "i) Computerklinik",
+   "j) Tausche Spanisch gegen Deutsch",
+   "k) Ferienhaus an der Ostsee, 6 Bett",
+   "l) Secondhandladen „Zweite Runde“",
+   "x) Uygun ilan yok"
+  ],
+  "questions": [
+   {
+    "q": "Sie fliegen zwei Wochen in den Urlaub und können Ihre Katze nicht mitnehmen.",
+    "a": 1,
+    "why": "Tierpension = hayvan pansiyonu."
+   },
+   {
+    "q": "Sie ziehen um und haben niemanden, der Ihr Sofa und Ihren Schrank transportiert.",
+    "a": 6,
+    "why": "Taşınma yardımı."
+   },
+   {
+    "q": "Sie möchten nur am Wochenende arbeiten und Geld verdienen.",
+    "a": 5,
+    "why": "Aushilfe, cumartesi-pazar."
+   },
+   {
+    "q": "Ihr Laptop startet nicht mehr, aber darauf sind wichtige Fotos.",
+    "a": 8,
+    "why": "Veri kurtarma ve tamir."
+   },
+   {
+    "q": "Ihr Kind wächst schnell und Sie wollen günstig neue Hosen und Pullover finden.",
+    "a": 11,
+    "why": "İkinci el çocuk giysisi."
+   },
+   {
+    "q": "Sie suchen einen Klavierlehrer für Ihre Tochter.",
+    "a": 12,
+    "why": "Piyano dersi ilanı yok."
+   },
+   {
+    "q": "Sie möchten regelmäßig mit anderen Sport machen und nichts dafür bezahlen.",
+    "a": 7,
+    "why": "Ücretsiz koşu grubu."
+   },
+   {
+    "q": "Sie möchten gern mit einer Muttersprachlerin Spanisch üben.",
+    "a": 9,
+    "why": "Perulu öğrenci ile dil değişimi."
+   },
+   {
+    "q": "Sie wollen mit Freunden und Ihrem Hund Urlaub am Meer machen.",
+    "a": 10,
+    "why": "Ostsee, 6 yatak, köpek serbest."
+   },
+   {
+    "q": "Sie suchen jemanden, der am Wochenende Ihre Waschmaschine repariert.",
+    "a": 12,
+    "why": "Çamaşır makinesi tamiri ilanı yok."
+   }
+  ]
+ },
+ "sb1": {
+  "title": "Sprachbausteine Teil 1",
+  "info": "Boşluklara uyan şıkkı seç.",
+  "text": "Liebe Frau Berger,\n\nvielen Dank für Ihre Einladung (21) Vorstellungsgespräch. Ich habe mich sehr (22) gefreut. Leider kann ich am Montag nicht kommen, (23) ich an diesem Tag eine Prüfung habe. Wäre es möglich, (24) Termin zu verschieben? Am Dienstag oder Mittwoch (25) ich den ganzen Tag Zeit.\n\nAußerdem habe ich noch eine Frage: (26) Unterlagen soll ich mitbringen? Meine Zeugnisse habe ich Ihnen schon geschickt, aber ich (27) sie gern noch einmal ausdrucken.\n\nBitte entschuldigen Sie die Umstände. Ich hoffe, (28) wir bald einen neuen Termin finden. Sie erreichen mich (29) besten per E-Mail. Ich freue mich darauf, Sie (30).\n\nMit freundlichen Grüßen\nDeniz Aydın",
+  "questions": [
+   {
+    "q": "Lücke 21",
+    "a": 1,
+    "opts": [
+     "für das",
+     "zum",
+     "an"
+    ],
+    "why": "die Einladung zum Gespräch."
+   },
+   {
+    "q": "Lücke 22",
+    "a": 0,
+    "opts": [
+     "darüber",
+     "davon",
+     "dafür"
+    ],
+    "why": "sich über etwas freuen → darüber."
+   },
+   {
+    "q": "Lücke 23",
+    "a": 2,
+    "opts": [
+     "denn",
+     "deshalb",
+     "weil"
+    ],
+    "why": "Fiil sonda (habe) → weil."
+   },
+   {
+    "q": "Lücke 24",
+    "a": 1,
+    "opts": [
+     "der",
+     "den",
+     "dem"
+    ],
+    "why": "Akkusativ: den Termin verschieben."
+   },
+   {
+    "q": "Lücke 25",
+    "a": 2,
+    "opts": [
+     "bin",
+     "werde",
+     "habe"
+    ],
+    "why": "Zeit haben."
+   },
+   {
+    "q": "Lücke 26",
+    "a": 0,
+    "opts": [
+     "Welche",
+     "Welcher",
+     "Welchen"
+    ],
+    "why": "die Unterlagen (çoğul, Akkusativ) → welche."
+   },
+   {
+    "q": "Lücke 27",
+    "a": 1,
+    "opts": [
+     "wurde",
+     "kann",
+     "bin"
+    ],
+    "why": "Modal + Infinitiv sonda: kann … ausdrucken."
+   },
+   {
+    "q": "Lücke 28",
+    "a": 0,
+    "opts": [
+     "dass",
+     "ob",
+     "wenn"
+    ],
+    "why": "hoffen, dass …"
+   },
+   {
+    "q": "Lücke 29",
+    "a": 2,
+    "opts": [
+     "im",
+     "zum",
+     "am"
+    ],
+    "why": "am besten."
+   },
+   {
+    "q": "Lücke 30",
+    "a": 1,
+    "opts": [
+     "kennenlernen",
+     "kennenzulernen",
+     "kennengelernt"
+    ],
+    "why": "sich darauf freuen, … zu + Infinitiv; ayrılabilen fiilde zu ortaya girer."
+   }
+  ]
+ },
+ "sb2": {
+  "title": "Sprachbausteine Teil 2",
+  "info": "Her boşluğa bir kelime seç. Her kelime en fazla bir kez kullanılır.",
+  "options": [
+   "ABER",
+   "AUF",
+   "BEI",
+   "DAMIT",
+   "FÜR",
+   "MIT",
+   "NOCH",
+   "OBWOHL",
+   "ODER",
+   "SEIT",
+   "SONDERN",
+   "TROTZDEM",
+   "UM",
+   "WENN",
+   "WO"
+  ],
+  "text": "Sportstudio „Aktiv“ – jetzt neu in Ihrer Nähe!\n\nSie sitzen den ganzen Tag im Büro, (31) abends möchten Sie sich bewegen? Dann sind Sie (32) uns richtig. (33) März gibt es unser Studio in der Bahnhofstraße, (34) Sie früher die alte Post gefunden haben.\n\nUnsere Trainer helfen Ihnen (35) Ihrem persönlichen Programm. Sie müssen nicht sportlich sein, (36) bei uns zu beginnen. Bei uns gibt es nicht nur Geräte, (37) auch Kurse wie Yoga und Tanz. (38) Sie wenig Zeit haben, ist das kein Problem: Wir sind täglich von 6 bis 23 Uhr geöffnet.\n\nKommen Sie vorbei und probieren Sie alles eine Woche lang kostenlos aus. Sie zahlen keinen Cent und müssen auch nichts unterschreiben. Wir freuen uns (39) Sie! Und wer sich bis Ende April anmeldet, bekommt (40) ein Handtuch geschenkt.",
+  "questions": [
+   {
+    "q": "Lücke 31",
+    "a": 0,
+    "why": "Zıtlık bağlacı: …, aber abends …"
+   },
+   {
+    "q": "Lücke 32",
+    "a": 2,
+    "why": "bei uns."
+   },
+   {
+    "q": "Lücke 33",
+    "a": 9,
+    "why": "seit März = marttan beri."
+   },
+   {
+    "q": "Lücke 34",
+    "a": 14,
+    "why": "Yer için Relativ: wo."
+   },
+   {
+    "q": "Lücke 35",
+    "a": 5,
+    "why": "jemandem mit etwas helfen / bei etwas; burada listede \"bei\" kullanıldı."
+   },
+   {
+    "q": "Lücke 36",
+    "a": 12,
+    "why": "um … zu."
+   },
+   {
+    "q": "Lücke 37",
+    "a": 10,
+    "why": "nicht nur …, sondern auch."
+   },
+   {
+    "q": "Lücke 38",
+    "a": 13,
+    "why": "Koşul: wenn."
+   },
+   {
+    "q": "Lücke 39",
+    "a": 1,
+    "why": "sich auf etwas freuen (gelecek)."
+   },
+   {
+    "q": "Lücke 40",
+    "a": 6,
+    "why": "noch = üstüne."
+   }
+  ]
+ },
+ "hv1": {
+  "title": "Hörverstehen Teil 1",
+  "info": "Beş kişi \"Yemek yapmak\" hakkında konuşuyor. Her birini dinle (sınavda 1 kez). Cümle doğru mu yanlış mı?",
+  "audio": [
+   "Also, unter der Woche koche ich fast nie. Ich esse mittags in der Kantine, und abends reicht mir ein Brot. Aber am Sonntag, da stehe ich gern drei Stunden in der Küche.",
+   "Bei uns kocht meistens mein Mann. Er macht das einfach besser als ich. Ich kaufe dafür ein und räume danach auf.",
+   "Ich habe zwei kleine Kinder. Da muss es schnell gehen. Trotzdem kaufe ich keine Fertiggerichte. Nudeln mit frischer Soße dauern ja nur zwanzig Minuten.",
+   "Kochen? Früher habe ich das gehasst. Dann habe ich einen Kurs gemacht, und jetzt probiere ich fast jede Woche ein neues Rezept aus.",
+   "Ich wohne in einer WG. Wir wollten eigentlich zusammen kochen, aber jeder kommt zu einer anderen Zeit nach Hause. Deshalb macht jeder sein eigenes Essen."
+  ],
+  "questions": [
+   {
+    "q": "Person 1 kocht am Wochenende gern.",
+    "a": 0,
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ],
+    "why": "Pazar günü 3 saat mutfakta."
+   },
+   {
+    "q": "In der Familie von Person 2 kauft der Mann ein.",
+    "a": 1,
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ],
+    "why": "Alışverişi kadın yapıyor, koca pişiriyor."
+   },
+   {
+    "q": "Person 3 kauft Fertiggerichte, weil sie wenig Zeit hat.",
+    "a": 1,
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ],
+    "why": "Hazır yemek almıyor."
+   },
+   {
+    "q": "Person 4 kocht heute lieber als früher.",
+    "a": 0,
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ],
+    "why": "Eskiden nefret ederdi."
+   },
+   {
+    "q": "In der WG von Person 5 wird gemeinsam gegessen.",
+    "a": 1,
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ],
+    "why": "Herkes kendi yemeğini yapıyor."
+   }
+  ]
+ },
+ "hv2": {
+  "title": "Hörverstehen Teil 2",
+  "info": "Bir radyo röportajı: Jonas Weber gece vardiyasında çalışan bir fırıncı. Sınavda metin 2 kez dinletilir.",
+  "audio": [
+   "Heute bei uns im Studio: Jonas Weber. Er ist Bäcker. Herr Weber, wann beginnt Ihr Arbeitstag?",
+   "Um zwei Uhr nachts. Mein Wecker klingelt um halb zwei. Frühstücken kann ich da noch nicht, ich trinke nur einen Tee.",
+   "Und wie kommen Sie zur Arbeit?",
+   "Mit dem Fahrrad. Um diese Zeit fährt ja noch kein Bus. Im Sommer ist das schön, im Winter weniger.",
+   "Wollten Sie schon immer Bäcker werden?",
+   "Nein. Ich habe zuerst zwei Semester Wirtschaft studiert. Das war mir zu theoretisch. Ich wollte am Ende des Tages sehen, was ich gemacht habe.",
+   "Was sagt Ihre Familie zu den Arbeitszeiten?",
+   "Meine Frau findet es inzwischen gut. Ich bin mittags zu Hause und kann die Kinder von der Schule abholen. Nur abends bin ich keine große Hilfe, um acht gehe ich ins Bett.",
+   "Finden Sie leicht junge Leute für Ihre Bäckerei?",
+   "Leider nicht. Wir suchen seit einem Jahr einen Auszubildenden. Viele möchten nicht so früh aufstehen.",
+   "Haben Sie einen Wunsch?",
+   "Ja. Ich möchte irgendwann eine eigene Bäckerei mit einem kleinen Café aufmachen."
+  ],
+  "questions": [
+   {
+    "q": "Herr Weber beginnt um halb zwei mit der Arbeit.",
+    "a": 1,
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ],
+    "why": "Saat 1.30 alarm, iş 2.00."
+   },
+   {
+    "q": "Er frühstückt, bevor er losfährt.",
+    "a": 1,
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ],
+    "why": "Sadece çay içiyor."
+   },
+   {
+    "q": "Er fährt mit dem Rad zur Arbeit.",
+    "a": 0,
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ],
+    "why": "Mit dem Fahrrad."
+   },
+   {
+    "q": "Er hat eine Zeit lang studiert.",
+    "a": 0,
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ],
+    "why": "2 dönem iktisat."
+   },
+   {
+    "q": "Das Studium war ihm zu teuer.",
+    "a": 1,
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ],
+    "why": "Çok teorik geldi."
+   },
+   {
+    "q": "Seine Frau ist heute mit seinen Arbeitszeiten zufrieden.",
+    "a": 0,
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ],
+    "why": "Artık iyi buluyor."
+   },
+   {
+    "q": "Er kann die Kinder von der Schule abholen.",
+    "a": 0,
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ],
+    "why": "Öğlen evde."
+   },
+   {
+    "q": "Er geht erst spät am Abend schlafen.",
+    "a": 1,
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ],
+    "why": "8’de yatıyor."
+   },
+   {
+    "q": "Die Bäckerei hat vor Kurzem einen Auszubildenden gefunden.",
+    "a": 1,
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ],
+    "why": "Bir yıldır arıyorlar."
+   },
+   {
+    "q": "Er möchte später selbstständig sein.",
+    "a": 0,
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ],
+    "why": "Kendi fırınını açmak istiyor."
+   }
+  ]
+ },
+ "hv3": {
+  "title": "Hörverstehen Teil 3",
+  "info": "Beş kısa anons. Sınavda her biri 2 kez dinletilir.",
+  "audio": [
+   "Achtung an Gleis vier. Der Zug nach Köln, Abfahrt vierzehn Uhr zehn, fährt heute von Gleis sieben.",
+   "Guten Tag, hier ist die Praxis Doktor Sommer. Leider müssen wir Ihren Termin am Freitag absagen. Bitte rufen Sie uns an, damit wir einen neuen finden.",
+   "Und nun das Wetter. Morgen regnet es am Vormittag im ganzen Land. Am Nachmittag scheint dann überall die Sonne.",
+   "Liebe Kundinnen und Kunden, unser Geschäft schließt in zehn Minuten. Bitte gehen Sie jetzt zur Kasse.",
+   "Hallo, ich bin es, Murat. Das Fußballtraining fällt heute nicht aus, es beginnt nur eine Stunde später, also um sieben."
+  ],
+  "questions": [
+   {
+    "q": "Der Zug nach Köln fällt aus.",
+    "a": 1,
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ],
+    "why": "İptal değil, peron değişti."
+   },
+   {
+    "q": "Sie sollen sich bei der Praxis melden.",
+    "a": 0,
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ],
+    "why": "Yeni randevu için arayın."
+   },
+   {
+    "q": "Morgen Nachmittag soll es sonnig werden.",
+    "a": 0,
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ],
+    "why": "Öğleden sonra güneşli."
+   },
+   {
+    "q": "Sie können noch eine Stunde einkaufen.",
+    "a": 1,
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ],
+    "why": "10 dakika sonra kapanıyor."
+   },
+   {
+    "q": "Das Training beginnt heute um sechs Uhr.",
+    "a": 1,
+    "opts": [
+     "Richtig",
+     "Falsch"
+    ],
+    "why": "7’de."
+   }
+  ]
+ },
+ "sa": {
+  "title": "Schriftlicher Ausdruck",
+  "info": "30 dakika. Dört maddenin hepsine değin; hitap ve kapanış yaz.",
+  "text": "Sie haben von Ihrem Freund Tim diese E-Mail bekommen:\n\nHallo,\nich habe gehört, dass du umgezogen bist! Wie gefällt dir die neue Wohnung? Ich würde dich gern bald besuchen.\nViele Grüße\nTim\n\nAntworten Sie. Schreiben Sie etwas zu allen vier Punkten:\n• wie Ihre neue Wohnung aussieht\n• was Ihnen in der Gegend gefällt\n• wann Tim kommen kann\n• wie er am besten zu Ihnen fährt",
+  "write": true,
+  "check": [
+   "Anrede und Gruß",
+   "Alle vier Punkte",
+   "Sätze verbunden (weil, dass, aber, deshalb)",
+   "Verb an der richtigen Stelle",
+   "Großschreibung der Nomen"
+  ],
+  "model": "Lieber Tim,\n\ndanke für deine E-Mail! Ja, ich bin letzten Monat umgezogen. Meine neue Wohnung hat zwei Zimmer und einen kleinen Balkon. Sie ist nicht groß, aber sehr hell.\n\nDie Gegend gefällt mir gut, weil es in der Nähe einen Park und viele Geschäfte gibt. Außerdem ist es abends ruhig.\n\nDu kannst gern am zweiten Wochenende im Mai kommen. Dann habe ich frei und wir können die Stadt ansehen.\n\nAm besten fährst du mit dem Zug bis zum Hauptbahnhof. Von dort nimmst du die Straßenbahn Linie 3 bis zur Station Marktplatz. Ich hole dich dort ab.\n\nIch freue mich auf deinen Besuch!\n\nViele Grüße\nAlex"
+ },
+ "ma1": {
+  "title": "Mündlicher Ausdruck Teil 1: Einander kennenlernen",
+  "info": "Partnerine kendini tanıt ve sorular sor. Sesli konuş.",
+  "text": "• Name\n• Wo Sie wohnen\n• Familie\n• Beruf / Ausbildung\n• Sprachen\n• Hobbys",
+  "model": "Ich heiße … und komme aus … Seit … wohne ich in …\nIch arbeite als …\nNeben Deutsch spreche ich …\nIn meiner Freizeit … ich gern.\nUnd du? Was machst du beruflich?"
+ },
+ "ma2": {
+  "title": "Mündlicher Ausdruck Teil 2: Über ein Thema sprechen",
+  "info": "Kartındaki görüşü anlat, sonra kendi fikrini söyle.",
+  "text": "Thema: Handys in der Schule\n\nMira, 16: „In der Pause möchte ich meinen Eltern schreiben können. Ein Verbot finde ich unfair.“\nHerr Lang, 45, Lehrer: „Ohne Handys reden die Kinder wieder miteinander und passen besser auf.“",
+  "model": "Auf meiner Karte sagt …, dass …\nIch bin (nicht) der gleichen Meinung, weil …\nIn meinem Heimatland ist es so: …\nEinerseits …, andererseits …\nWie siehst du das?"
+ },
+ "ma3": {
+  "title": "Mündlicher Ausdruck Teil 3: Gemeinsam etwas planen",
+  "info": "Bir meslektaşınız ayrılıyor; veda partisi planlayın.",
+  "text": "• Wann und wo?\n• Essen und Getränke\n• Geschenk\n• Wer lädt ein?\n• Wer macht was?",
+  "model": "Ich schlage vor, dass wir …\nWas hältst du davon, wenn …?\nGute Idee! / Das finde ich nicht so praktisch, weil …\nDann übernehme ich … und du …\nAlso, wir machen es so: …"
+ }
+}

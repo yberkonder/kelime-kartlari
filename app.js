@@ -98,7 +98,7 @@ function syncLine(){
   const st=syncing?'Eşitleniyor…':syncErr?'Eşitlenemedi: '+syncErr:!navigator.onLine?`Çevrimdışı${pend?` · ${pend} değişiklik bekliyor`:''}`:S.lastSync?'Eşitlendi, '+ago(S.lastSync):'Henüz eşitlenmedi';
   return`<div class="sync"><span class="muted">${esc(st)}</span><button data-go="login">Hesap</button></div>`;
 }
-function render(){({home,overview,study,browse,edit,login,opts,drills,themes,stories,exams,lessons,lesson,quiz,stats,artgame,verbs,verbq}[v.name]||home)()}
+function render(){({home,overview,study,browse,edit,login,opts,drills,themes,stories,exams,lessons,lesson,quiz,stats,artgame,verbs,verbq,exam}[v.name]||home)()}
 
 function deckRow(id,extra=''){
   const cards=deckCards(id),c=counts(cards,prog,Date.now(),conf(),doneToday(cards,dayOf(Date.now(),conf())));
@@ -386,16 +386,72 @@ function themes(){v={name:'themes'};app.innerHTML=`<h1>Temalar</h1>${nav('themes
   ${['a1','a2','b1'].map((l,i)=>folder(LNAME[l],LVL_SUB[l].split(' — ')[1]+' · '+THEMES_BY_LEVEL[l].length+' tema',soonList(THEMES_BY_LEVEL[l]),i===0)).join('')}`}
 function stories(){v={name:'stories'};app.innerHTML=`<h1>Hikayeler</h1>${nav('stories')}
   ${LEVELS.map(l=>folder(LNAME[l],'Hazırlanıyor','<p class="muted">Hikayeler yakında.</p>')).join('')}`}
-// telc Deutsch B1 bölümleri: [başlık, süre, [[Teil/görev, hedef, soru tipi]]]
-const TELC=[['Schriftliche Prüfung',[
-  ['1 Leseverstehen','90 Min. (Sprachbausteine ile)',[['Teil 1','Globalverstehen','5 Zuordnungsaufgaben'],['Teil 2','Detailverstehen','5 Multiple-Choice-Aufgaben'],['Teil 3','Selektives Verstehen','10 Zuordnungsaufgaben']]],
-  ['2 Sprachbausteine','90 Min. (Leseverstehen ile)',[['Teil 1','Grammatik','10 Multiple-Choice-Aufgaben'],['Teil 2','Lexik','10 Zuordnungsaufgaben']]],
-  ['3 Hörverstehen','ca. 30 Min.',[['Teil 1','Globalverstehen','5 Richtig-Falsch-Aufgaben'],['Teil 2','Detailverstehen','10 Richtig-Falsch-Aufgaben'],['Teil 3','Selektives Verstehen','5 Richtig-Falsch-Aufgaben']]],
-  ['4 Schriftlicher Ausdruck','30 Min.',[['E-Mail','Informell oder halbformell','Schreibaufgabe mit 4 Leitpunkten']]]]],
- ['Mündliche Prüfung',[
-  ['5 Mündlicher Ausdruck','ca. 15 Min. + 20 Min. Vorbereitung',[['Teil 1','Einander kennenlernen',''],['Teil 2','Über ein Thema sprechen',''],['Teil 3','Gemeinsam etwas planen','']]]]]];
-const telc=()=>folder('telc Deutsch B1','',TELC.map(([g,list])=>`<h3>${g}</h3>${list.map(([t,time,teile])=>folder(t,time,teile.map(([n,goal,type])=>`<div class="deck off"><span class="name"><b>${n}: ${goal}</b><span class="muted">${type||'Prüfungsgespräch mit zwei Teilnehmenden'}</span></span><span class="soon">Yakında</span></div>`).join(''))).join('')}`).join(''));
-function exams(){v={name:'exams'};app.innerHTML=`<h1>Sınavlar</h1>${nav('exams')}${telc()}${soonList([['Goethe-Zertifikat','Lesen, Hören, Schreiben, Sprechen soru tipleri'],['ÖSD','Österreichisches Sprachdiplom soru tipleri'],['TOEFL','Reading, Listening soru tipleri']])}`}
+// telc sınav bölümleri: [bölüm, süre, [[örnek sınav anahtarı, başlık, görev]]]
+const M='Mündlicher Ausdruck',LV='Leseverstehen',SB='Sprachbausteine',HV='Hörverstehen',SA='Schriftlicher Ausdruck';
+const row=(t,d,k='')=>[k,t,d];
+const TELC={
+A1:[['Hören','ca. 20 Min.',[row('Teil 1','6 kısa konuşma, a/b/c'),row('Teil 2','4 anons, richtig/falsch'),row('Teil 3','5 telefon mesajı ve konuşma, a/b/c')]],
+  ['Lesen','25 Min.',[row('Teil 1','Kısa mesaj ve mektuplar, richtig/falsch'),row('Teil 2','İlan ve web sayfaları, a/b'),row('Teil 3','Tabela ve duyurular, richtig/falsch')]],
+  ['Schreiben','20 Min.',[row('Teil 1','Formda 5 boşluk doldurma'),row('Teil 2','Kısa mektup, 3 madde, yaklaşık 30 kelime')]],
+  ['Sprechen','ca. 15 Min.',[row('Teil 1','Kendini tanıtma'),row('Teil 2','Günlük konularda soru-cevap'),row('Teil 3','Rica etme ve karşılık verme')]]],
+A2:[['Hören','ca. 20 Min.',[row('Teil 1','Telefon mesajlarından not tamamlama'),row('Teil 2','Radyo metinleri, a/b/c'),row('Teil 3','Konuşmadan eşleştirme')]],
+  ['Lesen','Schreiben ile 50 Min.',[row('Teil 1','5 durum, a/b/c'),row('Teil 2','Kısa yazı, richtig/falsch'),row('Teil 3','Durum ve ilan eşleştirme')]],
+  ['Schreiben','Lesen ile 50 Min.',[row('Teil 1','Formda 5 boşluk doldurma'),row('Teil 2','Kısa cevap mektubu, yaklaşık 40 kelime')]],
+  ['Sprechen','ca. 15 Min.',[row('Teil 1','Kendini tanıtma'),row('Teil 2','Günlük konuşma'),row('Teil 3','Ortak randevu ayarlama')]]],
+B1:[[LV,'90 Min. (Sprachbausteine ile)',[row('Teil 1','Globalverstehen, 5 eşleştirme','lv1'),row('Teil 2','Detailverstehen, 5 çoktan seçmeli','lv2'),row('Teil 3','Selektives Verstehen, 10 eşleştirme','lv3')]],
+  [SB,'90 Min. (Leseverstehen ile)',[row('Teil 1','Grammatik, 10 çoktan seçmeli','sb1'),row('Teil 2','Lexik, 10 eşleştirme','sb2')]],
+  [HV,'ca. 30 Min.',[row('Teil 1','Globalverstehen, 5 richtig/falsch','hv1'),row('Teil 2','Detailverstehen, 10 richtig/falsch','hv2'),row('Teil 3','Selektives Verstehen, 5 richtig/falsch','hv3')]],
+  [SA,'30 Min.',[row('E-Mail','4 maddeli yazma görevi','sa')]],
+  [M,'ca. 15 Min. + 20 Min. hazırlık',[row('Teil 1','Einander kennenlernen','ma1'),row('Teil 2','Über ein Thema sprechen','ma2'),row('Teil 3','Gemeinsam etwas planen','ma3')]]],
+B2:[[LV,'90 Min. (Sprachbausteine ile)',[row('Teil 1','Globalverstehen, 5 eşleştirme'),row('Teil 2','Detailverstehen, 5 çoktan seçmeli'),row('Teil 3','Selektives Verstehen, 10 eşleştirme')]],
+  [SB,'90 Min. (Leseverstehen ile)',[row('Teil 1','Grammatik, 10 çoktan seçmeli'),row('Teil 2','Lexik, 10 eşleştirme')]],
+  [HV,'ca. 20 Min.',[row('Teil 1','Globalverstehen, 5 richtig/falsch'),row('Teil 2','Detailverstehen, 10 richtig/falsch'),row('Teil 3','Selektives Verstehen, 5 richtig/falsch')]],
+  [SA,'30 Min.',[row('E-Mail','Yarı resmî e-posta')]],
+  [M,'ca. 15 Min.',[row('Teil 1','Über Erfahrungen sprechen'),row('Teil 2','Diskussion'),row('Teil 3','Gemeinsam etwas planen')]]],
+C1:[[LV,'90 Min. (Sprachbausteine ile)',[row('Teil 1','Textrekonstruktion, 6 eşleştirme'),row('Teil 2','Selektives Verstehen, 6 eşleştirme'),row('Teil 3','Detailverstehen, 11 richtig/falsch/metinde yok + 1 başlık')]],
+  [SB,'90 Min. (Leseverstehen ile)',[row('Teil 1','Grammatik und Lexik, 22 çoktan seçmeli')]],
+  [HV,'ca. 40 Min.',[row('Teil 1','Globalverstehen, 8 eşleştirme'),row('Teil 2','Detailverstehen, 10 çoktan seçmeli'),row('Teil 3','Informationstransfer, 10 boşluk')]],
+  [SA,'70 Min.',[row('Aufsatz','Erörterung / Stellungnahme, yaklaşık 350 kelime')]],
+  [M,'ca. 16 Min. + 20 Min. hazırlık',[row('Teil 1','Präsentation, Zusammenfassung, Anschlussfragen'),row('Teil 2','Diskussion')]]],
+C2:[[LV,'80 Min.',[row('Teil 1','Textlogik, 5 görev'),row('Teil 2','Detailverstehen, 10 çoktan seçmeli'),row('Teil 3','Implizites Verstehen, 10 eşleştirme')]],
+  ['Hörverstehen und Schreiben','60 Min.',[row('Zusammenfassung','Dinlediğini özetleyip yazma')]],
+  [SA,'90 Min.',[row('Aufsatz','Erörterung, Stellungnahme vb.')]],
+  [M,'ca. 15 Min. + 20 Min. hazırlık',[row('Teil 1','Vortrag'),row('Teil 2','Vertiefendes Gespräch')]]]};
+const telcRow=([k,t,d])=>k
+  ?`<button class="deck" data-exam="${k}"><span class="name"><b>${t}</b><span class="muted">${d}</span></span><span class="soon">Çöz</span></button>`
+  :`<div class="deck off"><span class="name"><b>${t}</b><span class="muted">${d}</span></span><span class="soon">Yakında</span></div>`;
+const telc=(k)=>folder('telc Deutsch','A1 – C2',Object.entries(TELC).map(([lv,list])=>folder(lv,lv==='B1'?'Örnek sınav 1':'',
+  list.map(([t,time,rows])=>folder(t,time,rows.map(telcRow).join(''),k&&rows.some(r=>r[0]===k))).join(''),k&&lv==='B1',lv.toLowerCase())).join(''),!!k);
+// Örnek sınav bölümü: eşleştirme (ortak options), çoktan seçmeli (soruda opts), dinleme, yazma, konuşma.
+let EXD=null;
+async function exam(){
+  const X=v.ex,back='<div class="bar"><button data-go="exams">‹ Sınavlar</button></div>';
+  try{if(!EXD){const r=await fetch('exams/telc-b1-1.json');if(!r.ok)throw new Error('HTTP '+r.status);EXD=await r.json()}}
+  catch(e){app.innerHTML=`${back}<p>Sınav yüklenemedi: ${esc(e.message)}</p>`;return}
+  if(v.name!=='exam'||v.ex!==X)return;
+  const p=EXD[X.k],pre=s=>`<div class="extext">${esc(s)}</div>`;
+  const field=(q,i)=>q.opts
+    ?`<div class="opts">${q.opts.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${esc(o)}</label>`).join('')}</div>`
+    :`<select data-q="${i}"><option value="">Seç…</option>${p.options.map((o,j)=>`<option value="${j}">${esc(o)}</option>`).join('')}</select>`;
+  app.innerHTML=`${back}<h2>${esc(p.title)}</h2><p class="sub">${esc(p.info)}</p>
+  ${p.text?pre(p.text):''}
+  ${(p.audio||[]).map((a,i)=>`<div class="exaudio"><button data-say="${esc(a)}">▶ Dinle ${p.audio.length>1?i+1:''}</button><details><summary class="muted">Metni göster</summary><p>${esc(a)}</p></details></div>`).join('')}
+  ${(p.questions||[]).map((q,i)=>`<div class="exq"><p><b>${i+1}.</b> ${esc(q.q)}</p>${field(q,i)}<div class="why" hidden></div></div>`).join('')}
+  ${p.questions?'<p id="exscore"></p><button class="main" id="excheck">Kontrol et</button>':''}
+  ${p.write?`<textarea rows="12" lang="de" placeholder="E-postanı buraya yaz…"></textarea><h3>Kendini kontrol et</h3>${p.check.map(c=>`<label class="chk"><input type="checkbox"> ${esc(c)}</label>`).join('')}`:''}
+  ${p.model?`<details class="folder"><summary><span>${p.write?'Örnek cevap':'Kalıp cümleler'}</span></summary><div class="folder-body">${pre(p.model)}</div></details>`:''}`;
+}
+function examCheck(){
+  const p=EXD[v.ex.k];let ok=0;
+  app.querySelectorAll('.exq').forEach((el,i)=>{
+    const q=p.questions[i],val=el.querySelector('select')?.value??el.querySelector('input:checked')?.value??'';
+    const good=val!==''&&+val===q.a,w=el.querySelector('.why');if(good)ok++;
+    w.hidden=false;w.className='why '+(good?'ok':'bad');
+    w.innerHTML=`<b>${good?'Doğru.':'Yanlış.'}</b> ${good?'':'Cevap: '+esc((q.opts||p.options)[q.a])+'. '}${esc(q.why||'')}`;
+  });
+  app.querySelector('#exscore').innerHTML=`<b>${ok} / ${p.questions.length} doğru</b>`;
+}
+function exams(){const k=v.ex?.k;v={name:'exams'};app.innerHTML=`<h1>Sınavlar</h1>${nav('exams')}${telc(k)}${soonList([['Goethe-Zertifikat','Lesen, Hören, Schreiben, Sprechen soru tipleri'],['ÖSD','Österreichisches Sprachdiplom soru tipleri'],['TOEFL','Reading, Listening soru tipleri']])}`}
 // Metin içi işaretler: **kalın**, [[r|renkli]] (s özne, v fiil, o nesne, x diğer, e ek, der, die, das)
 const rich=s=>fmt(s).replace(/\[\[(s|v|o|x|e|der|die|das)\|(.+?)\]\]/g,'<span class="k-$1">$2</span>');
 const plain=s=>String(s).replace(/\*\*|\[\[\w+\||\]\]/g,'');
@@ -560,6 +616,8 @@ function say(t){try{const u=new SpeechSynthesisUtterance(t);u.lang='de-DE';const
 app.addEventListener('click',async e=>{
   const b=e.target.closest('button');if(!b)return;const ds=b.dataset;
   if(ds.say!=null){say(ds.say);return}
+  if(ds.exam){v={name:'exam',ex:{k:ds.exam}};window.scrollTo(0,0);exam();return}
+  if(b.id==='excheck'){examCheck();return}
   if(ds.go||ds.open)tlHide();
   if(ds.ch){const i=document.getElementById('ans');i.setRangeText(ds.ch,i.selectionStart,i.selectionEnd,'end');i.focus();return}
   if(ds.dir){put('cfg','cfg',{...(S.items.cfg?.data||{}),dir:ds.dir});overview();return}
@@ -577,7 +635,7 @@ app.addEventListener('click',async e=>{
   if(ds.filter!=null){v={name:'browse',deck:v.deck,filter:+ds.filter,q:''};window.scrollTo(0,0);browse();return}
   if(ds.bfilter!=null){v.filter=ds.bfilter==='all'?null:+ds.bfilter;browse();return}
   if(ds.studyf!=null){const f=+ds.studyf,queue=deckCards(v.deck).filter(c=>lastRating(prog(c.id))===f);if(!queue.length){toast('Bu grupta kart yok.');return}undo=null;v={name:'study',deck:v.deck,studyFilter:f,queue:mixUp(queue),qi:0,cur:null};window.scrollTo(0,0);study();return}
-  if(ds.go){window.scrollTo(0,0);const keep={deck:v.deck,q:v.q,lesson:v.lesson};v={name:ds.go,...(['overview','study','browse','opts','login','lesson'].includes(ds.go)?keep:{})};if(ds.go==='study'){v.cards=null;v.cur=null;shown=0;undo=null}render()}
+  if(ds.go){window.scrollTo(0,0);const keep={deck:v.deck,q:v.q,lesson:v.lesson,ex:ds.go==='exams'?v.ex:undefined};v={name:ds.go,...(['exams','overview','study','browse','opts','login','lesson'].includes(ds.go)?keep:{})};if(ds.go==='study'){v.cards=null;v.cur=null;shown=0;undo=null}render()}
   else if(ds.open){v={name:'overview',deck:ds.open};render()}
   else if(ds.add){v={name:'edit',deck:v.deck};render()}
   else if(ds.edit){v={name:'edit',deck:v.deck,card:ds.edit};render()}
