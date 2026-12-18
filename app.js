@@ -143,7 +143,7 @@ function overview(){
   <div class="row"><button data-go="browse">Kartlara göz at</button>${id.startsWith('lvl-')||id==='mix'?'':'<button data-add="1">Kart ekle</button><button id="deldeck">Desteyi sil</button>'}</div>`;
 }
 function studyBody(top,w,now,C,open){
-  cardBody(top,w,now,C,open);sheetOn(`card:${w.id}:${open?'arka':'on'}`);
+  cardBody(top,w,now,C,open);
   if(w.rev&&!open)document.getElementById('ans').focus();
 }
 function cardBody(top,w,now,C,open){
