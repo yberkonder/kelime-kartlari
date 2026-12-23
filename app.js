@@ -148,11 +148,11 @@ function studyBody(top,w,now,C,open){
 function cardBody(top,w,now,C,open){
   const p=prog(w.id),labs=label(p,now,C);
   if(w.rev&&!open){
-    app.innerHTML=top+`<div class="card"><div class="word">${esc(w.tr)}</div>${w.pos?`<div class="muted pos">${esc(w.pos)}</div>`:''}</div>
-    <div class="rate one"><button class="main" id="show">Cevabı göster</button></div>`;
+    app.innerHTML=top+`<div class="card ${p?.leech?'leech':''} swipeable"><div class="sbadge" aria-hidden="true"></div><div class="word">${esc(w.tr)}</div>${w.pos?`<div class="muted pos">${esc(w.pos)}</div>`:''}</div>
+    <div class="rate one"><button class="main" id="show">Cevabı göster</button></div><p class="muted sw-hint">← Yeniden · ↑ Kısmen · Tamam →</p>`;
     return;
   }
-  app.innerHTML=top+`<div class="card ${p?.leech?'leech':''} ${open?'swipeable':''}">
+  app.innerHTML=top+`<div class="card ${p?.leech?'leech':''} swipeable">
     <div class="sbadge" aria-hidden="true"></div>
     ${w.rev&&v.cur.res?resHTML(v.cur.res):''}
     <div class="word">${wordHTML(w)}</div>
@@ -162,8 +162,8 @@ function cardBody(top,w,now,C,open){
     ${w.ex?`<p class="ex"><button class="say sm" data-say="${esc(w.ex)}" aria-label="Cümleyi dinle">Dinle</button> ${esc(w.ex)}<br><span class="muted">${esc(w.exTr)}</span></p>`:''}
     ${w.tip?`<p class="tip">${esc(w.tip)}</p>`:''}${p?.leech?'<p class="tip">Bu kart çok unutuldu (sülük). Örnek cümleyi yüksek sesle oku, kendi cümleni kur.</p>':''}`:''}
   </div>
-  ${open?`<div class="rate">${[['Yeniden',0],['Kısmen',1],['Tamam',2]].map(([n,r])=>`<button data-rate="${r}" class="r${r}">${n}<small>${labs[r]}</small></button>`).join('')}</div><p class="muted sw-hint">← Yeniden · ↑ Kısmen · Tamam →</p>`
-  :`<div class="rate one"><button class="main" id="show">Cevabı göster</button></div>`}`;
+  ${open?`<div class="rate">${[['Yeniden',0],['Kısmen',1],['Tamam',2]].map(([n,r])=>`<button data-rate="${r}" class="r${r}">${n}<small>${labs[r]}</small></button>`).join('')}</div>`
+  :`<div class="rate one"><button class="main" id="show">Cevabı göster</button></div>`}<p class="muted sw-hint">← Yeniden · ↑ Kısmen · Tamam →</p>`;
 }
 function study(){
   if(v.queue!=null){
@@ -191,7 +191,7 @@ function study(){
   studyBody(top,w,now,C,v.cur.open);
 }
 function rate(r){
-  const w=v.cur?.card;if(!w||!v.cur.open)return;
+  const w=v.cur?.card;if(!w)return;
   const now=Date.now(),C=conf(),before=prog(w.id),was=v.cur.q;
   const n=answer(before,r,now,C,Math.random);
   if(before?.t==='review'||was==='review')n.rv=dayOf(now,C);
@@ -737,9 +737,10 @@ addEventListener('keydown',e=>{
 let sw=null;
 const swReset=s=>{s.el.style.transition='transform .2s ease-out';s.el.style.transform='';s.el.classList.remove('dragging','sw-r','sw-l','sw-u');s.badge.textContent='';};
 app.addEventListener('pointerdown',e=>{
-  if(sw||v.name!=='study'||!v.cur?.open||e.target.closest('button'))return;
+  if(sw||v.name!=='study'||!v.cur?.card||e.target.closest('button'))return;
   const ink=e.target.closest('.sheet.inking');if(ink&&(e.pointerType!=='touch'||ink.classList.contains('finger')))return;
   const el=e.target.closest('.card.swipeable');if(!el)return;
+  if(!e.target.closest('.ex,.tip'))e.preventDefault();
   sw={el,badge:el.querySelector('.sbadge'),id:e.pointerId,x0:e.clientX,y0:e.clientY,dx:0,dy:0,locked:false};
   el.style.transition='none';el.classList.add('dragging');
   el.setPointerCapture?.(e.pointerId);
@@ -772,7 +773,7 @@ app.addEventListener('pointerup',e=>{
     s.el.style.transition='transform .16s ease-out, opacity .16s ease-out';
     s.el.style.transform=fly;s.el.style.opacity='0';
     setTimeout(()=>rate(r),150);
-  }else{swReset(s);sw=null}
+  }else{swReset(s);sw=null;if(!v.cur?.open&&Math.hypot(dx,dy)<10){v.cur.open=true;study()}}
 });
 app.addEventListener('pointercancel',e=>{if(!sw||e.pointerId!==sw.id)return;swReset(sw);sw=null;});
 
