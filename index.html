@@ -189,10 +189,18 @@ h4{font-size:15px;margin:16px 0 6px;color:var(--ink-2);font-weight:700}
 .cbadge.a2{background:var(--der-bg);color:var(--der)}
 .cbadge.b1{background:var(--mid-bg);color:var(--mid)}
 .cbadge.b2{background:#f1eafe;color:#6d28d9}
+.cbadge.c1{background:#fdebf2;color:#be185d}
+.cbadge.c2{background:#fce7f3;color:#9d174d}
 .cbadge.mix{background:var(--accent-bg);color:var(--accent)}
 .cbadge.own{background:var(--well);color:var(--ink-2)}
 :root[data-theme="dark"] .cbadge.b2{background:#291d42;color:#c4a7ff}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .cbadge.b2{background:#291d42;color:#c4a7ff}}
+:root[data-theme="dark"] .cbadge.c1{background:#351828;color:#f472b6}
+:root[data-theme="dark"] .cbadge.c2{background:#3d162c;color:#f9a8d4}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) .cbadge.b2{background:#291d42;color:#c4a7ff}
+  :root:not([data-theme="light"]) .cbadge.c1{background:#351828;color:#f472b6}
+  :root:not([data-theme="light"]) .cbadge.c2{background:#3d162c;color:#f9a8d4}
+}
 
 .mbar{height:4px;border-radius:999px;background:var(--well);overflow:hidden;margin-top:6px;max-width:160px}
 .mbar i{display:block;height:100%;border-radius:999px;background:var(--rev)}

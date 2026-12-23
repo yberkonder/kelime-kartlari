@@ -700,7 +700,7 @@ function artgame(fresh=false){
   artDraw();
 }
 function artDraw(){
-  const lv=v.lv||'a1',pills=`<div class="fpills">${[['a1','A1'],['a2','A2'],['b1','B1'],['all','Tümü'],['seen','Çalıştıklarım']].map(([k,n])=>`<button data-artlv="${k}" class="${lv===k?'on':''}">${n}</button>`).join('')}</div>`;
+  const lv=v.lv||'a1',pills=`<div class="fpills">${[['a1','A1'],['a2','A2'],['b1','B1'],['b2','B2'],['c1','C1'],['c2','C2'],['all','Tümü'],['seen','Çalıştıklarım']].map(([k,n])=>`<button data-artlv="${k}" class="${lv===k?'on':''}">${n}</button>`).join('')}</div>`;
   const w=v.qs[v.i],back='<button data-go="drills">‹ Alıştırmalar</button>';
   if(!v.qs.length){app.innerHTML=`<div class="bar">${back}</div>${pills}<div class="card"><div class="word" style="font-size:28px">Henüz kelime yok</div><p class="muted">Bu havuzda çalışılabilir isimli kelime bulunamadı. Başka bir seviye seç.</p></div>`;return}
   dput('ans:art:'+lv,{qs:v.qs.map(x=>x.id),i:v.i,score:v.score,pick:v.pick,wrong:v.wrong.map(x=>x.id)});shownKeys=['ans:art:'+lv];
