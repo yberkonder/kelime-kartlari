@@ -1,428 +1,429 @@
 {
- "title": "Textkohärenz und Konnektoren",
- "level": "C1–C2",
- "summary": "Bağlayıcılar cümleleri mantıkla bağlar; her birinin söz dizimi farklıdır.",
- "blocks": [
-  {
-   "t": "key",
-   "items": [
-    "**Bağlaç** (weil): fiil **sonda**",
-    "**Bağlayıcı zarf** (deshalb): arkasından hemen [[v|fiil]]",
-    "**Sıfır yer** (denn, aber): söz dizimi değişmez",
-    "**da-** sözcükleri ve zamirler önceki cümleye gönderme yapar"
-   ]
-  },
-  {
-   "t": "h",
-   "text": "Üç söz dizimi"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Tür",
-    "Örnekler",
-    "Fiil nerede?"
-   ],
-   "rows": [
-    [
-     "yan cümle",
-     "weil, obwohl, sodass, wohingegen",
-     "sonda"
-    ],
-    [
-     "zarf",
-     "deshalb, dennoch, folglich, allerdings",
-     "hemen arkasında"
-    ],
-    [
-     "sıfır yer",
-     "und, aber, denn, sondern",
-     "yine 2. sırada"
-    ]
-   ]
-  },
-  {
-   "t": "formula",
-   "label": "Bağlayıcı zarf",
-   "parts": [
-    [
-     "Cümle 1.",
-     "x"
-    ],
-    [
-     "Folglich",
-     "e"
-    ],
-    [
-     "müssen",
-     "v"
-    ],
-    [
-     "wir",
-     "s"
-    ],
-    [
-     "handeln.",
-     "x"
-    ]
-   ],
-   "ex": [
-    "Die Zeit ist knapp. [[e|Folglich]] [[v|müssen]] [[s|wir]] handeln.",
-    "Zaman dar. Dolayısıyla harekete geçmeliyiz."
-   ]
-  },
-  {
-   "t": "img",
-   "desc": "Üç renkli köprü: 'weil', 'deshalb', 'denn'; her köprünün üstünde fiilin cümlede durduğu yer işaretli olsun."
-  },
-  {
-   "t": "h",
-   "text": "Anlama göre"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Anlam",
-    "Zarf",
-    "Yan cümle"
-   ],
-   "rows": [
-    [
-     "neden / sonuç",
-     "daher, folglich, infolgedessen",
-     "da, weil, sodass"
-    ],
-    [
-     "karşıtlık",
-     "dennoch, gleichwohl",
-     "obwohl, wenngleich"
-    ],
-    [
-     "kıyas",
-     "hingegen, demgegenüber",
-     "während, wohingegen"
-    ],
-    [
-     "ekleme",
-     "zudem, außerdem, darüber hinaus",
-     "—"
-    ],
-    [
-     "koşul",
-     "andernfalls, sonst",
-     "sofern, falls"
-    ]
-   ]
-  },
-  {
-   "t": "h",
-   "text": "Gönderme sözcükleri"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Sözcük",
-    "Görevi",
-    "Örnek"
-   ],
-   "rows": [
-    [
-     "dies",
-     "önceki fikrin tamamı",
-     "Die Mieten steigen. [[e|Dies]] belastet viele."
-    ],
-    [
-     "dabei",
-     "bu sırada, bu konuda",
-     "Er kochte und hörte [[e|dabei]] Radio."
-    ],
-    [
-     "damit",
-     "bununla",
-     "Er kündigte. [[e|Damit]] hatte niemand gerechnet."
-    ],
-    [
-     "Erstere / Letztere",
-     "ilk / son anılan",
-     "Anna und Eva kamen; [[e|Letztere]] blieb länger."
-    ]
-   ]
-  },
-  {
-   "t": "ex",
-   "items": [
-    [
-     "Das Projekt ist teuer. [[e|Dennoch]] wird es umgesetzt.",
-     "Proje pahalı. Yine de hayata geçirilecek."
-    ],
-    [
-     "Er ist sparsam, [[e|wohingegen]] sie gern Geld ausgibt.",
-     "O tutumlu, kadın ise para harcamayı sever."
-    ],
-    [
-     "[[e|Zwar]] ist die Idee gut, [[e|aber]] sie kostet zu viel.",
-     "Fikir gerçi iyi ama çok pahalıya geliyor."
-    ]
-   ]
-  },
-  {
-   "t": "compare",
-   "bad": "Es regnet, deshalb wir bleiben zu Hause.",
-   "good": "Es regnet, [[e|deshalb]] [[v|bleiben]] wir zu Hause.",
-   "why": "deshalb 1. yeri doldurur; fiil hemen gelir."
-  },
-  {
-   "t": "compare",
-   "bad": "Er bleibt im Bett, denn er Fieber hat.",
-   "good": "Er bleibt im Bett, [[e|denn]] er [[v|hat]] Fieber.",
-   "why": "denn söz dizimini değiştirmez; fiil sona gitmez."
-  },
-  {
-   "t": "tip",
-   "text": "Çift parçalılar: **je … desto**, **zwar … aber**, **weder … noch**, **sowohl … als auch**."
-  }
- ],
- "id": "c-03",
- "exercises": [
-  {
-   "q": "Die Zeit ist knapp. ___ müssen wir handeln.",
-   "opts": [
-    "Sodass",
-    "Folglich",
-    "Weil",
-    "Denn"
-   ],
-   "a": 1,
-   "tr": "Zaman dar. Dolayısıyla harekete geçmeliyiz.",
-   "why": "Hemen ardından fiil geliyorsa **bağlayıcı zarf** gerekir."
-  },
-  {
-   "q": "Er bleibt im Bett, ___ er hat Fieber.",
-   "opts": [
-    "deshalb",
-    "da",
-    "denn",
-    "sodass"
-   ],
-   "a": 2,
-   "tr": "Ateşi olduğu için yatakta kalıyor.",
-   "why": "**denn** söz dizimini değiştirmez."
-  },
-  {
-   "q": "Er bleibt im Bett, ___ er Fieber hat.",
-   "opts": [
-    "deshalb",
-    "denn",
-    "weil",
-    "nämlich"
-   ],
-   "a": 2,
-   "tr": "Ateşi olduğu için yatakta kalıyor.",
-   "why": "Fiil sonda: yan cümle bağlacı **weil**."
-  },
-  {
-   "q": "Es regnet, ___ bleiben wir zu Hause.",
-   "opts": [
-    "weil",
-    "denn",
-    "deshalb",
-    "sodass"
-   ],
-   "a": 2,
-   "tr": "Yağmur yağıyor, bu yüzden evde kalıyoruz.",
-   "why": "**deshalb** sonrası hemen fiil gelir."
-  },
-  {
-   "q": "Das Projekt ist teuer. ___ wird es umgesetzt.",
-   "opts": [
-    "Wenngleich",
-    "Dennoch",
-    "Obwohl",
-    "Aber"
-   ],
-   "a": 1,
-   "tr": "Proje pahalı. Yine de hayata geçirilecek.",
-   "why": "Zarf **dennoch** ilk yeri doldurur."
-  },
-  {
-   "q": "___ das Projekt teuer ist, wird es umgesetzt.",
-   "opts": [
-    "Trotz",
-    "Obwohl",
-    "Trotzdem dass",
-    "Dennoch"
-   ],
-   "a": 1,
-   "tr": "Proje pahalı olmasına rağmen hayata geçirilecek.",
-   "why": "Karşıtlık yan cümlesi **obwohl** ile kurulur."
-  },
-  {
-   "q": "Er ist sparsam, ___ sie gern Geld ausgibt.",
-   "opts": [
-    "wohingegen",
-    "hingegen",
-    "demgegenüber",
-    "jedoch"
-   ],
-   "a": 0,
-   "tr": "O tutumlu, kadın ise para harcamayı sever.",
-   "why": "Fiil sonda olduğundan **wohingegen** gerekir."
-  },
-  {
-   "q": "Zwar ist die Idee gut, ___ sie kostet zu viel.",
-   "opts": [
-    "sondern",
-    "oder",
-    "denn",
-    "aber"
-   ],
-   "a": 3,
-   "tr": "Fikir gerçi iyi ama çok pahalı.",
-   "why": "Kalıp: **zwar … aber**."
-  },
-  {
-   "q": "Je länger ich warte, ___ nervöser werde ich.",
-   "opts": [
-    "so dass",
-    "wie",
-    "desto",
-    "als"
-   ],
-   "a": 2,
-   "tr": "Bekledikçe daha çok geriliyorum.",
-   "why": "Kalıp: **je … desto**."
-  },
-  {
-   "q": "Er trinkt weder Kaffee ___ Tee.",
-   "opts": [
-    "und",
-    "noch",
-    "oder",
-    "aber"
-   ],
-   "a": 1,
-   "tr": "Ne kahve ne çay içer.",
-   "why": "Kalıp: **weder … noch**."
-  },
-  {
-   "q": "Sie spricht sowohl Deutsch als ___ Türkisch.",
-   "opts": [
-    "oder",
-    "auch",
-    "noch",
-    "und"
-   ],
-   "a": 1,
-   "tr": "Hem Almanca hem Türkçe konuşur.",
-   "why": "Kalıp: **sowohl … als auch**."
-  },
-  {
-   "q": "Die Mieten steigen. ___ belastet viele Menschen.",
-   "opts": [
-    "Daher",
-    "Dies",
-    "Damit",
-    "Dabei"
-   ],
-   "a": 1,
-   "tr": "Kiralar artıyor. Bu, birçok insana yük oluyor.",
-   "why": "Cümlenin öznesi olarak önceki fikri **dies** karşılar."
-  },
-  {
-   "q": "Er kündigte plötzlich. ___ hatte niemand gerechnet.",
-   "opts": [
-    "Daran",
-    "Dafür",
-    "Damit",
-    "Davon"
-   ],
-   "a": 2,
-   "tr": "Aniden istifa etti. Bunu kimse beklemiyordu.",
-   "why": "Kalıp **mit etwas rechnen**: damit."
-  },
-  {
-   "q": "Er kochte und hörte ___ Radio.",
-   "opts": [
-    "wobei",
-    "indem",
-    "dabei",
-    "daran"
-   ],
-   "a": 2,
-   "tr": "Yemek yaparken radyo dinledi.",
-   "why": "**dabei** = bu sırada."
-  },
-  {
-   "q": "Anna und Eva kamen; ___ blieb länger. (son anılan)",
-   "opts": [
-    "Letztere",
-    "diese beiden",
-    "beide",
-    "Erstere"
-   ],
-   "a": 0,
-   "tr": "Anna ve Eva geldi; sonuncusu daha uzun kaldı.",
-   "why": "Son anılan kişi **Letztere** ile gösterilir."
-  },
-  {
-   "q": "Die Straße war glatt, ___ viele Unfälle passierten. (sonuç)",
-   "opts": [
-    "folglich",
-    "sodass",
-    "daher",
-    "infolgedessen"
-   ],
-   "a": 1,
-   "tr": "Yol kaygandı, öyle ki birçok kaza oldu.",
-   "why": "Fiil sonda: yan cümle bağlacı **sodass**."
-  },
-  {
-   "q": "Beeil dich, ___ verpassen wir den Zug.",
-   "opts": [
-    "sonst",
-    "wenn",
-    "falls",
-    "sofern"
-   ],
-   "a": 0,
-   "tr": "Acele et, yoksa treni kaçıracağız.",
-   "why": "**sonst** zarftır; ardından fiil gelir."
-  },
-  {
-   "q": "___ es nicht regnet, findet das Fest statt. (koşul)",
-   "opts": [
-    "Daher",
-    "Sonst",
-    "Sofern",
-    "Andernfalls"
-   ],
-   "a": 2,
-   "tr": "Yağmur yağmazsa şenlik yapılacak.",
-   "why": "Koşul yan cümlesi **sofern** ile kurulur."
-  },
-  {
-   "q": "Die Wohnung ist klein. ___ ist sie sehr laut. (ekleme)",
-   "opts": [
-    "Außerdem",
-    "Weil",
-    "Sodass",
-    "Obwohl"
-   ],
-   "a": 0,
-   "tr": "Ev küçük. Üstelik çok gürültülü.",
-   "why": "Ekleme zarfı **außerdem**; ardından fiil gelir."
-  },
-  {
-   "q": "Das Wetter war schlecht, ___ wir hatten viel Spaß.",
-   "opts": [
-    "dennoch",
-    "trotzdem",
-    "aber",
-    "gleichwohl"
-   ],
-   "a": 2,
-   "tr": "Hava kötüydü ama çok eğlendik.",
-   "why": "Özne fiilden önceyse **sıfır yer** bağlacı gerekir."
-  }
- ]
+  "title": "Textkohärenz und Konnektoren",
+  "level": "C1–C2",
+  "summary": "Bağlayıcılar cümleleri mantıkla bağlar; her birinin söz dizimi farklıdır.",
+  "blocks": [
+    {
+      "t": "key",
+      "items": [
+        "**Bağlaç** (weil): fiil **sonda**",
+        "**Bağlayıcı zarf** (deshalb): arkasından hemen [[v|fiil]]",
+        "**Sıfır yer** (denn, aber): söz dizimi değişmez",
+        "**da-** sözcükleri ve zamirler önceki cümleye gönderme yapar"
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Üç söz dizimi"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Tür",
+        "Örnekler",
+        "Fiil nerede?"
+      ],
+      "rows": [
+        [
+          "yan cümle",
+          "weil, obwohl, sodass, wohingegen",
+          "sonda"
+        ],
+        [
+          "zarf",
+          "deshalb, dennoch, folglich, allerdings",
+          "hemen arkasında"
+        ],
+        [
+          "sıfır yer",
+          "und, aber, denn, sondern",
+          "yine 2. sırada"
+        ]
+      ]
+    },
+    {
+      "t": "formula",
+      "label": "Bağlayıcı zarf",
+      "parts": [
+        [
+          "Cümle 1.",
+          "x"
+        ],
+        [
+          "Folglich",
+          "e"
+        ],
+        [
+          "müssen",
+          "v"
+        ],
+        [
+          "wir",
+          "s"
+        ],
+        [
+          "handeln.",
+          "x"
+        ]
+      ],
+      "ex": [
+        "Die Zeit ist knapp. [[e|Folglich]] [[v|müssen]] [[s|wir]] handeln.",
+        "Zaman dar. Dolayısıyla harekete geçmeliyiz."
+      ]
+    },
+    {
+      "t": "img",
+      "desc": "Üç renkli köprü: 'weil', 'deshalb', 'denn'; her köprünün üstünde fiilin cümlede durduğu yer işaretli olsun.",
+      "src": "lessons/img/c-03.svg"
+    },
+    {
+      "t": "h",
+      "text": "Anlama göre"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Anlam",
+        "Zarf",
+        "Yan cümle"
+      ],
+      "rows": [
+        [
+          "neden / sonuç",
+          "daher, folglich, infolgedessen",
+          "da, weil, sodass"
+        ],
+        [
+          "karşıtlık",
+          "dennoch, gleichwohl",
+          "obwohl, wenngleich"
+        ],
+        [
+          "kıyas",
+          "hingegen, demgegenüber",
+          "während, wohingegen"
+        ],
+        [
+          "ekleme",
+          "zudem, außerdem, darüber hinaus",
+          "—"
+        ],
+        [
+          "koşul",
+          "andernfalls, sonst",
+          "sofern, falls"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Gönderme sözcükleri"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Sözcük",
+        "Görevi",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "dies",
+          "önceki fikrin tamamı",
+          "Die Mieten steigen. [[e|Dies]] belastet viele."
+        ],
+        [
+          "dabei",
+          "bu sırada, bu konuda",
+          "Er kochte und hörte [[e|dabei]] Radio."
+        ],
+        [
+          "damit",
+          "bununla",
+          "Er kündigte. [[e|Damit]] hatte niemand gerechnet."
+        ],
+        [
+          "Erstere / Letztere",
+          "ilk / son anılan",
+          "Anna und Eva kamen; [[e|Letztere]] blieb länger."
+        ]
+      ]
+    },
+    {
+      "t": "ex",
+      "items": [
+        [
+          "Das Projekt ist teuer. [[e|Dennoch]] wird es umgesetzt.",
+          "Proje pahalı. Yine de hayata geçirilecek."
+        ],
+        [
+          "Er ist sparsam, [[e|wohingegen]] sie gern Geld ausgibt.",
+          "O tutumlu, kadın ise para harcamayı sever."
+        ],
+        [
+          "[[e|Zwar]] ist die Idee gut, [[e|aber]] sie kostet zu viel.",
+          "Fikir gerçi iyi ama çok pahalıya geliyor."
+        ]
+      ]
+    },
+    {
+      "t": "compare",
+      "bad": "Es regnet, deshalb wir bleiben zu Hause.",
+      "good": "Es regnet, [[e|deshalb]] [[v|bleiben]] wir zu Hause.",
+      "why": "deshalb 1. yeri doldurur; fiil hemen gelir."
+    },
+    {
+      "t": "compare",
+      "bad": "Er bleibt im Bett, denn er Fieber hat.",
+      "good": "Er bleibt im Bett, [[e|denn]] er [[v|hat]] Fieber.",
+      "why": "denn söz dizimini değiştirmez; fiil sona gitmez."
+    },
+    {
+      "t": "tip",
+      "text": "Çift parçalılar: **je … desto**, **zwar … aber**, **weder … noch**, **sowohl … als auch**."
+    }
+  ],
+  "id": "c-03",
+  "exercises": [
+    {
+      "q": "Die Zeit ist knapp. ___ müssen wir handeln.",
+      "opts": [
+        "Sodass",
+        "Folglich",
+        "Weil",
+        "Denn"
+      ],
+      "a": 1,
+      "tr": "Zaman dar. Dolayısıyla harekete geçmeliyiz.",
+      "why": "Hemen ardından fiil geliyorsa **bağlayıcı zarf** gerekir."
+    },
+    {
+      "q": "Er bleibt im Bett, ___ er hat Fieber.",
+      "opts": [
+        "deshalb",
+        "da",
+        "denn",
+        "sodass"
+      ],
+      "a": 2,
+      "tr": "Ateşi olduğu için yatakta kalıyor.",
+      "why": "**denn** söz dizimini değiştirmez."
+    },
+    {
+      "q": "Er bleibt im Bett, ___ er Fieber hat.",
+      "opts": [
+        "deshalb",
+        "denn",
+        "weil",
+        "nämlich"
+      ],
+      "a": 2,
+      "tr": "Ateşi olduğu için yatakta kalıyor.",
+      "why": "Fiil sonda: yan cümle bağlacı **weil**."
+    },
+    {
+      "q": "Es regnet, ___ bleiben wir zu Hause.",
+      "opts": [
+        "weil",
+        "denn",
+        "deshalb",
+        "sodass"
+      ],
+      "a": 2,
+      "tr": "Yağmur yağıyor, bu yüzden evde kalıyoruz.",
+      "why": "**deshalb** sonrası hemen fiil gelir."
+    },
+    {
+      "q": "Das Projekt ist teuer. ___ wird es umgesetzt.",
+      "opts": [
+        "Wenngleich",
+        "Dennoch",
+        "Obwohl",
+        "Aber"
+      ],
+      "a": 1,
+      "tr": "Proje pahalı. Yine de hayata geçirilecek.",
+      "why": "Zarf **dennoch** ilk yeri doldurur."
+    },
+    {
+      "q": "___ das Projekt teuer ist, wird es umgesetzt.",
+      "opts": [
+        "Trotz",
+        "Obwohl",
+        "Trotzdem dass",
+        "Dennoch"
+      ],
+      "a": 1,
+      "tr": "Proje pahalı olmasına rağmen hayata geçirilecek.",
+      "why": "Karşıtlık yan cümlesi **obwohl** ile kurulur."
+    },
+    {
+      "q": "Er ist sparsam, ___ sie gern Geld ausgibt.",
+      "opts": [
+        "wohingegen",
+        "hingegen",
+        "demgegenüber",
+        "jedoch"
+      ],
+      "a": 0,
+      "tr": "O tutumlu, kadın ise para harcamayı sever.",
+      "why": "Fiil sonda olduğundan **wohingegen** gerekir."
+    },
+    {
+      "q": "Zwar ist die Idee gut, ___ sie kostet zu viel.",
+      "opts": [
+        "sondern",
+        "oder",
+        "denn",
+        "aber"
+      ],
+      "a": 3,
+      "tr": "Fikir gerçi iyi ama çok pahalı.",
+      "why": "Kalıp: **zwar … aber**."
+    },
+    {
+      "q": "Je länger ich warte, ___ nervöser werde ich.",
+      "opts": [
+        "so dass",
+        "wie",
+        "desto",
+        "als"
+      ],
+      "a": 2,
+      "tr": "Bekledikçe daha çok geriliyorum.",
+      "why": "Kalıp: **je … desto**."
+    },
+    {
+      "q": "Er trinkt weder Kaffee ___ Tee.",
+      "opts": [
+        "und",
+        "noch",
+        "oder",
+        "aber"
+      ],
+      "a": 1,
+      "tr": "Ne kahve ne çay içer.",
+      "why": "Kalıp: **weder … noch**."
+    },
+    {
+      "q": "Sie spricht sowohl Deutsch als ___ Türkisch.",
+      "opts": [
+        "oder",
+        "auch",
+        "noch",
+        "und"
+      ],
+      "a": 1,
+      "tr": "Hem Almanca hem Türkçe konuşur.",
+      "why": "Kalıp: **sowohl … als auch**."
+    },
+    {
+      "q": "Die Mieten steigen. ___ belastet viele Menschen.",
+      "opts": [
+        "Daher",
+        "Dies",
+        "Damit",
+        "Dabei"
+      ],
+      "a": 1,
+      "tr": "Kiralar artıyor. Bu, birçok insana yük oluyor.",
+      "why": "Cümlenin öznesi olarak önceki fikri **dies** karşılar."
+    },
+    {
+      "q": "Er kündigte plötzlich. ___ hatte niemand gerechnet.",
+      "opts": [
+        "Daran",
+        "Dafür",
+        "Damit",
+        "Davon"
+      ],
+      "a": 2,
+      "tr": "Aniden istifa etti. Bunu kimse beklemiyordu.",
+      "why": "Kalıp **mit etwas rechnen**: damit."
+    },
+    {
+      "q": "Er kochte und hörte ___ Radio.",
+      "opts": [
+        "wobei",
+        "indem",
+        "dabei",
+        "daran"
+      ],
+      "a": 2,
+      "tr": "Yemek yaparken radyo dinledi.",
+      "why": "**dabei** = bu sırada."
+    },
+    {
+      "q": "Anna und Eva kamen; ___ blieb länger. (son anılan)",
+      "opts": [
+        "Letztere",
+        "diese beiden",
+        "beide",
+        "Erstere"
+      ],
+      "a": 0,
+      "tr": "Anna ve Eva geldi; sonuncusu daha uzun kaldı.",
+      "why": "Son anılan kişi **Letztere** ile gösterilir."
+    },
+    {
+      "q": "Die Straße war glatt, ___ viele Unfälle passierten. (sonuç)",
+      "opts": [
+        "folglich",
+        "sodass",
+        "daher",
+        "infolgedessen"
+      ],
+      "a": 1,
+      "tr": "Yol kaygandı, öyle ki birçok kaza oldu.",
+      "why": "Fiil sonda: yan cümle bağlacı **sodass**."
+    },
+    {
+      "q": "Beeil dich, ___ verpassen wir den Zug.",
+      "opts": [
+        "sonst",
+        "wenn",
+        "falls",
+        "sofern"
+      ],
+      "a": 0,
+      "tr": "Acele et, yoksa treni kaçıracağız.",
+      "why": "**sonst** zarftır; ardından fiil gelir."
+    },
+    {
+      "q": "___ es nicht regnet, findet das Fest statt. (koşul)",
+      "opts": [
+        "Daher",
+        "Sonst",
+        "Sofern",
+        "Andernfalls"
+      ],
+      "a": 2,
+      "tr": "Yağmur yağmazsa şenlik yapılacak.",
+      "why": "Koşul yan cümlesi **sofern** ile kurulur."
+    },
+    {
+      "q": "Die Wohnung ist klein. ___ ist sie sehr laut. (ekleme)",
+      "opts": [
+        "Außerdem",
+        "Weil",
+        "Sodass",
+        "Obwohl"
+      ],
+      "a": 0,
+      "tr": "Ev küçük. Üstelik çok gürültülü.",
+      "why": "Ekleme zarfı **außerdem**; ardından fiil gelir."
+    },
+    {
+      "q": "Das Wetter war schlecht, ___ wir hatten viel Spaß.",
+      "opts": [
+        "dennoch",
+        "trotzdem",
+        "aber",
+        "gleichwohl"
+      ],
+      "a": 2,
+      "tr": "Hava kötüydü ama çok eğlendik.",
+      "why": "Özne fiilden önceyse **sıfır yer** bağlacı gerekir."
+    }
+  ]
 }

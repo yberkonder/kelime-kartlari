@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,system-ui,sans-serif">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#cbd5e1" opacity="0.5"/>
+    </pattern>
+    <filter id="sh" x="-8%" y="-8%" width="116%" height="124%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="400" rx="22" fill="#f8fafc"/>
+  <rect x="0" y="0" width="800" height="400" rx="22" fill="url(#dots)"/>
+  <rect x="0" y="0" width="800" height="7" rx="3" fill="#059669"/>
+  <rect x="28" y="20" width="60" height="24" rx="12" fill="#059669"/>
+  <text x="58" y="36" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff" letter-spacing="0.04em">A1</text>
+  <text x="100" y="37" font-size="16" font-weight="700" fill="#0f172a">Zaman Edatları: um · am · im</text>
+  <line x1="28" y1="54" x2="772" y2="54" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+    <rect x="36" y="82" width="232" height="276" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.8" filter="url(#sh)"/>
+    <rect x="87" y="105" width="130" height="26" rx="13" fill="#2563eb"/>
+  <text x="152" y="123" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">um → SAAT</text>
+    <g transform="translate(152,208)">
+      <circle cx="0" cy="0" r="46" fill="#fff" stroke="#2563eb" stroke-width="4"/>
+      <line x1="0" y1="0" x2="0" y2="-28" stroke="#0f172a" stroke-width="4" stroke-linecap="round"/>
+      <line x1="0" y1="0" x2="22" y2="10" stroke="#dc2626" stroke-width="3.5" stroke-linecap="round"/>
+      <circle cx="0" cy="0" r="4" fill="#0f172a"/>
+    </g>
+    <text x="152" y="294" text-anchor="middle" font-size="21" font-weight="800" fill="#2563eb">um 8 Uhr</text>
+    <text x="152" y="324" text-anchor="middle" font-size="14" font-weight="600" fill="#475569">um Mitternacht</text>
+
+    <rect x="284" y="82" width="232" height="276" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.8" filter="url(#sh)"/>
+    <rect x="335" y="105" width="130" height="26" rx="13" fill="#d97706"/>
+  <text x="400" y="123" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">am → GÜN</text>
+    <g transform="translate(400,208)">
+      <rect x="-46" y="-42" width="92" height="84" rx="10" fill="#fff" stroke="#d97706" stroke-width="3.5"/>
+      <rect x="-46" y="-42" width="92" height="24" rx="8" fill="#d97706"/>
+      <text x="0" y="-25" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">MONTAG</text>
+      <text x="0" y="18" text-anchor="middle" font-size="36" font-weight="800" fill="#0f172a">14</text>
+    </g>
+    <text x="400" y="294" text-anchor="middle" font-size="21" font-weight="800" fill="#d97706">am Montag</text>
+    <text x="400" y="324" text-anchor="middle" font-size="14" font-weight="600" fill="#475569">am Morgen · am 5. Mai</text>
+
+    <rect x="532" y="82" width="232" height="276" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.8" filter="url(#sh)"/>
+    <rect x="561" y="105" width="174" height="26" rx="13" fill="#059669"/>
+  <text x="648" y="123" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">im → AY / MEVSİM</text>
+    <g transform="translate(648,208)">
+      <rect x="-46" y="-46" width="43" height="43" rx="8" fill="#dcfce7"/><text x="-24" y="-19" text-anchor="middle" font-size="22" font-weight="600" fill="#0f172a">🌸</text>
+      <rect x="3" y="-46" width="43" height="43" rx="8" fill="#fef9c3"/><text x="25" y="-19" text-anchor="middle" font-size="22" font-weight="600" fill="#d97706">☀</text>
+      <rect x="-46" y="3" width="43" height="43" rx="8" fill="#ffedd5"/><text x="-24" y="30" text-anchor="middle" font-size="22" font-weight="600" fill="#0f172a">🍂</text>
+      <rect x="3" y="3" width="43" height="43" rx="8" fill="#e0f2fe"/><text x="25" y="30" text-anchor="middle" font-size="22" font-weight="600" fill="#2563eb">❄</text>
+    </g>
+    <text x="648" y="294" text-anchor="middle" font-size="21" font-weight="800" fill="#059669">im Sommer</text>
+    <text x="648" y="324" text-anchor="middle" font-size="14" font-weight="600" fill="#475569">im Januar · im Jahr 2026</text>
+  
+</svg>

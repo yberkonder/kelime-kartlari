@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,system-ui,sans-serif">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#cbd5e1" opacity="0.5"/>
+    </pattern>
+    <filter id="sh" x="-8%" y="-8%" width="116%" height="124%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="400" rx="22" fill="#f8fafc"/>
+  <rect x="0" y="0" width="800" height="400" rx="22" fill="url(#dots)"/>
+  <rect x="0" y="0" width="800" height="7" rx="3" fill="#059669"/>
+  <rect x="28" y="20" width="60" height="24" rx="12" fill="#059669"/>
+  <text x="58" y="36" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff" letter-spacing="0.04em">A1</text>
+  <text x="100" y="37" font-size="16" font-weight="700" fill="#0f172a">Emir Kipi (Imperativ): Kime Söylüyorsun?</text>
+  <line x1="28" y1="54" x2="772" y2="54" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="36" y="76" width="234" height="290" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.8" filter="url(#sh)"/><rect x="66" y="96" width="174" height="62" rx="16" fill="#fff" stroke="#059669" stroke-width="2" filter="url(#sh)"/>
+  <polygon points="94,157 78,172 108,157" fill="#fff" stroke="#059669" stroke-width="2"/>
+  <line x1="95" y1="157" x2="107" y2="157" stroke="#fff" stroke-width="3"/>
+  <text x="153" y="132" text-anchor="middle" font-size="22" font-weight="700" fill="#059669">Komm!</text><g transform="translate(152,246) scale(0.95)">
+    <circle cx="0" cy="-24" r="13" fill="#fde68a" stroke="#0f172a" stroke-width="1.8"/>
+    
+    <path d="M-19,20 C-19,-4 19,-4 19,20 Z" fill="#059669" stroke="#0f172a" stroke-width="1.6"/>
+  </g><text x="153" y="306" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">du (tek öğrenci)</text><rect x="83" y="325" width="140" height="26" rx="13" fill="#f1f5f9"/>
+  <text x="153" y="343" text-anchor="middle" font-size="13" font-weight="700" fill="#059669">fiil kökü</text><rect x="282" y="76" width="234" height="290" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.8" filter="url(#sh)"/><rect x="312" y="96" width="174" height="62" rx="16" fill="#fff" stroke="#2563eb" stroke-width="2" filter="url(#sh)"/>
+  <polygon points="340,157 324,172 354,157" fill="#fff" stroke="#2563eb" stroke-width="2"/>
+  <line x1="341" y1="157" x2="353" y2="157" stroke="#fff" stroke-width="3"/>
+  <text x="399" y="132" text-anchor="middle" font-size="22" font-weight="700" fill="#2563eb">Kommt!</text><g transform="translate(374,246) scale(0.85)">
+    <circle cx="0" cy="-24" r="13" fill="#fde68a" stroke="#0f172a" stroke-width="1.8"/>
+    
+    <path d="M-19,20 C-19,-4 19,-4 19,20 Z" fill="#2563eb" stroke="#0f172a" stroke-width="1.6"/>
+  </g><g transform="translate(426,246) scale(0.85)">
+    <circle cx="0" cy="-24" r="13" fill="#fde68a" stroke="#0f172a" stroke-width="1.8"/>
+    
+    <path d="M-19,20 C-19,-4 19,-4 19,20 Z" fill="#d97706" stroke="#0f172a" stroke-width="1.6"/>
+  </g><text x="399" y="306" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">ihr (iki+ öğrenci)</text><rect x="329" y="325" width="140" height="26" rx="13" fill="#f1f5f9"/>
+  <text x="399" y="343" text-anchor="middle" font-size="13" font-weight="700" fill="#2563eb">kök + -t</text><rect x="528" y="76" width="234" height="290" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.8" filter="url(#sh)"/><rect x="558" y="96" width="174" height="62" rx="16" fill="#fff" stroke="#7c3aed" stroke-width="2" filter="url(#sh)"/>
+  <polygon points="586,157 570,172 600,157" fill="#fff" stroke="#7c3aed" stroke-width="2"/>
+  <line x1="587" y1="157" x2="599" y2="157" stroke="#fff" stroke-width="3"/>
+  <text x="645" y="132" text-anchor="middle" font-size="22" font-weight="700" fill="#7c3aed">Kommen Sie!</text><g transform="translate(648,246) scale(1)">
+    <circle cx="0" cy="-24" r="13" fill="#fde68a" stroke="#0f172a" stroke-width="1.8"/>
+    <ellipse cx="0" cy="-34" rx="18" ry="4" fill="#0f172a"/><rect x="-11" y="-48" width="22" height="14" rx="4" fill="#0f172a"/>
+    <path d="M-19,20 C-19,-4 19,-4 19,20 Z" fill="#334155" stroke="#0f172a" stroke-width="1.6"/>
+  </g><text x="645" y="306" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Sie (resmî yetişkin)</text><rect x="575" y="325" width="140" height="26" rx="13" fill="#f1f5f9"/>
+  <text x="645" y="343" text-anchor="middle" font-size="13" font-weight="700" fill="#7c3aed">mastar + Sie</text>
+</svg>

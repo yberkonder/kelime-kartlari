@@ -1,395 +1,396 @@
 {
- "title": "Subjektive Modalverben",
- "level": "B2",
- "summary": "Modal fiiller tahmin derecesi veya başkasının iddiasını da anlatır.",
- "blocks": [
-  {
-   "t": "key",
-   "items": [
-    "Tahmin: **muss > dürfte > könnte**",
-    "**soll** → söylentiye göre; **will** → kendi iddiası",
-    "Geçmiş tahmin: modal + [[e|Partizip II + haben/sein]]"
-   ]
-  },
-  {
-   "t": "table",
-   "head": [
-    "Modal",
-    "Eminlik",
-    "Örnek",
-    "Türkçe"
-   ],
-   "rows": [
-    [
-     "muss",
-     "çok emin",
-     "Er [[v|muss]] krank sein.",
-     "Hasta olmalı."
-    ],
-    [
-     "dürfte",
-     "muhtemel",
-     "Er [[v|dürfte]] krank sein.",
-     "Büyük ihtimalle hasta."
-    ],
-    [
-     "kann / könnte",
-     "olası",
-     "Er [[v|könnte]] krank sein.",
-     "Hasta olabilir."
-    ],
-    [
-     "mag",
-     "belki",
-     "Er [[v|mag]] krank sein.",
-     "Hasta olabilir (belki)."
-    ],
-    [
-     "kann nicht",
-     "imkânsız",
-     "Er [[v|kann]] nicht krank sein.",
-     "Hasta olamaz."
-    ]
-   ]
-  },
-  {
-   "t": "img",
-   "desc": "Yüzde 0'dan yüzde 100'e uzanan bir eminlik cetveli; üzerinde kann nicht, mag, könnte, dürfte, muss işaretli."
-  },
-  {
-   "t": "h",
-   "text": "soll ve will"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Cümle",
-    "Anlamı"
-   ],
-   "rows": [
-    [
-     "Er [[v|soll]] reich sein.",
-     "Zenginmiş (diyorlar)."
-    ],
-    [
-     "Er [[v|will]] reich sein.",
-     "Zengin olduğunu iddia ediyor."
-    ],
-    [
-     "Sie [[v|soll]] in Rom gewohnt haben.",
-     "Roma'da oturmuş (diyorlar)."
-    ],
-    [
-     "Er [[v|will]] nichts gesehen haben.",
-     "Hiçbir şey görmediğini iddia ediyor."
-    ]
-   ]
-  },
-  {
-   "t": "h",
-   "text": "Geçmiş hakkında tahmin"
-  },
-  {
-   "t": "formula",
-   "label": "Yapı",
-   "parts": [
-    [
-     "Özne",
-     "s"
-    ],
-    [
-     "Modal",
-     "v"
-    ],
-    [
-     "…",
-     "x"
-    ],
-    [
-     "Partizip II + haben/sein",
-     "e"
-    ]
-   ],
-   "ex": [
-    "[[s|Er]] [[v|muss]] den Zug [[e|verpasst haben]].",
-    "Treni kaçırmış olmalı."
-   ]
-  },
-  {
-   "t": "warn",
-   "text": "**Er musste gehen** = gitmek zorundaydı. **Er muss gegangen sein** = gitmiş olmalı. Tahminde modal şimdiki zamanda kalır."
-  },
-  {
-   "t": "h",
-   "text": "Sık yapılan hata"
-  },
-  {
-   "t": "compare",
-   "bad": "Er muss krank gewesen haben.",
-   "good": "Er [[v|muss]] krank [[e|gewesen sein]].",
-   "why": "sein fiilinin geçmişi sein ile kurulur."
-  },
-  {
-   "t": "compare",
-   "bad": "Sie muss nach Hause gegangen haben.",
-   "good": "Sie [[v|muss]] nach Hause [[e|gegangen sein]].",
-   "why": "gehen geçmişte sein alır."
-  },
-  {
-   "t": "ex",
-   "items": [
-    [
-     "Das [[v|dürfte]] etwa zwei Stunden dauern.",
-     "Bu herhalde iki saat kadar sürer."
-    ],
-    [
-     "Der Film [[v|soll]] sehr gut sein.",
-     "Film çok iyiymiş."
-    ]
-   ]
-  }
- ],
- "id": "b2-08",
- "exercises": [
-  {
-   "q": "Das Licht brennt und das Auto steht da. Er ___ zu Hause sein. (çok emin)",
-   "opts": [
-    "will",
-    "muss",
-    "darf",
-    "möchte"
-   ],
-   "a": 1,
-   "tr": "Evde olmalı.",
-   "why": "Güçlü tahmin **muss** ile anlatılır."
-  },
-  {
-   "q": "Das ___ etwa zwei Stunden dauern. (muhtemel, kibar tahmin)",
-   "opts": [
-    "wollte",
-    "dürfte",
-    "möchte",
-    "dürfen"
-   ],
-   "a": 1,
-   "tr": "Bu herhalde iki saat sürer.",
-   "why": "**dürfte** = büyük ihtimalle."
-  },
-  {
-   "q": "Ich weiß es nicht genau, er ___ krank sein. (olası)",
-   "opts": [
-    "möchte",
-    "muss",
-    "darf",
-    "könnte"
-   ],
-   "a": 3,
-   "tr": "Hasta olabilir.",
-   "why": "**könnte** ihtimal bildirir."
-  },
-  {
-   "q": "Er war gerade noch hier, er ___ nicht in Rom sein. (imkânsız)",
-   "opts": [
-    "darf",
-    "soll",
-    "kann",
-    "will"
-   ],
-   "a": 2,
-   "tr": "Roma'da olamaz.",
-   "why": "**kann nicht** = imkânsız."
-  },
-  {
-   "q": "Der Film ___ sehr gut sein. (diyorlar)",
-   "opts": [
-    "will",
-    "hat",
-    "darf",
-    "soll"
-   ],
-   "a": 3,
-   "tr": "Film çok iyiymiş.",
-   "why": "Söylenti **soll** ile aktarılır."
-  },
-  {
-   "q": "Er behauptet, er habe nichts gesehen. Er ___ nichts gesehen haben.",
-   "opts": [
-    "soll",
-    "möchte",
-    "will",
-    "wollen"
-   ],
-   "a": 2,
-   "tr": "Hiçbir şey görmediğini iddia ediyor.",
-   "why": "Kişinin kendi iddiası **will** ile anlatılır."
-  },
-  {
-   "q": "Sie ___ in Rom gewohnt haben, sagen die Nachbarn.",
-   "opts": [
-    "will",
-    "darf",
-    "soll",
-    "möchte"
-   ],
-   "a": 2,
-   "tr": "Komşulara göre Roma'da oturmuş.",
-   "why": "Başkalarının dediği: **soll**."
-  },
-  {
-   "q": "Er ___ reich sein, das behauptet er selbst, aber ich glaube es nicht.",
-   "opts": [
-    "dürfte",
-    "muss",
-    "darf",
-    "will"
-   ],
-   "a": 3,
-   "tr": "Zengin olduğunu iddia ediyor.",
-   "why": "Kişinin kendi iddiası **will** ile verilir."
-  },
-  {
-   "q": "Er ist nicht gekommen. Er ___ den Zug verpasst haben. (çok emin)",
-   "opts": [
-    "hat",
-    "darf",
-    "muss",
-    "möchte"
-   ],
-   "a": 2,
-   "tr": "Treni kaçırmış olmalı.",
-   "why": "Geçmiş tahmin: **muss + Partizip II + haben**."
-  },
-  {
-   "q": "Er muss den Zug verpasst ___.",
-   "opts": [
-    "sein",
-    "haben",
-    "hat",
-    "hatte"
-   ],
-   "a": 1,
-   "tr": "Treni kaçırmış olmalı.",
-   "why": "verpassen **haben** alır; mastar kalır."
-  },
-  {
-   "q": "Sie muss nach Hause gegangen ___.",
-   "opts": [
-    "haben",
-    "ist",
-    "war",
-    "sein"
-   ],
-   "a": 3,
-   "tr": "Eve gitmiş olmalı.",
-   "why": "gehen geçmişte **sein** alır."
-  },
-  {
-   "q": "Er muss krank gewesen ___.",
-   "opts": [
-    "sein",
-    "haben",
-    "ist",
-    "hat"
-   ],
-   "a": 0,
-   "tr": "Hasta olmuş olmalı.",
-   "why": "Kalıp: **gewesen sein**."
-  },
-  {
-   "q": "Der Nachbar ___ gestern ausgezogen sein. (söylenti)",
-   "opts": [
-    "hat",
-    "soll",
-    "ist",
-    "wird gehabt"
-   ],
-   "a": 1,
-   "tr": "Komşu dün taşınmış diyorlar.",
-   "why": "**soll + Partizip II + sein** söylentidir."
-  },
-  {
-   "q": "Sie dürfte schon ___ sein. (ankommen)",
-   "opts": [
-    "ankommen",
-    "ankam",
-    "angekommen",
-    "anzukommen"
-   ],
-   "a": 2,
-   "tr": "Herhalde çoktan varmıştır.",
-   "why": "Geçmiş tahmin **Partizip II** ister."
-  },
-  {
-   "q": "Er könnte das Geld ___ haben. (nehmen)",
-   "opts": [
-    "nehmen",
-    "genommen",
-    "nahm",
-    "nimmt"
-   ],
-   "a": 1,
-   "tr": "Parayı almış olabilir.",
-   "why": "Yapı: modal + **Partizip II + haben**."
-  },
-  {
-   "q": "En emin tahmin: Sie ___ im Büro sein.",
-   "opts": [
-    "muss",
-    "mag",
-    "könnte",
-    "dürfte"
-   ],
-   "a": 0,
-   "tr": "Mutlaka ofistedir.",
-   "why": "Sıralama: **muss > dürfte > könnte**."
-  },
-  {
-   "q": "Er war den ganzen Tag bei mir. Er ___ das nicht getan haben. (imkânsız)",
-   "opts": [
-    "kann",
-    "ist",
-    "hat",
-    "möchte"
-   ],
-   "a": 0,
-   "tr": "Bunu yapmış olamaz.",
-   "why": "Geçmişte imkânsızlık: **kann nicht + Partizip II + haben**."
-  },
-  {
-   "q": "„Hasta olduğunu söylüyorlar.“ Er ___ krank sein.",
-   "opts": [
-    "soll",
-    "will",
-    "muss",
-    "dürfte"
-   ],
-   "a": 0,
-   "tr": "Hastaymış.",
-   "why": "Duyum **soll** ile aktarılır."
-  },
-  {
-   "q": "Die Straße ist ganz nass. Es ___ geregnet haben. (çok emin)",
-   "opts": [
-    "will",
-    "möchte",
-    "darf",
-    "muss"
-   ],
-   "a": 3,
-   "tr": "Yağmur yağmış olmalı.",
-   "why": "Kanıta dayalı güçlü tahmin: **muss**."
-  },
-  {
-   "q": "Die Kinder müssen schon eingeschlafen ___. (tahmin)",
-   "opts": [
-    "sein",
-    "haben",
-    "sind",
-    "waren"
-   ],
-   "a": 0,
-   "tr": "Çocuklar uyumuş olmalı.",
-   "why": "einschlafen **sein** alır."
-  }
- ]
+  "title": "Subjektive Modalverben",
+  "level": "B2",
+  "summary": "Modal fiiller tahmin derecesi veya başkasının iddiasını da anlatır.",
+  "blocks": [
+    {
+      "t": "key",
+      "items": [
+        "Tahmin: **muss > dürfte > könnte**",
+        "**soll** → söylentiye göre; **will** → kendi iddiası",
+        "Geçmiş tahmin: modal + [[e|Partizip II + haben/sein]]"
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Modal",
+        "Eminlik",
+        "Örnek",
+        "Türkçe"
+      ],
+      "rows": [
+        [
+          "muss",
+          "çok emin",
+          "Er [[v|muss]] krank sein.",
+          "Hasta olmalı."
+        ],
+        [
+          "dürfte",
+          "muhtemel",
+          "Er [[v|dürfte]] krank sein.",
+          "Büyük ihtimalle hasta."
+        ],
+        [
+          "kann / könnte",
+          "olası",
+          "Er [[v|könnte]] krank sein.",
+          "Hasta olabilir."
+        ],
+        [
+          "mag",
+          "belki",
+          "Er [[v|mag]] krank sein.",
+          "Hasta olabilir (belki)."
+        ],
+        [
+          "kann nicht",
+          "imkânsız",
+          "Er [[v|kann]] nicht krank sein.",
+          "Hasta olamaz."
+        ]
+      ]
+    },
+    {
+      "t": "img",
+      "desc": "Yüzde 0'dan yüzde 100'e uzanan bir eminlik cetveli; üzerinde kann nicht, mag, könnte, dürfte, muss işaretli.",
+      "src": "lessons/img/b2-08.svg"
+    },
+    {
+      "t": "h",
+      "text": "soll ve will"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Cümle",
+        "Anlamı"
+      ],
+      "rows": [
+        [
+          "Er [[v|soll]] reich sein.",
+          "Zenginmiş (diyorlar)."
+        ],
+        [
+          "Er [[v|will]] reich sein.",
+          "Zengin olduğunu iddia ediyor."
+        ],
+        [
+          "Sie [[v|soll]] in Rom gewohnt haben.",
+          "Roma'da oturmuş (diyorlar)."
+        ],
+        [
+          "Er [[v|will]] nichts gesehen haben.",
+          "Hiçbir şey görmediğini iddia ediyor."
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Geçmiş hakkında tahmin"
+    },
+    {
+      "t": "formula",
+      "label": "Yapı",
+      "parts": [
+        [
+          "Özne",
+          "s"
+        ],
+        [
+          "Modal",
+          "v"
+        ],
+        [
+          "…",
+          "x"
+        ],
+        [
+          "Partizip II + haben/sein",
+          "e"
+        ]
+      ],
+      "ex": [
+        "[[s|Er]] [[v|muss]] den Zug [[e|verpasst haben]].",
+        "Treni kaçırmış olmalı."
+      ]
+    },
+    {
+      "t": "warn",
+      "text": "**Er musste gehen** = gitmek zorundaydı. **Er muss gegangen sein** = gitmiş olmalı. Tahminde modal şimdiki zamanda kalır."
+    },
+    {
+      "t": "h",
+      "text": "Sık yapılan hata"
+    },
+    {
+      "t": "compare",
+      "bad": "Er muss krank gewesen haben.",
+      "good": "Er [[v|muss]] krank [[e|gewesen sein]].",
+      "why": "sein fiilinin geçmişi sein ile kurulur."
+    },
+    {
+      "t": "compare",
+      "bad": "Sie muss nach Hause gegangen haben.",
+      "good": "Sie [[v|muss]] nach Hause [[e|gegangen sein]].",
+      "why": "gehen geçmişte sein alır."
+    },
+    {
+      "t": "ex",
+      "items": [
+        [
+          "Das [[v|dürfte]] etwa zwei Stunden dauern.",
+          "Bu herhalde iki saat kadar sürer."
+        ],
+        [
+          "Der Film [[v|soll]] sehr gut sein.",
+          "Film çok iyiymiş."
+        ]
+      ]
+    }
+  ],
+  "id": "b2-08",
+  "exercises": [
+    {
+      "q": "Das Licht brennt und das Auto steht da. Er ___ zu Hause sein. (çok emin)",
+      "opts": [
+        "will",
+        "muss",
+        "darf",
+        "möchte"
+      ],
+      "a": 1,
+      "tr": "Evde olmalı.",
+      "why": "Güçlü tahmin **muss** ile anlatılır."
+    },
+    {
+      "q": "Das ___ etwa zwei Stunden dauern. (muhtemel, kibar tahmin)",
+      "opts": [
+        "wollte",
+        "dürfte",
+        "möchte",
+        "dürfen"
+      ],
+      "a": 1,
+      "tr": "Bu herhalde iki saat sürer.",
+      "why": "**dürfte** = büyük ihtimalle."
+    },
+    {
+      "q": "Ich weiß es nicht genau, er ___ krank sein. (olası)",
+      "opts": [
+        "möchte",
+        "muss",
+        "darf",
+        "könnte"
+      ],
+      "a": 3,
+      "tr": "Hasta olabilir.",
+      "why": "**könnte** ihtimal bildirir."
+    },
+    {
+      "q": "Er war gerade noch hier, er ___ nicht in Rom sein. (imkânsız)",
+      "opts": [
+        "darf",
+        "soll",
+        "kann",
+        "will"
+      ],
+      "a": 2,
+      "tr": "Roma'da olamaz.",
+      "why": "**kann nicht** = imkânsız."
+    },
+    {
+      "q": "Der Film ___ sehr gut sein. (diyorlar)",
+      "opts": [
+        "will",
+        "hat",
+        "darf",
+        "soll"
+      ],
+      "a": 3,
+      "tr": "Film çok iyiymiş.",
+      "why": "Söylenti **soll** ile aktarılır."
+    },
+    {
+      "q": "Er behauptet, er habe nichts gesehen. Er ___ nichts gesehen haben.",
+      "opts": [
+        "soll",
+        "möchte",
+        "will",
+        "wollen"
+      ],
+      "a": 2,
+      "tr": "Hiçbir şey görmediğini iddia ediyor.",
+      "why": "Kişinin kendi iddiası **will** ile anlatılır."
+    },
+    {
+      "q": "Sie ___ in Rom gewohnt haben, sagen die Nachbarn.",
+      "opts": [
+        "will",
+        "darf",
+        "soll",
+        "möchte"
+      ],
+      "a": 2,
+      "tr": "Komşulara göre Roma'da oturmuş.",
+      "why": "Başkalarının dediği: **soll**."
+    },
+    {
+      "q": "Er ___ reich sein, das behauptet er selbst, aber ich glaube es nicht.",
+      "opts": [
+        "dürfte",
+        "muss",
+        "darf",
+        "will"
+      ],
+      "a": 3,
+      "tr": "Zengin olduğunu iddia ediyor.",
+      "why": "Kişinin kendi iddiası **will** ile verilir."
+    },
+    {
+      "q": "Er ist nicht gekommen. Er ___ den Zug verpasst haben. (çok emin)",
+      "opts": [
+        "hat",
+        "darf",
+        "muss",
+        "möchte"
+      ],
+      "a": 2,
+      "tr": "Treni kaçırmış olmalı.",
+      "why": "Geçmiş tahmin: **muss + Partizip II + haben**."
+    },
+    {
+      "q": "Er muss den Zug verpasst ___.",
+      "opts": [
+        "sein",
+        "haben",
+        "hat",
+        "hatte"
+      ],
+      "a": 1,
+      "tr": "Treni kaçırmış olmalı.",
+      "why": "verpassen **haben** alır; mastar kalır."
+    },
+    {
+      "q": "Sie muss nach Hause gegangen ___.",
+      "opts": [
+        "haben",
+        "ist",
+        "war",
+        "sein"
+      ],
+      "a": 3,
+      "tr": "Eve gitmiş olmalı.",
+      "why": "gehen geçmişte **sein** alır."
+    },
+    {
+      "q": "Er muss krank gewesen ___.",
+      "opts": [
+        "sein",
+        "haben",
+        "ist",
+        "hat"
+      ],
+      "a": 0,
+      "tr": "Hasta olmuş olmalı.",
+      "why": "Kalıp: **gewesen sein**."
+    },
+    {
+      "q": "Der Nachbar ___ gestern ausgezogen sein. (söylenti)",
+      "opts": [
+        "hat",
+        "soll",
+        "ist",
+        "wird gehabt"
+      ],
+      "a": 1,
+      "tr": "Komşu dün taşınmış diyorlar.",
+      "why": "**soll + Partizip II + sein** söylentidir."
+    },
+    {
+      "q": "Sie dürfte schon ___ sein. (ankommen)",
+      "opts": [
+        "ankommen",
+        "ankam",
+        "angekommen",
+        "anzukommen"
+      ],
+      "a": 2,
+      "tr": "Herhalde çoktan varmıştır.",
+      "why": "Geçmiş tahmin **Partizip II** ister."
+    },
+    {
+      "q": "Er könnte das Geld ___ haben. (nehmen)",
+      "opts": [
+        "nehmen",
+        "genommen",
+        "nahm",
+        "nimmt"
+      ],
+      "a": 1,
+      "tr": "Parayı almış olabilir.",
+      "why": "Yapı: modal + **Partizip II + haben**."
+    },
+    {
+      "q": "En emin tahmin: Sie ___ im Büro sein.",
+      "opts": [
+        "muss",
+        "mag",
+        "könnte",
+        "dürfte"
+      ],
+      "a": 0,
+      "tr": "Mutlaka ofistedir.",
+      "why": "Sıralama: **muss > dürfte > könnte**."
+    },
+    {
+      "q": "Er war den ganzen Tag bei mir. Er ___ das nicht getan haben. (imkânsız)",
+      "opts": [
+        "kann",
+        "ist",
+        "hat",
+        "möchte"
+      ],
+      "a": 0,
+      "tr": "Bunu yapmış olamaz.",
+      "why": "Geçmişte imkânsızlık: **kann nicht + Partizip II + haben**."
+    },
+    {
+      "q": "„Hasta olduğunu söylüyorlar.“ Er ___ krank sein.",
+      "opts": [
+        "soll",
+        "will",
+        "muss",
+        "dürfte"
+      ],
+      "a": 0,
+      "tr": "Hastaymış.",
+      "why": "Duyum **soll** ile aktarılır."
+    },
+    {
+      "q": "Die Straße ist ganz nass. Es ___ geregnet haben. (çok emin)",
+      "opts": [
+        "will",
+        "möchte",
+        "darf",
+        "muss"
+      ],
+      "a": 3,
+      "tr": "Yağmur yağmış olmalı.",
+      "why": "Kanıta dayalı güçlü tahmin: **muss**."
+    },
+    {
+      "q": "Die Kinder müssen schon eingeschlafen ___. (tahmin)",
+      "opts": [
+        "sein",
+        "haben",
+        "sind",
+        "waren"
+      ],
+      "a": 0,
+      "tr": "Çocuklar uyumuş olmalı.",
+      "why": "einschlafen **sein** alır."
+    }
+  ]
 }

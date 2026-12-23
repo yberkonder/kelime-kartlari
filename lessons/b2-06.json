@@ -1,398 +1,399 @@
 {
- "title": "Nominalisierung",
- "level": "B2",
- "summary": "Fiil veya sıfat isme çevrilir; yazı dili kısalır ve resmîleşir.",
- "blocks": [
-  {
-   "t": "key",
-   "items": [
-    "İsimleşen kelime **büyük harfle** yazılır",
-    "Mastar → her zaman [[das|das]]: **das Lesen**",
-    "**-ung, -heit, -keit** → her zaman [[die|die]]"
-   ]
-  },
-  {
-   "t": "table",
-   "head": [
-    "Yol",
-    "Kök",
-    "İsim"
-   ],
-   "rows": [
-    [
-     "mastar",
-     "rauchen",
-     "[[das|das Rauchen]]"
-    ],
-    [
-     "-ung",
-     "prüfen",
-     "[[die|die Prüfung]]"
-    ],
-    [
-     "-tion",
-     "produzieren",
-     "[[die|die Produktion]]"
-    ],
-    [
-     "-heit / -keit",
-     "frei / möglich",
-     "[[die|die Freiheit / die Möglichkeit]]"
-    ],
-    [
-     "kök",
-     "beginnen",
-     "[[der|der Beginn]]"
-    ]
-   ]
-  },
-  {
-   "t": "img",
-   "desc": "Solda uzun bir cümle ('Nachdem er angekommen war …'), bir huniden geçip sağda kısa hali ('Nach seiner Ankunft …') çıkıyor."
-  },
-  {
-   "t": "h",
-   "text": "Yan cümle → isim"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Bağlaç",
-    "Edat",
-    "Örnek"
-   ],
-   "rows": [
-    [
-     "weil",
-     "wegen",
-     "weil es regnet → [[e|wegen des Regens]]"
-    ],
-    [
-     "nachdem",
-     "nach",
-     "nachdem er angekommen ist → [[e|nach seiner Ankunft]]"
-    ],
-    [
-     "bevor",
-     "vor",
-     "bevor wir abfahren → [[e|vor der Abfahrt]]"
-    ],
-    [
-     "obwohl",
-     "trotz",
-     "obwohl er krank ist → [[e|trotz seiner Krankheit]]"
-    ],
-    [
-     "wenn",
-     "bei",
-     "wenn es brennt → [[e|bei Brand]]"
-    ]
-   ]
-  },
-  {
-   "t": "h",
-   "text": "Diğer öğeler nereye?"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Cümlede",
-    "İsimde",
-    "Örnek"
-   ],
-   "rows": [
-    [
-     "nesne (Akk.)",
-     "Genitiv",
-     "die Stadt planen → die Planung [[o|der Stadt]]"
-    ],
-    [
-     "özne",
-     "Genitiv",
-     "die Preise steigen → der Anstieg [[s|der Preise]]"
-    ],
-    [
-     "zarf",
-     "sıfat",
-     "schnell antworten → eine [[e|schnelle]] Antwort"
-    ]
-   ]
-  },
-  {
-   "t": "tip",
-   "text": "**beim / zum + mastar** çok kullanılır: beim Kochen (yemek yaparken), zum Lesen (okumak için)."
-  },
-  {
-   "t": "h",
-   "text": "Sık yapılan hata"
-  },
-  {
-   "t": "compare",
-   "bad": "Beim lesen höre ich Musik.",
-   "good": "Beim [[e|Lesen]] höre ich Musik.",
-   "why": "İsimleşen fiil büyük yazılır."
-  },
-  {
-   "t": "compare",
-   "bad": "Wegen er ist krank, bleibt er zu Hause.",
-   "good": "[[e|Wegen seiner Krankheit]] bleibt er zu Hause.",
-   "why": "wegen cümle değil, isim alır."
-  },
-  {
-   "t": "ex",
-   "items": [
-    [
-     "[[das|Das Rauchen]] ist hier verboten.",
-     "Burada sigara içmek yasak."
-    ],
-    [
-     "Nach [[e|der Prüfung]] der Unterlagen melden wir uns.",
-     "Belgeleri inceledikten sonra size döneceğiz."
-    ]
-   ]
-  }
- ],
- "id": "b2-06",
- "exercises": [
-  {
-   "q": "___ ist hier verboten. (rauchen)",
-   "opts": [
-    "Das Rauchen",
-    "Die Rauchen",
-    "Der Rauchen",
-    "Das rauchen"
-   ],
-   "a": 0,
-   "tr": "Burada sigara içmek yasak.",
-   "why": "İsimleşen mastar **das** alır, büyük yazılır."
-  },
-  {
-   "q": "Beim ___ höre ich Musik. (kochen)",
-   "opts": [
-    "kochen",
-    "Koche",
-    "gekocht",
-    "Kochen"
-   ],
-   "a": 3,
-   "tr": "Yemek yaparken müzik dinlerim.",
-   "why": "**beim + mastar** büyük harfle yazılır."
-  },
-  {
-   "q": "___ Prüfung dauert zwei Stunden.",
-   "opts": [
-    "Der",
-    "Die",
-    "Das",
-    "Den"
-   ],
-   "a": 1,
-   "tr": "Sınav iki saat sürüyor.",
-   "why": "**-ung** isimleri dişildir."
-  },
-  {
-   "q": "___ Freiheit ist wichtig.",
-   "opts": [
-    "Der",
-    "Das",
-    "Die",
-    "Den"
-   ],
-   "a": 2,
-   "tr": "Özgürlük önemlidir.",
-   "why": "**-heit** isimleri dişildir."
-  },
-  {
-   "q": "prüfen → die ___",
-   "opts": [
-    "Prüfheit",
-    "Prüfkeit",
-    "Prüfen",
-    "Prüfung"
-   ],
-   "a": 3,
-   "tr": "sınav, kontrol",
-   "why": "Fiil kökü + **-ung**."
-  },
-  {
-   "q": "möglich → die ___",
-   "opts": [
-    "Möglichheit",
-    "Möglichung",
-    "Möglichtion",
-    "Möglichkeit"
-   ],
-   "a": 3,
-   "tr": "imkân",
-   "why": "-lich sıfatları **-keit** alır."
-  },
-  {
-   "q": "produzieren → die ___",
-   "opts": [
-    "Produzierung",
-    "Produktion",
-    "Produzheit",
-    "Produzierkeit"
-   ],
-   "a": 1,
-   "tr": "üretim",
-   "why": "Bu fiilin ismi **-tion** ile kurulur."
-  },
-  {
-   "q": "beginnen → ___",
-   "opts": [
-    "die Beginn",
-    "das Beginn",
-    "die Beginnung",
-    "der Beginn"
-   ],
-   "a": 3,
-   "tr": "başlangıç",
-   "why": "Kök isim: **der Beginn**."
-  },
-  {
-   "q": "___ Lesen macht Spaß.",
-   "opts": [
-    "Der",
-    "Das",
-    "Die",
-    "Den"
-   ],
-   "a": 1,
-   "tr": "Okumak eğlencelidir.",
-   "why": "İsimleşen mastar her zaman **das**."
-  },
-  {
-   "q": "weil es regnet = ___ des Regens",
-   "opts": [
-    "weil",
-    "bei dass",
-    "wegen",
-    "nachdem"
-   ],
-   "a": 2,
-   "tr": "yağmur yüzünden",
-   "why": "**weil** → **wegen** + isim."
-  },
-  {
-   "q": "nachdem er angekommen ist = ___ seiner Ankunft",
-   "opts": [
-    "nach",
-    "nachdem",
-    "seit dass",
-    "bevor"
-   ],
-   "a": 0,
-   "tr": "gelişinden sonra",
-   "why": "**nachdem** → **nach**."
-  },
-  {
-   "q": "bevor wir abfahren = ___ der Abfahrt",
-   "opts": [
-    "bevor",
-    "ehe",
-    "vor",
-    "früher"
-   ],
-   "a": 2,
-   "tr": "hareketten önce",
-   "why": "**bevor** → **vor**."
-  },
-  {
-   "q": "___ seiner Krankheit arbeitet er. (obwohl er krank ist)",
-   "opts": [
-    "Obwohl",
-    "Wegen dass",
-    "Trotz",
-    "Während dass"
-   ],
-   "a": 2,
-   "tr": "Hastalığına rağmen çalışıyor.",
-   "why": "**obwohl** → **trotz** + isim."
-  },
-  {
-   "q": "wenn es brennt = ___ Brand",
-   "opts": [
-    "wenn",
-    "falls",
-    "als",
-    "bei"
-   ],
-   "a": 3,
-   "tr": "yangın durumunda",
-   "why": "**wenn** → **bei** + isim."
-  },
-  {
-   "q": "die Stadt planen → die Planung ___ Stadt",
-   "opts": [
-    "der",
-    "die",
-    "den",
-    "das"
-   ],
-   "a": 0,
-   "tr": "şehrin planlanması",
-   "why": "Nesne isimde **Genitiv** olur."
-  },
-  {
-   "q": "die Preise steigen → der Anstieg ___ Preise",
-   "opts": [
-    "der",
-    "die",
-    "den",
-    "des"
-   ],
-   "a": 0,
-   "tr": "fiyatların artışı",
-   "why": "Çoğul Genitiv: **der**."
-  },
-  {
-   "q": "schnell antworten → eine ___ Antwort",
-   "opts": [
-    "schnell",
-    "schnelle",
-    "schnellen",
-    "schnelles"
-   ],
-   "a": 1,
-   "tr": "hızlı bir cevap",
-   "why": "Zarf, isimde çekimli **sıfat** olur."
-  },
-  {
-   "q": "___ er krank ist, bleibt er zu Hause. ↔ Wegen seiner Krankheit bleibt er zu Hause.",
-   "opts": [
-    "Weil",
-    "Wegen",
-    "Trotz",
-    "Bei"
-   ],
-   "a": 0,
-   "tr": "Hasta olduğu için evde kalıyor.",
-   "why": "**wegen** isim alır, **weil** cümle alır."
-  },
-  {
-   "q": "Ich brauche eine Brille zum ___. (lesen)",
-   "opts": [
-    "lesen",
-    "gelesen",
-    "Lesen",
-    "Lese"
-   ],
-   "a": 2,
-   "tr": "Okumak için gözlüğe ihtiyacım var.",
-   "why": "**zum + mastar** büyük yazılır."
-  },
-  {
-   "q": "Nach der Prüfung ___ Unterlagen melden wir uns. (die Unterlagen)",
-   "opts": [
-    "die",
-    "der",
-    "den",
-    "des"
-   ],
-   "a": 1,
-   "tr": "Belgeleri inceledikten sonra size döneceğiz.",
-   "why": "Nesne isimde Genitiv: çoğul **der**."
-  }
- ]
+  "title": "Nominalisierung",
+  "level": "B2",
+  "summary": "Fiil veya sıfat isme çevrilir; yazı dili kısalır ve resmîleşir.",
+  "blocks": [
+    {
+      "t": "key",
+      "items": [
+        "İsimleşen kelime **büyük harfle** yazılır",
+        "Mastar → her zaman [[das|das]]: **das Lesen**",
+        "**-ung, -heit, -keit** → her zaman [[die|die]]"
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Yol",
+        "Kök",
+        "İsim"
+      ],
+      "rows": [
+        [
+          "mastar",
+          "rauchen",
+          "[[das|das Rauchen]]"
+        ],
+        [
+          "-ung",
+          "prüfen",
+          "[[die|die Prüfung]]"
+        ],
+        [
+          "-tion",
+          "produzieren",
+          "[[die|die Produktion]]"
+        ],
+        [
+          "-heit / -keit",
+          "frei / möglich",
+          "[[die|die Freiheit / die Möglichkeit]]"
+        ],
+        [
+          "kök",
+          "beginnen",
+          "[[der|der Beginn]]"
+        ]
+      ]
+    },
+    {
+      "t": "img",
+      "desc": "Solda uzun bir cümle ('Nachdem er angekommen war …'), bir huniden geçip sağda kısa hali ('Nach seiner Ankunft …') çıkıyor.",
+      "src": "lessons/img/b2-06.svg"
+    },
+    {
+      "t": "h",
+      "text": "Yan cümle → isim"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Bağlaç",
+        "Edat",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "weil",
+          "wegen",
+          "weil es regnet → [[e|wegen des Regens]]"
+        ],
+        [
+          "nachdem",
+          "nach",
+          "nachdem er angekommen ist → [[e|nach seiner Ankunft]]"
+        ],
+        [
+          "bevor",
+          "vor",
+          "bevor wir abfahren → [[e|vor der Abfahrt]]"
+        ],
+        [
+          "obwohl",
+          "trotz",
+          "obwohl er krank ist → [[e|trotz seiner Krankheit]]"
+        ],
+        [
+          "wenn",
+          "bei",
+          "wenn es brennt → [[e|bei Brand]]"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Diğer öğeler nereye?"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Cümlede",
+        "İsimde",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "nesne (Akk.)",
+          "Genitiv",
+          "die Stadt planen → die Planung [[o|der Stadt]]"
+        ],
+        [
+          "özne",
+          "Genitiv",
+          "die Preise steigen → der Anstieg [[s|der Preise]]"
+        ],
+        [
+          "zarf",
+          "sıfat",
+          "schnell antworten → eine [[e|schnelle]] Antwort"
+        ]
+      ]
+    },
+    {
+      "t": "tip",
+      "text": "**beim / zum + mastar** çok kullanılır: beim Kochen (yemek yaparken), zum Lesen (okumak için)."
+    },
+    {
+      "t": "h",
+      "text": "Sık yapılan hata"
+    },
+    {
+      "t": "compare",
+      "bad": "Beim lesen höre ich Musik.",
+      "good": "Beim [[e|Lesen]] höre ich Musik.",
+      "why": "İsimleşen fiil büyük yazılır."
+    },
+    {
+      "t": "compare",
+      "bad": "Wegen er ist krank, bleibt er zu Hause.",
+      "good": "[[e|Wegen seiner Krankheit]] bleibt er zu Hause.",
+      "why": "wegen cümle değil, isim alır."
+    },
+    {
+      "t": "ex",
+      "items": [
+        [
+          "[[das|Das Rauchen]] ist hier verboten.",
+          "Burada sigara içmek yasak."
+        ],
+        [
+          "Nach [[e|der Prüfung]] der Unterlagen melden wir uns.",
+          "Belgeleri inceledikten sonra size döneceğiz."
+        ]
+      ]
+    }
+  ],
+  "id": "b2-06",
+  "exercises": [
+    {
+      "q": "___ ist hier verboten. (rauchen)",
+      "opts": [
+        "Das Rauchen",
+        "Die Rauchen",
+        "Der Rauchen",
+        "Das rauchen"
+      ],
+      "a": 0,
+      "tr": "Burada sigara içmek yasak.",
+      "why": "İsimleşen mastar **das** alır, büyük yazılır."
+    },
+    {
+      "q": "Beim ___ höre ich Musik. (kochen)",
+      "opts": [
+        "kochen",
+        "Koche",
+        "gekocht",
+        "Kochen"
+      ],
+      "a": 3,
+      "tr": "Yemek yaparken müzik dinlerim.",
+      "why": "**beim + mastar** büyük harfle yazılır."
+    },
+    {
+      "q": "___ Prüfung dauert zwei Stunden.",
+      "opts": [
+        "Der",
+        "Die",
+        "Das",
+        "Den"
+      ],
+      "a": 1,
+      "tr": "Sınav iki saat sürüyor.",
+      "why": "**-ung** isimleri dişildir."
+    },
+    {
+      "q": "___ Freiheit ist wichtig.",
+      "opts": [
+        "Der",
+        "Das",
+        "Die",
+        "Den"
+      ],
+      "a": 2,
+      "tr": "Özgürlük önemlidir.",
+      "why": "**-heit** isimleri dişildir."
+    },
+    {
+      "q": "prüfen → die ___",
+      "opts": [
+        "Prüfheit",
+        "Prüfkeit",
+        "Prüfen",
+        "Prüfung"
+      ],
+      "a": 3,
+      "tr": "sınav, kontrol",
+      "why": "Fiil kökü + **-ung**."
+    },
+    {
+      "q": "möglich → die ___",
+      "opts": [
+        "Möglichheit",
+        "Möglichung",
+        "Möglichtion",
+        "Möglichkeit"
+      ],
+      "a": 3,
+      "tr": "imkân",
+      "why": "-lich sıfatları **-keit** alır."
+    },
+    {
+      "q": "produzieren → die ___",
+      "opts": [
+        "Produzierung",
+        "Produktion",
+        "Produzheit",
+        "Produzierkeit"
+      ],
+      "a": 1,
+      "tr": "üretim",
+      "why": "Bu fiilin ismi **-tion** ile kurulur."
+    },
+    {
+      "q": "beginnen → ___",
+      "opts": [
+        "die Beginn",
+        "das Beginn",
+        "die Beginnung",
+        "der Beginn"
+      ],
+      "a": 3,
+      "tr": "başlangıç",
+      "why": "Kök isim: **der Beginn**."
+    },
+    {
+      "q": "___ Lesen macht Spaß.",
+      "opts": [
+        "Der",
+        "Das",
+        "Die",
+        "Den"
+      ],
+      "a": 1,
+      "tr": "Okumak eğlencelidir.",
+      "why": "İsimleşen mastar her zaman **das**."
+    },
+    {
+      "q": "weil es regnet = ___ des Regens",
+      "opts": [
+        "weil",
+        "bei dass",
+        "wegen",
+        "nachdem"
+      ],
+      "a": 2,
+      "tr": "yağmur yüzünden",
+      "why": "**weil** → **wegen** + isim."
+    },
+    {
+      "q": "nachdem er angekommen ist = ___ seiner Ankunft",
+      "opts": [
+        "nach",
+        "nachdem",
+        "seit dass",
+        "bevor"
+      ],
+      "a": 0,
+      "tr": "gelişinden sonra",
+      "why": "**nachdem** → **nach**."
+    },
+    {
+      "q": "bevor wir abfahren = ___ der Abfahrt",
+      "opts": [
+        "bevor",
+        "ehe",
+        "vor",
+        "früher"
+      ],
+      "a": 2,
+      "tr": "hareketten önce",
+      "why": "**bevor** → **vor**."
+    },
+    {
+      "q": "___ seiner Krankheit arbeitet er. (obwohl er krank ist)",
+      "opts": [
+        "Obwohl",
+        "Wegen dass",
+        "Trotz",
+        "Während dass"
+      ],
+      "a": 2,
+      "tr": "Hastalığına rağmen çalışıyor.",
+      "why": "**obwohl** → **trotz** + isim."
+    },
+    {
+      "q": "wenn es brennt = ___ Brand",
+      "opts": [
+        "wenn",
+        "falls",
+        "als",
+        "bei"
+      ],
+      "a": 3,
+      "tr": "yangın durumunda",
+      "why": "**wenn** → **bei** + isim."
+    },
+    {
+      "q": "die Stadt planen → die Planung ___ Stadt",
+      "opts": [
+        "der",
+        "die",
+        "den",
+        "das"
+      ],
+      "a": 0,
+      "tr": "şehrin planlanması",
+      "why": "Nesne isimde **Genitiv** olur."
+    },
+    {
+      "q": "die Preise steigen → der Anstieg ___ Preise",
+      "opts": [
+        "der",
+        "die",
+        "den",
+        "des"
+      ],
+      "a": 0,
+      "tr": "fiyatların artışı",
+      "why": "Çoğul Genitiv: **der**."
+    },
+    {
+      "q": "schnell antworten → eine ___ Antwort",
+      "opts": [
+        "schnell",
+        "schnelle",
+        "schnellen",
+        "schnelles"
+      ],
+      "a": 1,
+      "tr": "hızlı bir cevap",
+      "why": "Zarf, isimde çekimli **sıfat** olur."
+    },
+    {
+      "q": "___ er krank ist, bleibt er zu Hause. ↔ Wegen seiner Krankheit bleibt er zu Hause.",
+      "opts": [
+        "Weil",
+        "Wegen",
+        "Trotz",
+        "Bei"
+      ],
+      "a": 0,
+      "tr": "Hasta olduğu için evde kalıyor.",
+      "why": "**wegen** isim alır, **weil** cümle alır."
+    },
+    {
+      "q": "Ich brauche eine Brille zum ___. (lesen)",
+      "opts": [
+        "lesen",
+        "gelesen",
+        "Lesen",
+        "Lese"
+      ],
+      "a": 2,
+      "tr": "Okumak için gözlüğe ihtiyacım var.",
+      "why": "**zum + mastar** büyük yazılır."
+    },
+    {
+      "q": "Nach der Prüfung ___ Unterlagen melden wir uns. (die Unterlagen)",
+      "opts": [
+        "die",
+        "der",
+        "den",
+        "des"
+      ],
+      "a": 1,
+      "tr": "Belgeleri inceledikten sonra size döneceğiz.",
+      "why": "Nesne isimde Genitiv: çoğul **der**."
+    }
+  ]
 }

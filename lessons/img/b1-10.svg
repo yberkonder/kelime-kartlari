@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,system-ui,sans-serif">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#cbd5e1" opacity="0.5"/>
+    </pattern>
+    <filter id="sh" x="-8%" y="-8%" width="116%" height="124%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="400" rx="22" fill="#f8fafc"/>
+  <rect x="0" y="0" width="800" height="400" rx="22" fill="url(#dots)"/>
+  <rect x="0" y="0" width="800" height="7" rx="3" fill="#d97706"/>
+  <rect x="28" y="20" width="60" height="24" rx="12" fill="#d97706"/>
+  <text x="58" y="36" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff" letter-spacing="0.04em">B1</text>
+  <text x="100" y="37" font-size="16" font-weight="700" fill="#0f172a">Präpositionaladverbien: darauf (nesne) vs auf ihn (kişi)</text>
+  <line x1="28" y1="54" x2="772" y2="54" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+    <rect x="36" y="82" width="344" height="278" rx="18" fill="#d1fae5" stroke="#059669" stroke-width="1.8" filter="url(#sh)"/>
+    <rect x="100" y="103" width="216" height="26" rx="13" fill="#059669"/>
+  <text x="208" y="121" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">NESNE → da(r) + edat</text>
+    <rect x="208" y="160" width="122" height="62" rx="10" fill="#059669" stroke="#0f172a" stroke-width="2"/>
+    <rect x="220" y="170" width="28" height="20" rx="4" fill="#e0f2fe"/><rect x="256" y="170" width="28" height="20" rx="4" fill="#e0f2fe"/><rect x="292" y="170" width="28" height="20" rx="4" fill="#e0f2fe"/>
+    <circle cx="234" cy="224" r="9" fill="#0f172a"/><circle cx="304" cy="224" r="9" fill="#0f172a"/>
+    <g transform="translate(118,212) scale(0.95)">
+    <circle cx="0" cy="-24" r="13" fill="#fde68a" stroke="#0f172a" stroke-width="1.8"/>
+    
+    <path d="M-19,20 C-19,-4 19,-4 19,20 Z" fill="#059669" stroke="#0f172a" stroke-width="1.6"/>
+  </g>
+    <text x="208" y="294" text-anchor="middle" font-size="22" font-weight="800" fill="#059669">Ich warte darauf.</text>
+    <text x="208" y="326" text-anchor="middle" font-size="14" font-weight="600" fill="#475569">auf den Bus (cansız nesne)</text>
+
+    <rect x="420" y="82" width="344" height="278" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" filter="url(#sh)"/>
+    <rect x="484" y="103" width="216" height="26" rx="13" fill="#2563eb"/>
+  <text x="592" y="121" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">KİŞİ → edat + zamir</text>
+    <g transform="translate(526,212) scale(1)">
+    <circle cx="0" cy="-24" r="13" fill="#fde68a" stroke="#0f172a" stroke-width="1.8"/>
+    
+    <path d="M-19,20 C-19,-4 19,-4 19,20 Z" fill="#2563eb" stroke="#0f172a" stroke-width="1.6"/>
+  </g>
+    <g transform="translate(658,212) scale(1)">
+    <circle cx="0" cy="-24" r="13" fill="#fde68a" stroke="#0f172a" stroke-width="1.8"/>
+    
+    <path d="M-19,20 C-19,-4 19,-4 19,20 Z" fill="#d97706" stroke="#0f172a" stroke-width="1.6"/>
+  </g>
+    <line x1="564" y1="202" x2="622" y2="202" stroke="#2563eb" stroke-width="3" marker-end="url(#arrB)"/>
+    <text x="592" y="294" text-anchor="middle" font-size="22" font-weight="800" fill="#2563eb">Ich warte auf ihn.</text>
+    <text x="592" y="326" text-anchor="middle" font-size="14" font-weight="600" fill="#475569">auf den Freund (insan)</text>
+  
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,system-ui,sans-serif">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#cbd5e1" opacity="0.5"/>
+    </pattern>
+    <filter id="sh" x="-8%" y="-8%" width="116%" height="124%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="400" rx="22" fill="#f8fafc"/>
+  <rect x="0" y="0" width="800" height="400" rx="22" fill="url(#dots)"/>
+  <rect x="0" y="0" width="800" height="7" rx="3" fill="#059669"/>
+  <rect x="28" y="20" width="60" height="24" rx="12" fill="#059669"/>
+  <text x="58" y="36" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff" letter-spacing="0.04em">A1</text>
+  <text x="100" y="37" font-size="16" font-weight="700" fill="#0f172a">Üç Artikel, Üç Renk: der · die · das</text>
+  <line x1="28" y1="54" x2="772" y2="54" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+    <rect x="40" y="82" width="224" height="276" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" filter="url(#sh)"/>
+    <rect x="77" y="105" width="150" height="26" rx="13" fill="#2563eb"/>
+  <text x="152" y="123" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">der (maskulin)</text>
+    <g transform="translate(152,212)">
+      <rect x="-56" y="-22" width="112" height="14" rx="4" fill="#2563eb" stroke="#0f172a" stroke-width="2"/>
+      <rect x="-44" y="-8" width="10" height="46" fill="#1e40af" stroke="#0f172a" stroke-width="1.6"/>
+      <rect x="34" y="-8" width="10" height="46" fill="#1e40af" stroke="#0f172a" stroke-width="1.6"/>
+    </g>
+    <text x="152" y="294" text-anchor="middle" font-size="24" font-weight="800" fill="#2563eb">der Tisch</text>
+    <text x="152" y="326" text-anchor="middle" font-size="14" font-weight="600" fill="#475569">masa (ein Tisch)</text>
+
+    <rect x="288" y="82" width="224" height="276" rx="18" fill="#fee2e2" stroke="#dc2626" stroke-width="1.8" filter="url(#sh)"/>
+    <rect x="325" y="105" width="150" height="26" rx="13" fill="#dc2626"/>
+  <text x="400" y="123" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">die (feminin)</text>
+    <g transform="translate(400,212)">
+      <polygon points="-24,-40 24,-40 42,-4 -42,-4" fill="#dc2626" stroke="#0f172a" stroke-width="2"/>
+      <rect x="-5" y="-4" width="10" height="42" fill="#991b1b" stroke="#0f172a" stroke-width="1.6"/>
+      <ellipse cx="0" cy="40" rx="26" ry="6" fill="#dc2626" stroke="#0f172a" stroke-width="1.8"/>
+    </g>
+    <text x="400" y="294" text-anchor="middle" font-size="24" font-weight="800" fill="#dc2626">die Lampe</text>
+    <text x="400" y="326" text-anchor="middle" font-size="14" font-weight="600" fill="#475569">lamba (eine Lampe)</text>
+
+    <rect x="536" y="82" width="224" height="276" rx="18" fill="#d1fae5" stroke="#059669" stroke-width="1.8" filter="url(#sh)"/>
+    <rect x="573" y="105" width="150" height="26" rx="13" fill="#059669"/>
+  <text x="648" y="123" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">das (neutral)</text>
+    <g transform="translate(648,210) scale(1.35)">
+    <rect x="-24" y="-20" width="48" height="40" rx="5" fill="#059669" stroke="#0f172a" stroke-width="1.8"/>
+    <line x1="-14" y1="-20" x2="-14" y2="20" stroke="#ffffff" stroke-width="2.5" opacity="0.7"/>
+    <rect x="-6" y="-10" width="22" height="5" rx="2" fill="#ffffff" opacity="0.85"/>
+    <rect x="-6" y="0" width="16" height="4" rx="2" fill="#ffffff" opacity="0.65"/>
+  </g>
+    <text x="648" y="294" text-anchor="middle" font-size="24" font-weight="800" fill="#059669">das Buch</text>
+    <text x="648" y="326" text-anchor="middle" font-size="14" font-weight="600" fill="#475569">kitap (ein Buch)</text>
+  
+</svg>

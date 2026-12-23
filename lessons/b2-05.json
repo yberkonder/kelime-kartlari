@@ -1,384 +1,385 @@
 {
- "title": "Partizipialattribute",
- "level": "B2",
- "summary": "İlgi cümlesi, ismin önünde sıfat gibi çekilen bir Partizip'e sıkıştırılır.",
- "blocks": [
-  {
-   "t": "key",
-   "items": [
-    "**Partizip I** (mastar + d) → süren, aktif: **-en / -an**",
-    "**Partizip II** → bitmiş, çoğu zaman edilgen: **-mış**",
-    "İsimden önce gelir ve **sıfat çekimi eki** alır"
-   ]
-  },
-  {
-   "t": "formula",
-   "label": "Sıralama",
-   "parts": [
-    [
-     "Artikel",
-     "x"
-    ],
-    [
-     "Tamlayıcı",
-     "o"
-    ],
-    [
-     "Partizip + ek",
-     "e"
-    ],
-    [
-     "İsim",
-     "s"
-    ]
-   ],
-   "ex": [
-    "das [[o|im Garten]] [[e|spielende]] [[s|Kind]]",
-    "bahçede oynayan çocuk"
-   ]
-  },
-  {
-   "t": "img",
-   "desc": "Bahçede oynayan bir çocuk ve yanında tamir edilmiş bir bisiklet; altlarında 'das spielende Kind' ve 'das reparierte Fahrrad'."
-  },
-  {
-   "t": "h",
-   "text": "İki Partizip"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Tür",
-    "Örnek",
-    "İlgi cümlesi"
-   ],
-   "rows": [
-    [
-     "Partizip I",
-     "der [[e|schlafende]] Hund",
-     "der Hund, der schläft"
-    ],
-    [
-     "Partizip II (edilgen)",
-     "das [[e|gestohlene]] Auto",
-     "das Auto, das gestohlen wurde"
-    ],
-    [
-     "Partizip II (sein'lı)",
-     "der [[e|angekommene]] Zug",
-     "der Zug, der angekommen ist"
-    ],
-    [
-     "zu + Partizip I",
-     "die [[e|zu lösende]] Aufgabe",
-     "die Aufgabe, die gelöst werden muss"
-    ]
-   ]
-  },
-  {
-   "t": "h",
-   "text": "Cümleyi dönüştür"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Adım",
-    "Sonuç"
-   ],
-   "rows": [
-    [
-     "İlgi cümlesi",
-     "die Frau, die laut lacht"
-    ],
-    [
-     "İlgi zamiri ve çekimli fiil gider",
-     "die … laut …"
-    ],
-    [
-     "Fiil → Partizip + ek",
-     "die laut [[e|lachende]] Frau"
-    ]
-   ]
-  },
-  {
-   "t": "tip",
-   "text": "Okurken: önce artikeli ve ismi bul (**das … Kind**), sonra aradakini oku."
-  },
-  {
-   "t": "h",
-   "text": "Sık yapılan hata"
-  },
-  {
-   "t": "compare",
-   "bad": "die lachend Frau",
-   "good": "die [[e|lachende]] Frau",
-   "why": "İsimden önce sıfat eki şart."
-  },
-  {
-   "t": "compare",
-   "bad": "das reparierende Fahrrad",
-   "good": "das [[e|reparierte]] Fahrrad",
-   "why": "Bisiklet tamir etmez, tamir edilmiş: Partizip II."
-  },
-  {
-   "t": "warn",
-   "text": "Nesne almayan fiillerde Partizip II ancak yer/durum değişimi varsa sıfat olur: **angekommen** evet, **der geschlafene Hund** denmez."
-  },
-  {
-   "t": "ex",
-   "items": [
-    [
-     "Die [[o|von der Firma]] [[e|angebotene]] Stelle ist interessant.",
-     "Şirketin sunduğu pozisyon ilginç."
-    ],
-    [
-     "Die [[e|steigenden]] Preise machen uns Sorgen.",
-     "Artan fiyatlar bizi endişelendiriyor."
-    ]
-   ]
-  }
- ],
- "id": "b2-05",
- "exercises": [
-  {
-   "q": "das ___ Kind (spielen, şu an oynuyor)",
-   "opts": [
-    "spielend",
-    "gespielte",
-    "spielende",
-    "spielenden"
-   ],
-   "a": 2,
-   "tr": "oynayan çocuk",
-   "why": "Partizip I = mastar + **d** + sıfat eki."
-  },
-  {
-   "q": "die ___ Frau (lachen)",
-   "opts": [
-    "lachend",
-    "lachende",
-    "lachenden",
-    "lachendes"
-   ],
-   "a": 1,
-   "tr": "gülen kadın",
-   "why": "İsimden önce **sıfat eki** şart."
-  },
-  {
-   "q": "der ___ Hund (schlafen, uyuyor)",
-   "opts": [
-    "geschlafene",
-    "schlafend",
-    "schlafenden",
-    "schlafende"
-   ],
-   "a": 3,
-   "tr": "uyuyan köpek",
-   "why": "Süren eylem: **Partizip I**."
-  },
-  {
-   "q": "das ___ Fahrrad (reparieren, tamir edilmiş)",
-   "opts": [
-    "reparierte",
-    "reparierende",
-    "repariert",
-    "reparierten"
-   ],
-   "a": 0,
-   "tr": "tamir edilmiş bisiklet",
-   "why": "Bitmiş edilgen: **Partizip II**."
-  },
-  {
-   "q": "das ___ Auto (stehlen, çalınmış)",
-   "opts": [
-    "stehlende",
-    "gestohlen",
-    "gestohlene",
-    "gestohlenen"
-   ],
-   "a": 2,
-   "tr": "çalınan araba",
-   "why": "Partizip II edilgen anlam verir."
-  },
-  {
-   "q": "der ___ Zug (ankommen, gelmiş)",
-   "opts": [
-    "angekommen",
-    "angekommene",
-    "angekommenen",
-    "angekommenes"
-   ],
-   "a": 1,
-   "tr": "gelmiş olan tren",
-   "why": "sein'lı Partizip II + **-e** eki."
-  },
-  {
-   "q": "die ___ Preise (steigen, artmakta)",
-   "opts": [
-    "steigenden",
-    "steigende",
-    "steigend",
-    "steigender"
-   ],
-   "a": 0,
-   "tr": "artan fiyatlar",
-   "why": "Çoğul, die ile: **-en** eki."
-  },
-  {
-   "q": "Ich helfe dem ___ Kind. (weinen)",
-   "opts": [
-    "weinende",
-    "weinendes",
-    "weinendem",
-    "weinenden"
-   ],
-   "a": 3,
-   "tr": "Ağlayan çocuğa yardım ediyorum.",
-   "why": "**dem**'den sonra sıfat eki **-en**."
-  },
-  {
-   "q": "Er sucht den ___ Schlüssel. (verlieren, kaybedilmiş)",
-   "opts": [
-    "verlorene",
-    "verlorenen",
-    "verlorener",
-    "verlierenden"
-   ],
-   "a": 1,
-   "tr": "Kaybolan anahtarı arıyor.",
-   "why": "Akkusativ eril: **den … -en**, Partizip II."
-  },
-  {
-   "q": "ein ___ Kind (schlafen, uyuyor)",
-   "opts": [
-    "schlafende",
-    "schlafender",
-    "schlafenden",
-    "schlafendes"
-   ],
-   "a": 3,
-   "tr": "uyuyan bir çocuk",
-   "why": "ein + nötr: **-es** eki."
-  },
-  {
-   "q": "ein ___ Brief (schreiben, yazılmış; der Brief)",
-   "opts": [
-    "geschriebenes",
-    "geschriebener",
-    "geschriebene",
-    "geschriebenen"
-   ],
-   "a": 1,
-   "tr": "yazılmış bir mektup",
-   "why": "ein + eril Nominativ: **-er**."
-  },
-  {
-   "q": "die im Garten ___ Kinder (spielen)",
-   "opts": [
-    "spielende",
-    "spielend",
-    "gespielte",
-    "spielenden"
-   ],
-   "a": 3,
-   "tr": "bahçede oynayan çocuklar",
-   "why": "Tamlayıcı öne gelir, Partizip çekilir: **-en**."
-  },
-  {
-   "q": "die von der Firma ___ Stelle (anbieten, sunulan)",
-   "opts": [
-    "anbietende",
-    "angeboten",
-    "angebotenen",
-    "angebotene"
-   ],
-   "a": 3,
-   "tr": "şirketin sunduğu pozisyon",
-   "why": "Edilgen anlam: **Partizip II** + -e."
-  },
-  {
-   "q": "die ___ lösende Aufgabe (çözülmesi gereken)",
-   "opts": [
-    "zu",
-    "um",
-    "zum",
-    "für"
-   ],
-   "a": 0,
-   "tr": "çözülmesi gereken ödev",
-   "why": "**zu + Partizip I** = yapılmalı."
-  },
-  {
-   "q": "„der Mann, der liest“ = der ___ Mann",
-   "opts": [
-    "gelesene",
-    "lesende",
-    "lesend",
-    "lesenden"
-   ],
-   "a": 1,
-   "tr": "okuyan adam",
-   "why": "Aktif ilgi cümlesi **Partizip I** olur."
-  },
-  {
-   "q": "„das Haus, das gebaut wurde“ = das ___ Haus",
-   "opts": [
-    "bauende",
-    "gebaut",
-    "gebaute",
-    "gebauten"
-   ],
-   "a": 2,
-   "tr": "inşa edilen ev",
-   "why": "Edilgen ilgi cümlesi **Partizip II** olur."
-  },
-  {
-   "q": "das gestern ___ Buch (kaufen)",
-   "opts": [
-    "kaufende",
-    "gekauft",
-    "gekaufte",
-    "gekauften"
-   ],
-   "a": 2,
-   "tr": "dün satın alınan kitap",
-   "why": "Edilgen ve bitmiş: **Partizip II**."
-  },
-  {
-   "q": "mit der laut ___ Musik (spielen, çalıyor)",
-   "opts": [
-    "spielende",
-    "spielender",
-    "spielenden",
-    "spielend"
-   ],
-   "a": 2,
-   "tr": "yüksek sesle çalan müzikle",
-   "why": "Dativ **der** sonrası **-en** eki."
-  },
-  {
-   "q": "die zu ___ Rechnung (bezahlen, ödenmesi gereken)",
-   "opts": [
-    "bezahlende",
-    "bezahlte",
-    "bezahlen",
-    "bezahlend"
-   ],
-   "a": 0,
-   "tr": "ödenmesi gereken fatura",
-   "why": "**zu + Partizip I + ek**: zu bezahlende."
-  },
-  {
-   "q": "Die ___ Gäste sitzen schon am Tisch. (einladen, davet edilmiş)",
-   "opts": [
-    "eingeladenen",
-    "einladenden",
-    "eingeladene",
-    "eingeladen"
-   ],
-   "a": 0,
-   "tr": "Davetliler masada oturuyor.",
-   "why": "Edilgen Partizip II; çoğulda **-en**."
-  }
- ]
+  "title": "Partizipialattribute",
+  "level": "B2",
+  "summary": "İlgi cümlesi, ismin önünde sıfat gibi çekilen bir Partizip'e sıkıştırılır.",
+  "blocks": [
+    {
+      "t": "key",
+      "items": [
+        "**Partizip I** (mastar + d) → süren, aktif: **-en / -an**",
+        "**Partizip II** → bitmiş, çoğu zaman edilgen: **-mış**",
+        "İsimden önce gelir ve **sıfat çekimi eki** alır"
+      ]
+    },
+    {
+      "t": "formula",
+      "label": "Sıralama",
+      "parts": [
+        [
+          "Artikel",
+          "x"
+        ],
+        [
+          "Tamlayıcı",
+          "o"
+        ],
+        [
+          "Partizip + ek",
+          "e"
+        ],
+        [
+          "İsim",
+          "s"
+        ]
+      ],
+      "ex": [
+        "das [[o|im Garten]] [[e|spielende]] [[s|Kind]]",
+        "bahçede oynayan çocuk"
+      ]
+    },
+    {
+      "t": "img",
+      "desc": "Bahçede oynayan bir çocuk ve yanında tamir edilmiş bir bisiklet; altlarında 'das spielende Kind' ve 'das reparierte Fahrrad'.",
+      "src": "lessons/img/b2-05.svg"
+    },
+    {
+      "t": "h",
+      "text": "İki Partizip"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Tür",
+        "Örnek",
+        "İlgi cümlesi"
+      ],
+      "rows": [
+        [
+          "Partizip I",
+          "der [[e|schlafende]] Hund",
+          "der Hund, der schläft"
+        ],
+        [
+          "Partizip II (edilgen)",
+          "das [[e|gestohlene]] Auto",
+          "das Auto, das gestohlen wurde"
+        ],
+        [
+          "Partizip II (sein'lı)",
+          "der [[e|angekommene]] Zug",
+          "der Zug, der angekommen ist"
+        ],
+        [
+          "zu + Partizip I",
+          "die [[e|zu lösende]] Aufgabe",
+          "die Aufgabe, die gelöst werden muss"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Cümleyi dönüştür"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Adım",
+        "Sonuç"
+      ],
+      "rows": [
+        [
+          "İlgi cümlesi",
+          "die Frau, die laut lacht"
+        ],
+        [
+          "İlgi zamiri ve çekimli fiil gider",
+          "die … laut …"
+        ],
+        [
+          "Fiil → Partizip + ek",
+          "die laut [[e|lachende]] Frau"
+        ]
+      ]
+    },
+    {
+      "t": "tip",
+      "text": "Okurken: önce artikeli ve ismi bul (**das … Kind**), sonra aradakini oku."
+    },
+    {
+      "t": "h",
+      "text": "Sık yapılan hata"
+    },
+    {
+      "t": "compare",
+      "bad": "die lachend Frau",
+      "good": "die [[e|lachende]] Frau",
+      "why": "İsimden önce sıfat eki şart."
+    },
+    {
+      "t": "compare",
+      "bad": "das reparierende Fahrrad",
+      "good": "das [[e|reparierte]] Fahrrad",
+      "why": "Bisiklet tamir etmez, tamir edilmiş: Partizip II."
+    },
+    {
+      "t": "warn",
+      "text": "Nesne almayan fiillerde Partizip II ancak yer/durum değişimi varsa sıfat olur: **angekommen** evet, **der geschlafene Hund** denmez."
+    },
+    {
+      "t": "ex",
+      "items": [
+        [
+          "Die [[o|von der Firma]] [[e|angebotene]] Stelle ist interessant.",
+          "Şirketin sunduğu pozisyon ilginç."
+        ],
+        [
+          "Die [[e|steigenden]] Preise machen uns Sorgen.",
+          "Artan fiyatlar bizi endişelendiriyor."
+        ]
+      ]
+    }
+  ],
+  "id": "b2-05",
+  "exercises": [
+    {
+      "q": "das ___ Kind (spielen, şu an oynuyor)",
+      "opts": [
+        "spielend",
+        "gespielte",
+        "spielende",
+        "spielenden"
+      ],
+      "a": 2,
+      "tr": "oynayan çocuk",
+      "why": "Partizip I = mastar + **d** + sıfat eki."
+    },
+    {
+      "q": "die ___ Frau (lachen)",
+      "opts": [
+        "lachend",
+        "lachende",
+        "lachenden",
+        "lachendes"
+      ],
+      "a": 1,
+      "tr": "gülen kadın",
+      "why": "İsimden önce **sıfat eki** şart."
+    },
+    {
+      "q": "der ___ Hund (schlafen, uyuyor)",
+      "opts": [
+        "geschlafene",
+        "schlafend",
+        "schlafenden",
+        "schlafende"
+      ],
+      "a": 3,
+      "tr": "uyuyan köpek",
+      "why": "Süren eylem: **Partizip I**."
+    },
+    {
+      "q": "das ___ Fahrrad (reparieren, tamir edilmiş)",
+      "opts": [
+        "reparierte",
+        "reparierende",
+        "repariert",
+        "reparierten"
+      ],
+      "a": 0,
+      "tr": "tamir edilmiş bisiklet",
+      "why": "Bitmiş edilgen: **Partizip II**."
+    },
+    {
+      "q": "das ___ Auto (stehlen, çalınmış)",
+      "opts": [
+        "stehlende",
+        "gestohlen",
+        "gestohlene",
+        "gestohlenen"
+      ],
+      "a": 2,
+      "tr": "çalınan araba",
+      "why": "Partizip II edilgen anlam verir."
+    },
+    {
+      "q": "der ___ Zug (ankommen, gelmiş)",
+      "opts": [
+        "angekommen",
+        "angekommene",
+        "angekommenen",
+        "angekommenes"
+      ],
+      "a": 1,
+      "tr": "gelmiş olan tren",
+      "why": "sein'lı Partizip II + **-e** eki."
+    },
+    {
+      "q": "die ___ Preise (steigen, artmakta)",
+      "opts": [
+        "steigenden",
+        "steigende",
+        "steigend",
+        "steigender"
+      ],
+      "a": 0,
+      "tr": "artan fiyatlar",
+      "why": "Çoğul, die ile: **-en** eki."
+    },
+    {
+      "q": "Ich helfe dem ___ Kind. (weinen)",
+      "opts": [
+        "weinende",
+        "weinendes",
+        "weinendem",
+        "weinenden"
+      ],
+      "a": 3,
+      "tr": "Ağlayan çocuğa yardım ediyorum.",
+      "why": "**dem**'den sonra sıfat eki **-en**."
+    },
+    {
+      "q": "Er sucht den ___ Schlüssel. (verlieren, kaybedilmiş)",
+      "opts": [
+        "verlorene",
+        "verlorenen",
+        "verlorener",
+        "verlierenden"
+      ],
+      "a": 1,
+      "tr": "Kaybolan anahtarı arıyor.",
+      "why": "Akkusativ eril: **den … -en**, Partizip II."
+    },
+    {
+      "q": "ein ___ Kind (schlafen, uyuyor)",
+      "opts": [
+        "schlafende",
+        "schlafender",
+        "schlafenden",
+        "schlafendes"
+      ],
+      "a": 3,
+      "tr": "uyuyan bir çocuk",
+      "why": "ein + nötr: **-es** eki."
+    },
+    {
+      "q": "ein ___ Brief (schreiben, yazılmış; der Brief)",
+      "opts": [
+        "geschriebenes",
+        "geschriebener",
+        "geschriebene",
+        "geschriebenen"
+      ],
+      "a": 1,
+      "tr": "yazılmış bir mektup",
+      "why": "ein + eril Nominativ: **-er**."
+    },
+    {
+      "q": "die im Garten ___ Kinder (spielen)",
+      "opts": [
+        "spielende",
+        "spielend",
+        "gespielte",
+        "spielenden"
+      ],
+      "a": 3,
+      "tr": "bahçede oynayan çocuklar",
+      "why": "Tamlayıcı öne gelir, Partizip çekilir: **-en**."
+    },
+    {
+      "q": "die von der Firma ___ Stelle (anbieten, sunulan)",
+      "opts": [
+        "anbietende",
+        "angeboten",
+        "angebotenen",
+        "angebotene"
+      ],
+      "a": 3,
+      "tr": "şirketin sunduğu pozisyon",
+      "why": "Edilgen anlam: **Partizip II** + -e."
+    },
+    {
+      "q": "die ___ lösende Aufgabe (çözülmesi gereken)",
+      "opts": [
+        "zu",
+        "um",
+        "zum",
+        "für"
+      ],
+      "a": 0,
+      "tr": "çözülmesi gereken ödev",
+      "why": "**zu + Partizip I** = yapılmalı."
+    },
+    {
+      "q": "„der Mann, der liest“ = der ___ Mann",
+      "opts": [
+        "gelesene",
+        "lesende",
+        "lesend",
+        "lesenden"
+      ],
+      "a": 1,
+      "tr": "okuyan adam",
+      "why": "Aktif ilgi cümlesi **Partizip I** olur."
+    },
+    {
+      "q": "„das Haus, das gebaut wurde“ = das ___ Haus",
+      "opts": [
+        "bauende",
+        "gebaut",
+        "gebaute",
+        "gebauten"
+      ],
+      "a": 2,
+      "tr": "inşa edilen ev",
+      "why": "Edilgen ilgi cümlesi **Partizip II** olur."
+    },
+    {
+      "q": "das gestern ___ Buch (kaufen)",
+      "opts": [
+        "kaufende",
+        "gekauft",
+        "gekaufte",
+        "gekauften"
+      ],
+      "a": 2,
+      "tr": "dün satın alınan kitap",
+      "why": "Edilgen ve bitmiş: **Partizip II**."
+    },
+    {
+      "q": "mit der laut ___ Musik (spielen, çalıyor)",
+      "opts": [
+        "spielende",
+        "spielender",
+        "spielenden",
+        "spielend"
+      ],
+      "a": 2,
+      "tr": "yüksek sesle çalan müzikle",
+      "why": "Dativ **der** sonrası **-en** eki."
+    },
+    {
+      "q": "die zu ___ Rechnung (bezahlen, ödenmesi gereken)",
+      "opts": [
+        "bezahlende",
+        "bezahlte",
+        "bezahlen",
+        "bezahlend"
+      ],
+      "a": 0,
+      "tr": "ödenmesi gereken fatura",
+      "why": "**zu + Partizip I + ek**: zu bezahlende."
+    },
+    {
+      "q": "Die ___ Gäste sitzen schon am Tisch. (einladen, davet edilmiş)",
+      "opts": [
+        "eingeladenen",
+        "einladenden",
+        "eingeladene",
+        "eingeladen"
+      ],
+      "a": 0,
+      "tr": "Davetliler masada oturuyor.",
+      "why": "Edilgen Partizip II; çoğulda **-en**."
+    }
+  ]
 }

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,system-ui,sans-serif">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#cbd5e1" opacity="0.5"/>
+    </pattern>
+    <filter id="sh" x="-8%" y="-8%" width="116%" height="124%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="400" rx="22" fill="#f8fafc"/>
+  <rect x="0" y="0" width="800" height="400" rx="22" fill="url(#dots)"/>
+  <rect x="0" y="0" width="800" height="7" rx="3" fill="#db2777"/>
+  <rect x="28" y="20" width="60" height="24" rx="12" fill="#db2777"/>
+  <text x="58" y="36" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff" letter-spacing="0.04em">C1–C2</text>
+  <text x="100" y="37" font-size="16" font-weight="700" fill="#0f172a">Dil Düzeyi Merdiveni (Register und Stil)</text>
+  <line x1="28" y1="54" x2="772" y2="54" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+    <rect x="50" y="74" width="700" height="294" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.8" filter="url(#sh)"/>
+    <!-- Step 1 -->
+    <rect x="86" y="256" width="210" height="84" rx="14" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+    <rect x="93" y="227" width="196" height="26" rx="13" fill="#059669"/>
+  <text x="191" y="245" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">GÜNLÜK (Umgangssprache)</text>
+    <text x="191" y="294" text-anchor="middle" font-size="16" font-weight="800" fill="#0f172a">Kannst du das</text>
+    <text x="191" y="318" text-anchor="middle" font-size="16" font-weight="800" fill="#059669">mal machen?</text>
+    <!-- Step 2 -->
+    <rect x="296" y="184" width="210" height="156" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+    <rect x="305" y="155" width="192" height="26" rx="13" fill="#2563eb"/>
+  <text x="401" y="173" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">NÖTR (Standardsprache)</text>
+    <text x="401" y="224" text-anchor="middle" font-size="16" font-weight="800" fill="#0f172a">Könnten Sie das</text>
+    <text x="401" y="248" text-anchor="middle" font-size="16" font-weight="800" fill="#2563eb">bitte erledigen?</text>
+    <!-- Step 3 -->
+    <rect x="506" y="114" width="210" height="226" rx="14" fill="#fce7f3" stroke="#db2777" stroke-width="2.5"/>
+    <rect x="518" y="85" width="186" height="26" rx="13" fill="#db2777"/>
+  <text x="611" y="103" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">RESMÎ (Amtssprache)</text>
+    <text x="611" y="154" text-anchor="middle" font-size="15" font-weight="800" fill="#0f172a">Ich wäre Ihnen</text>
+    <text x="611" y="178" text-anchor="middle" font-size="15" font-weight="800" fill="#db2777">verbunden, wenn…</text>
+    <text x="611" y="212" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">↑ Yükseldikçe resmileşir</text>
+  
+</svg>

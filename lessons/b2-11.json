@@ -1,398 +1,399 @@
 {
- "title": "Zweiteilige Konnektoren",
- "level": "B2",
- "summary": "İki parça birlikte tek anlam kurar; fiilin yeri parçaya göre değişir.",
- "blocks": [
-  {
-   "t": "key",
-   "items": [
-    "**sowohl … als auch** = hem … hem",
-    "**weder … noch** = ne … ne",
-    "**je … desto / umso** = ne kadar … o kadar"
-   ]
-  },
-  {
-   "t": "table",
-   "head": [
-    "Bağlaç",
-    "Türkçe",
-    "Örnek"
-   ],
-   "rows": [
-    [
-     "sowohl … als auch",
-     "hem … hem",
-     "Er spricht sowohl Deutsch als auch Englisch."
-    ],
-    [
-     "nicht nur … sondern auch",
-     "sadece … değil, aynı zamanda",
-     "Sie ist nicht nur klug, sondern auch nett."
-    ],
-    [
-     "entweder … oder",
-     "ya … ya da",
-     "Wir fahren entweder heute oder morgen."
-    ],
-    [
-     "weder … noch",
-     "ne … ne",
-     "Ich habe weder Zeit noch Geld."
-    ],
-    [
-     "zwar … aber",
-     "gerçi … ama",
-     "Das ist zwar teuer, aber gut."
-    ],
-    [
-     "einerseits … andererseits",
-     "bir yandan … öte yandan",
-     "Einerseits will ich, andererseits nicht."
-    ]
-   ]
-  },
-  {
-   "t": "img",
-   "desc": "Bir terazi ve iki kefede iki parça: 'weder … noch' için iki kefe de boş, 'sowohl … als auch' için ikisi de dolu."
-  },
-  {
-   "t": "h",
-   "text": "je … desto"
-  },
-  {
-   "t": "formula",
-   "label": "İki cümle",
-   "parts": [
-    [
-     "Je + komparatif",
-     "e"
-    ],
-    [
-     "… fiil (sonda),",
-     "v"
-    ],
-    [
-     "desto + komparatif",
-     "e"
-    ],
-    [
-     "fiil",
-     "v"
-    ],
-    [
-     "özne",
-     "s"
-    ]
-   ],
-   "ex": [
-    "[[e|Je mehr]] ich [[v|lerne]], [[e|desto besser]] [[v|spreche]] [[s|ich]].",
-    "Ne kadar çok öğrenirsem o kadar iyi konuşurum."
-   ]
-  },
-  {
-   "t": "warn",
-   "text": "**je** tarafı yan cümledir (fiil sonda). **desto** tarafında komparatiften hemen sonra fiil gelir."
-  },
-  {
-   "t": "h",
-   "text": "Cümle birleştirirken"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Parça",
-    "Fiil yeri",
-    "Örnek"
-   ],
-   "rows": [
-    [
-     "entweder",
-     "ardından özne ya da fiil",
-     "Entweder [[v|kommst]] du, oder ich gehe."
-    ],
-    [
-     "weder / noch",
-     "noch + fiil",
-     "Er ruft weder an, noch [[v|schreibt]] er."
-    ],
-    [
-     "zwar … aber",
-     "aber yeri saymaz",
-     "Zwar [[v|regnet]] es, aber wir [[v|gehen]]."
-    ]
-   ]
-  },
-  {
-   "t": "h",
-   "text": "Sık yapılan hata"
-  },
-  {
-   "t": "compare",
-   "bad": "Ich habe weder keine Zeit noch kein Geld.",
-   "good": "Ich habe [[e|weder]] Zeit [[e|noch]] Geld.",
-   "why": "weder … noch zaten olumsuz."
-  },
-  {
-   "t": "compare",
-   "bad": "Je mehr ich lerne, desto ich spreche besser.",
-   "good": "Je mehr ich lerne, [[e|desto besser]] [[v|spreche]] ich.",
-   "why": "desto + komparatif, hemen ardından fiil."
-  },
-  {
-   "t": "ex",
-   "items": [
-    [
-     "[[e|Je früher]], [[e|desto besser]].",
-     "Ne kadar erken, o kadar iyi."
-    ],
-    [
-     "Er ist [[e|nicht nur]] Arzt, [[e|sondern auch]] Autor.",
-     "O sadece doktor değil, aynı zamanda yazar."
-    ]
-   ]
-  }
- ],
- "id": "b2-11",
- "exercises": [
-  {
-   "q": "Er spricht sowohl Deutsch ___ auch Englisch.",
-   "opts": [
-    "als",
-    "wie noch",
-    "oder",
-    "aber"
-   ],
-   "a": 0,
-   "tr": "Hem Almanca hem İngilizce konuşuyor.",
-   "why": "Çift: **sowohl … als auch**."
-  },
-  {
-   "q": "Ich habe weder Zeit ___ Geld.",
-   "opts": [
-    "oder",
-    "und",
-    "noch",
-    "als"
-   ],
-   "a": 2,
-   "tr": "Ne vaktim ne param var.",
-   "why": "Çift: **weder … noch**."
-  },
-  {
-   "q": "Wir fahren entweder heute ___ morgen.",
-   "opts": [
-    "noch",
-    "oder",
-    "aber",
-    "als"
-   ],
-   "a": 1,
-   "tr": "Ya bugün ya yarın gideriz.",
-   "why": "Çift: **entweder … oder**."
-  },
-  {
-   "q": "Das ist zwar teuer, ___ gut.",
-   "opts": [
-    "als",
-    "noch",
-    "desto",
-    "aber"
-   ],
-   "a": 3,
-   "tr": "Gerçi pahalı ama iyi.",
-   "why": "Çift: **zwar … aber**."
-  },
-  {
-   "q": "Sie ist nicht nur klug, ___ auch nett.",
-   "opts": [
-    "aber",
-    "oder",
-    "als",
-    "sondern"
-   ],
-   "a": 3,
-   "tr": "Sadece zeki değil, aynı zamanda kibar.",
-   "why": "Çift: **nicht nur … sondern auch**."
-  },
-  {
-   "q": "Einerseits will ich reisen, ___ habe ich kein Geld.",
-   "opts": [
-    "anders",
-    "sonst wie",
-    "desto",
-    "andererseits"
-   ],
-   "a": 3,
-   "tr": "Bir yandan gezmek istiyorum, öte yandan param yok.",
-   "why": "Çift: **einerseits … andererseits**."
-  },
-  {
-   "q": "Sie kann ___ singen als auch tanzen.",
-   "opts": [
-    "weder",
-    "entweder",
-    "sowohl",
-    "zwar"
-   ],
-   "a": 2,
-   "tr": "O hem şarkı söyleyebiliyor hem dans edebiliyor.",
-   "why": "**als auch** ile eşleşen: sowohl."
-  },
-  {
-   "q": "Er ist ___ Arzt noch Lehrer.",
-   "opts": [
-    "entweder",
-    "weder",
-    "sowohl",
-    "zwar"
-   ],
-   "a": 1,
-   "tr": "Ne doktor ne öğretmen.",
-   "why": "**noch** ile eşleşen: weder."
-  },
-  {
-   "q": "___ kommst du mit, oder ich gehe allein.",
-   "opts": [
-    "Entweder",
-    "Weder",
-    "Sowohl",
-    "Je"
-   ],
-   "a": 0,
-   "tr": "Ya benimle gelirsin ya da yalnız giderim.",
-   "why": "**oder** ile eşleşen: entweder."
-  },
-  {
-   "q": "___ mehr ich lerne, desto besser spreche ich.",
-   "opts": [
-    "Desto",
-    "So",
-    "Wenn",
-    "Je"
-   ],
-   "a": 3,
-   "tr": "Ne kadar çok öğrenirsem o kadar iyi konuşurum.",
-   "why": "Çift: **je … desto**."
-  },
-  {
-   "q": "Je früher du kommst, ___ besser ist es.",
-   "opts": [
-    "desto",
-    "als",
-    "so wie",
-    "je mehr"
-   ],
-   "a": 0,
-   "tr": "Ne kadar erken gelirsen o kadar iyi.",
-   "why": "**je**'nin eşi desto (veya umso)."
-  },
-  {
-   "q": "Je ___ ich schlafe, desto müder bin ich. (lang)",
-   "opts": [
-    "lang",
-    "längste",
-    "länger",
-    "am längsten"
-   ],
-   "a": 2,
-   "tr": "Ne kadar uzun uyursam o kadar yorgun olurum.",
-   "why": "**je**'den sonra komparatif gelir."
-  },
-  {
-   "q": "Je mehr er arbeitet, desto ___ verdient er. (viel)",
-   "opts": [
-    "viel",
-    "mehr",
-    "meisten",
-    "am meisten"
-   ],
-   "a": 1,
-   "tr": "Ne kadar çok çalışırsa o kadar çok kazanır.",
-   "why": "**desto** + komparatif."
-  },
-  {
-   "q": "Je älter ich werde, desto ___.",
-   "opts": [
-    "ich bin ruhiger",
-    "ich ruhiger bin",
-    "ruhiger bin ich",
-    "ruhiger ich bin"
-   ],
-   "a": 2,
-   "tr": "Yaşlandıkça sakinleşiyorum.",
-   "why": "**desto + komparatif**, hemen ardından fiil."
-  },
-  {
-   "q": "Je mehr ich ___, desto besser verstehe ich. (Ben okudukça)",
-   "opts": [
-    "lesen",
-    "lese",
-    "liest",
-    "gelesen"
-   ],
-   "a": 1,
-   "tr": "Ne kadar çok okursam o kadar iyi anlarım.",
-   "why": "**je** cümlesinde fiil sonda, özneye göre çekilir."
-  },
-  {
-   "q": "Er ruft weder an, noch ___ er.",
-   "opts": [
-    "schreiben",
-    "geschrieben",
-    "schreibt",
-    "schreibst"
-   ],
-   "a": 2,
-   "tr": "Ne arıyor ne yazıyor.",
-   "why": "**noch**'tan hemen sonra çekimli fiil gelir."
-  },
-  {
-   "q": "Zwar regnet es, aber wir ___ trotzdem.",
-   "opts": [
-    "geht",
-    "gehen",
-    "gehst",
-    "gegangen"
-   ],
-   "a": 1,
-   "tr": "Gerçi yağmur yağıyor ama yine de gidiyoruz.",
-   "why": "aber yer saymaz: özne + **gehen**."
-  },
-  {
-   "q": "Ich habe weder einen Bruder noch ___ Schwester.",
-   "opts": [
-    "keine",
-    "einen",
-    "kein",
-    "eine"
-   ],
-   "a": 3,
-   "tr": "Ne erkek ne kız kardeşim var.",
-   "why": "weder … noch zaten **olumsuz**, kein eklenmez."
-  },
-  {
-   "q": "Die Wohnung ist sowohl groß ___ auch billig.",
-   "opts": [
-    "als",
-    "wie noch",
-    "sondern",
-    "aber"
-   ],
-   "a": 0,
-   "tr": "Ev hem büyük hem ucuz.",
-   "why": "Çift: **sowohl … als auch**."
-  },
-  {
-   "q": "Er ist nicht nur Arzt, sondern ___ Autor.",
-   "opts": [
-    "auch",
-    "noch nicht",
-    "als",
-    "desto"
-   ],
-   "a": 0,
-   "tr": "O sadece doktor değil, aynı zamanda yazar.",
-   "why": "Kalıp: **nicht nur … sondern auch**."
-  }
- ]
+  "title": "Zweiteilige Konnektoren",
+  "level": "B2",
+  "summary": "İki parça birlikte tek anlam kurar; fiilin yeri parçaya göre değişir.",
+  "blocks": [
+    {
+      "t": "key",
+      "items": [
+        "**sowohl … als auch** = hem … hem",
+        "**weder … noch** = ne … ne",
+        "**je … desto / umso** = ne kadar … o kadar"
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Bağlaç",
+        "Türkçe",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "sowohl … als auch",
+          "hem … hem",
+          "Er spricht sowohl Deutsch als auch Englisch."
+        ],
+        [
+          "nicht nur … sondern auch",
+          "sadece … değil, aynı zamanda",
+          "Sie ist nicht nur klug, sondern auch nett."
+        ],
+        [
+          "entweder … oder",
+          "ya … ya da",
+          "Wir fahren entweder heute oder morgen."
+        ],
+        [
+          "weder … noch",
+          "ne … ne",
+          "Ich habe weder Zeit noch Geld."
+        ],
+        [
+          "zwar … aber",
+          "gerçi … ama",
+          "Das ist zwar teuer, aber gut."
+        ],
+        [
+          "einerseits … andererseits",
+          "bir yandan … öte yandan",
+          "Einerseits will ich, andererseits nicht."
+        ]
+      ]
+    },
+    {
+      "t": "img",
+      "desc": "Bir terazi ve iki kefede iki parça: 'weder … noch' için iki kefe de boş, 'sowohl … als auch' için ikisi de dolu.",
+      "src": "lessons/img/b2-11.svg"
+    },
+    {
+      "t": "h",
+      "text": "je … desto"
+    },
+    {
+      "t": "formula",
+      "label": "İki cümle",
+      "parts": [
+        [
+          "Je + komparatif",
+          "e"
+        ],
+        [
+          "… fiil (sonda),",
+          "v"
+        ],
+        [
+          "desto + komparatif",
+          "e"
+        ],
+        [
+          "fiil",
+          "v"
+        ],
+        [
+          "özne",
+          "s"
+        ]
+      ],
+      "ex": [
+        "[[e|Je mehr]] ich [[v|lerne]], [[e|desto besser]] [[v|spreche]] [[s|ich]].",
+        "Ne kadar çok öğrenirsem o kadar iyi konuşurum."
+      ]
+    },
+    {
+      "t": "warn",
+      "text": "**je** tarafı yan cümledir (fiil sonda). **desto** tarafında komparatiften hemen sonra fiil gelir."
+    },
+    {
+      "t": "h",
+      "text": "Cümle birleştirirken"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Parça",
+        "Fiil yeri",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "entweder",
+          "ardından özne ya da fiil",
+          "Entweder [[v|kommst]] du, oder ich gehe."
+        ],
+        [
+          "weder / noch",
+          "noch + fiil",
+          "Er ruft weder an, noch [[v|schreibt]] er."
+        ],
+        [
+          "zwar … aber",
+          "aber yeri saymaz",
+          "Zwar [[v|regnet]] es, aber wir [[v|gehen]]."
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Sık yapılan hata"
+    },
+    {
+      "t": "compare",
+      "bad": "Ich habe weder keine Zeit noch kein Geld.",
+      "good": "Ich habe [[e|weder]] Zeit [[e|noch]] Geld.",
+      "why": "weder … noch zaten olumsuz."
+    },
+    {
+      "t": "compare",
+      "bad": "Je mehr ich lerne, desto ich spreche besser.",
+      "good": "Je mehr ich lerne, [[e|desto besser]] [[v|spreche]] ich.",
+      "why": "desto + komparatif, hemen ardından fiil."
+    },
+    {
+      "t": "ex",
+      "items": [
+        [
+          "[[e|Je früher]], [[e|desto besser]].",
+          "Ne kadar erken, o kadar iyi."
+        ],
+        [
+          "Er ist [[e|nicht nur]] Arzt, [[e|sondern auch]] Autor.",
+          "O sadece doktor değil, aynı zamanda yazar."
+        ]
+      ]
+    }
+  ],
+  "id": "b2-11",
+  "exercises": [
+    {
+      "q": "Er spricht sowohl Deutsch ___ auch Englisch.",
+      "opts": [
+        "als",
+        "wie noch",
+        "oder",
+        "aber"
+      ],
+      "a": 0,
+      "tr": "Hem Almanca hem İngilizce konuşuyor.",
+      "why": "Çift: **sowohl … als auch**."
+    },
+    {
+      "q": "Ich habe weder Zeit ___ Geld.",
+      "opts": [
+        "oder",
+        "und",
+        "noch",
+        "als"
+      ],
+      "a": 2,
+      "tr": "Ne vaktim ne param var.",
+      "why": "Çift: **weder … noch**."
+    },
+    {
+      "q": "Wir fahren entweder heute ___ morgen.",
+      "opts": [
+        "noch",
+        "oder",
+        "aber",
+        "als"
+      ],
+      "a": 1,
+      "tr": "Ya bugün ya yarın gideriz.",
+      "why": "Çift: **entweder … oder**."
+    },
+    {
+      "q": "Das ist zwar teuer, ___ gut.",
+      "opts": [
+        "als",
+        "noch",
+        "desto",
+        "aber"
+      ],
+      "a": 3,
+      "tr": "Gerçi pahalı ama iyi.",
+      "why": "Çift: **zwar … aber**."
+    },
+    {
+      "q": "Sie ist nicht nur klug, ___ auch nett.",
+      "opts": [
+        "aber",
+        "oder",
+        "als",
+        "sondern"
+      ],
+      "a": 3,
+      "tr": "Sadece zeki değil, aynı zamanda kibar.",
+      "why": "Çift: **nicht nur … sondern auch**."
+    },
+    {
+      "q": "Einerseits will ich reisen, ___ habe ich kein Geld.",
+      "opts": [
+        "anders",
+        "sonst wie",
+        "desto",
+        "andererseits"
+      ],
+      "a": 3,
+      "tr": "Bir yandan gezmek istiyorum, öte yandan param yok.",
+      "why": "Çift: **einerseits … andererseits**."
+    },
+    {
+      "q": "Sie kann ___ singen als auch tanzen.",
+      "opts": [
+        "weder",
+        "entweder",
+        "sowohl",
+        "zwar"
+      ],
+      "a": 2,
+      "tr": "O hem şarkı söyleyebiliyor hem dans edebiliyor.",
+      "why": "**als auch** ile eşleşen: sowohl."
+    },
+    {
+      "q": "Er ist ___ Arzt noch Lehrer.",
+      "opts": [
+        "entweder",
+        "weder",
+        "sowohl",
+        "zwar"
+      ],
+      "a": 1,
+      "tr": "Ne doktor ne öğretmen.",
+      "why": "**noch** ile eşleşen: weder."
+    },
+    {
+      "q": "___ kommst du mit, oder ich gehe allein.",
+      "opts": [
+        "Entweder",
+        "Weder",
+        "Sowohl",
+        "Je"
+      ],
+      "a": 0,
+      "tr": "Ya benimle gelirsin ya da yalnız giderim.",
+      "why": "**oder** ile eşleşen: entweder."
+    },
+    {
+      "q": "___ mehr ich lerne, desto besser spreche ich.",
+      "opts": [
+        "Desto",
+        "So",
+        "Wenn",
+        "Je"
+      ],
+      "a": 3,
+      "tr": "Ne kadar çok öğrenirsem o kadar iyi konuşurum.",
+      "why": "Çift: **je … desto**."
+    },
+    {
+      "q": "Je früher du kommst, ___ besser ist es.",
+      "opts": [
+        "desto",
+        "als",
+        "so wie",
+        "je mehr"
+      ],
+      "a": 0,
+      "tr": "Ne kadar erken gelirsen o kadar iyi.",
+      "why": "**je**'nin eşi desto (veya umso)."
+    },
+    {
+      "q": "Je ___ ich schlafe, desto müder bin ich. (lang)",
+      "opts": [
+        "lang",
+        "längste",
+        "länger",
+        "am längsten"
+      ],
+      "a": 2,
+      "tr": "Ne kadar uzun uyursam o kadar yorgun olurum.",
+      "why": "**je**'den sonra komparatif gelir."
+    },
+    {
+      "q": "Je mehr er arbeitet, desto ___ verdient er. (viel)",
+      "opts": [
+        "viel",
+        "mehr",
+        "meisten",
+        "am meisten"
+      ],
+      "a": 1,
+      "tr": "Ne kadar çok çalışırsa o kadar çok kazanır.",
+      "why": "**desto** + komparatif."
+    },
+    {
+      "q": "Je älter ich werde, desto ___.",
+      "opts": [
+        "ich bin ruhiger",
+        "ich ruhiger bin",
+        "ruhiger bin ich",
+        "ruhiger ich bin"
+      ],
+      "a": 2,
+      "tr": "Yaşlandıkça sakinleşiyorum.",
+      "why": "**desto + komparatif**, hemen ardından fiil."
+    },
+    {
+      "q": "Je mehr ich ___, desto besser verstehe ich. (Ben okudukça)",
+      "opts": [
+        "lesen",
+        "lese",
+        "liest",
+        "gelesen"
+      ],
+      "a": 1,
+      "tr": "Ne kadar çok okursam o kadar iyi anlarım.",
+      "why": "**je** cümlesinde fiil sonda, özneye göre çekilir."
+    },
+    {
+      "q": "Er ruft weder an, noch ___ er.",
+      "opts": [
+        "schreiben",
+        "geschrieben",
+        "schreibt",
+        "schreibst"
+      ],
+      "a": 2,
+      "tr": "Ne arıyor ne yazıyor.",
+      "why": "**noch**'tan hemen sonra çekimli fiil gelir."
+    },
+    {
+      "q": "Zwar regnet es, aber wir ___ trotzdem.",
+      "opts": [
+        "geht",
+        "gehen",
+        "gehst",
+        "gegangen"
+      ],
+      "a": 1,
+      "tr": "Gerçi yağmur yağıyor ama yine de gidiyoruz.",
+      "why": "aber yer saymaz: özne + **gehen**."
+    },
+    {
+      "q": "Ich habe weder einen Bruder noch ___ Schwester.",
+      "opts": [
+        "keine",
+        "einen",
+        "kein",
+        "eine"
+      ],
+      "a": 3,
+      "tr": "Ne erkek ne kız kardeşim var.",
+      "why": "weder … noch zaten **olumsuz**, kein eklenmez."
+    },
+    {
+      "q": "Die Wohnung ist sowohl groß ___ auch billig.",
+      "opts": [
+        "als",
+        "wie noch",
+        "sondern",
+        "aber"
+      ],
+      "a": 0,
+      "tr": "Ev hem büyük hem ucuz.",
+      "why": "Çift: **sowohl … als auch**."
+    },
+    {
+      "q": "Er ist nicht nur Arzt, sondern ___ Autor.",
+      "opts": [
+        "auch",
+        "noch nicht",
+        "als",
+        "desto"
+      ],
+      "a": 0,
+      "tr": "O sadece doktor değil, aynı zamanda yazar.",
+      "why": "Kalıp: **nicht nur … sondern auch**."
+    }
+  ]
 }

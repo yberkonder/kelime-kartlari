@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,system-ui,sans-serif">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#cbd5e1" opacity="0.5"/>
+    </pattern>
+    <filter id="sh" x="-8%" y="-8%" width="116%" height="124%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="400" rx="22" fill="#f8fafc"/>
+  <rect x="0" y="0" width="800" height="400" rx="22" fill="url(#dots)"/>
+  <rect x="0" y="0" width="800" height="7" rx="3" fill="#db2777"/>
+  <rect x="28" y="20" width="60" height="24" rx="12" fill="#db2777"/>
+  <text x="58" y="36" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff" letter-spacing="0.04em">C1–C2</text>
+  <text x="100" y="37" font-size="16" font-weight="700" fill="#0f172a">Genişletilmiş Sıfat-Fiil: Sandviç Şeması</text>
+  <line x1="28" y1="54" x2="772" y2="54" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+    <rect x="40" y="82" width="720" height="276" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.8" filter="url(#sh)"/>
+    <text x="400" y="118" text-anchor="middle" font-size="15" font-weight="600" fill="#475569">Artikel ve isim arasına tüm açıklama sandviç gibi yerleşir:</text>
+    <!-- Top bread -->
+    <rect x="64" y="142" width="108" height="122" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+    <text x="118" y="190" text-anchor="middle" font-size="12" font-weight="800" fill="#d97706">ARTIKEL</text>
+    <text x="118" y="224" text-anchor="middle" font-size="26" font-weight="800" fill="#0f172a">das</text>
+    <!-- Filling boxes -->
+    <rect x="184" y="156" width="144" height="94" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+    <text x="256" y="190" text-anchor="middle" font-size="11" font-weight="800" fill="#2563eb">ZAMAN / YER</text>
+    <text x="256" y="222" text-anchor="middle" font-size="19" font-weight="800" fill="#0f172a">gestern</text>
+    <rect x="340" y="156" width="150" height="94" rx="12" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
+    <text x="415" y="190" text-anchor="middle" font-size="11" font-weight="800" fill="#059669">ÖZNEDEN / EDAT</text>
+    <text x="415" y="222" text-anchor="middle" font-size="19" font-weight="800" fill="#0f172a">von mir</text>
+    <rect x="502" y="156" width="132" height="94" rx="12" fill="#fce7f3" stroke="#db2777" stroke-width="2.5"/>
+    <text x="568" y="190" text-anchor="middle" font-size="11" font-weight="800" fill="#db2777">PARTIZIP</text>
+    <text x="568" y="222" text-anchor="middle" font-size="18" font-weight="800" fill="#db2777">gelesene</text>
+    <!-- Bottom bread -->
+    <rect x="646" y="142" width="100" height="122" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+    <text x="696" y="190" text-anchor="middle" font-size="12" font-weight="800" fill="#d97706">İSİM</text>
+    <text x="696" y="224" text-anchor="middle" font-size="22" font-weight="800" fill="#0f172a">Buch</text>
+    <rect x="120" y="301" width="560" height="26" rx="13" fill="#f1f5f9"/>
+  <text x="400" y="319" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">Türkçesi tersten okunur:  „dün benim tarafımdan okunan kitap“</text>
+  
+</svg>

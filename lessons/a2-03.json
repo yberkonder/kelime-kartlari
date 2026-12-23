@@ -1,472 +1,473 @@
 {
- "title": "Wechselpräpositionen",
- "level": "A2",
- "summary": "Dokuz edat, hareket yönü anlatırken Akkusativ, bulunulan yeri anlatırken Dativ alır.",
- "blocks": [
-  {
-   "t": "key",
-   "items": [
-    "[[o|Wohin?]] (nereye?) → **Akkusativ**",
-    "[[e|Wo?]] (nerede?) → **Dativ**",
-    "9 edat: **an, auf, hinter, in, neben, über, unter, vor, zwischen**"
-   ]
-  },
-  {
-   "t": "img",
-   "desc": "Yan yana iki resim: solda kedi masanın altına koşuyor (Wohin? → unter den Tisch), sağda masanın altında uyuyor (Wo? → unter dem Tisch)."
-  },
-  {
-   "t": "h",
-   "text": "Dokuz edat"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Edat",
-    "Anlam"
-   ],
-   "rows": [
-    [
-     "in",
-     "içinde, içine"
-    ],
-    [
-     "an",
-     "(dikey yüzeyde, kenarda) -de, -e"
-    ],
-    [
-     "auf",
-     "üstünde, üstüne (temas var)"
-    ],
-    [
-     "über",
-     "üzerinde (temas yok)"
-    ],
-    [
-     "unter",
-     "altında"
-    ],
-    [
-     "vor",
-     "önünde"
-    ],
-    [
-     "hinter",
-     "arkasında"
-    ],
-    [
-     "neben",
-     "yanında"
-    ],
-    [
-     "zwischen",
-     "arasında"
-    ]
-   ]
-  },
-  {
-   "t": "h",
-   "text": "Wohin mi, Wo mu?"
-  },
-  {
-   "t": "formula",
-   "label": "Hareket → Akkusativ",
-   "parts": [
-    [
-     "Özne",
-     "s"
-    ],
-    [
-     "Fiil",
-     "v"
-    ],
-    [
-     "Edat",
-     "x"
-    ],
-    [
-     "Hedef (Akk.)",
-     "o"
-    ]
-   ],
-   "ex": [
-    "[[s|Ich]] [[v|gehe]] [[x|in]] [[o|die Küche]].",
-    "Mutfağa gidiyorum."
-   ]
-  },
-  {
-   "t": "formula",
-   "label": "Yer → Dativ",
-   "parts": [
-    [
-     "Özne",
-     "s"
-    ],
-    [
-     "Fiil",
-     "v"
-    ],
-    [
-     "Edat",
-     "x"
-    ],
-    [
-     "Yer (Dat.)",
-     "e"
-    ]
-   ],
-   "ex": [
-    "[[s|Ich]] [[v|bin]] [[x|in]] [[e|der Küche]].",
-    "Mutfaktayım."
-   ]
-  },
-  {
-   "t": "table",
-   "head": [
-    "Artikel",
-    "Wohin? (Akk.)",
-    "Wo? (Dat.)"
-   ],
-   "rows": [
-    [
-     "[[der|der]]",
-     "in [[o|den]] Park",
-     "in [[e|dem]] Park (im)"
-    ],
-    [
-     "[[die|die]]",
-     "in [[o|die]] Schule",
-     "in [[e|der]] Schule"
-    ],
-    [
-     "[[das|das]]",
-     "in [[o|das]] Kino (ins)",
-     "in [[e|dem]] Kino (im)"
-    ],
-    [
-     "çoğul",
-     "in [[o|die]] Berge",
-     "in [[e|den]] Bergen"
-    ]
-   ]
-  },
-  {
-   "t": "h",
-   "text": "Fiil çiftleri"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Koymak (Akk.)",
-    "Durmak (Dat.)",
-    "Anlam"
-   ],
-   "rows": [
-    [
-     "stellen",
-     "stehen",
-     "dik koymak / dik durmak"
-    ],
-    [
-     "legen",
-     "liegen",
-     "yatırmak / yatık durmak"
-    ],
-    [
-     "setzen",
-     "sitzen",
-     "oturtmak / oturmak"
-    ],
-    [
-     "hängen",
-     "hängen",
-     "asmak / asılı olmak"
-    ]
-   ]
-  },
-  {
-   "t": "ex",
-   "items": [
-    [
-     "Ich lege das Buch auf [[o|den]] Tisch.",
-     "Kitabı masaya koyuyorum."
-    ],
-    [
-     "Das Buch liegt auf [[e|dem]] Tisch.",
-     "Kitap masada duruyor."
-    ],
-    [
-     "Er hängt das Bild an [[o|die]] Wand.",
-     "Resmi duvara asıyor."
-    ],
-    [
-     "Das Bild hängt an [[e|der]] Wand.",
-     "Resim duvarda asılı."
-    ]
-   ]
-  },
-  {
-   "t": "h",
-   "text": "Sık yapılan hata"
-  },
-  {
-   "t": "compare",
-   "bad": "Ich bin in die Schule.",
-   "good": "Ich bin in [[e|der]] Schule.",
-   "why": "Hareket yok, yer bildiriyor: Dativ."
-  },
-  {
-   "t": "compare",
-   "bad": "Ich stelle die Flasche auf dem Tisch.",
-   "good": "Ich stelle die Flasche auf [[o|den]] Tisch.",
-   "why": "Şişe yer değiştiriyor (Wohin?): Akkusativ."
-  },
-  {
-   "t": "warn",
-   "text": "Ölçü hareketin olup olmaması değil, **yer değiştirip değiştirmediği**: Ich jogge [[e|im]] Park (parkın içinde koşuyorum → Dativ)."
-  }
- ],
- "id": "a2-03",
- "exercises": [
-  {
-   "q": "Das Buch liegt auf ___ Tisch. (der Tisch)",
-   "opts": [
-    "dem",
-    "der",
-    "den",
-    "das"
-   ],
-   "a": 0,
-   "tr": "Kitap masanın üstünde duruyor.",
-   "why": "Wo sorusu Dativ ister: **dem**."
-  },
-  {
-   "q": "Ich lege das Buch auf ___ Tisch. (der Tisch)",
-   "opts": [
-    "das",
-    "der",
-    "den",
-    "dem"
-   ],
-   "a": 2,
-   "tr": "Kitabı masaya koyuyorum.",
-   "why": "Wohin sorusu Akkusativ ister: **den**."
-  },
-  {
-   "q": "Ich gehe in ___ Küche. (die Küche)",
-   "opts": [
-    "das",
-    "den",
-    "die",
-    "der"
-   ],
-   "a": 2,
-   "tr": "Mutfağa gidiyorum.",
-   "why": "Hedefe hareket Akkusativdir: **die**."
-  },
-  {
-   "q": "Ich bin in ___ Küche. (die Küche)",
-   "opts": [
-    "den",
-    "das",
-    "der",
-    "die"
-   ],
-   "a": 2,
-   "tr": "Mutfaktayım.",
-   "why": "Bulunulan yer Dativdir: **der**."
-  },
-  {
-   "q": "Die Katze schläft unter ___ Bett. (das Bett)",
-   "opts": [
-    "dem",
-    "den",
-    "der",
-    "das"
-   ],
-   "a": 0,
-   "tr": "Kedi yatağın altında uyuyor.",
-   "why": "Yer bildiriyor: Dativ **dem**."
-  },
-  {
-   "q": "Die Katze läuft unter ___ Bett. (das Bett; nereye?)",
-   "opts": [
-    "den",
-    "dem",
-    "der",
-    "das"
-   ],
-   "a": 3,
-   "tr": "Kedi yatağın altına koşuyor.",
-   "why": "Wohin: nötr Akkusativ **das**."
-  },
-  {
-   "q": "Er hängt das Bild an ___ Wand. (die Wand)",
-   "opts": [
-    "die",
-    "der",
-    "das",
-    "den"
-   ],
-   "a": 0,
-   "tr": "Resmi duvara asıyor.",
-   "why": "Asma hareketi Akkusativ ister: **die**."
-  },
-  {
-   "q": "Das Bild hängt an ___ Wand. (die Wand)",
-   "opts": [
-    "das",
-    "der",
-    "den",
-    "die"
-   ],
-   "a": 1,
-   "tr": "Resim duvarda asılı.",
-   "why": "Asılı durmak yerdir: Dativ **der**."
-  },
-  {
-   "q": "Wir gehen heute ___ Kino. (in + das)",
-   "opts": [
-    "ins",
-    "im",
-    "in",
-    "am"
-   ],
-   "a": 0,
-   "tr": "Bugün sinemaya gidiyoruz.",
-   "why": "in das kısalınca **ins** olur."
-  },
-  {
-   "q": "Die Kinder spielen ___ Park. (der Park; nerede?)",
-   "opts": [
-    "im",
-    "in",
-    "ins",
-    "zur"
-   ],
-   "a": 0,
-   "tr": "Çocuklar parkta oynuyor.",
-   "why": "in dem → **im** (Wo, Dativ)."
-  },
-  {
-   "q": "Ich ___ die Flasche auf den Tisch. (dik koymak)",
-   "opts": [
-    "sitze",
-    "liege",
-    "stehe",
-    "stelle"
-   ],
-   "a": 3,
-   "tr": "Şişeyi masaya koyuyorum.",
-   "why": "Dik koymak **stellen** fiilidir."
-  },
-  {
-   "q": "Die Flasche ___ auf dem Tisch. (dik durmak)",
-   "opts": [
-    "stellt",
-    "legt",
-    "setzt",
-    "steht"
-   ],
-   "a": 3,
-   "tr": "Şişe masanın üstünde duruyor.",
-   "why": "Dik durmak **stehen** fiilidir."
-  },
-  {
-   "q": "Der Schlüssel ___ unter der Zeitung. (yatık durmak)",
-   "opts": [
-    "stellt",
-    "liegt",
-    "setzt",
-    "legt"
-   ],
-   "a": 1,
-   "tr": "Anahtar gazetenin altında duruyor.",
-   "why": "Yatık durmak **liegen** fiilidir."
-  },
-  {
-   "q": "Sie ___ das Kind auf den Stuhl. (oturtmak)",
-   "opts": [
-    "liegt",
-    "steht",
-    "sitzt",
-    "setzt"
-   ],
-   "a": 3,
-   "tr": "Çocuğu sandalyeye oturtuyor.",
-   "why": "Oturtmak **setzen** fiilidir."
-  },
-  {
-   "q": "Der Hund sitzt vor ___ Tür. (die Tür)",
-   "opts": [
-    "die",
-    "den",
-    "das",
-    "der"
-   ],
-   "a": 3,
-   "tr": "Köpek kapının önünde oturuyor.",
-   "why": "sitzen yer bildirir: Dativ **der**."
-  },
-  {
-   "q": "Ich stelle den Stuhl neben ___ Schrank. (der Schrank)",
-   "opts": [
-    "der",
-    "das",
-    "dem",
-    "den"
-   ],
-   "a": 3,
-   "tr": "Sandalyeyi dolabın yanına koyuyorum.",
-   "why": "Wohin: eril Akkusativ **den**."
-  },
-  {
-   "q": "Die Lampe hängt über ___ Tisch. (der Tisch)",
-   "opts": [
-    "der",
-    "den",
-    "das",
-    "dem"
-   ],
-   "a": 3,
-   "tr": "Lamba masanın üzerinde asılı.",
-   "why": "Asılı durmak: Dativ **dem**."
-  },
-  {
-   "q": "Er joggt jeden Morgen ___ Park. (in; park içinde)",
-   "opts": [
-    "im",
-    "zur",
-    "in",
-    "ins"
-   ],
-   "a": 0,
-   "tr": "Her sabah parkta koşuyor.",
-   "why": "Yer değiştirmiyor, parkın içinde: **im**."
-  },
-  {
-   "q": "Das Haus steht zwischen ___ Bäumen. (çoğul)",
-   "opts": [
-    "den",
-    "die",
-    "der",
-    "dem"
-   ],
-   "a": 0,
-   "tr": "Ev ağaçların arasında duruyor.",
-   "why": "Wo + çoğul Dativ: **den**."
-  },
-  {
-   "q": "___ legst du die Zeitung? – Auf den Tisch.",
-   "opts": [
-    "Wo",
-    "Woher",
-    "Wohin",
-    "Wer"
-   ],
-   "a": 2,
-   "tr": "Gazeteyi nereye koyuyorsun?",
-   "why": "Hareketin hedefi **Wohin** ile sorulur."
-  }
- ]
+  "title": "Wechselpräpositionen",
+  "level": "A2",
+  "summary": "Dokuz edat, hareket yönü anlatırken Akkusativ, bulunulan yeri anlatırken Dativ alır.",
+  "blocks": [
+    {
+      "t": "key",
+      "items": [
+        "[[o|Wohin?]] (nereye?) → **Akkusativ**",
+        "[[e|Wo?]] (nerede?) → **Dativ**",
+        "9 edat: **an, auf, hinter, in, neben, über, unter, vor, zwischen**"
+      ]
+    },
+    {
+      "t": "img",
+      "desc": "Yan yana iki resim: solda kedi masanın altına koşuyor (Wohin? → unter den Tisch), sağda masanın altında uyuyor (Wo? → unter dem Tisch).",
+      "src": "lessons/img/a2-03.svg"
+    },
+    {
+      "t": "h",
+      "text": "Dokuz edat"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Edat",
+        "Anlam"
+      ],
+      "rows": [
+        [
+          "in",
+          "içinde, içine"
+        ],
+        [
+          "an",
+          "(dikey yüzeyde, kenarda) -de, -e"
+        ],
+        [
+          "auf",
+          "üstünde, üstüne (temas var)"
+        ],
+        [
+          "über",
+          "üzerinde (temas yok)"
+        ],
+        [
+          "unter",
+          "altında"
+        ],
+        [
+          "vor",
+          "önünde"
+        ],
+        [
+          "hinter",
+          "arkasında"
+        ],
+        [
+          "neben",
+          "yanında"
+        ],
+        [
+          "zwischen",
+          "arasında"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Wohin mi, Wo mu?"
+    },
+    {
+      "t": "formula",
+      "label": "Hareket → Akkusativ",
+      "parts": [
+        [
+          "Özne",
+          "s"
+        ],
+        [
+          "Fiil",
+          "v"
+        ],
+        [
+          "Edat",
+          "x"
+        ],
+        [
+          "Hedef (Akk.)",
+          "o"
+        ]
+      ],
+      "ex": [
+        "[[s|Ich]] [[v|gehe]] [[x|in]] [[o|die Küche]].",
+        "Mutfağa gidiyorum."
+      ]
+    },
+    {
+      "t": "formula",
+      "label": "Yer → Dativ",
+      "parts": [
+        [
+          "Özne",
+          "s"
+        ],
+        [
+          "Fiil",
+          "v"
+        ],
+        [
+          "Edat",
+          "x"
+        ],
+        [
+          "Yer (Dat.)",
+          "e"
+        ]
+      ],
+      "ex": [
+        "[[s|Ich]] [[v|bin]] [[x|in]] [[e|der Küche]].",
+        "Mutfaktayım."
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Artikel",
+        "Wohin? (Akk.)",
+        "Wo? (Dat.)"
+      ],
+      "rows": [
+        [
+          "[[der|der]]",
+          "in [[o|den]] Park",
+          "in [[e|dem]] Park (im)"
+        ],
+        [
+          "[[die|die]]",
+          "in [[o|die]] Schule",
+          "in [[e|der]] Schule"
+        ],
+        [
+          "[[das|das]]",
+          "in [[o|das]] Kino (ins)",
+          "in [[e|dem]] Kino (im)"
+        ],
+        [
+          "çoğul",
+          "in [[o|die]] Berge",
+          "in [[e|den]] Bergen"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Fiil çiftleri"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Koymak (Akk.)",
+        "Durmak (Dat.)",
+        "Anlam"
+      ],
+      "rows": [
+        [
+          "stellen",
+          "stehen",
+          "dik koymak / dik durmak"
+        ],
+        [
+          "legen",
+          "liegen",
+          "yatırmak / yatık durmak"
+        ],
+        [
+          "setzen",
+          "sitzen",
+          "oturtmak / oturmak"
+        ],
+        [
+          "hängen",
+          "hängen",
+          "asmak / asılı olmak"
+        ]
+      ]
+    },
+    {
+      "t": "ex",
+      "items": [
+        [
+          "Ich lege das Buch auf [[o|den]] Tisch.",
+          "Kitabı masaya koyuyorum."
+        ],
+        [
+          "Das Buch liegt auf [[e|dem]] Tisch.",
+          "Kitap masada duruyor."
+        ],
+        [
+          "Er hängt das Bild an [[o|die]] Wand.",
+          "Resmi duvara asıyor."
+        ],
+        [
+          "Das Bild hängt an [[e|der]] Wand.",
+          "Resim duvarda asılı."
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Sık yapılan hata"
+    },
+    {
+      "t": "compare",
+      "bad": "Ich bin in die Schule.",
+      "good": "Ich bin in [[e|der]] Schule.",
+      "why": "Hareket yok, yer bildiriyor: Dativ."
+    },
+    {
+      "t": "compare",
+      "bad": "Ich stelle die Flasche auf dem Tisch.",
+      "good": "Ich stelle die Flasche auf [[o|den]] Tisch.",
+      "why": "Şişe yer değiştiriyor (Wohin?): Akkusativ."
+    },
+    {
+      "t": "warn",
+      "text": "Ölçü hareketin olup olmaması değil, **yer değiştirip değiştirmediği**: Ich jogge [[e|im]] Park (parkın içinde koşuyorum → Dativ)."
+    }
+  ],
+  "id": "a2-03",
+  "exercises": [
+    {
+      "q": "Das Buch liegt auf ___ Tisch. (der Tisch)",
+      "opts": [
+        "dem",
+        "der",
+        "den",
+        "das"
+      ],
+      "a": 0,
+      "tr": "Kitap masanın üstünde duruyor.",
+      "why": "Wo sorusu Dativ ister: **dem**."
+    },
+    {
+      "q": "Ich lege das Buch auf ___ Tisch. (der Tisch)",
+      "opts": [
+        "das",
+        "der",
+        "den",
+        "dem"
+      ],
+      "a": 2,
+      "tr": "Kitabı masaya koyuyorum.",
+      "why": "Wohin sorusu Akkusativ ister: **den**."
+    },
+    {
+      "q": "Ich gehe in ___ Küche. (die Küche)",
+      "opts": [
+        "das",
+        "den",
+        "die",
+        "der"
+      ],
+      "a": 2,
+      "tr": "Mutfağa gidiyorum.",
+      "why": "Hedefe hareket Akkusativdir: **die**."
+    },
+    {
+      "q": "Ich bin in ___ Küche. (die Küche)",
+      "opts": [
+        "den",
+        "das",
+        "der",
+        "die"
+      ],
+      "a": 2,
+      "tr": "Mutfaktayım.",
+      "why": "Bulunulan yer Dativdir: **der**."
+    },
+    {
+      "q": "Die Katze schläft unter ___ Bett. (das Bett)",
+      "opts": [
+        "dem",
+        "den",
+        "der",
+        "das"
+      ],
+      "a": 0,
+      "tr": "Kedi yatağın altında uyuyor.",
+      "why": "Yer bildiriyor: Dativ **dem**."
+    },
+    {
+      "q": "Die Katze läuft unter ___ Bett. (das Bett; nereye?)",
+      "opts": [
+        "den",
+        "dem",
+        "der",
+        "das"
+      ],
+      "a": 3,
+      "tr": "Kedi yatağın altına koşuyor.",
+      "why": "Wohin: nötr Akkusativ **das**."
+    },
+    {
+      "q": "Er hängt das Bild an ___ Wand. (die Wand)",
+      "opts": [
+        "die",
+        "der",
+        "das",
+        "den"
+      ],
+      "a": 0,
+      "tr": "Resmi duvara asıyor.",
+      "why": "Asma hareketi Akkusativ ister: **die**."
+    },
+    {
+      "q": "Das Bild hängt an ___ Wand. (die Wand)",
+      "opts": [
+        "das",
+        "der",
+        "den",
+        "die"
+      ],
+      "a": 1,
+      "tr": "Resim duvarda asılı.",
+      "why": "Asılı durmak yerdir: Dativ **der**."
+    },
+    {
+      "q": "Wir gehen heute ___ Kino. (in + das)",
+      "opts": [
+        "ins",
+        "im",
+        "in",
+        "am"
+      ],
+      "a": 0,
+      "tr": "Bugün sinemaya gidiyoruz.",
+      "why": "in das kısalınca **ins** olur."
+    },
+    {
+      "q": "Die Kinder spielen ___ Park. (der Park; nerede?)",
+      "opts": [
+        "im",
+        "in",
+        "ins",
+        "zur"
+      ],
+      "a": 0,
+      "tr": "Çocuklar parkta oynuyor.",
+      "why": "in dem → **im** (Wo, Dativ)."
+    },
+    {
+      "q": "Ich ___ die Flasche auf den Tisch. (dik koymak)",
+      "opts": [
+        "sitze",
+        "liege",
+        "stehe",
+        "stelle"
+      ],
+      "a": 3,
+      "tr": "Şişeyi masaya koyuyorum.",
+      "why": "Dik koymak **stellen** fiilidir."
+    },
+    {
+      "q": "Die Flasche ___ auf dem Tisch. (dik durmak)",
+      "opts": [
+        "stellt",
+        "legt",
+        "setzt",
+        "steht"
+      ],
+      "a": 3,
+      "tr": "Şişe masanın üstünde duruyor.",
+      "why": "Dik durmak **stehen** fiilidir."
+    },
+    {
+      "q": "Der Schlüssel ___ unter der Zeitung. (yatık durmak)",
+      "opts": [
+        "stellt",
+        "liegt",
+        "setzt",
+        "legt"
+      ],
+      "a": 1,
+      "tr": "Anahtar gazetenin altında duruyor.",
+      "why": "Yatık durmak **liegen** fiilidir."
+    },
+    {
+      "q": "Sie ___ das Kind auf den Stuhl. (oturtmak)",
+      "opts": [
+        "liegt",
+        "steht",
+        "sitzt",
+        "setzt"
+      ],
+      "a": 3,
+      "tr": "Çocuğu sandalyeye oturtuyor.",
+      "why": "Oturtmak **setzen** fiilidir."
+    },
+    {
+      "q": "Der Hund sitzt vor ___ Tür. (die Tür)",
+      "opts": [
+        "die",
+        "den",
+        "das",
+        "der"
+      ],
+      "a": 3,
+      "tr": "Köpek kapının önünde oturuyor.",
+      "why": "sitzen yer bildirir: Dativ **der**."
+    },
+    {
+      "q": "Ich stelle den Stuhl neben ___ Schrank. (der Schrank)",
+      "opts": [
+        "der",
+        "das",
+        "dem",
+        "den"
+      ],
+      "a": 3,
+      "tr": "Sandalyeyi dolabın yanına koyuyorum.",
+      "why": "Wohin: eril Akkusativ **den**."
+    },
+    {
+      "q": "Die Lampe hängt über ___ Tisch. (der Tisch)",
+      "opts": [
+        "der",
+        "den",
+        "das",
+        "dem"
+      ],
+      "a": 3,
+      "tr": "Lamba masanın üzerinde asılı.",
+      "why": "Asılı durmak: Dativ **dem**."
+    },
+    {
+      "q": "Er joggt jeden Morgen ___ Park. (in; park içinde)",
+      "opts": [
+        "im",
+        "zur",
+        "in",
+        "ins"
+      ],
+      "a": 0,
+      "tr": "Her sabah parkta koşuyor.",
+      "why": "Yer değiştirmiyor, parkın içinde: **im**."
+    },
+    {
+      "q": "Das Haus steht zwischen ___ Bäumen. (çoğul)",
+      "opts": [
+        "den",
+        "die",
+        "der",
+        "dem"
+      ],
+      "a": 0,
+      "tr": "Ev ağaçların arasında duruyor.",
+      "why": "Wo + çoğul Dativ: **den**."
+    },
+    {
+      "q": "___ legst du die Zeitung? – Auf den Tisch.",
+      "opts": [
+        "Wo",
+        "Woher",
+        "Wohin",
+        "Wer"
+      ],
+      "a": 2,
+      "tr": "Gazeteyi nereye koyuyorsun?",
+      "why": "Hareketin hedefi **Wohin** ile sorulur."
+    }
+  ]
 }

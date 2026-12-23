@@ -1,396 +1,397 @@
 {
- "title": "Präpositionaladverbien: da- und wo-",
- "level": "B1",
- "summary": "Edat + eşya için da- (ona, onunla) ve wo- (neye, neyle) kullanılır.",
- "blocks": [
-  {
-   "t": "key",
-   "items": [
-    "**Eşya / olay** → [[e|da]] + edat: **damit, darauf**",
-    "Soru: [[e|wo]] + edat: **womit? worauf?**",
-    "**Kişi** → edat + zamir: **mit ihm, mit wem?**"
-   ]
-  },
-  {
-   "t": "table",
-   "head": [
-    "Edat",
-    "da-",
-    "wo-",
-    "Fiil örneği"
-   ],
-   "rows": [
-    [
-     "mit",
-     "da[[e|mit]]",
-     "wo[[e|mit]]",
-     "anfangen mit"
-    ],
-    [
-     "für",
-     "da[[e|für]]",
-     "wo[[e|für]]",
-     "sich interessieren für"
-    ],
-    [
-     "auf",
-     "da[[e|rauf]]",
-     "wo[[e|rauf]]",
-     "warten auf"
-    ],
-    [
-     "an",
-     "da[[e|ran]]",
-     "wo[[e|ran]]",
-     "denken an"
-    ],
-    [
-     "über",
-     "da[[e|rüber]]",
-     "wo[[e|rüber]]",
-     "sprechen über"
-    ],
-    [
-     "von",
-     "da[[e|von]]",
-     "wo[[e|von]]",
-     "träumen von"
-    ]
-   ]
-  },
-  {
-   "t": "tip",
-   "text": "Edat **ünlü** ile başlıyorsa araya **r** girer: da**r**auf, wo**r**an."
-  },
-  {
-   "t": "img",
-   "desc": "İki kare: solda otobüs bekleyen biri 'Ich warte darauf'; sağda arkadaşını bekleyen biri 'Ich warte auf ihn'."
-  },
-  {
-   "t": "h",
-   "text": "Eşya mı, kişi mi?"
-  },
-  {
-   "t": "table",
-   "head": [
-    "",
-    "Soru",
-    "Cevap"
-   ],
-   "rows": [
-    [
-     "eşya",
-     "[[e|Worauf]] wartest du?",
-     "Auf den Bus. Ich warte [[e|darauf]]."
-    ],
-    [
-     "kişi",
-     "[[e|Auf wen]] wartest du?",
-     "Auf Tom. Ich warte [[e|auf ihn]]."
-    ]
-   ]
-  },
-  {
-   "t": "h",
-   "text": "Cümleyi önceden haber verme"
-  },
-  {
-   "t": "formula",
-   "label": "da- + yan cümle",
-   "parts": [
-    [
-     "Ich freue mich",
-     "x"
-    ],
-    [
-     "darauf",
-     "e"
-    ],
-    [
-     "dass du",
-     "s"
-    ],
-    [
-     "kommst",
-     "v"
-    ]
-   ],
-   "ex": [
-    "Ich freue mich [[e|darauf]], dass du [[v|kommst]].",
-    "Geleceğine seviniyorum."
-   ]
-  },
-  {
-   "t": "h",
-   "text": "Sık yapılan hata"
-  },
-  {
-   "t": "compare",
-   "bad": "Mit was schreibst du?",
-   "good": "[[e|Womit]] schreibst du?",
-   "why": "Yazı dilinde eşya için wo- kullanılır."
-  },
-  {
-   "t": "compare",
-   "bad": "Mein Chef? Ich spreche oft darüber.",
-   "good": "Mein Chef? Ich spreche oft [[e|über ihn]].",
-   "why": "Kişi için da- kullanılmaz."
-  },
-  {
-   "t": "ex",
-   "items": [
-    [
-     "Ich interessiere mich [[e|dafür]].",
-     "Bununla ilgileniyorum."
-    ],
-    [
-     "[[e|Woran]] denkst du?",
-     "Ne düşünüyorsun?"
-    ]
-   ]
-  }
- ],
- "id": "b1-10",
- "exercises": [
-  {
-   "q": "Ich warte auf den Bus. Ich warte ___.",
-   "opts": [
-    "damit",
-    "davon",
-    "darauf",
-    "daran"
-   ],
-   "a": 2,
-   "tr": "Otobüsü bekliyorum. Onu bekliyorum.",
-   "why": "warten auf, eşya: **darauf**."
-  },
-  {
-   "q": "___ wartest du? Auf den Bus.",
-   "opts": [
-    "Womit",
-    "Worauf",
-    "Wovon",
-    "Woran"
-   ],
-   "a": 1,
-   "tr": "Neyi bekliyorsun? Otobüsü.",
-   "why": "auf sorusu eşya için **worauf**."
-  },
-  {
-   "q": "___ schreibst du? Mit einem Stift.",
-   "opts": [
-    "Womit",
-    "Worauf",
-    "Wovon",
-    "Wofür"
-   ],
-   "a": 0,
-   "tr": "Neyle yazıyorsun? Kalemle.",
-   "why": "mit + eşya sorusu: **womit**."
-  },
-  {
-   "q": "Ich interessiere mich für Sport. Ich interessiere mich ___.",
-   "opts": [
-    "damit",
-    "davon",
-    "darauf",
-    "dafür"
-   ],
-   "a": 3,
-   "tr": "Sporla ilgileniyorum. Bununla ilgileniyorum.",
-   "why": "sich interessieren für: **dafür**."
-  },
-  {
-   "q": "___ denkst du? An die Prüfung.",
-   "opts": [
-    "Worauf",
-    "Wovon",
-    "Woran",
-    "Womit"
-   ],
-   "a": 2,
-   "tr": "Ne düşünüyorsun? Sınavı.",
-   "why": "denken an: **woran**."
-  },
-  {
-   "q": "Er träumt von einem Haus. Er träumt ___.",
-   "opts": [
-    "damit",
-    "davon",
-    "daran",
-    "dafür"
-   ],
-   "a": 1,
-   "tr": "Bir ev hayal ediyor. Onu hayal ediyor.",
-   "why": "träumen von: **davon**."
-  },
-  {
-   "q": "Wir sprechen über den Film. Wir sprechen ___.",
-   "opts": [
-    "darüber",
-    "darauf",
-    "davon über",
-    "dafür"
-   ],
-   "a": 0,
-   "tr": "Film hakkında konuşuyoruz. Onun hakkında konuşuyoruz.",
-   "why": "über + eşya: da**r**über."
-  },
-  {
-   "q": "___ fängst du an? Mit der Grammatik.",
-   "opts": [
-    "Woran",
-    "Wovon",
-    "Worüber",
-    "Womit"
-   ],
-   "a": 3,
-   "tr": "Neyle başlıyorsun? Dil bilgisiyle.",
-   "why": "anfangen mit: **womit**."
-  },
-  {
-   "q": "___ wartest du? Auf Tom.",
-   "opts": [
-    "Worauf",
-    "Auf wem",
-    "Auf wen",
-    "Auf was für"
-   ],
-   "a": 2,
-   "tr": "Kimi bekliyorsun? Tom'u.",
-   "why": "Kişi için edat + soru zamiri: **auf wen**."
-  },
-  {
-   "q": "Ich warte auf Tom. Ich warte ___.",
-   "opts": [
-    "darauf",
-    "auf ihn",
-    "auf ihm",
-    "auf er"
-   ],
-   "a": 1,
-   "tr": "Tom'u bekliyorum. Onu bekliyorum.",
-   "why": "Kişi için da- olmaz: **auf ihn**."
-  },
-  {
-   "q": "___ fährst du in den Urlaub? Mit meiner Mutter.",
-   "opts": [
-    "Mit wem",
-    "Womit",
-    "Mit wen",
-    "Mit wer"
-   ],
-   "a": 0,
-   "tr": "Kiminle tatile gidiyorsun? Annemle.",
-   "why": "Kişi + mit (Dativ): **mit wem**."
-  },
-  {
-   "q": "Mein Chef? Ich spreche oft ___.",
-   "opts": [
-    "darüber",
-    "über ihm",
-    "über er",
-    "über ihn"
-   ],
-   "a": 3,
-   "tr": "Patronum mu? Ondan sık bahsederim.",
-   "why": "Kişi için da- kullanılmaz: **über ihn**."
-  },
-  {
-   "q": "Meine Schwester ist nett. Ich fahre oft ___ in die Stadt. (onunla)",
-   "opts": [
-    "damit",
-    "mit sie",
-    "mit ihr",
-    "mit ihm"
-   ],
-   "a": 2,
-   "tr": "Kız kardeşim hoş. Onunla sık sık şehre giderim.",
-   "why": "Kişi: mit + Dativ **ihr**."
-  },
-  {
-   "q": "Das ist ein guter Stift. Ich schreibe gern ___.",
-   "opts": [
-    "mit ihm",
-    "damit",
-    "darauf",
-    "davon"
-   ],
-   "a": 1,
-   "tr": "Bu iyi bir kalem. Onunla yazmayı seviyorum.",
-   "why": "Eşya için **da** + mit."
-  },
-  {
-   "q": "Ich freue mich ___, dass du kommst.",
-   "opts": [
-    "darauf",
-    "damit",
-    "daneben",
-    "davon"
-   ],
-   "a": 0,
-   "tr": "Geleceğine seviniyorum (bekliyorum).",
-   "why": "sich freuen auf + yan cümle: **darauf**."
-  },
-  {
-   "q": "___ träumst du? Von einem Urlaub am Meer.",
-   "opts": [
-    "Womit",
-    "Woran",
-    "Worauf",
-    "Wovon"
-   ],
-   "a": 3,
-   "tr": "Ne hayal ediyorsun? Deniz tatili.",
-   "why": "von + eşya sorusu: **wovon**."
-  },
-  {
-   "q": "___ interessierst du dich? Für Musik.",
-   "opts": [
-    "Womit",
-    "Worauf",
-    "Wofür",
-    "Wovon"
-   ],
-   "a": 2,
-   "tr": "Neyle ilgileniyorsun? Müzikle.",
-   "why": "für + eşya sorusu: **wofür**."
-  },
-  {
-   "q": "Morgen ist die Prüfung. Ich denke oft ___.",
-   "opts": [
-    "darauf",
-    "daran",
-    "davon",
-    "damit"
-   ],
-   "a": 1,
-   "tr": "Yarın sınav var. Sık sık onu düşünüyorum.",
-   "why": "denken an: da**r**an."
-  },
-  {
-   "q": "___ sprecht ihr? Über das Wetter.",
-   "opts": [
-    "Worüber",
-    "Worauf",
-    "Wofür",
-    "Womit"
-   ],
-   "a": 0,
-   "tr": "Ne hakkında konuşuyorsunuz? Hava.",
-   "why": "sprechen über: **worüber**."
-  },
-  {
-   "q": "Der Bus kommt spät. Ich habe keine Lust, noch länger ___ zu warten.",
-   "opts": [
-    "dafür",
-    "daran",
-    "damit",
-    "darauf"
-   ],
-   "a": 3,
-   "tr": "Otobüs geç geliyor. Onu daha fazla beklemek istemiyorum.",
-   "why": "warten auf, eşya: **darauf**."
-  }
- ]
+  "title": "Präpositionaladverbien: da- und wo-",
+  "level": "B1",
+  "summary": "Edat + eşya için da- (ona, onunla) ve wo- (neye, neyle) kullanılır.",
+  "blocks": [
+    {
+      "t": "key",
+      "items": [
+        "**Eşya / olay** → [[e|da]] + edat: **damit, darauf**",
+        "Soru: [[e|wo]] + edat: **womit? worauf?**",
+        "**Kişi** → edat + zamir: **mit ihm, mit wem?**"
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Edat",
+        "da-",
+        "wo-",
+        "Fiil örneği"
+      ],
+      "rows": [
+        [
+          "mit",
+          "da[[e|mit]]",
+          "wo[[e|mit]]",
+          "anfangen mit"
+        ],
+        [
+          "für",
+          "da[[e|für]]",
+          "wo[[e|für]]",
+          "sich interessieren für"
+        ],
+        [
+          "auf",
+          "da[[e|rauf]]",
+          "wo[[e|rauf]]",
+          "warten auf"
+        ],
+        [
+          "an",
+          "da[[e|ran]]",
+          "wo[[e|ran]]",
+          "denken an"
+        ],
+        [
+          "über",
+          "da[[e|rüber]]",
+          "wo[[e|rüber]]",
+          "sprechen über"
+        ],
+        [
+          "von",
+          "da[[e|von]]",
+          "wo[[e|von]]",
+          "träumen von"
+        ]
+      ]
+    },
+    {
+      "t": "tip",
+      "text": "Edat **ünlü** ile başlıyorsa araya **r** girer: da**r**auf, wo**r**an."
+    },
+    {
+      "t": "img",
+      "desc": "İki kare: solda otobüs bekleyen biri 'Ich warte darauf'; sağda arkadaşını bekleyen biri 'Ich warte auf ihn'.",
+      "src": "lessons/img/b1-10.svg"
+    },
+    {
+      "t": "h",
+      "text": "Eşya mı, kişi mi?"
+    },
+    {
+      "t": "table",
+      "head": [
+        "",
+        "Soru",
+        "Cevap"
+      ],
+      "rows": [
+        [
+          "eşya",
+          "[[e|Worauf]] wartest du?",
+          "Auf den Bus. Ich warte [[e|darauf]]."
+        ],
+        [
+          "kişi",
+          "[[e|Auf wen]] wartest du?",
+          "Auf Tom. Ich warte [[e|auf ihn]]."
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Cümleyi önceden haber verme"
+    },
+    {
+      "t": "formula",
+      "label": "da- + yan cümle",
+      "parts": [
+        [
+          "Ich freue mich",
+          "x"
+        ],
+        [
+          "darauf",
+          "e"
+        ],
+        [
+          "dass du",
+          "s"
+        ],
+        [
+          "kommst",
+          "v"
+        ]
+      ],
+      "ex": [
+        "Ich freue mich [[e|darauf]], dass du [[v|kommst]].",
+        "Geleceğine seviniyorum."
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Sık yapılan hata"
+    },
+    {
+      "t": "compare",
+      "bad": "Mit was schreibst du?",
+      "good": "[[e|Womit]] schreibst du?",
+      "why": "Yazı dilinde eşya için wo- kullanılır."
+    },
+    {
+      "t": "compare",
+      "bad": "Mein Chef? Ich spreche oft darüber.",
+      "good": "Mein Chef? Ich spreche oft [[e|über ihn]].",
+      "why": "Kişi için da- kullanılmaz."
+    },
+    {
+      "t": "ex",
+      "items": [
+        [
+          "Ich interessiere mich [[e|dafür]].",
+          "Bununla ilgileniyorum."
+        ],
+        [
+          "[[e|Woran]] denkst du?",
+          "Ne düşünüyorsun?"
+        ]
+      ]
+    }
+  ],
+  "id": "b1-10",
+  "exercises": [
+    {
+      "q": "Ich warte auf den Bus. Ich warte ___.",
+      "opts": [
+        "damit",
+        "davon",
+        "darauf",
+        "daran"
+      ],
+      "a": 2,
+      "tr": "Otobüsü bekliyorum. Onu bekliyorum.",
+      "why": "warten auf, eşya: **darauf**."
+    },
+    {
+      "q": "___ wartest du? Auf den Bus.",
+      "opts": [
+        "Womit",
+        "Worauf",
+        "Wovon",
+        "Woran"
+      ],
+      "a": 1,
+      "tr": "Neyi bekliyorsun? Otobüsü.",
+      "why": "auf sorusu eşya için **worauf**."
+    },
+    {
+      "q": "___ schreibst du? Mit einem Stift.",
+      "opts": [
+        "Womit",
+        "Worauf",
+        "Wovon",
+        "Wofür"
+      ],
+      "a": 0,
+      "tr": "Neyle yazıyorsun? Kalemle.",
+      "why": "mit + eşya sorusu: **womit**."
+    },
+    {
+      "q": "Ich interessiere mich für Sport. Ich interessiere mich ___.",
+      "opts": [
+        "damit",
+        "davon",
+        "darauf",
+        "dafür"
+      ],
+      "a": 3,
+      "tr": "Sporla ilgileniyorum. Bununla ilgileniyorum.",
+      "why": "sich interessieren für: **dafür**."
+    },
+    {
+      "q": "___ denkst du? An die Prüfung.",
+      "opts": [
+        "Worauf",
+        "Wovon",
+        "Woran",
+        "Womit"
+      ],
+      "a": 2,
+      "tr": "Ne düşünüyorsun? Sınavı.",
+      "why": "denken an: **woran**."
+    },
+    {
+      "q": "Er träumt von einem Haus. Er träumt ___.",
+      "opts": [
+        "damit",
+        "davon",
+        "daran",
+        "dafür"
+      ],
+      "a": 1,
+      "tr": "Bir ev hayal ediyor. Onu hayal ediyor.",
+      "why": "träumen von: **davon**."
+    },
+    {
+      "q": "Wir sprechen über den Film. Wir sprechen ___.",
+      "opts": [
+        "darüber",
+        "darauf",
+        "davon über",
+        "dafür"
+      ],
+      "a": 0,
+      "tr": "Film hakkında konuşuyoruz. Onun hakkında konuşuyoruz.",
+      "why": "über + eşya: da**r**über."
+    },
+    {
+      "q": "___ fängst du an? Mit der Grammatik.",
+      "opts": [
+        "Woran",
+        "Wovon",
+        "Worüber",
+        "Womit"
+      ],
+      "a": 3,
+      "tr": "Neyle başlıyorsun? Dil bilgisiyle.",
+      "why": "anfangen mit: **womit**."
+    },
+    {
+      "q": "___ wartest du? Auf Tom.",
+      "opts": [
+        "Worauf",
+        "Auf wem",
+        "Auf wen",
+        "Auf was für"
+      ],
+      "a": 2,
+      "tr": "Kimi bekliyorsun? Tom'u.",
+      "why": "Kişi için edat + soru zamiri: **auf wen**."
+    },
+    {
+      "q": "Ich warte auf Tom. Ich warte ___.",
+      "opts": [
+        "darauf",
+        "auf ihn",
+        "auf ihm",
+        "auf er"
+      ],
+      "a": 1,
+      "tr": "Tom'u bekliyorum. Onu bekliyorum.",
+      "why": "Kişi için da- olmaz: **auf ihn**."
+    },
+    {
+      "q": "___ fährst du in den Urlaub? Mit meiner Mutter.",
+      "opts": [
+        "Mit wem",
+        "Womit",
+        "Mit wen",
+        "Mit wer"
+      ],
+      "a": 0,
+      "tr": "Kiminle tatile gidiyorsun? Annemle.",
+      "why": "Kişi + mit (Dativ): **mit wem**."
+    },
+    {
+      "q": "Mein Chef? Ich spreche oft ___.",
+      "opts": [
+        "darüber",
+        "über ihm",
+        "über er",
+        "über ihn"
+      ],
+      "a": 3,
+      "tr": "Patronum mu? Ondan sık bahsederim.",
+      "why": "Kişi için da- kullanılmaz: **über ihn**."
+    },
+    {
+      "q": "Meine Schwester ist nett. Ich fahre oft ___ in die Stadt. (onunla)",
+      "opts": [
+        "damit",
+        "mit sie",
+        "mit ihr",
+        "mit ihm"
+      ],
+      "a": 2,
+      "tr": "Kız kardeşim hoş. Onunla sık sık şehre giderim.",
+      "why": "Kişi: mit + Dativ **ihr**."
+    },
+    {
+      "q": "Das ist ein guter Stift. Ich schreibe gern ___.",
+      "opts": [
+        "mit ihm",
+        "damit",
+        "darauf",
+        "davon"
+      ],
+      "a": 1,
+      "tr": "Bu iyi bir kalem. Onunla yazmayı seviyorum.",
+      "why": "Eşya için **da** + mit."
+    },
+    {
+      "q": "Ich freue mich ___, dass du kommst.",
+      "opts": [
+        "darauf",
+        "damit",
+        "daneben",
+        "davon"
+      ],
+      "a": 0,
+      "tr": "Geleceğine seviniyorum (bekliyorum).",
+      "why": "sich freuen auf + yan cümle: **darauf**."
+    },
+    {
+      "q": "___ träumst du? Von einem Urlaub am Meer.",
+      "opts": [
+        "Womit",
+        "Woran",
+        "Worauf",
+        "Wovon"
+      ],
+      "a": 3,
+      "tr": "Ne hayal ediyorsun? Deniz tatili.",
+      "why": "von + eşya sorusu: **wovon**."
+    },
+    {
+      "q": "___ interessierst du dich? Für Musik.",
+      "opts": [
+        "Womit",
+        "Worauf",
+        "Wofür",
+        "Wovon"
+      ],
+      "a": 2,
+      "tr": "Neyle ilgileniyorsun? Müzikle.",
+      "why": "für + eşya sorusu: **wofür**."
+    },
+    {
+      "q": "Morgen ist die Prüfung. Ich denke oft ___.",
+      "opts": [
+        "darauf",
+        "daran",
+        "davon",
+        "damit"
+      ],
+      "a": 1,
+      "tr": "Yarın sınav var. Sık sık onu düşünüyorum.",
+      "why": "denken an: da**r**an."
+    },
+    {
+      "q": "___ sprecht ihr? Über das Wetter.",
+      "opts": [
+        "Worüber",
+        "Worauf",
+        "Wofür",
+        "Womit"
+      ],
+      "a": 0,
+      "tr": "Ne hakkında konuşuyorsunuz? Hava.",
+      "why": "sprechen über: **worüber**."
+    },
+    {
+      "q": "Der Bus kommt spät. Ich habe keine Lust, noch länger ___ zu warten.",
+      "opts": [
+        "dafür",
+        "daran",
+        "damit",
+        "darauf"
+      ],
+      "a": 3,
+      "tr": "Otobüs geç geliyor. Onu daha fazla beklemek istemiyorum.",
+      "why": "warten auf, eşya: **darauf**."
+    }
+  ]
 }

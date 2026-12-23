@@ -1,428 +1,429 @@
 {
- "title": "Konjunktiv I und indirekte Rede",
- "level": "B2",
- "summary": "Başkasının sözünü mesafeli aktarmak için Konjunktiv I kullanılır (özellikle haberde).",
- "blocks": [
-  {
-   "t": "key",
-   "items": [
-    "Kök + [[e|-e, -est, -e, -en, -et, -en]]",
-    "En çok 3. tekil: **er habe, sie sei, er komme**",
-    "Indikativ ile aynı çıkarsa → **Konjunktiv II**"
-   ]
-  },
-  {
-   "t": "formula",
-   "label": "Aktarma cümlesi",
-   "parts": [
-    [
-     "Er sagt,",
-     "x"
-    ],
-    [
-     "er",
-     "s"
-    ],
-    [
-     "sei",
-     "v"
-    ],
-    [
-     "krank.",
-     "x"
-    ]
-   ],
-   "ex": [
-    "Er sagt, [[s|er]] [[v|sei]] krank.",
-    "Hasta olduğunu söylüyor."
-   ]
-  },
-  {
-   "t": "img",
-   "desc": "Mikrofona konuşan bir bakan ve yanında gazete: balonda 'Ich habe keine Zeit', gazetede 'Er habe keine Zeit'."
-  },
-  {
-   "t": "h",
-   "text": "Çekim"
-  },
-  {
-   "t": "table",
-   "head": [
-    "",
-    "sein",
-    "haben",
-    "kommen",
-    "können"
-   ],
-   "rows": [
-    [
-     "ich",
-     "[[e|sei]]",
-     "hätte",
-     "käme",
-     "[[e|könne]]"
-    ],
-    [
-     "du",
-     "[[e|sei(e)st]]",
-     "[[e|habest]]",
-     "[[e|kommest]]",
-     "[[e|könnest]]"
-    ],
-    [
-     "er/sie/es",
-     "[[e|sei]]",
-     "[[e|habe]]",
-     "[[e|komme]]",
-     "[[e|könne]]"
-    ],
-    [
-     "wir",
-     "[[e|seien]]",
-     "hätten",
-     "kämen",
-     "könnten"
-    ],
-    [
-     "sie (çoğul)",
-     "[[e|seien]]",
-     "hätten",
-     "kämen",
-     "könnten"
-    ]
-   ],
-   "caption": "Renksiz biçimler Konjunktiv II'dir (yerine geçer)."
-  },
-  {
-   "t": "h",
-   "text": "Zamanlar"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Söylenen",
-    "Aktarılan"
-   ],
-   "rows": [
-    [
-     "„Ich arbeite.“",
-     "Er sagt, er [[e|arbeite]]."
-    ],
-    [
-     "„Ich habe gearbeitet.“",
-     "Er sagt, er [[e|habe]] gearbeitet."
-    ],
-    [
-     "„Ich bin gefahren.“",
-     "Er sagt, er [[e|sei]] gefahren."
-    ],
-    [
-     "„Ich werde helfen.“",
-     "Er sagt, er [[e|werde]] helfen."
-    ]
-   ],
-   "caption": "Geçmişin tek biçimi var: habe / sei + Partizip II."
-  },
-  {
-   "t": "h",
-   "text": "Soru ve emir"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Tür",
-    "Aktarım"
-   ],
-   "rows": [
-    [
-     "Evet/hayır sorusu",
-     "Sie fragt, [[e|ob]] er Zeit habe."
-    ],
-    [
-     "W-sorusu",
-     "Sie fragt, [[e|wo]] er wohne."
-    ],
-    [
-     "Emir",
-     "Sie sagt, er [[e|solle]] warten."
-    ]
-   ]
-  },
-  {
-   "t": "tip",
-   "text": "Konuşma dilinde çoğunlukla **dass + Indikativ** kullanılır: Er sagt, dass er krank ist."
-  },
-  {
-   "t": "h",
-   "text": "Sık yapılan hata"
-  },
-  {
-   "t": "compare",
-   "bad": "Er sagt, dass er sei krank.",
-   "good": "Er sagt, dass [[s|er]] krank [[v|sei]].",
-   "why": "dass varsa fiil sona gider."
-  },
-  {
-   "t": "compare",
-   "bad": "Er sagt, er seie krank.",
-   "good": "Er sagt, er [[v|sei]] krank.",
-   "why": "sein istisna: ich ve er biçiminde ek almaz."
-  },
-  {
-   "t": "ex",
-   "items": [
-    [
-     "Der Sprecher erklärte, die Lage [[v|sei]] stabil.",
-     "Sözcü durumun istikrarlı olduğunu açıkladı."
-    ],
-    [
-     "Sie schreibt, sie [[v|könne]] nicht kommen.",
-     "Gelemeyeceğini yazıyor."
-    ]
-   ]
-  }
- ],
- "id": "b2-04",
- "exercises": [
-  {
-   "q": "Er sagt, er ___ krank. (sein)",
-   "opts": [
-    "seie",
-    "seist",
-    "seien",
-    "sei"
-   ],
-   "a": 3,
-   "tr": "Hasta olduğunu söylüyor.",
-   "why": "sein'ın er biçimi eksiz: **sei**."
-  },
-  {
-   "q": "Sie sagt, sie ___ keine Zeit. (haben, Konjunktiv I)",
-   "opts": [
-    "habe",
-    "habest",
-    "hast",
-    "habet"
-   ],
-   "a": 0,
-   "tr": "Vakti olmadığını söylüyor.",
-   "why": "Konjunktiv I tekil 3. şahıs: **habe**."
-  },
-  {
-   "q": "Er sagt, er ___ morgen. (kommen, Konjunktiv I)",
-   "opts": [
-    "kommest",
-    "komme",
-    "kommen",
-    "kommet"
-   ],
-   "a": 1,
-   "tr": "Yarın geleceğini söylüyor.",
-   "why": "Kök + **-e**: er komme."
-  },
-  {
-   "q": "Sie schreibt, sie ___ nicht kommen. (können, Konjunktiv I)",
-   "opts": [
-    "könnest",
-    "kannst",
-    "könne",
-    "könnet"
-   ],
-   "a": 2,
-   "tr": "Gelemeyeceğini yazıyor.",
-   "why": "er/sie biçimi: **könne**."
-  },
-  {
-   "q": "Der Sprecher erklärte, die Lage ___ stabil. (sein)",
-   "opts": [
-    "seien",
-    "seist",
-    "sei",
-    "seie"
-   ],
-   "a": 2,
-   "tr": "Sözcü durumun istikrarlı olduğunu açıkladı.",
-   "why": "Tekil özne: **sei**."
-  },
-  {
-   "q": "Der Minister sagt, er ___ keine Zeit. (haben, Konjunktiv I)",
-   "opts": [
-    "haben",
-    "habe",
-    "habet",
-    "habest"
-   ],
-   "a": 1,
-   "tr": "Bakan vakti olmadığını söylüyor.",
-   "why": "Haber dilinde aktarma: er **habe**."
-  },
-  {
-   "q": "Sie sagt, die Kinder ___ im Garten. (sein)",
-   "opts": [
-    "seien",
-    "sei",
-    "seist",
-    "seiet"
-   ],
-   "a": 0,
-   "tr": "Çocukların bahçede olduğunu söylüyor.",
-   "why": "Çoğul: **seien**."
-  },
-  {
-   "q": "Er sagt, er ___ viel. (arbeiten, Konjunktiv I)",
-   "opts": [
-    "arbeitest",
-    "arbeiten",
-    "arbeite",
-    "arbeitetet"
-   ],
-   "a": 2,
-   "tr": "Çok çalıştığını söylüyor.",
-   "why": "Konjunktiv I: er **arbeite**, -t yok."
-  },
-  {
-   "q": "Er sagt: „Ich habe gearbeitet.“ Er sagt, er ___ gearbeitet.",
-   "opts": [
-    "hast",
-    "habe",
-    "habest",
-    "haben"
-   ],
-   "a": 1,
-   "tr": "Çalıştığını söylüyor.",
-   "why": "Geçmiş aktarım: **habe / sei + Partizip II**."
-  },
-  {
-   "q": "Sie sagt: „Ich bin gefahren.“ Sie sagt, sie ___ gefahren.",
-   "opts": [
-    "habe",
-    "seist",
-    "seien",
-    "sei"
-   ],
-   "a": 3,
-   "tr": "Araçla gittiğini söylüyor.",
-   "why": "fahren **sein** alır: sie sei gefahren."
-  },
-  {
-   "q": "Er sagt: „Ich werde helfen.“ Er sagt, er ___ helfen.",
-   "opts": [
-    "werde",
-    "werdest",
-    "würden",
-    "werden"
-   ],
-   "a": 0,
-   "tr": "Yardım edeceğini söylüyor.",
-   "why": "Gelecek aktarımı: er **werde**."
-  },
-  {
-   "q": "Sie fragt, ___ er Zeit habe.",
-   "opts": [
-    "ob",
-    "dass",
-    "denn",
-    "oder"
-   ],
-   "a": 0,
-   "tr": "Vakti olup olmadığını soruyor.",
-   "why": "Evet/hayır sorusu **ob** ile aktarılır."
-  },
-  {
-   "q": "Sie fragt, ___ er wohne. (nerede)",
-   "opts": [
-    "was",
-    "dass",
-    "wer",
-    "wo"
-   ],
-   "a": 3,
-   "tr": "Nerede oturduğunu soruyor.",
-   "why": "W-sorusunda soru sözcüğü korunur."
-  },
-  {
-   "q": "Er sagt: „Warte!“ (emir aktarımı) Er sagt, ich ___ warten.",
-   "opts": [
-    "solle",
-    "sollest",
-    "sollen",
-    "sollet"
-   ],
-   "a": 0,
-   "tr": "Beklememi söylüyor.",
-   "why": "Emir **sollen** ile aktarılır."
-  },
-  {
-   "q": "Er sagt, dass er krank ___.",
-   "opts": [
-    "seie",
-    "seist",
-    "sei",
-    "seien"
-   ],
-   "a": 2,
-   "tr": "Hasta olduğunu söylüyor.",
-   "why": "dass cümlesinde fiil sonda: **sei**."
-  },
-  {
-   "q": "Die Arbeiter sagen, sie ___ zu wenig Geld. (haben; Konjunktiv I indikativle aynı)",
-   "opts": [
-    "habest",
-    "hätten",
-    "habet",
-    "hätte"
-   ],
-   "a": 1,
-   "tr": "İşçiler çok az paraları olduğunu söylüyor.",
-   "why": "haben = Indikativ ile aynı; **hätten** kullanılır."
-  },
-  {
-   "q": "Die Eltern sagen, sie ___ am Abend. (kommen; Konjunktiv I indikativle aynı)",
-   "opts": [
-    "käme",
-    "kämen",
-    "kommest",
-    "kommet"
-   ],
-   "a": 1,
-   "tr": "Ebeveynler akşam geleceklerini söylüyor.",
-   "why": "kommen belirsiz kalır: **kämen**."
-  },
-  {
-   "q": "Er sagt: „Ich bin krank.“ Er sagt, er ___ krank.",
-   "opts": [
-    "seie",
-    "bin",
-    "seist",
-    "sei"
-   ],
-   "a": 3,
-   "tr": "Hasta olduğunu söylüyor.",
-   "why": "sein istisna: er **sei**."
-  },
-  {
-   "q": "Die Zeitung schreibt, der Präsident ___ nach Berlin gereist.",
-   "opts": [
-    "habe",
-    "seien",
-    "sei",
-    "seie"
-   ],
-   "a": 2,
-   "tr": "Gazete cumhurbaşkanının Berlin'e gittiğini yazıyor.",
-   "why": "reisen **sein** alır: er sei gereist."
-  },
-  {
-   "q": "Sie sagte, ihr Bruder ___ das Buch schon gelesen. (Konjunktiv I)",
-   "opts": [
-    "sei",
-    "habest",
-    "haben",
-    "habe"
-   ],
-   "a": 3,
-   "tr": "Kardeşinin kitabı çoktan okuduğunu söyledi.",
-   "why": "lesen **haben** alır: habe gelesen."
-  }
- ]
+  "title": "Konjunktiv I und indirekte Rede",
+  "level": "B2",
+  "summary": "Başkasının sözünü mesafeli aktarmak için Konjunktiv I kullanılır (özellikle haberde).",
+  "blocks": [
+    {
+      "t": "key",
+      "items": [
+        "Kök + [[e|-e, -est, -e, -en, -et, -en]]",
+        "En çok 3. tekil: **er habe, sie sei, er komme**",
+        "Indikativ ile aynı çıkarsa → **Konjunktiv II**"
+      ]
+    },
+    {
+      "t": "formula",
+      "label": "Aktarma cümlesi",
+      "parts": [
+        [
+          "Er sagt,",
+          "x"
+        ],
+        [
+          "er",
+          "s"
+        ],
+        [
+          "sei",
+          "v"
+        ],
+        [
+          "krank.",
+          "x"
+        ]
+      ],
+      "ex": [
+        "Er sagt, [[s|er]] [[v|sei]] krank.",
+        "Hasta olduğunu söylüyor."
+      ]
+    },
+    {
+      "t": "img",
+      "desc": "Mikrofona konuşan bir bakan ve yanında gazete: balonda 'Ich habe keine Zeit', gazetede 'Er habe keine Zeit'.",
+      "src": "lessons/img/b2-04.svg"
+    },
+    {
+      "t": "h",
+      "text": "Çekim"
+    },
+    {
+      "t": "table",
+      "head": [
+        "",
+        "sein",
+        "haben",
+        "kommen",
+        "können"
+      ],
+      "rows": [
+        [
+          "ich",
+          "[[e|sei]]",
+          "hätte",
+          "käme",
+          "[[e|könne]]"
+        ],
+        [
+          "du",
+          "[[e|sei(e)st]]",
+          "[[e|habest]]",
+          "[[e|kommest]]",
+          "[[e|könnest]]"
+        ],
+        [
+          "er/sie/es",
+          "[[e|sei]]",
+          "[[e|habe]]",
+          "[[e|komme]]",
+          "[[e|könne]]"
+        ],
+        [
+          "wir",
+          "[[e|seien]]",
+          "hätten",
+          "kämen",
+          "könnten"
+        ],
+        [
+          "sie (çoğul)",
+          "[[e|seien]]",
+          "hätten",
+          "kämen",
+          "könnten"
+        ]
+      ],
+      "caption": "Renksiz biçimler Konjunktiv II'dir (yerine geçer)."
+    },
+    {
+      "t": "h",
+      "text": "Zamanlar"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Söylenen",
+        "Aktarılan"
+      ],
+      "rows": [
+        [
+          "„Ich arbeite.“",
+          "Er sagt, er [[e|arbeite]]."
+        ],
+        [
+          "„Ich habe gearbeitet.“",
+          "Er sagt, er [[e|habe]] gearbeitet."
+        ],
+        [
+          "„Ich bin gefahren.“",
+          "Er sagt, er [[e|sei]] gefahren."
+        ],
+        [
+          "„Ich werde helfen.“",
+          "Er sagt, er [[e|werde]] helfen."
+        ]
+      ],
+      "caption": "Geçmişin tek biçimi var: habe / sei + Partizip II."
+    },
+    {
+      "t": "h",
+      "text": "Soru ve emir"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Tür",
+        "Aktarım"
+      ],
+      "rows": [
+        [
+          "Evet/hayır sorusu",
+          "Sie fragt, [[e|ob]] er Zeit habe."
+        ],
+        [
+          "W-sorusu",
+          "Sie fragt, [[e|wo]] er wohne."
+        ],
+        [
+          "Emir",
+          "Sie sagt, er [[e|solle]] warten."
+        ]
+      ]
+    },
+    {
+      "t": "tip",
+      "text": "Konuşma dilinde çoğunlukla **dass + Indikativ** kullanılır: Er sagt, dass er krank ist."
+    },
+    {
+      "t": "h",
+      "text": "Sık yapılan hata"
+    },
+    {
+      "t": "compare",
+      "bad": "Er sagt, dass er sei krank.",
+      "good": "Er sagt, dass [[s|er]] krank [[v|sei]].",
+      "why": "dass varsa fiil sona gider."
+    },
+    {
+      "t": "compare",
+      "bad": "Er sagt, er seie krank.",
+      "good": "Er sagt, er [[v|sei]] krank.",
+      "why": "sein istisna: ich ve er biçiminde ek almaz."
+    },
+    {
+      "t": "ex",
+      "items": [
+        [
+          "Der Sprecher erklärte, die Lage [[v|sei]] stabil.",
+          "Sözcü durumun istikrarlı olduğunu açıkladı."
+        ],
+        [
+          "Sie schreibt, sie [[v|könne]] nicht kommen.",
+          "Gelemeyeceğini yazıyor."
+        ]
+      ]
+    }
+  ],
+  "id": "b2-04",
+  "exercises": [
+    {
+      "q": "Er sagt, er ___ krank. (sein)",
+      "opts": [
+        "seie",
+        "seist",
+        "seien",
+        "sei"
+      ],
+      "a": 3,
+      "tr": "Hasta olduğunu söylüyor.",
+      "why": "sein'ın er biçimi eksiz: **sei**."
+    },
+    {
+      "q": "Sie sagt, sie ___ keine Zeit. (haben, Konjunktiv I)",
+      "opts": [
+        "habe",
+        "habest",
+        "hast",
+        "habet"
+      ],
+      "a": 0,
+      "tr": "Vakti olmadığını söylüyor.",
+      "why": "Konjunktiv I tekil 3. şahıs: **habe**."
+    },
+    {
+      "q": "Er sagt, er ___ morgen. (kommen, Konjunktiv I)",
+      "opts": [
+        "kommest",
+        "komme",
+        "kommen",
+        "kommet"
+      ],
+      "a": 1,
+      "tr": "Yarın geleceğini söylüyor.",
+      "why": "Kök + **-e**: er komme."
+    },
+    {
+      "q": "Sie schreibt, sie ___ nicht kommen. (können, Konjunktiv I)",
+      "opts": [
+        "könnest",
+        "kannst",
+        "könne",
+        "könnet"
+      ],
+      "a": 2,
+      "tr": "Gelemeyeceğini yazıyor.",
+      "why": "er/sie biçimi: **könne**."
+    },
+    {
+      "q": "Der Sprecher erklärte, die Lage ___ stabil. (sein)",
+      "opts": [
+        "seien",
+        "seist",
+        "sei",
+        "seie"
+      ],
+      "a": 2,
+      "tr": "Sözcü durumun istikrarlı olduğunu açıkladı.",
+      "why": "Tekil özne: **sei**."
+    },
+    {
+      "q": "Der Minister sagt, er ___ keine Zeit. (haben, Konjunktiv I)",
+      "opts": [
+        "haben",
+        "habe",
+        "habet",
+        "habest"
+      ],
+      "a": 1,
+      "tr": "Bakan vakti olmadığını söylüyor.",
+      "why": "Haber dilinde aktarma: er **habe**."
+    },
+    {
+      "q": "Sie sagt, die Kinder ___ im Garten. (sein)",
+      "opts": [
+        "seien",
+        "sei",
+        "seist",
+        "seiet"
+      ],
+      "a": 0,
+      "tr": "Çocukların bahçede olduğunu söylüyor.",
+      "why": "Çoğul: **seien**."
+    },
+    {
+      "q": "Er sagt, er ___ viel. (arbeiten, Konjunktiv I)",
+      "opts": [
+        "arbeitest",
+        "arbeiten",
+        "arbeite",
+        "arbeitetet"
+      ],
+      "a": 2,
+      "tr": "Çok çalıştığını söylüyor.",
+      "why": "Konjunktiv I: er **arbeite**, -t yok."
+    },
+    {
+      "q": "Er sagt: „Ich habe gearbeitet.“ Er sagt, er ___ gearbeitet.",
+      "opts": [
+        "hast",
+        "habe",
+        "habest",
+        "haben"
+      ],
+      "a": 1,
+      "tr": "Çalıştığını söylüyor.",
+      "why": "Geçmiş aktarım: **habe / sei + Partizip II**."
+    },
+    {
+      "q": "Sie sagt: „Ich bin gefahren.“ Sie sagt, sie ___ gefahren.",
+      "opts": [
+        "habe",
+        "seist",
+        "seien",
+        "sei"
+      ],
+      "a": 3,
+      "tr": "Araçla gittiğini söylüyor.",
+      "why": "fahren **sein** alır: sie sei gefahren."
+    },
+    {
+      "q": "Er sagt: „Ich werde helfen.“ Er sagt, er ___ helfen.",
+      "opts": [
+        "werde",
+        "werdest",
+        "würden",
+        "werden"
+      ],
+      "a": 0,
+      "tr": "Yardım edeceğini söylüyor.",
+      "why": "Gelecek aktarımı: er **werde**."
+    },
+    {
+      "q": "Sie fragt, ___ er Zeit habe.",
+      "opts": [
+        "ob",
+        "dass",
+        "denn",
+        "oder"
+      ],
+      "a": 0,
+      "tr": "Vakti olup olmadığını soruyor.",
+      "why": "Evet/hayır sorusu **ob** ile aktarılır."
+    },
+    {
+      "q": "Sie fragt, ___ er wohne. (nerede)",
+      "opts": [
+        "was",
+        "dass",
+        "wer",
+        "wo"
+      ],
+      "a": 3,
+      "tr": "Nerede oturduğunu soruyor.",
+      "why": "W-sorusunda soru sözcüğü korunur."
+    },
+    {
+      "q": "Er sagt: „Warte!“ (emir aktarımı) Er sagt, ich ___ warten.",
+      "opts": [
+        "solle",
+        "sollest",
+        "sollen",
+        "sollet"
+      ],
+      "a": 0,
+      "tr": "Beklememi söylüyor.",
+      "why": "Emir **sollen** ile aktarılır."
+    },
+    {
+      "q": "Er sagt, dass er krank ___.",
+      "opts": [
+        "seie",
+        "seist",
+        "sei",
+        "seien"
+      ],
+      "a": 2,
+      "tr": "Hasta olduğunu söylüyor.",
+      "why": "dass cümlesinde fiil sonda: **sei**."
+    },
+    {
+      "q": "Die Arbeiter sagen, sie ___ zu wenig Geld. (haben; Konjunktiv I indikativle aynı)",
+      "opts": [
+        "habest",
+        "hätten",
+        "habet",
+        "hätte"
+      ],
+      "a": 1,
+      "tr": "İşçiler çok az paraları olduğunu söylüyor.",
+      "why": "haben = Indikativ ile aynı; **hätten** kullanılır."
+    },
+    {
+      "q": "Die Eltern sagen, sie ___ am Abend. (kommen; Konjunktiv I indikativle aynı)",
+      "opts": [
+        "käme",
+        "kämen",
+        "kommest",
+        "kommet"
+      ],
+      "a": 1,
+      "tr": "Ebeveynler akşam geleceklerini söylüyor.",
+      "why": "kommen belirsiz kalır: **kämen**."
+    },
+    {
+      "q": "Er sagt: „Ich bin krank.“ Er sagt, er ___ krank.",
+      "opts": [
+        "seie",
+        "bin",
+        "seist",
+        "sei"
+      ],
+      "a": 3,
+      "tr": "Hasta olduğunu söylüyor.",
+      "why": "sein istisna: er **sei**."
+    },
+    {
+      "q": "Die Zeitung schreibt, der Präsident ___ nach Berlin gereist.",
+      "opts": [
+        "habe",
+        "seien",
+        "sei",
+        "seie"
+      ],
+      "a": 2,
+      "tr": "Gazete cumhurbaşkanının Berlin'e gittiğini yazıyor.",
+      "why": "reisen **sein** alır: er sei gereist."
+    },
+    {
+      "q": "Sie sagte, ihr Bruder ___ das Buch schon gelesen. (Konjunktiv I)",
+      "opts": [
+        "sei",
+        "habest",
+        "haben",
+        "habe"
+      ],
+      "a": 3,
+      "tr": "Kardeşinin kitabı çoktan okuduğunu söyledi.",
+      "why": "lesen **haben** alır: habe gelesen."
+    }
+  ]
 }

@@ -1,489 +1,490 @@
 {
- "title": "Modalverben",
- "level": "A1",
- "summary": "Modal fiil çekilir ve 2. sırada durur; asıl fiil mastar halinde en sona gider.",
- "blocks": [
-  {
-   "t": "key",
-   "items": [
-    "[[v|Modal fiil]] 2. sırada, [[v|mastar]] **sonda**",
-    "**ich** ve **er/sie/es** biçimi aynıdır, ek almaz",
-    "Çoğunda tekilde sesli harf değişir"
-   ]
-  },
-  {
-   "t": "formula",
-   "label": "Cümle çerçevesi",
-   "parts": [
-    [
-     "Özne",
-     "s"
-    ],
-    [
-     "Modal",
-     "v"
-    ],
-    [
-     "Diğer",
-     "x"
-    ],
-    [
-     "Mastar",
-     "v"
-    ]
-   ],
-   "ex": [
-    "[[s|Ich]] [[v|kann]] gut [[v|schwimmen]].",
-    "İyi yüzebiliyorum."
-   ]
-  },
-  {
-   "t": "h",
-   "text": "Anlamları"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Fiil",
-    "Anlam",
-    "Örnek",
-    "Türkçe"
-   ],
-   "rows": [
-    [
-     "können",
-     "-ebilmek",
-     "Ich [[v|kann]] kochen.",
-     "Yemek yapabiliyorum."
-    ],
-    [
-     "müssen",
-     "zorunda olmak",
-     "Ich [[v|muss]] lernen.",
-     "Ders çalışmam gerek."
-    ],
-    [
-     "dürfen",
-     "izinli olmak",
-     "[[v|Darf]] ich rein?",
-     "Girebilir miyim?"
-    ],
-    [
-     "sollen",
-     "-meli (başkasının isteği)",
-     "Du [[v|sollst]] kommen.",
-     "Gelmen isteniyor."
-    ],
-    [
-     "wollen",
-     "istemek (kararlı)",
-     "Er [[v|will]] schlafen.",
-     "Uyumak istiyor."
-    ],
-    [
-     "möchten",
-     "istemek (kibar)",
-     "Ich [[v|möchte]] zahlen.",
-     "Ödemek istiyorum."
-    ],
-    [
-     "mögen",
-     "sevmek",
-     "Ich [[v|mag]] Tee.",
-     "Çayı severim."
-    ]
-   ]
-  },
-  {
-   "t": "img",
-   "desc": "Trafik levhaları tarzında simgeler: yeşil izin levhası (dürfen), kırmızı yasak (nicht dürfen), ünlem (müssen), kas (können), kalp (mögen)."
-  },
-  {
-   "t": "h",
-   "text": "Çekim"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Özne",
-    "können",
-    "müssen",
-    "dürfen",
-    "wollen"
-   ],
-   "rows": [
-    [
-     "ich",
-     "kann",
-     "muss",
-     "darf",
-     "will"
-    ],
-    [
-     "du",
-     "kannst",
-     "musst",
-     "darfst",
-     "willst"
-    ],
-    [
-     "er / sie / es",
-     "kann",
-     "muss",
-     "darf",
-     "will"
-    ],
-    [
-     "wir",
-     "können",
-     "müssen",
-     "dürfen",
-     "wollen"
-    ],
-    [
-     "ihr",
-     "könnt",
-     "müsst",
-     "dürft",
-     "wollt"
-    ],
-    [
-     "sie / Sie",
-     "können",
-     "müssen",
-     "dürfen",
-     "wollen"
-    ]
-   ]
-  },
-  {
-   "t": "table",
-   "head": [
-    "Özne",
-    "sollen",
-    "mögen",
-    "möchten"
-   ],
-   "rows": [
-    [
-     "ich",
-     "soll",
-     "mag",
-     "möchte"
-    ],
-    [
-     "du",
-     "sollst",
-     "magst",
-     "möchtest"
-    ],
-    [
-     "er / sie / es",
-     "soll",
-     "mag",
-     "möchte"
-    ],
-    [
-     "wir",
-     "sollen",
-     "mögen",
-     "möchten"
-    ],
-    [
-     "ihr",
-     "sollt",
-     "mögt",
-     "möchtet"
-    ],
-    [
-     "sie / Sie",
-     "sollen",
-     "mögen",
-     "möchten"
-    ]
-   ]
-  },
-  {
-   "t": "warn",
-   "text": "**nicht müssen** = gerek yok. **nicht dürfen** = yasak. Hier **darf** man nicht parken: Buraya park etmek yasak."
-  },
-  {
-   "t": "ex",
-   "items": [
-    [
-     "[[v|Kannst]] du mir [[v|helfen]]?",
-     "Bana yardım edebilir misin?"
-    ],
-    [
-     "Du [[v|musst]] nicht [[v|kommen]].",
-     "Gelmek zorunda değilsin."
-    ]
-   ]
-  },
-  {
-   "t": "h",
-   "text": "Sık yapılan hata"
-  },
-  {
-   "t": "compare",
-   "bad": "Ich kann schwimme.",
-   "good": "Ich kann [[v|schwimmen]].",
-   "why": "İkinci fiil mastar kalır."
-  },
-  {
-   "t": "compare",
-   "bad": "Er kannt kommen.",
-   "good": "Er [[v|kann]] kommen.",
-   "why": "er biçimi ek almaz."
-  },
-  {
-   "t": "compare",
-   "bad": "Ich muss lernen Deutsch.",
-   "good": "Ich muss Deutsch [[v|lernen]].",
-   "why": "Mastar cümlenin sonuna gider."
-  }
- ],
- "id": "a1-07",
- "exercises": [
-  {
-   "q": "Ich ___ gut schwimmen. (können)",
-   "opts": [
-    "könnt",
-    "kann",
-    "können",
-    "kannst"
-   ],
-   "a": 1,
-   "tr": "İyi yüzebiliyorum.",
-   "why": "ich biçimi ek almaz: **kann**."
-  },
-  {
-   "q": "Du ___ mir helfen. (können)",
-   "opts": [
-    "könnt",
-    "können",
-    "kann",
-    "kannst"
-   ],
-   "a": 3,
-   "tr": "Bana yardım edebilirsin.",
-   "why": "du: **kannst**."
-  },
-  {
-   "q": "Er ___ schlafen. (wollen)",
-   "opts": [
-    "willst",
-    "wollt",
-    "willt",
-    "will"
-   ],
-   "a": 3,
-   "tr": "Uyumak istiyor.",
-   "why": "er biçimi ek almaz: **will**."
-  },
-  {
-   "q": "Ich ___ lernen. (müssen)",
-   "opts": [
-    "musst",
-    "müssen",
-    "muss",
-    "müsst"
-   ],
-   "a": 2,
-   "tr": "Ders çalışmam gerek.",
-   "why": "ich: **muss**."
-  },
-  {
-   "q": "___ ich rein? (dürfen)",
-   "opts": [
-    "Dürfen",
-    "Dürft",
-    "Darfst",
-    "Darf"
-   ],
-   "a": 3,
-   "tr": "Girebilir miyim?",
-   "why": "ich: **darf**."
-  },
-  {
-   "q": "Ich ___ Tee. (mögen)",
-   "opts": [
-    "möge",
-    "mögen",
-    "mag",
-    "magst"
-   ],
-   "a": 2,
-   "tr": "Çayı severim.",
-   "why": "mögen: ich **mag**."
-  },
-  {
-   "q": "Ich ___ zahlen. (möchten)",
-   "opts": [
-    "möchtet",
-    "möchten",
-    "möchtest",
-    "möchte"
-   ],
-   "a": 3,
-   "tr": "Ödemek istiyorum.",
-   "why": "möchten: ich **möchte**."
-  },
-  {
-   "q": "Wir ___ heute kommen. (können)",
-   "opts": [
-    "könnt",
-    "kannst",
-    "kann",
-    "können"
-   ],
-   "a": 3,
-   "tr": "Bugün gelebiliriz.",
-   "why": "wir biçimi mastarla aynıdır."
-  },
-  {
-   "q": "Ihr ___ lernen. (müssen)",
-   "opts": [
-    "musst",
-    "muss",
-    "müsst",
-    "müssen"
-   ],
-   "a": 2,
-   "tr": "Ders çalışmanız gerek.",
-   "why": "ihr: **müsst**."
-  },
-  {
-   "q": "Du ___ kommen. (sollen)",
-   "opts": [
-    "sollst",
-    "sollt",
-    "soll",
-    "sollen"
-   ],
-   "a": 0,
-   "tr": "Gelmen isteniyor.",
-   "why": "sollen: du **sollst**."
-  },
-  {
-   "q": "Ich kann gut ___. (kochen)",
-   "opts": [
-    "kocht",
-    "kochen",
-    "gekocht",
-    "koche"
-   ],
-   "a": 1,
-   "tr": "İyi yemek yapabiliyorum.",
-   "why": "Asıl fiil mastar halinde sonda durur."
-  },
-  {
-   "q": "Ich muss Deutsch ___.",
-   "opts": [
-    "gelernt",
-    "lernen",
-    "lerne",
-    "lernt"
-   ],
-   "a": 1,
-   "tr": "Almanca çalışmam gerek.",
-   "why": "Mastar cümlenin sonuna gider."
-  },
-  {
-   "q": "Er ___ kommen. (können)",
-   "opts": [
-    "kann",
-    "kannst",
-    "kannt",
-    "könnt"
-   ],
-   "a": 0,
-   "tr": "O gelebilir.",
-   "why": "er / sie / es: **kann**, ek yok."
-  },
-  {
-   "q": "Hier ___ man nicht parken. (dürfen; yasak)",
-   "opts": [
-    "darf",
-    "dürfen",
-    "darfst",
-    "dürft"
-   ],
-   "a": 0,
-   "tr": "Buraya park etmek yasak.",
-   "why": "man 3. tekildir: **darf**."
-  },
-  {
-   "q": "Du ___ nicht kommen. (müssen; gerek yok)",
-   "opts": [
-    "müsst",
-    "musst",
-    "muss",
-    "müssen"
-   ],
-   "a": 1,
-   "tr": "Gelmek zorunda değilsin.",
-   "why": "**nicht müssen** gerek yok demektir; du: musst."
-  },
-  {
-   "q": "___ du mir helfen? (können)",
-   "opts": [
-    "Kann",
-    "Können",
-    "Kannst",
-    "Könnt"
-   ],
-   "a": 2,
-   "tr": "Bana yardım edebilir misin?",
-   "why": "Soruda modal fiil başa gelir: **kannst du**."
-  },
-  {
-   "q": "Anna ___ Ärztin werden. (wollen)",
-   "opts": [
-    "willst",
-    "will",
-    "wollen",
-    "wollt"
-   ],
-   "a": 1,
-   "tr": "Anna doktor olmak istiyor.",
-   "why": "sie (tekil): **will**."
-  },
-  {
-   "q": "Die Kinder ___ nicht schlafen. (wollen)",
-   "opts": [
-    "wollen",
-    "will",
-    "wollt",
-    "willst"
-   ],
-   "a": 0,
-   "tr": "Çocuklar uyumak istemiyor.",
-   "why": "Çoğul özne: **wollen**."
-  },
-  {
-   "q": "Heute ___. (ich, müssen, arbeiten)",
-   "opts": [
-    "muss ich arbeiten",
-    "ich muss arbeiten",
-    "ich arbeiten muss",
-    "muss ich arbeite"
-   ],
-   "a": 0,
-   "tr": "Bugün çalışmam gerek.",
-   "why": "Modal 2. sırada, mastar sonda."
-  },
-  {
-   "q": "Ich möchte einen Kaffee ___.",
-   "opts": [
-    "trinkt",
-    "getrunken",
-    "trinken",
-    "trinke"
-   ],
-   "a": 2,
-   "tr": "Bir kahve içmek istiyorum.",
-   "why": "möchten ile ikinci fiil mastar olur."
-  }
- ]
+  "title": "Modalverben",
+  "level": "A1",
+  "summary": "Modal fiil çekilir ve 2. sırada durur; asıl fiil mastar halinde en sona gider.",
+  "blocks": [
+    {
+      "t": "key",
+      "items": [
+        "[[v|Modal fiil]] 2. sırada, [[v|mastar]] **sonda**",
+        "**ich** ve **er/sie/es** biçimi aynıdır, ek almaz",
+        "Çoğunda tekilde sesli harf değişir"
+      ]
+    },
+    {
+      "t": "formula",
+      "label": "Cümle çerçevesi",
+      "parts": [
+        [
+          "Özne",
+          "s"
+        ],
+        [
+          "Modal",
+          "v"
+        ],
+        [
+          "Diğer",
+          "x"
+        ],
+        [
+          "Mastar",
+          "v"
+        ]
+      ],
+      "ex": [
+        "[[s|Ich]] [[v|kann]] gut [[v|schwimmen]].",
+        "İyi yüzebiliyorum."
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Anlamları"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Fiil",
+        "Anlam",
+        "Örnek",
+        "Türkçe"
+      ],
+      "rows": [
+        [
+          "können",
+          "-ebilmek",
+          "Ich [[v|kann]] kochen.",
+          "Yemek yapabiliyorum."
+        ],
+        [
+          "müssen",
+          "zorunda olmak",
+          "Ich [[v|muss]] lernen.",
+          "Ders çalışmam gerek."
+        ],
+        [
+          "dürfen",
+          "izinli olmak",
+          "[[v|Darf]] ich rein?",
+          "Girebilir miyim?"
+        ],
+        [
+          "sollen",
+          "-meli (başkasının isteği)",
+          "Du [[v|sollst]] kommen.",
+          "Gelmen isteniyor."
+        ],
+        [
+          "wollen",
+          "istemek (kararlı)",
+          "Er [[v|will]] schlafen.",
+          "Uyumak istiyor."
+        ],
+        [
+          "möchten",
+          "istemek (kibar)",
+          "Ich [[v|möchte]] zahlen.",
+          "Ödemek istiyorum."
+        ],
+        [
+          "mögen",
+          "sevmek",
+          "Ich [[v|mag]] Tee.",
+          "Çayı severim."
+        ]
+      ]
+    },
+    {
+      "t": "img",
+      "desc": "Trafik levhaları tarzında simgeler: yeşil izin levhası (dürfen), kırmızı yasak (nicht dürfen), ünlem (müssen), kas (können), kalp (mögen).",
+      "src": "lessons/img/a1-07.svg"
+    },
+    {
+      "t": "h",
+      "text": "Çekim"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Özne",
+        "können",
+        "müssen",
+        "dürfen",
+        "wollen"
+      ],
+      "rows": [
+        [
+          "ich",
+          "kann",
+          "muss",
+          "darf",
+          "will"
+        ],
+        [
+          "du",
+          "kannst",
+          "musst",
+          "darfst",
+          "willst"
+        ],
+        [
+          "er / sie / es",
+          "kann",
+          "muss",
+          "darf",
+          "will"
+        ],
+        [
+          "wir",
+          "können",
+          "müssen",
+          "dürfen",
+          "wollen"
+        ],
+        [
+          "ihr",
+          "könnt",
+          "müsst",
+          "dürft",
+          "wollt"
+        ],
+        [
+          "sie / Sie",
+          "können",
+          "müssen",
+          "dürfen",
+          "wollen"
+        ]
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        "Özne",
+        "sollen",
+        "mögen",
+        "möchten"
+      ],
+      "rows": [
+        [
+          "ich",
+          "soll",
+          "mag",
+          "möchte"
+        ],
+        [
+          "du",
+          "sollst",
+          "magst",
+          "möchtest"
+        ],
+        [
+          "er / sie / es",
+          "soll",
+          "mag",
+          "möchte"
+        ],
+        [
+          "wir",
+          "sollen",
+          "mögen",
+          "möchten"
+        ],
+        [
+          "ihr",
+          "sollt",
+          "mögt",
+          "möchtet"
+        ],
+        [
+          "sie / Sie",
+          "sollen",
+          "mögen",
+          "möchten"
+        ]
+      ]
+    },
+    {
+      "t": "warn",
+      "text": "**nicht müssen** = gerek yok. **nicht dürfen** = yasak. Hier **darf** man nicht parken: Buraya park etmek yasak."
+    },
+    {
+      "t": "ex",
+      "items": [
+        [
+          "[[v|Kannst]] du mir [[v|helfen]]?",
+          "Bana yardım edebilir misin?"
+        ],
+        [
+          "Du [[v|musst]] nicht [[v|kommen]].",
+          "Gelmek zorunda değilsin."
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Sık yapılan hata"
+    },
+    {
+      "t": "compare",
+      "bad": "Ich kann schwimme.",
+      "good": "Ich kann [[v|schwimmen]].",
+      "why": "İkinci fiil mastar kalır."
+    },
+    {
+      "t": "compare",
+      "bad": "Er kannt kommen.",
+      "good": "Er [[v|kann]] kommen.",
+      "why": "er biçimi ek almaz."
+    },
+    {
+      "t": "compare",
+      "bad": "Ich muss lernen Deutsch.",
+      "good": "Ich muss Deutsch [[v|lernen]].",
+      "why": "Mastar cümlenin sonuna gider."
+    }
+  ],
+  "id": "a1-07",
+  "exercises": [
+    {
+      "q": "Ich ___ gut schwimmen. (können)",
+      "opts": [
+        "könnt",
+        "kann",
+        "können",
+        "kannst"
+      ],
+      "a": 1,
+      "tr": "İyi yüzebiliyorum.",
+      "why": "ich biçimi ek almaz: **kann**."
+    },
+    {
+      "q": "Du ___ mir helfen. (können)",
+      "opts": [
+        "könnt",
+        "können",
+        "kann",
+        "kannst"
+      ],
+      "a": 3,
+      "tr": "Bana yardım edebilirsin.",
+      "why": "du: **kannst**."
+    },
+    {
+      "q": "Er ___ schlafen. (wollen)",
+      "opts": [
+        "willst",
+        "wollt",
+        "willt",
+        "will"
+      ],
+      "a": 3,
+      "tr": "Uyumak istiyor.",
+      "why": "er biçimi ek almaz: **will**."
+    },
+    {
+      "q": "Ich ___ lernen. (müssen)",
+      "opts": [
+        "musst",
+        "müssen",
+        "muss",
+        "müsst"
+      ],
+      "a": 2,
+      "tr": "Ders çalışmam gerek.",
+      "why": "ich: **muss**."
+    },
+    {
+      "q": "___ ich rein? (dürfen)",
+      "opts": [
+        "Dürfen",
+        "Dürft",
+        "Darfst",
+        "Darf"
+      ],
+      "a": 3,
+      "tr": "Girebilir miyim?",
+      "why": "ich: **darf**."
+    },
+    {
+      "q": "Ich ___ Tee. (mögen)",
+      "opts": [
+        "möge",
+        "mögen",
+        "mag",
+        "magst"
+      ],
+      "a": 2,
+      "tr": "Çayı severim.",
+      "why": "mögen: ich **mag**."
+    },
+    {
+      "q": "Ich ___ zahlen. (möchten)",
+      "opts": [
+        "möchtet",
+        "möchten",
+        "möchtest",
+        "möchte"
+      ],
+      "a": 3,
+      "tr": "Ödemek istiyorum.",
+      "why": "möchten: ich **möchte**."
+    },
+    {
+      "q": "Wir ___ heute kommen. (können)",
+      "opts": [
+        "könnt",
+        "kannst",
+        "kann",
+        "können"
+      ],
+      "a": 3,
+      "tr": "Bugün gelebiliriz.",
+      "why": "wir biçimi mastarla aynıdır."
+    },
+    {
+      "q": "Ihr ___ lernen. (müssen)",
+      "opts": [
+        "musst",
+        "muss",
+        "müsst",
+        "müssen"
+      ],
+      "a": 2,
+      "tr": "Ders çalışmanız gerek.",
+      "why": "ihr: **müsst**."
+    },
+    {
+      "q": "Du ___ kommen. (sollen)",
+      "opts": [
+        "sollst",
+        "sollt",
+        "soll",
+        "sollen"
+      ],
+      "a": 0,
+      "tr": "Gelmen isteniyor.",
+      "why": "sollen: du **sollst**."
+    },
+    {
+      "q": "Ich kann gut ___. (kochen)",
+      "opts": [
+        "kocht",
+        "kochen",
+        "gekocht",
+        "koche"
+      ],
+      "a": 1,
+      "tr": "İyi yemek yapabiliyorum.",
+      "why": "Asıl fiil mastar halinde sonda durur."
+    },
+    {
+      "q": "Ich muss Deutsch ___.",
+      "opts": [
+        "gelernt",
+        "lernen",
+        "lerne",
+        "lernt"
+      ],
+      "a": 1,
+      "tr": "Almanca çalışmam gerek.",
+      "why": "Mastar cümlenin sonuna gider."
+    },
+    {
+      "q": "Er ___ kommen. (können)",
+      "opts": [
+        "kann",
+        "kannst",
+        "kannt",
+        "könnt"
+      ],
+      "a": 0,
+      "tr": "O gelebilir.",
+      "why": "er / sie / es: **kann**, ek yok."
+    },
+    {
+      "q": "Hier ___ man nicht parken. (dürfen; yasak)",
+      "opts": [
+        "darf",
+        "dürfen",
+        "darfst",
+        "dürft"
+      ],
+      "a": 0,
+      "tr": "Buraya park etmek yasak.",
+      "why": "man 3. tekildir: **darf**."
+    },
+    {
+      "q": "Du ___ nicht kommen. (müssen; gerek yok)",
+      "opts": [
+        "müsst",
+        "musst",
+        "muss",
+        "müssen"
+      ],
+      "a": 1,
+      "tr": "Gelmek zorunda değilsin.",
+      "why": "**nicht müssen** gerek yok demektir; du: musst."
+    },
+    {
+      "q": "___ du mir helfen? (können)",
+      "opts": [
+        "Kann",
+        "Können",
+        "Kannst",
+        "Könnt"
+      ],
+      "a": 2,
+      "tr": "Bana yardım edebilir misin?",
+      "why": "Soruda modal fiil başa gelir: **kannst du**."
+    },
+    {
+      "q": "Anna ___ Ärztin werden. (wollen)",
+      "opts": [
+        "willst",
+        "will",
+        "wollen",
+        "wollt"
+      ],
+      "a": 1,
+      "tr": "Anna doktor olmak istiyor.",
+      "why": "sie (tekil): **will**."
+    },
+    {
+      "q": "Die Kinder ___ nicht schlafen. (wollen)",
+      "opts": [
+        "wollen",
+        "will",
+        "wollt",
+        "willst"
+      ],
+      "a": 0,
+      "tr": "Çocuklar uyumak istemiyor.",
+      "why": "Çoğul özne: **wollen**."
+    },
+    {
+      "q": "Heute ___. (ich, müssen, arbeiten)",
+      "opts": [
+        "muss ich arbeiten",
+        "ich muss arbeiten",
+        "ich arbeiten muss",
+        "muss ich arbeite"
+      ],
+      "a": 0,
+      "tr": "Bugün çalışmam gerek.",
+      "why": "Modal 2. sırada, mastar sonda."
+    },
+    {
+      "q": "Ich möchte einen Kaffee ___.",
+      "opts": [
+        "trinkt",
+        "getrunken",
+        "trinken",
+        "trinke"
+      ],
+      "a": 2,
+      "tr": "Bir kahve içmek istiyorum.",
+      "why": "möchten ile ikinci fiil mastar olur."
+    }
+  ]
 }

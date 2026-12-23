@@ -1,400 +1,401 @@
 {
- "title": "Adjektivdeklination (Einführung)",
- "level": "A2",
- "summary": "İsimden önce gelen sıfat, artikele ve hale göre bir ek alır.",
- "blocks": [
-  {
-   "t": "key",
-   "items": [
-    "İsimden **sonra** sıfat ek almaz: Der Hund ist klein.",
-    "İsimden **önce** ek alır: der klein[[e|e]] Hund",
-    "der / die / das sonrası: çoğunlukla [[e|-e]] ya da [[e|-en]]",
-    "ein sonrası: cinsiyeti sıfat gösterir ([[e|-er, -es]])"
-   ]
-  },
-  {
-   "t": "img",
-   "desc": "Küçük köpek resmi iki kez: birinde 'Der Hund ist klein', diğerinde 'ein kleiner Hund'; -er eki renkli olsun."
-  },
-  {
-   "t": "h",
-   "text": "der, die, das sonrası"
-  },
-  {
-   "t": "table",
-   "head": [
-    "",
-    "[[der|eril]]",
-    "[[die|dişil]]",
-    "[[das|nötr]]",
-    "çoğul"
-   ],
-   "rows": [
-    [
-     "Nom.",
-     "der gut[[e|e]]",
-     "die gut[[e|e]]",
-     "das gut[[e|e]]",
-     "die gut[[e|en]]"
-    ],
-    [
-     "Akk.",
-     "den gut[[e|en]]",
-     "die gut[[e|e]]",
-     "das gut[[e|e]]",
-     "die gut[[e|en]]"
-    ],
-    [
-     "Dat.",
-     "dem gut[[e|en]]",
-     "der gut[[e|en]]",
-     "dem gut[[e|en]]",
-     "den gut[[e|en]]"
-    ]
-   ]
-  },
-  {
-   "t": "h",
-   "text": "ein, kein, mein sonrası"
-  },
-  {
-   "t": "table",
-   "head": [
-    "",
-    "[[der|eril]]",
-    "[[die|dişil]]",
-    "[[das|nötr]]",
-    "çoğul"
-   ],
-   "rows": [
-    [
-     "Nom.",
-     "ein gut[[e|er]]",
-     "eine gut[[e|e]]",
-     "ein gut[[e|es]]",
-     "meine gut[[e|en]]"
-    ],
-    [
-     "Akk.",
-     "einen gut[[e|en]]",
-     "eine gut[[e|e]]",
-     "ein gut[[e|es]]",
-     "meine gut[[e|en]]"
-    ],
-    [
-     "Dat.",
-     "einem gut[[e|en]]",
-     "einer gut[[e|en]]",
-     "einem gut[[e|en]]",
-     "meinen gut[[e|en]]"
-    ]
-   ]
-  },
-  {
-   "t": "tip",
-   "text": "Kısa yol: **Dativ** ve **çoğul** (artikelli) → hep [[e|-en]]."
-  },
-  {
-   "t": "formula",
-   "label": "Sıfatın yeri",
-   "parts": [
-    [
-     "Artikel",
-     "x"
-    ],
-    [
-     "Sıfat + ek",
-     "e"
-    ],
-    [
-     "İsim",
-     "o"
-    ]
-   ],
-   "ex": [
-    "ein [[e|neues]] [[o|Auto]]",
-    "yeni bir araba"
-   ]
-  },
-  {
-   "t": "ex",
-   "items": [
-    [
-     "Das ist ein [[e|netter]] Mann.",
-     "Bu nazik bir adam."
-    ],
-    [
-     "Ich kaufe den [[e|roten]] Pullover.",
-     "Kırmızı kazağı alıyorum."
-    ],
-    [
-     "Sie wohnt in einer [[e|kleinen]] Stadt.",
-     "Küçük bir şehirde oturuyor."
-    ],
-    [
-     "Wir haben ein [[e|neues]] Sofa.",
-     "Yeni bir kanepemiz var."
-    ]
-   ]
-  },
-  {
-   "t": "h",
-   "text": "Sık yapılan hata"
-  },
-  {
-   "t": "compare",
-   "bad": "Das ist ein klein Kind.",
-   "good": "Das ist ein klein[[e|es]] Kind.",
-   "why": "İsimden önceki sıfat mutlaka ek alır."
-  },
-  {
-   "t": "compare",
-   "bad": "Der Film ist gute.",
-   "good": "Der Film ist gut.",
-   "why": "İsimden sonra gelen sıfata ek gelmez."
-  }
- ],
- "id": "a2-08",
- "exercises": [
-  {
-   "q": "Der Hund ist ___. (klein)",
-   "opts": [
-    "kleine",
-    "kleiner",
-    "kleinen",
-    "klein"
-   ],
-   "a": 3,
-   "tr": "Köpek küçük.",
-   "why": "İsimden sonraki sıfat **ek almaz**."
-  },
-  {
-   "q": "Der ___ Hund schläft. (klein)",
-   "opts": [
-    "kleine",
-    "kleiner",
-    "klein",
-    "kleines"
-   ],
-   "a": 0,
-   "tr": "Küçük köpek uyuyor.",
-   "why": "der sonrası Nominativ: **-e**."
-  },
-  {
-   "q": "Die ___ Frau ist meine Lehrerin. (jung)",
-   "opts": [
-    "junge",
-    "junges",
-    "jung",
-    "junger"
-   ],
-   "a": 0,
-   "tr": "Genç kadın benim öğretmenim.",
-   "why": "die sonrası Nominativ: **-e**."
-  },
-  {
-   "q": "Das ist ein ___ Mann. (nett)",
-   "opts": [
-    "netter",
-    "nettes",
-    "netten",
-    "nette"
-   ],
-   "a": 0,
-   "tr": "Bu nazik bir adam.",
-   "why": "ein + eril Nominativ: **-er**."
-  },
-  {
-   "q": "Das ist ein ___ Kind. (klein)",
-   "opts": [
-    "kleine",
-    "kleinen",
-    "kleiner",
-    "kleines"
-   ],
-   "a": 3,
-   "tr": "Bu küçük bir çocuk.",
-   "why": "ein + nötr: **-es**."
-  },
-  {
-   "q": "Sie hat eine ___ Tasche. (neu)",
-   "opts": [
-    "neuen",
-    "neues",
-    "neuer",
-    "neue"
-   ],
-   "a": 3,
-   "tr": "Yeni bir çantası var.",
-   "why": "eine + Akkusativ: **-e**."
-  },
-  {
-   "q": "Ich kaufe den ___ Pullover. (rot)",
-   "opts": [
-    "roter",
-    "rote",
-    "roten",
-    "rotes"
-   ],
-   "a": 2,
-   "tr": "Kırmızı kazağı alıyorum.",
-   "why": "Eril Akkusativ: den … **-en**."
-  },
-  {
-   "q": "Er hat einen ___ Garten. (groß)",
-   "opts": [
-    "großes",
-    "große",
-    "großer",
-    "großen"
-   ],
-   "a": 3,
-   "tr": "Büyük bir bahçesi var.",
-   "why": "einen sonrası **-en**."
-  },
-  {
-   "q": "Wir haben ein ___ Sofa. (neu)",
-   "opts": [
-    "neues",
-    "neue",
-    "neuen",
-    "neuer"
-   ],
-   "a": 0,
-   "tr": "Yeni bir kanepemiz var.",
-   "why": "ein + nötr Akkusativ: **-es**."
-  },
-  {
-   "q": "Sie wohnt in einer ___ Stadt. (klein)",
-   "opts": [
-    "kleine",
-    "kleinen",
-    "kleines",
-    "kleiner"
-   ],
-   "a": 1,
-   "tr": "Küçük bir şehirde oturuyor.",
-   "why": "Dativde ek hep **-en**."
-  },
-  {
-   "q": "Die ___ Kinder spielen im Garten. (klein)",
-   "opts": [
-    "kleiner",
-    "kleinen",
-    "kleines",
-    "kleine"
-   ],
-   "a": 1,
-   "tr": "Küçük çocuklar bahçede oynuyor.",
-   "why": "die çoğul sonrası **-en**."
-  },
-  {
-   "q": "Ich helfe dem ___ Mann. (alt)",
-   "opts": [
-    "alten",
-    "alter",
-    "altes",
-    "alte"
-   ],
-   "a": 0,
-   "tr": "Yaşlı adama yardım ediyorum.",
-   "why": "Dativde ek **-en**."
-  },
-  {
-   "q": "Das ___ Auto ist teuer. (neu)",
-   "opts": [
-    "neues",
-    "neuen",
-    "neuer",
-    "neue"
-   ],
-   "a": 3,
-   "tr": "Yeni araba pahalı.",
-   "why": "das sonrası Nominativ: **-e**."
-  },
-  {
-   "q": "Meine ___ Freunde kommen heute. (gut)",
-   "opts": [
-    "gutes",
-    "gute",
-    "guter",
-    "guten"
-   ],
-   "a": 3,
-   "tr": "İyi arkadaşlarım bugün geliyor.",
-   "why": "Çoğulda mein sonrası **-en**."
-  },
-  {
-   "q": "Mein ___ Bruder studiert. (groß)",
-   "opts": [
-    "große",
-    "großes",
-    "großer",
-    "großen"
-   ],
-   "a": 2,
-   "tr": "Ağabeyim üniversitede okuyor.",
-   "why": "mein + eril Nominativ: **-er**."
-  },
-  {
-   "q": "Ich trage das ___ Hemd. (weiß)",
-   "opts": [
-    "weißer",
-    "weißes",
-    "weißen",
-    "weiße"
-   ],
-   "a": 3,
-   "tr": "Beyaz gömleği giyiyorum.",
-   "why": "das sonrası Akkusativ: **-e**."
-  },
-  {
-   "q": "Er fährt mit dem ___ Fahrrad. (alt)",
-   "opts": [
-    "alte",
-    "alten",
-    "alter",
-    "altes"
-   ],
-   "a": 1,
-   "tr": "Eski bisikletle gidiyor.",
-   "why": "mit + Dativ: **-en**."
-  },
-  {
-   "q": "Ich habe kein ___ Zimmer. (groß)",
-   "opts": [
-    "großer",
-    "große",
-    "großes",
-    "großen"
-   ],
-   "a": 2,
-   "tr": "Büyük bir odam yok.",
-   "why": "kein + nötr Akkusativ: **-es**."
-  },
-  {
-   "q": "Er spielt mit den ___ Kindern. (klein)",
-   "opts": [
-    "kleines",
-    "kleiner",
-    "kleinen",
-    "kleine"
-   ],
-   "a": 2,
-   "tr": "Küçük çocuklarla oynuyor.",
-   "why": "Çoğul Dativ: **-en**."
-  },
-  {
-   "q": "Kennst du die ___ Lehrerin? (neu)",
-   "opts": [
-    "neues",
-    "neuen",
-    "neue",
-    "neuer"
-   ],
-   "a": 2,
-   "tr": "Yeni öğretmeni tanıyor musun?",
-   "why": "die tekil Akkusativ: **-e**."
-  }
- ]
+  "title": "Adjektivdeklination (Einführung)",
+  "level": "A2",
+  "summary": "İsimden önce gelen sıfat, artikele ve hale göre bir ek alır.",
+  "blocks": [
+    {
+      "t": "key",
+      "items": [
+        "İsimden **sonra** sıfat ek almaz: Der Hund ist klein.",
+        "İsimden **önce** ek alır: der klein[[e|e]] Hund",
+        "der / die / das sonrası: çoğunlukla [[e|-e]] ya da [[e|-en]]",
+        "ein sonrası: cinsiyeti sıfat gösterir ([[e|-er, -es]])"
+      ]
+    },
+    {
+      "t": "img",
+      "desc": "Küçük köpek resmi iki kez: birinde 'Der Hund ist klein', diğerinde 'ein kleiner Hund'; -er eki renkli olsun.",
+      "src": "lessons/img/a2-08.svg"
+    },
+    {
+      "t": "h",
+      "text": "der, die, das sonrası"
+    },
+    {
+      "t": "table",
+      "head": [
+        "",
+        "[[der|eril]]",
+        "[[die|dişil]]",
+        "[[das|nötr]]",
+        "çoğul"
+      ],
+      "rows": [
+        [
+          "Nom.",
+          "der gut[[e|e]]",
+          "die gut[[e|e]]",
+          "das gut[[e|e]]",
+          "die gut[[e|en]]"
+        ],
+        [
+          "Akk.",
+          "den gut[[e|en]]",
+          "die gut[[e|e]]",
+          "das gut[[e|e]]",
+          "die gut[[e|en]]"
+        ],
+        [
+          "Dat.",
+          "dem gut[[e|en]]",
+          "der gut[[e|en]]",
+          "dem gut[[e|en]]",
+          "den gut[[e|en]]"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "ein, kein, mein sonrası"
+    },
+    {
+      "t": "table",
+      "head": [
+        "",
+        "[[der|eril]]",
+        "[[die|dişil]]",
+        "[[das|nötr]]",
+        "çoğul"
+      ],
+      "rows": [
+        [
+          "Nom.",
+          "ein gut[[e|er]]",
+          "eine gut[[e|e]]",
+          "ein gut[[e|es]]",
+          "meine gut[[e|en]]"
+        ],
+        [
+          "Akk.",
+          "einen gut[[e|en]]",
+          "eine gut[[e|e]]",
+          "ein gut[[e|es]]",
+          "meine gut[[e|en]]"
+        ],
+        [
+          "Dat.",
+          "einem gut[[e|en]]",
+          "einer gut[[e|en]]",
+          "einem gut[[e|en]]",
+          "meinen gut[[e|en]]"
+        ]
+      ]
+    },
+    {
+      "t": "tip",
+      "text": "Kısa yol: **Dativ** ve **çoğul** (artikelli) → hep [[e|-en]]."
+    },
+    {
+      "t": "formula",
+      "label": "Sıfatın yeri",
+      "parts": [
+        [
+          "Artikel",
+          "x"
+        ],
+        [
+          "Sıfat + ek",
+          "e"
+        ],
+        [
+          "İsim",
+          "o"
+        ]
+      ],
+      "ex": [
+        "ein [[e|neues]] [[o|Auto]]",
+        "yeni bir araba"
+      ]
+    },
+    {
+      "t": "ex",
+      "items": [
+        [
+          "Das ist ein [[e|netter]] Mann.",
+          "Bu nazik bir adam."
+        ],
+        [
+          "Ich kaufe den [[e|roten]] Pullover.",
+          "Kırmızı kazağı alıyorum."
+        ],
+        [
+          "Sie wohnt in einer [[e|kleinen]] Stadt.",
+          "Küçük bir şehirde oturuyor."
+        ],
+        [
+          "Wir haben ein [[e|neues]] Sofa.",
+          "Yeni bir kanepemiz var."
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Sık yapılan hata"
+    },
+    {
+      "t": "compare",
+      "bad": "Das ist ein klein Kind.",
+      "good": "Das ist ein klein[[e|es]] Kind.",
+      "why": "İsimden önceki sıfat mutlaka ek alır."
+    },
+    {
+      "t": "compare",
+      "bad": "Der Film ist gute.",
+      "good": "Der Film ist gut.",
+      "why": "İsimden sonra gelen sıfata ek gelmez."
+    }
+  ],
+  "id": "a2-08",
+  "exercises": [
+    {
+      "q": "Der Hund ist ___. (klein)",
+      "opts": [
+        "kleine",
+        "kleiner",
+        "kleinen",
+        "klein"
+      ],
+      "a": 3,
+      "tr": "Köpek küçük.",
+      "why": "İsimden sonraki sıfat **ek almaz**."
+    },
+    {
+      "q": "Der ___ Hund schläft. (klein)",
+      "opts": [
+        "kleine",
+        "kleiner",
+        "klein",
+        "kleines"
+      ],
+      "a": 0,
+      "tr": "Küçük köpek uyuyor.",
+      "why": "der sonrası Nominativ: **-e**."
+    },
+    {
+      "q": "Die ___ Frau ist meine Lehrerin. (jung)",
+      "opts": [
+        "junge",
+        "junges",
+        "jung",
+        "junger"
+      ],
+      "a": 0,
+      "tr": "Genç kadın benim öğretmenim.",
+      "why": "die sonrası Nominativ: **-e**."
+    },
+    {
+      "q": "Das ist ein ___ Mann. (nett)",
+      "opts": [
+        "netter",
+        "nettes",
+        "netten",
+        "nette"
+      ],
+      "a": 0,
+      "tr": "Bu nazik bir adam.",
+      "why": "ein + eril Nominativ: **-er**."
+    },
+    {
+      "q": "Das ist ein ___ Kind. (klein)",
+      "opts": [
+        "kleine",
+        "kleinen",
+        "kleiner",
+        "kleines"
+      ],
+      "a": 3,
+      "tr": "Bu küçük bir çocuk.",
+      "why": "ein + nötr: **-es**."
+    },
+    {
+      "q": "Sie hat eine ___ Tasche. (neu)",
+      "opts": [
+        "neuen",
+        "neues",
+        "neuer",
+        "neue"
+      ],
+      "a": 3,
+      "tr": "Yeni bir çantası var.",
+      "why": "eine + Akkusativ: **-e**."
+    },
+    {
+      "q": "Ich kaufe den ___ Pullover. (rot)",
+      "opts": [
+        "roter",
+        "rote",
+        "roten",
+        "rotes"
+      ],
+      "a": 2,
+      "tr": "Kırmızı kazağı alıyorum.",
+      "why": "Eril Akkusativ: den … **-en**."
+    },
+    {
+      "q": "Er hat einen ___ Garten. (groß)",
+      "opts": [
+        "großes",
+        "große",
+        "großer",
+        "großen"
+      ],
+      "a": 3,
+      "tr": "Büyük bir bahçesi var.",
+      "why": "einen sonrası **-en**."
+    },
+    {
+      "q": "Wir haben ein ___ Sofa. (neu)",
+      "opts": [
+        "neues",
+        "neue",
+        "neuen",
+        "neuer"
+      ],
+      "a": 0,
+      "tr": "Yeni bir kanepemiz var.",
+      "why": "ein + nötr Akkusativ: **-es**."
+    },
+    {
+      "q": "Sie wohnt in einer ___ Stadt. (klein)",
+      "opts": [
+        "kleine",
+        "kleinen",
+        "kleines",
+        "kleiner"
+      ],
+      "a": 1,
+      "tr": "Küçük bir şehirde oturuyor.",
+      "why": "Dativde ek hep **-en**."
+    },
+    {
+      "q": "Die ___ Kinder spielen im Garten. (klein)",
+      "opts": [
+        "kleiner",
+        "kleinen",
+        "kleines",
+        "kleine"
+      ],
+      "a": 1,
+      "tr": "Küçük çocuklar bahçede oynuyor.",
+      "why": "die çoğul sonrası **-en**."
+    },
+    {
+      "q": "Ich helfe dem ___ Mann. (alt)",
+      "opts": [
+        "alten",
+        "alter",
+        "altes",
+        "alte"
+      ],
+      "a": 0,
+      "tr": "Yaşlı adama yardım ediyorum.",
+      "why": "Dativde ek **-en**."
+    },
+    {
+      "q": "Das ___ Auto ist teuer. (neu)",
+      "opts": [
+        "neues",
+        "neuen",
+        "neuer",
+        "neue"
+      ],
+      "a": 3,
+      "tr": "Yeni araba pahalı.",
+      "why": "das sonrası Nominativ: **-e**."
+    },
+    {
+      "q": "Meine ___ Freunde kommen heute. (gut)",
+      "opts": [
+        "gutes",
+        "gute",
+        "guter",
+        "guten"
+      ],
+      "a": 3,
+      "tr": "İyi arkadaşlarım bugün geliyor.",
+      "why": "Çoğulda mein sonrası **-en**."
+    },
+    {
+      "q": "Mein ___ Bruder studiert. (groß)",
+      "opts": [
+        "große",
+        "großes",
+        "großer",
+        "großen"
+      ],
+      "a": 2,
+      "tr": "Ağabeyim üniversitede okuyor.",
+      "why": "mein + eril Nominativ: **-er**."
+    },
+    {
+      "q": "Ich trage das ___ Hemd. (weiß)",
+      "opts": [
+        "weißer",
+        "weißes",
+        "weißen",
+        "weiße"
+      ],
+      "a": 3,
+      "tr": "Beyaz gömleği giyiyorum.",
+      "why": "das sonrası Akkusativ: **-e**."
+    },
+    {
+      "q": "Er fährt mit dem ___ Fahrrad. (alt)",
+      "opts": [
+        "alte",
+        "alten",
+        "alter",
+        "altes"
+      ],
+      "a": 1,
+      "tr": "Eski bisikletle gidiyor.",
+      "why": "mit + Dativ: **-en**."
+    },
+    {
+      "q": "Ich habe kein ___ Zimmer. (groß)",
+      "opts": [
+        "großer",
+        "große",
+        "großes",
+        "großen"
+      ],
+      "a": 2,
+      "tr": "Büyük bir odam yok.",
+      "why": "kein + nötr Akkusativ: **-es**."
+    },
+    {
+      "q": "Er spielt mit den ___ Kindern. (klein)",
+      "opts": [
+        "kleines",
+        "kleiner",
+        "kleinen",
+        "kleine"
+      ],
+      "a": 2,
+      "tr": "Küçük çocuklarla oynuyor.",
+      "why": "Çoğul Dativ: **-en**."
+    },
+    {
+      "q": "Kennst du die ___ Lehrerin? (neu)",
+      "opts": [
+        "neues",
+        "neuen",
+        "neue",
+        "neuer"
+      ],
+      "a": 2,
+      "tr": "Yeni öğretmeni tanıyor musun?",
+      "why": "die tekil Akkusativ: **-e**."
+    }
+  ]
 }

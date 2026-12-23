@@ -1,407 +1,408 @@
 {
- "title": "Bestimmter und unbestimmter Artikel",
- "level": "A1",
- "summary": "Her ismin bir artikeli vardır: belli olana der/die/das, belli olmayana ein/eine.",
- "blocks": [
-  {
-   "t": "key",
-   "items": [
-    "[[der|der]] eril, [[die|die]] dişil, [[das|das]] nötr",
-    "Yeni, belirsiz şey → **ein / eine**; bilinen şey → **der / die / das**",
-    "İsimler **büyük harfle** yazılır ve artikeliyle ezberlenir"
-   ]
-  },
-  {
-   "t": "h",
-   "text": "Artikel tablosu"
-  },
-  {
-   "t": "table",
-   "head": [
-    "",
-    "[[der|eril]]",
-    "[[die|dişil]]",
-    "[[das|nötr]]",
-    "çoğul"
-   ],
-   "rows": [
-    [
-     "belirli",
-     "[[der|der]]",
-     "[[die|die]]",
-     "[[das|das]]",
-     "die"
-    ],
-    [
-     "belirsiz",
-     "[[der|ein]]",
-     "[[die|eine]]",
-     "[[das|ein]]",
-     "—"
-    ],
-    [
-     "örnek",
-     "[[der|der Tisch]]",
-     "[[die|die Lampe]]",
-     "[[das|das Buch]]",
-     "die Bücher"
-    ]
-   ],
-   "caption": "Yalın hal (Nominativ)"
-  },
-  {
-   "t": "img",
-   "desc": "Yan yana üç renkli nesne: mavi masa 'der Tisch', kırmızı lamba 'die Lampe', yeşil kitap 'das Buch'."
-  },
-  {
-   "t": "h",
-   "text": "Ne zaman hangisi?"
-  },
-  {
-   "t": "formula",
-   "label": "İlk söyleyiş → sonraki",
-   "parts": [
-    [
-     "ein / eine",
-     "e"
-    ],
-    [
-     "isim",
-     "x"
-    ],
-    [
-     "sonra: der / die / das",
-     "e"
-    ]
-   ],
-   "ex": [
-    "Das ist [[der|ein]] Hund. [[der|Der]] Hund ist klein.",
-    "Bu bir köpek. Köpek küçük."
-   ]
-  },
-  {
-   "t": "ex",
-   "items": [
-    [
-     "Das ist [[die|eine]] Tasche.",
-     "Bu bir çanta."
-    ],
-    [
-     "[[die|Die]] Tasche ist neu.",
-     "Çanta yeni."
-    ],
-    [
-     "Hier sind Kinder.",
-     "Burada çocuklar var."
-    ]
-   ]
-  },
-  {
-   "t": "h",
-   "text": "Artikel ipuçları"
-  },
-  {
-   "t": "table",
-   "head": [
-    "İpucu",
-    "Artikel",
-    "Örnek"
-   ],
-   "rows": [
-    [
-     "erkek kişiler, günler, aylar",
-     "[[der|der]]",
-     "der Vater, der Montag, der Mai"
-    ],
-    [
-     "kadın kişiler",
-     "[[die|die]]",
-     "die Mutter, die Frau"
-    ],
-    [
-     "-ung, -heit, -keit, -ion",
-     "[[die|die]]",
-     "die Wohnung, die Information"
-    ],
-    [
-     "-chen, -lein",
-     "[[das|das]]",
-     "das Mädchen, das Brötchen"
-    ]
-   ]
-  },
-  {
-   "t": "warn",
-   "text": "Artikel her zaman anlamdan tahmin edilemez: **das Mädchen** (kız) nötrdür. Her ismi artikeliyle öğren."
-  },
-  {
-   "t": "tip",
-   "text": "Meslek söylerken artikel kullanılmaz: Ich bin **Lehrer**."
-  },
-  {
-   "t": "h",
-   "text": "Sık yapılan hata"
-  },
-  {
-   "t": "compare",
-   "bad": "Ich bin ein Student.",
-   "good": "Ich bin Student.",
-   "why": "Meslek ve durum bildirirken ein gelmez."
-  },
-  {
-   "t": "compare",
-   "bad": "Das ist Buch.",
-   "good": "Das ist [[das|ein]] Buch.",
-   "why": "Tekil isim genelde artikelsiz kalmaz."
-  },
-  {
-   "t": "compare",
-   "bad": "Die Mädchen ist nett.",
-   "good": "[[das|Das]] Mädchen ist nett.",
-   "why": "-chen ile biten isimler das alır."
-  }
- ],
- "id": "a1-04",
- "exercises": [
-  {
-   "q": "Das ist ___ Tisch.",
-   "opts": [
-    "die",
-    "ein",
-    "einen",
-    "eine"
-   ],
-   "a": 1,
-   "tr": "Bu bir masa.",
-   "why": "Tisch eril; yalın halde **ein**."
-  },
-  {
-   "q": "Das ist ___ Lampe.",
-   "opts": [
-    "einen",
-    "das",
-    "ein",
-    "eine"
-   ],
-   "a": 3,
-   "tr": "Bu bir lamba.",
-   "why": "Lampe dişil: **eine**."
-  },
-  {
-   "q": "Das ist ___ Buch.",
-   "opts": [
-    "eine",
-    "einen",
-    "ein",
-    "der"
-   ],
-   "a": 2,
-   "tr": "Bu bir kitap.",
-   "why": "Buch nötr: **ein**."
-  },
-  {
-   "q": "___ Tisch ist neu.",
-   "opts": [
-    "Eine",
-    "Die",
-    "Der",
-    "Das"
-   ],
-   "a": 2,
-   "tr": "Masa yeni.",
-   "why": "Tisch eril: **der**."
-  },
-  {
-   "q": "___ Lampe ist klein.",
-   "opts": [
-    "Ein",
-    "Die",
-    "Das",
-    "Der"
-   ],
-   "a": 1,
-   "tr": "Lamba küçük.",
-   "why": "Lampe dişil: **die**."
-  },
-  {
-   "q": "___ Buch ist gut.",
-   "opts": [
-    "Der",
-    "Eine",
-    "Das",
-    "Die"
-   ],
-   "a": 2,
-   "tr": "Kitap iyi.",
-   "why": "Buch nötr: **das**."
-  },
-  {
-   "q": "___ Bücher sind neu.",
-   "opts": [
-    "Die",
-    "Ein",
-    "Das",
-    "Der"
-   ],
-   "a": 0,
-   "tr": "Kitaplar yeni.",
-   "why": "Çoğulda artikel **die**."
-  },
-  {
-   "q": "Das ist ein Hund. ___ Hund ist klein.",
-   "opts": [
-    "Die",
-    "Das",
-    "Eine",
-    "Der"
-   ],
-   "a": 3,
-   "tr": "Bu bir köpek. Köpek küçük.",
-   "why": "Artık bilinen isim belirli artikel alır: **der**."
-  },
-  {
-   "q": "Das ist eine Tasche. ___ Tasche ist neu.",
-   "opts": [
-    "Die",
-    "Das",
-    "Der",
-    "Ein"
-   ],
-   "a": 0,
-   "tr": "Bu bir çanta. Çanta yeni.",
-   "why": "Bilinen dişil isim **die** alır."
-  },
-  {
-   "q": "___ Vater ist hier.",
-   "opts": [
-    "Der",
-    "Das",
-    "Eine",
-    "Die"
-   ],
-   "a": 0,
-   "tr": "Baba burada.",
-   "why": "Erkek kişiler **der** alır."
-  },
-  {
-   "q": "___ Frau ist nett.",
-   "opts": [
-    "Der",
-    "Ein",
-    "Die",
-    "Das"
-   ],
-   "a": 2,
-   "tr": "Kadın nazik.",
-   "why": "Kadın kişiler **die** alır."
-  },
-  {
-   "q": "___ Montag ist lang.",
-   "opts": [
-    "Der",
-    "Eine",
-    "Das",
-    "Die"
-   ],
-   "a": 0,
-   "tr": "Pazartesi uzun.",
-   "why": "Gün adları **der** alır."
-  },
-  {
-   "q": "___ Wohnung ist klein.",
-   "opts": [
-    "Ein",
-    "Die",
-    "Das",
-    "Der"
-   ],
-   "a": 1,
-   "tr": "Daire küçük.",
-   "why": "**-ung** ile bitenler **die** alır."
-  },
-  {
-   "q": "___ Mädchen ist nett.",
-   "opts": [
-    "Die",
-    "Das",
-    "Der",
-    "Eine"
-   ],
-   "a": 1,
-   "tr": "Kız nazik.",
-   "why": "**-chen** ile bitenler **das** alır."
-  },
-  {
-   "q": "___ Brötchen ist gut.",
-   "opts": [
-    "Die",
-    "Der",
-    "Das",
-    "Eine"
-   ],
-   "a": 2,
-   "tr": "Küçük ekmek güzel.",
-   "why": "**-chen** eki nötr yapar."
-  },
-  {
-   "q": "___ Mai ist schön.",
-   "opts": [
-    "Die",
-    "Eine",
-    "Das",
-    "Der"
-   ],
-   "a": 3,
-   "tr": "Mayıs güzeldir.",
-   "why": "Ay adları **der** alır."
-  },
-  {
-   "q": "Hier ist ___ Information. (belirsiz)",
-   "opts": [
-    "eine",
-    "ein",
-    "einen",
-    "das"
-   ],
-   "a": 0,
-   "tr": "Burada bir bilgi var.",
-   "why": "**-ion** ile bitenler dişildir: eine."
-  },
-  {
-   "q": "Das ist ___ Mutter von Anna.",
-   "opts": [
-    "der",
-    "ein",
-    "das",
-    "die"
-   ],
-   "a": 3,
-   "tr": "Bu Anna'nın annesi.",
-   "why": "Mutter dişil: **die**."
-  },
-  {
-   "q": "Ich ___ Lehrer. (sein; meslek)",
-   "opts": [
-    "bin einen",
-    "bin",
-    "bin das",
-    "bin eine"
-   ],
-   "a": 1,
-   "tr": "Ben öğretmenim.",
-   "why": "Meslek söylerken artikel kullanılmaz."
-  },
-  {
-   "q": "Hier sind ___. (Kind, belirsiz çoğul)",
-   "opts": [
-    "ein Kinder",
-    "einen Kinder",
-    "eine Kinder",
-    "Kinder"
-   ],
-   "a": 3,
-   "tr": "Burada çocuklar var.",
-   "why": "Belirsiz çoğulda artikel yoktur."
-  }
- ]
+  "title": "Bestimmter und unbestimmter Artikel",
+  "level": "A1",
+  "summary": "Her ismin bir artikeli vardır: belli olana der/die/das, belli olmayana ein/eine.",
+  "blocks": [
+    {
+      "t": "key",
+      "items": [
+        "[[der|der]] eril, [[die|die]] dişil, [[das|das]] nötr",
+        "Yeni, belirsiz şey → **ein / eine**; bilinen şey → **der / die / das**",
+        "İsimler **büyük harfle** yazılır ve artikeliyle ezberlenir"
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Artikel tablosu"
+    },
+    {
+      "t": "table",
+      "head": [
+        "",
+        "[[der|eril]]",
+        "[[die|dişil]]",
+        "[[das|nötr]]",
+        "çoğul"
+      ],
+      "rows": [
+        [
+          "belirli",
+          "[[der|der]]",
+          "[[die|die]]",
+          "[[das|das]]",
+          "die"
+        ],
+        [
+          "belirsiz",
+          "[[der|ein]]",
+          "[[die|eine]]",
+          "[[das|ein]]",
+          "—"
+        ],
+        [
+          "örnek",
+          "[[der|der Tisch]]",
+          "[[die|die Lampe]]",
+          "[[das|das Buch]]",
+          "die Bücher"
+        ]
+      ],
+      "caption": "Yalın hal (Nominativ)"
+    },
+    {
+      "t": "img",
+      "desc": "Yan yana üç renkli nesne: mavi masa 'der Tisch', kırmızı lamba 'die Lampe', yeşil kitap 'das Buch'.",
+      "src": "lessons/img/a1-04.svg"
+    },
+    {
+      "t": "h",
+      "text": "Ne zaman hangisi?"
+    },
+    {
+      "t": "formula",
+      "label": "İlk söyleyiş → sonraki",
+      "parts": [
+        [
+          "ein / eine",
+          "e"
+        ],
+        [
+          "isim",
+          "x"
+        ],
+        [
+          "sonra: der / die / das",
+          "e"
+        ]
+      ],
+      "ex": [
+        "Das ist [[der|ein]] Hund. [[der|Der]] Hund ist klein.",
+        "Bu bir köpek. Köpek küçük."
+      ]
+    },
+    {
+      "t": "ex",
+      "items": [
+        [
+          "Das ist [[die|eine]] Tasche.",
+          "Bu bir çanta."
+        ],
+        [
+          "[[die|Die]] Tasche ist neu.",
+          "Çanta yeni."
+        ],
+        [
+          "Hier sind Kinder.",
+          "Burada çocuklar var."
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Artikel ipuçları"
+    },
+    {
+      "t": "table",
+      "head": [
+        "İpucu",
+        "Artikel",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "erkek kişiler, günler, aylar",
+          "[[der|der]]",
+          "der Vater, der Montag, der Mai"
+        ],
+        [
+          "kadın kişiler",
+          "[[die|die]]",
+          "die Mutter, die Frau"
+        ],
+        [
+          "-ung, -heit, -keit, -ion",
+          "[[die|die]]",
+          "die Wohnung, die Information"
+        ],
+        [
+          "-chen, -lein",
+          "[[das|das]]",
+          "das Mädchen, das Brötchen"
+        ]
+      ]
+    },
+    {
+      "t": "warn",
+      "text": "Artikel her zaman anlamdan tahmin edilemez: **das Mädchen** (kız) nötrdür. Her ismi artikeliyle öğren."
+    },
+    {
+      "t": "tip",
+      "text": "Meslek söylerken artikel kullanılmaz: Ich bin **Lehrer**."
+    },
+    {
+      "t": "h",
+      "text": "Sık yapılan hata"
+    },
+    {
+      "t": "compare",
+      "bad": "Ich bin ein Student.",
+      "good": "Ich bin Student.",
+      "why": "Meslek ve durum bildirirken ein gelmez."
+    },
+    {
+      "t": "compare",
+      "bad": "Das ist Buch.",
+      "good": "Das ist [[das|ein]] Buch.",
+      "why": "Tekil isim genelde artikelsiz kalmaz."
+    },
+    {
+      "t": "compare",
+      "bad": "Die Mädchen ist nett.",
+      "good": "[[das|Das]] Mädchen ist nett.",
+      "why": "-chen ile biten isimler das alır."
+    }
+  ],
+  "id": "a1-04",
+  "exercises": [
+    {
+      "q": "Das ist ___ Tisch.",
+      "opts": [
+        "die",
+        "ein",
+        "einen",
+        "eine"
+      ],
+      "a": 1,
+      "tr": "Bu bir masa.",
+      "why": "Tisch eril; yalın halde **ein**."
+    },
+    {
+      "q": "Das ist ___ Lampe.",
+      "opts": [
+        "einen",
+        "das",
+        "ein",
+        "eine"
+      ],
+      "a": 3,
+      "tr": "Bu bir lamba.",
+      "why": "Lampe dişil: **eine**."
+    },
+    {
+      "q": "Das ist ___ Buch.",
+      "opts": [
+        "eine",
+        "einen",
+        "ein",
+        "der"
+      ],
+      "a": 2,
+      "tr": "Bu bir kitap.",
+      "why": "Buch nötr: **ein**."
+    },
+    {
+      "q": "___ Tisch ist neu.",
+      "opts": [
+        "Eine",
+        "Die",
+        "Der",
+        "Das"
+      ],
+      "a": 2,
+      "tr": "Masa yeni.",
+      "why": "Tisch eril: **der**."
+    },
+    {
+      "q": "___ Lampe ist klein.",
+      "opts": [
+        "Ein",
+        "Die",
+        "Das",
+        "Der"
+      ],
+      "a": 1,
+      "tr": "Lamba küçük.",
+      "why": "Lampe dişil: **die**."
+    },
+    {
+      "q": "___ Buch ist gut.",
+      "opts": [
+        "Der",
+        "Eine",
+        "Das",
+        "Die"
+      ],
+      "a": 2,
+      "tr": "Kitap iyi.",
+      "why": "Buch nötr: **das**."
+    },
+    {
+      "q": "___ Bücher sind neu.",
+      "opts": [
+        "Die",
+        "Ein",
+        "Das",
+        "Der"
+      ],
+      "a": 0,
+      "tr": "Kitaplar yeni.",
+      "why": "Çoğulda artikel **die**."
+    },
+    {
+      "q": "Das ist ein Hund. ___ Hund ist klein.",
+      "opts": [
+        "Die",
+        "Das",
+        "Eine",
+        "Der"
+      ],
+      "a": 3,
+      "tr": "Bu bir köpek. Köpek küçük.",
+      "why": "Artık bilinen isim belirli artikel alır: **der**."
+    },
+    {
+      "q": "Das ist eine Tasche. ___ Tasche ist neu.",
+      "opts": [
+        "Die",
+        "Das",
+        "Der",
+        "Ein"
+      ],
+      "a": 0,
+      "tr": "Bu bir çanta. Çanta yeni.",
+      "why": "Bilinen dişil isim **die** alır."
+    },
+    {
+      "q": "___ Vater ist hier.",
+      "opts": [
+        "Der",
+        "Das",
+        "Eine",
+        "Die"
+      ],
+      "a": 0,
+      "tr": "Baba burada.",
+      "why": "Erkek kişiler **der** alır."
+    },
+    {
+      "q": "___ Frau ist nett.",
+      "opts": [
+        "Der",
+        "Ein",
+        "Die",
+        "Das"
+      ],
+      "a": 2,
+      "tr": "Kadın nazik.",
+      "why": "Kadın kişiler **die** alır."
+    },
+    {
+      "q": "___ Montag ist lang.",
+      "opts": [
+        "Der",
+        "Eine",
+        "Das",
+        "Die"
+      ],
+      "a": 0,
+      "tr": "Pazartesi uzun.",
+      "why": "Gün adları **der** alır."
+    },
+    {
+      "q": "___ Wohnung ist klein.",
+      "opts": [
+        "Ein",
+        "Die",
+        "Das",
+        "Der"
+      ],
+      "a": 1,
+      "tr": "Daire küçük.",
+      "why": "**-ung** ile bitenler **die** alır."
+    },
+    {
+      "q": "___ Mädchen ist nett.",
+      "opts": [
+        "Die",
+        "Das",
+        "Der",
+        "Eine"
+      ],
+      "a": 1,
+      "tr": "Kız nazik.",
+      "why": "**-chen** ile bitenler **das** alır."
+    },
+    {
+      "q": "___ Brötchen ist gut.",
+      "opts": [
+        "Die",
+        "Der",
+        "Das",
+        "Eine"
+      ],
+      "a": 2,
+      "tr": "Küçük ekmek güzel.",
+      "why": "**-chen** eki nötr yapar."
+    },
+    {
+      "q": "___ Mai ist schön.",
+      "opts": [
+        "Die",
+        "Eine",
+        "Das",
+        "Der"
+      ],
+      "a": 3,
+      "tr": "Mayıs güzeldir.",
+      "why": "Ay adları **der** alır."
+    },
+    {
+      "q": "Hier ist ___ Information. (belirsiz)",
+      "opts": [
+        "eine",
+        "ein",
+        "einen",
+        "das"
+      ],
+      "a": 0,
+      "tr": "Burada bir bilgi var.",
+      "why": "**-ion** ile bitenler dişildir: eine."
+    },
+    {
+      "q": "Das ist ___ Mutter von Anna.",
+      "opts": [
+        "der",
+        "ein",
+        "das",
+        "die"
+      ],
+      "a": 3,
+      "tr": "Bu Anna'nın annesi.",
+      "why": "Mutter dişil: **die**."
+    },
+    {
+      "q": "Ich ___ Lehrer. (sein; meslek)",
+      "opts": [
+        "bin einen",
+        "bin",
+        "bin das",
+        "bin eine"
+      ],
+      "a": 1,
+      "tr": "Ben öğretmenim.",
+      "why": "Meslek söylerken artikel kullanılmaz."
+    },
+    {
+      "q": "Hier sind ___. (Kind, belirsiz çoğul)",
+      "opts": [
+        "ein Kinder",
+        "einen Kinder",
+        "eine Kinder",
+        "Kinder"
+      ],
+      "a": 3,
+      "tr": "Burada çocuklar var.",
+      "why": "Belirsiz çoğulda artikel yoktur."
+    }
+  ]
 }

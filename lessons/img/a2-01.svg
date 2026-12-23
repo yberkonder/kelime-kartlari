@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,system-ui,sans-serif">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#cbd5e1" opacity="0.5"/>
+    </pattern>
+    <filter id="sh" x="-8%" y="-8%" width="116%" height="124%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="400" rx="22" fill="#f8fafc"/>
+  <rect x="0" y="0" width="800" height="400" rx="22" fill="url(#dots)"/>
+  <rect x="0" y="0" width="800" height="7" rx="3" fill="#2563eb"/>
+  <rect x="28" y="20" width="60" height="24" rx="12" fill="#2563eb"/>
+  <text x="58" y="36" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff" letter-spacing="0.04em">A2</text>
+  <text x="100" y="37" font-size="16" font-weight="700" fill="#0f172a">Nominativ · Dativ · Akkusativ Aynı Cümlede</text>
+  <line x1="28" y1="54" x2="772" y2="54" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+    <rect x="36" y="80" width="728" height="282" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.8" filter="url(#sh)"/>
+    <rect x="59" y="105" width="172" height="26" rx="13" fill="#2563eb"/>
+  <text x="145" y="123" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">NOMINATIV (Kim?)</text>
+    <g transform="translate(145,224) scale(1.25)">
+    <circle cx="0" cy="-24" r="13" fill="#fde68a" stroke="#0f172a" stroke-width="1.8"/>
+    
+    <path d="M-19,20 C-19,-4 19,-4 19,20 Z" fill="#2563eb" stroke="#0f172a" stroke-width="1.6"/>
+  </g>
+    <text x="145" y="294" text-anchor="middle" font-size="20" font-weight="800" fill="#2563eb">Die Frau</text>
+    <text x="145" y="320" text-anchor="middle" font-size="13" font-weight="600" fill="#475569">özne</text>
+
+    <text x="272" y="206" text-anchor="middle" font-size="24" font-weight="800" fill="#dc2626">gibt</text>
+    <line x1="205" y1="220" x2="345" y2="220" stroke="#dc2626" stroke-width="3" marker-end="url(#arrR)"/>
+
+    <rect x="337" y="105" width="156" height="26" rx="13" fill="#d97706"/>
+  <text x="415" y="123" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">DATIV (Kime?)</text>
+    <g transform="translate(415,232) scale(0.95)">
+    <circle cx="0" cy="-24" r="13" fill="#fde68a" stroke="#0f172a" stroke-width="1.8"/>
+    
+    <path d="M-19,20 C-19,-4 19,-4 19,20 Z" fill="#d97706" stroke="#0f172a" stroke-width="1.6"/>
+  </g>
+    <text x="415" y="294" text-anchor="middle" font-size="20" font-weight="800" fill="#d97706">dem Kind</text>
+    <text x="415" y="320" text-anchor="middle" font-size="13" font-weight="600" fill="#475569">alıcı (dolaylı nesne)</text>
+
+    <line x1="472" y1="215" x2="578" y2="215" stroke="#059669" stroke-width="3" stroke-dasharray="6 4" marker-end="url(#arrG)"/>
+
+    <rect x="562" y="105" width="172" height="26" rx="13" fill="#059669"/>
+  <text x="648" y="123" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">AKKUSATIV (Neyi?)</text>
+    <circle cx="648" cy="212" r="32" fill="#d1fae5" stroke="#059669" stroke-width="3"/>
+    <path d="M622,202 Q648,218 674,202 M648,180 L648,244" fill="none" stroke="#059669" stroke-width="2.5"/>
+    <text x="648" y="294" text-anchor="middle" font-size="20" font-weight="800" fill="#059669">den Ball</text>
+    <text x="648" y="320" text-anchor="middle" font-size="13" font-weight="600" fill="#475569">verilen nesne</text>
+  
+</svg>

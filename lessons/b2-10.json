@@ -1,412 +1,413 @@
 {
- "title": "Relativsätze mit Präpositionen",
- "level": "B2",
- "summary": "Edat ilgi zamirinin önüne gelir; hali edat, cinsiyeti isim belirler.",
- "blocks": [
-  {
-   "t": "key",
-   "items": [
-    "**Edat + ilgi zamiri** + … + [[v|fiil]] (sonda)",
-    "Cinsiyet/sayı → önceki isim; hal → edat",
-    "**alles, etwas, nichts** ve yerler: **wo(r)- / wo**"
-   ]
-  },
-  {
-   "t": "formula",
-   "label": "Yapı",
-   "parts": [
-    [
-     "İsim,",
-     "s"
-    ],
-    [
-     "edat + zamir",
-     "e"
-    ],
-    [
-     "…",
-     "x"
-    ],
-    [
-     "fiil",
-     "v"
-    ]
-   ],
-   "ex": [
-    "[[der|Der Mann]], [[e|mit dem]] ich [[v|arbeite]], ist nett.",
-    "Birlikte çalıştığım adam kibar."
-   ]
-  },
-  {
-   "t": "img",
-   "desc": "İki kişi aynı masada çalışıyor; birinin üstünden ok çıkıyor: 'der Kollege, mit dem ich arbeite'."
-  },
-  {
-   "t": "h",
-   "text": "Zamir tablosu"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Hal",
-    "[[der|eril]]",
-    "[[die|dişil]]",
-    "[[das|nötr]]",
-    "çoğul"
-   ],
-   "rows": [
-    [
-     "Akk. (für, ohne…)",
-     "den",
-     "die",
-     "das",
-     "die"
-    ],
-    [
-     "Dat. (mit, von…)",
-     "dem",
-     "der",
-     "dem",
-     "[[e|denen]]"
-    ],
-    [
-     "Gen. (wegen…)",
-     "dessen",
-     "deren",
-     "dessen",
-     "deren"
-    ]
-   ]
-  },
-  {
-   "t": "h",
-   "text": "Fiilin edatını unutma"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Fiil + edat",
-    "Örnek"
-   ],
-   "rows": [
-    [
-     "warten [[e|auf]] + Akk.",
-     "der Bus, [[e|auf den]] ich warte"
-    ],
-    [
-     "denken [[e|an]] + Akk.",
-     "die Frau, [[e|an die]] ich denke"
-    ],
-    [
-     "träumen [[e|von]] + Dat.",
-     "das Haus, [[e|von dem]] ich träume"
-    ],
-    [
-     "sich interessieren [[e|für]] + Akk.",
-     "das Thema, [[e|für das]] ich mich interessiere"
-    ]
-   ]
-  },
-  {
-   "t": "h",
-   "text": "wo ve wo(r)-"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Ne zaman",
-    "Örnek"
-   ],
-   "rows": [
-    [
-     "yer / şehir",
-     "Berlin, [[e|wo]] ich wohne, ist groß."
-    ],
-    [
-     "alles, etwas, nichts",
-     "Das ist alles, [[e|woran]] ich mich erinnere."
-    ],
-    [
-     "bütün cümleye gönderme",
-     "Er kommt, [[e|worüber]] ich mich freue."
-    ]
-   ]
-  },
-  {
-   "t": "tip",
-   "text": "Yerlerde **edat + zamir** yerine **wo** da olur: die Stadt, in der / wo ich lebe."
-  },
-  {
-   "t": "h",
-   "text": "Sık yapılan hata"
-  },
-  {
-   "t": "compare",
-   "bad": "Das ist der Freund, den ich mit spreche.",
-   "good": "Das ist der Freund, [[e|mit dem]] ich spreche.",
-   "why": "Edat sona atılmaz, zamirin önüne gelir."
-  },
-  {
-   "t": "compare",
-   "bad": "die Leute, mit den ich arbeite",
-   "good": "die Leute, [[e|mit denen]] ich arbeite",
-   "why": "Çoğul Dativ: denen."
-  },
-  {
-   "t": "ex",
-   "items": [
-    [
-     "Die Firma, [[e|bei der]] sie arbeitet, ist bekannt.",
-     "Çalıştığı şirket tanınmış."
-    ],
-    [
-     "Das ist der Grund, [[e|aus dem]] ich anrufe.",
-     "Aramamın sebebi bu."
-    ]
-   ]
-  }
- ],
- "id": "b2-10",
- "exercises": [
-  {
-   "q": "Der Mann, mit ___ ich arbeite, ist nett.",
-   "opts": [
-    "dem",
-    "den",
-    "der",
-    "dessen"
-   ],
-   "a": 0,
-   "tr": "Birlikte çalıştığım adam kibar.",
-   "why": "**mit** Dativ ister; eril: dem."
-  },
-  {
-   "q": "Die Firma, bei ___ sie arbeitet, ist bekannt.",
-   "opts": [
-    "die",
-    "dem",
-    "den",
-    "der"
-   ],
-   "a": 3,
-   "tr": "Çalıştığı şirket tanınmış.",
-   "why": "**bei** Dativ; dişil: der."
-  },
-  {
-   "q": "Das Haus, von ___ ich träume, ist klein.",
-   "opts": [
-    "das",
-    "dem",
-    "der",
-    "den"
-   ],
-   "a": 1,
-   "tr": "Hayalini kurduğum ev küçük.",
-   "why": "**von** Dativ; nötr: dem."
-  },
-  {
-   "q": "Die Leute, mit ___ ich arbeite, sind nett.",
-   "opts": [
-    "denen",
-    "den",
-    "die",
-    "deren"
-   ],
-   "a": 0,
-   "tr": "Birlikte çalıştığım insanlar kibar.",
-   "why": "Çoğul Dativ: **denen**."
-  },
-  {
-   "q": "Der Bus, auf ___ ich warte, kommt nicht.",
-   "opts": [
-    "dem",
-    "der",
-    "das",
-    "den"
-   ],
-   "a": 3,
-   "tr": "Beklediğim otobüs gelmiyor.",
-   "why": "**warten auf** + Akkusativ; eril: den."
-  },
-  {
-   "q": "Die Frau, an ___ ich denke, wohnt in Berlin.",
-   "opts": [
-    "die",
-    "der",
-    "den",
-    "das"
-   ],
-   "a": 0,
-   "tr": "Düşündüğüm kadın Berlin'de oturuyor.",
-   "why": "**denken an** + Akkusativ; dişil: die."
-  },
-  {
-   "q": "Das Thema, für ___ ich mich interessiere, ist neu.",
-   "opts": [
-    "dem",
-    "den",
-    "die",
-    "das"
-   ],
-   "a": 3,
-   "tr": "İlgilendiğim konu yeni.",
-   "why": "**für** Akkusativ; nötr: das."
-  },
-  {
-   "q": "Der Freund, für ___ ich das Geschenk kaufe, hat Geburtstag.",
-   "opts": [
-    "den",
-    "dem",
-    "der",
-    "dessen"
-   ],
-   "a": 0,
-   "tr": "Hediye aldığım arkadaşın doğum günü.",
-   "why": "**für** Akkusativ; eril: den."
-  },
-  {
-   "q": "Die Kollegin, von ___ ich dir erzählt habe, kommt heute.",
-   "opts": [
-    "die",
-    "dem",
-    "der",
-    "den"
-   ],
-   "a": 2,
-   "tr": "Sana bahsettiğim iş arkadaşı bugün geliyor.",
-   "why": "**von** Dativ; dişil: der."
-  },
-  {
-   "q": "Das ist der Grund, aus ___ ich anrufe.",
-   "opts": [
-    "den",
-    "der",
-    "das",
-    "dem"
-   ],
-   "a": 3,
-   "tr": "Aramamın sebebi bu.",
-   "why": "**aus** Dativ; eril: dem."
-  },
-  {
-   "q": "Die Freunde, ohne ___ ich nicht fahre, sind noch nicht da.",
-   "opts": [
-    "denen",
-    "die",
-    "der",
-    "den"
-   ],
-   "a": 1,
-   "tr": "Onlarsız gitmeyeceğim arkadaşlar henüz gelmedi.",
-   "why": "**ohne** Akkusativ; çoğul: die."
-  },
-  {
-   "q": "Der Chef, wegen ___ Fehler wir länger bleiben, ist schon weg.",
-   "opts": [
-    "deren",
-    "dessen",
-    "dem",
-    "den"
-   ],
-   "a": 1,
-   "tr": "Hatası yüzünden kaldığımız şef gitti bile.",
-   "why": "Genitiv eril: **dessen**."
-  },
-  {
-   "q": "Die Frau, mit ___ Sohn ich spiele, ist Lehrerin.",
-   "opts": [
-    "dessen",
-    "denen",
-    "deren",
-    "die"
-   ],
-   "a": 2,
-   "tr": "Oğluyla oynadığım kadın öğretmen.",
-   "why": "Dişil Genitiv: **deren**."
-  },
-  {
-   "q": "Berlin, ___ ich wohne, ist groß.",
-   "opts": [
-    "wohin",
-    "wo",
-    "woher",
-    "woran"
-   ],
-   "a": 1,
-   "tr": "Yaşadığım Berlin büyük.",
-   "why": "Şehir adından sonra **wo**."
-  },
-  {
-   "q": "Das ist alles, ___ ich mich erinnere.",
-   "opts": [
-    "wovon",
-    "worauf",
-    "woran",
-    "worüber"
-   ],
-   "a": 2,
-   "tr": "Hatırladığım her şey bu.",
-   "why": "**sich erinnern an** → woran."
-  },
-  {
-   "q": "Er kommt morgen, ___ ich mich sehr freue. (bütün cümleye)",
-   "opts": [
-    "der",
-    "worüber",
-    "den",
-    "wo"
-   ],
-   "a": 1,
-   "tr": "Yarın geliyor, buna çok seviniyorum.",
-   "why": "Bütün cümleye gönderme: **wo(r)- + edat**."
-  },
-  {
-   "q": "Gibt es etwas, ___ du träumst?",
-   "opts": [
-    "worüber",
-    "woran",
-    "worauf",
-    "wovon"
-   ],
-   "a": 3,
-   "tr": "Hayalini kurduğun bir şey var mı?",
-   "why": "**etwas** + träumen von → wovon."
-  },
-  {
-   "q": "Die Stadt, ___ der ich lebe, ist ruhig.",
-   "opts": [
-    "in",
-    "an",
-    "auf",
-    "bei"
-   ],
-   "a": 0,
-   "tr": "Yaşadığım şehir sakin.",
-   "why": "Yer için **in der** ya da wo kullanılır."
-  },
-  {
-   "q": "Der Brief, ___ den ich seit Tagen warte, ist da.",
-   "opts": [
-    "an",
-    "für",
-    "auf",
-    "über"
-   ],
-   "a": 2,
-   "tr": "Günlerdir beklediğim mektup geldi.",
-   "why": "Fiilin edatı korunur: **warten auf**."
-  },
-  {
-   "q": "Das ist der Freund, ___ dem ich spreche.",
-   "opts": [
-    "für",
-    "durch",
-    "mit",
-    "ohne"
-   ],
-   "a": 2,
-   "tr": "Konuştuğum arkadaş bu.",
-   "why": "Edat zamirin **önüne** gelir: mit dem."
-  }
- ]
+  "title": "Relativsätze mit Präpositionen",
+  "level": "B2",
+  "summary": "Edat ilgi zamirinin önüne gelir; hali edat, cinsiyeti isim belirler.",
+  "blocks": [
+    {
+      "t": "key",
+      "items": [
+        "**Edat + ilgi zamiri** + … + [[v|fiil]] (sonda)",
+        "Cinsiyet/sayı → önceki isim; hal → edat",
+        "**alles, etwas, nichts** ve yerler: **wo(r)- / wo**"
+      ]
+    },
+    {
+      "t": "formula",
+      "label": "Yapı",
+      "parts": [
+        [
+          "İsim,",
+          "s"
+        ],
+        [
+          "edat + zamir",
+          "e"
+        ],
+        [
+          "…",
+          "x"
+        ],
+        [
+          "fiil",
+          "v"
+        ]
+      ],
+      "ex": [
+        "[[der|Der Mann]], [[e|mit dem]] ich [[v|arbeite]], ist nett.",
+        "Birlikte çalıştığım adam kibar."
+      ]
+    },
+    {
+      "t": "img",
+      "desc": "İki kişi aynı masada çalışıyor; birinin üstünden ok çıkıyor: 'der Kollege, mit dem ich arbeite'.",
+      "src": "lessons/img/b2-10.svg"
+    },
+    {
+      "t": "h",
+      "text": "Zamir tablosu"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Hal",
+        "[[der|eril]]",
+        "[[die|dişil]]",
+        "[[das|nötr]]",
+        "çoğul"
+      ],
+      "rows": [
+        [
+          "Akk. (für, ohne…)",
+          "den",
+          "die",
+          "das",
+          "die"
+        ],
+        [
+          "Dat. (mit, von…)",
+          "dem",
+          "der",
+          "dem",
+          "[[e|denen]]"
+        ],
+        [
+          "Gen. (wegen…)",
+          "dessen",
+          "deren",
+          "dessen",
+          "deren"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Fiilin edatını unutma"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Fiil + edat",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "warten [[e|auf]] + Akk.",
+          "der Bus, [[e|auf den]] ich warte"
+        ],
+        [
+          "denken [[e|an]] + Akk.",
+          "die Frau, [[e|an die]] ich denke"
+        ],
+        [
+          "träumen [[e|von]] + Dat.",
+          "das Haus, [[e|von dem]] ich träume"
+        ],
+        [
+          "sich interessieren [[e|für]] + Akk.",
+          "das Thema, [[e|für das]] ich mich interessiere"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "wo ve wo(r)-"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Ne zaman",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "yer / şehir",
+          "Berlin, [[e|wo]] ich wohne, ist groß."
+        ],
+        [
+          "alles, etwas, nichts",
+          "Das ist alles, [[e|woran]] ich mich erinnere."
+        ],
+        [
+          "bütün cümleye gönderme",
+          "Er kommt, [[e|worüber]] ich mich freue."
+        ]
+      ]
+    },
+    {
+      "t": "tip",
+      "text": "Yerlerde **edat + zamir** yerine **wo** da olur: die Stadt, in der / wo ich lebe."
+    },
+    {
+      "t": "h",
+      "text": "Sık yapılan hata"
+    },
+    {
+      "t": "compare",
+      "bad": "Das ist der Freund, den ich mit spreche.",
+      "good": "Das ist der Freund, [[e|mit dem]] ich spreche.",
+      "why": "Edat sona atılmaz, zamirin önüne gelir."
+    },
+    {
+      "t": "compare",
+      "bad": "die Leute, mit den ich arbeite",
+      "good": "die Leute, [[e|mit denen]] ich arbeite",
+      "why": "Çoğul Dativ: denen."
+    },
+    {
+      "t": "ex",
+      "items": [
+        [
+          "Die Firma, [[e|bei der]] sie arbeitet, ist bekannt.",
+          "Çalıştığı şirket tanınmış."
+        ],
+        [
+          "Das ist der Grund, [[e|aus dem]] ich anrufe.",
+          "Aramamın sebebi bu."
+        ]
+      ]
+    }
+  ],
+  "id": "b2-10",
+  "exercises": [
+    {
+      "q": "Der Mann, mit ___ ich arbeite, ist nett.",
+      "opts": [
+        "dem",
+        "den",
+        "der",
+        "dessen"
+      ],
+      "a": 0,
+      "tr": "Birlikte çalıştığım adam kibar.",
+      "why": "**mit** Dativ ister; eril: dem."
+    },
+    {
+      "q": "Die Firma, bei ___ sie arbeitet, ist bekannt.",
+      "opts": [
+        "die",
+        "dem",
+        "den",
+        "der"
+      ],
+      "a": 3,
+      "tr": "Çalıştığı şirket tanınmış.",
+      "why": "**bei** Dativ; dişil: der."
+    },
+    {
+      "q": "Das Haus, von ___ ich träume, ist klein.",
+      "opts": [
+        "das",
+        "dem",
+        "der",
+        "den"
+      ],
+      "a": 1,
+      "tr": "Hayalini kurduğum ev küçük.",
+      "why": "**von** Dativ; nötr: dem."
+    },
+    {
+      "q": "Die Leute, mit ___ ich arbeite, sind nett.",
+      "opts": [
+        "denen",
+        "den",
+        "die",
+        "deren"
+      ],
+      "a": 0,
+      "tr": "Birlikte çalıştığım insanlar kibar.",
+      "why": "Çoğul Dativ: **denen**."
+    },
+    {
+      "q": "Der Bus, auf ___ ich warte, kommt nicht.",
+      "opts": [
+        "dem",
+        "der",
+        "das",
+        "den"
+      ],
+      "a": 3,
+      "tr": "Beklediğim otobüs gelmiyor.",
+      "why": "**warten auf** + Akkusativ; eril: den."
+    },
+    {
+      "q": "Die Frau, an ___ ich denke, wohnt in Berlin.",
+      "opts": [
+        "die",
+        "der",
+        "den",
+        "das"
+      ],
+      "a": 0,
+      "tr": "Düşündüğüm kadın Berlin'de oturuyor.",
+      "why": "**denken an** + Akkusativ; dişil: die."
+    },
+    {
+      "q": "Das Thema, für ___ ich mich interessiere, ist neu.",
+      "opts": [
+        "dem",
+        "den",
+        "die",
+        "das"
+      ],
+      "a": 3,
+      "tr": "İlgilendiğim konu yeni.",
+      "why": "**für** Akkusativ; nötr: das."
+    },
+    {
+      "q": "Der Freund, für ___ ich das Geschenk kaufe, hat Geburtstag.",
+      "opts": [
+        "den",
+        "dem",
+        "der",
+        "dessen"
+      ],
+      "a": 0,
+      "tr": "Hediye aldığım arkadaşın doğum günü.",
+      "why": "**für** Akkusativ; eril: den."
+    },
+    {
+      "q": "Die Kollegin, von ___ ich dir erzählt habe, kommt heute.",
+      "opts": [
+        "die",
+        "dem",
+        "der",
+        "den"
+      ],
+      "a": 2,
+      "tr": "Sana bahsettiğim iş arkadaşı bugün geliyor.",
+      "why": "**von** Dativ; dişil: der."
+    },
+    {
+      "q": "Das ist der Grund, aus ___ ich anrufe.",
+      "opts": [
+        "den",
+        "der",
+        "das",
+        "dem"
+      ],
+      "a": 3,
+      "tr": "Aramamın sebebi bu.",
+      "why": "**aus** Dativ; eril: dem."
+    },
+    {
+      "q": "Die Freunde, ohne ___ ich nicht fahre, sind noch nicht da.",
+      "opts": [
+        "denen",
+        "die",
+        "der",
+        "den"
+      ],
+      "a": 1,
+      "tr": "Onlarsız gitmeyeceğim arkadaşlar henüz gelmedi.",
+      "why": "**ohne** Akkusativ; çoğul: die."
+    },
+    {
+      "q": "Der Chef, wegen ___ Fehler wir länger bleiben, ist schon weg.",
+      "opts": [
+        "deren",
+        "dessen",
+        "dem",
+        "den"
+      ],
+      "a": 1,
+      "tr": "Hatası yüzünden kaldığımız şef gitti bile.",
+      "why": "Genitiv eril: **dessen**."
+    },
+    {
+      "q": "Die Frau, mit ___ Sohn ich spiele, ist Lehrerin.",
+      "opts": [
+        "dessen",
+        "denen",
+        "deren",
+        "die"
+      ],
+      "a": 2,
+      "tr": "Oğluyla oynadığım kadın öğretmen.",
+      "why": "Dişil Genitiv: **deren**."
+    },
+    {
+      "q": "Berlin, ___ ich wohne, ist groß.",
+      "opts": [
+        "wohin",
+        "wo",
+        "woher",
+        "woran"
+      ],
+      "a": 1,
+      "tr": "Yaşadığım Berlin büyük.",
+      "why": "Şehir adından sonra **wo**."
+    },
+    {
+      "q": "Das ist alles, ___ ich mich erinnere.",
+      "opts": [
+        "wovon",
+        "worauf",
+        "woran",
+        "worüber"
+      ],
+      "a": 2,
+      "tr": "Hatırladığım her şey bu.",
+      "why": "**sich erinnern an** → woran."
+    },
+    {
+      "q": "Er kommt morgen, ___ ich mich sehr freue. (bütün cümleye)",
+      "opts": [
+        "der",
+        "worüber",
+        "den",
+        "wo"
+      ],
+      "a": 1,
+      "tr": "Yarın geliyor, buna çok seviniyorum.",
+      "why": "Bütün cümleye gönderme: **wo(r)- + edat**."
+    },
+    {
+      "q": "Gibt es etwas, ___ du träumst?",
+      "opts": [
+        "worüber",
+        "woran",
+        "worauf",
+        "wovon"
+      ],
+      "a": 3,
+      "tr": "Hayalini kurduğun bir şey var mı?",
+      "why": "**etwas** + träumen von → wovon."
+    },
+    {
+      "q": "Die Stadt, ___ der ich lebe, ist ruhig.",
+      "opts": [
+        "in",
+        "an",
+        "auf",
+        "bei"
+      ],
+      "a": 0,
+      "tr": "Yaşadığım şehir sakin.",
+      "why": "Yer için **in der** ya da wo kullanılır."
+    },
+    {
+      "q": "Der Brief, ___ den ich seit Tagen warte, ist da.",
+      "opts": [
+        "an",
+        "für",
+        "auf",
+        "über"
+      ],
+      "a": 2,
+      "tr": "Günlerdir beklediğim mektup geldi.",
+      "why": "Fiilin edatı korunur: **warten auf**."
+    },
+    {
+      "q": "Das ist der Freund, ___ dem ich spreche.",
+      "opts": [
+        "für",
+        "durch",
+        "mit",
+        "ohne"
+      ],
+      "a": 2,
+      "tr": "Konuştuğum arkadaş bu.",
+      "why": "Edat zamirin **önüne** gelir: mit dem."
+    }
+  ]
 }

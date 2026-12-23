@@ -1,421 +1,422 @@
 {
- "title": "Futur II",
- "level": "B2",
- "summary": "werden + Partizip II + haben/sein: gelecekte bitmiş olacak ya da geçmiş tahmini.",
- "blocks": [
-  {
-   "t": "key",
-   "items": [
-    "Yapı: [[v|werden]] + … + [[e|Partizip II + haben / sein]]",
-    "Gelecekte bir ana kadar **bitmiş olacak**",
-    "En sık: geçmiş tahmini (\"-mıştır\")"
-   ]
-  },
-  {
-   "t": "formula",
-   "label": "Ana cümle",
-   "parts": [
-    [
-     "Özne",
-     "s"
-    ],
-    [
-     "werden",
-     "v"
-    ],
-    [
-     "…",
-     "x"
-    ],
-    [
-     "Partizip II + haben/sein",
-     "e"
-    ]
-   ],
-   "ex": [
-    "Bis Freitag [[v|werde]] [[s|ich]] den Bericht [[e|geschrieben haben]].",
-    "Cumaya kadar raporu yazmış olacağım."
-   ]
-  },
-  {
-   "t": "img",
-   "desc": "Bir zaman çizgisi: 'jetzt', sonra bitmiş iş işareti, sonra 'Freitag' bayrağı; üstte 'werde geschrieben haben'."
-  },
-  {
-   "t": "h",
-   "text": "Çekim"
-  },
-  {
-   "t": "table",
-   "head": [
-    "",
-    "werden",
-    "machen",
-    "ankommen"
-   ],
-   "rows": [
-    [
-     "ich",
-     "[[v|werde]]",
-     "gemacht haben",
-     "angekommen sein"
-    ],
-    [
-     "du",
-     "[[v|wirst]]",
-     "gemacht haben",
-     "angekommen sein"
-    ],
-    [
-     "er/sie/es",
-     "[[v|wird]]",
-     "gemacht haben",
-     "angekommen sein"
-    ],
-    [
-     "wir / sie",
-     "[[v|werden]]",
-     "gemacht haben",
-     "angekommen sein"
-    ],
-    [
-     "ihr",
-     "[[v|werdet]]",
-     "gemacht haben",
-     "angekommen sein"
-    ]
-   ],
-   "caption": "haben/sein seçimi Perfekt ile aynıdır."
-  },
-  {
-   "t": "h",
-   "text": "İki kullanım"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Anlam",
-    "İpucu",
-    "Örnek"
-   ],
-   "rows": [
-    [
-     "gelecekte bitmiş",
-     "bis, in …",
-     "Bis morgen [[v|wird]] er [[e|abgereist sein]]."
-    ],
-    [
-     "geçmiş tahmini",
-     "wohl, sicher",
-     "Er [[v|wird]] es wohl [[e|vergessen haben]]."
-    ]
-   ]
-  },
-  {
-   "t": "tip",
-   "text": "Konuşma dilinde gelecek için Perfekt yeter: Bis Freitag **habe** ich den Bericht **geschrieben**."
-  },
-  {
-   "t": "h",
-   "text": "Yan cümle"
-  },
-  {
-   "t": "formula",
-   "label": "werden en sonda",
-   "parts": [
-    [
-     "…, dass",
-     "x"
-    ],
-    [
-     "er",
-     "s"
-    ],
-    [
-     "angekommen sein",
-     "e"
-    ],
-    [
-     "wird",
-     "v"
-    ]
-   ],
-   "ex": [
-    "Ich denke, dass [[s|er]] schon [[e|angekommen sein]] [[v|wird]].",
-    "Sanırım çoktan varmıştır."
-   ]
-  },
-  {
-   "t": "h",
-   "text": "Sık yapılan hata"
-  },
-  {
-   "t": "compare",
-   "bad": "Bis Montag werde ich das erledigen haben.",
-   "good": "Bis Montag [[v|werde]] ich das [[e|erledigt haben]].",
-   "why": "haben ile mastar değil, Partizip II kullanılır."
-  },
-  {
-   "t": "compare",
-   "bad": "Sie wird schon angekommen haben.",
-   "good": "Sie [[v|wird]] schon [[e|angekommen sein]].",
-   "why": "ankommen sein alır."
-  },
-  {
-   "t": "ex",
-   "items": [
-    [
-     "In einem Jahr [[v|werden]] wir das Haus [[e|gebaut haben]].",
-     "Bir yıl sonra evi yapmış olacağız."
-    ],
-    [
-     "Du [[v|wirst]] sicher davon [[e|gehört haben]].",
-     "Bunu mutlaka duymuşsundur."
-    ]
-   ]
-  }
- ],
- "id": "b2-09",
- "exercises": [
-  {
-   "q": "Bis Freitag ___ ich den Bericht geschrieben haben.",
-   "opts": [
-    "werde",
-    "wirst",
-    "wird",
-    "werdet"
-   ],
-   "a": 0,
-   "tr": "Cumaya kadar raporu yazmış olacağım.",
-   "why": "ich ile **werde**."
-  },
-  {
-   "q": "Er ___ es wohl vergessen haben.",
-   "opts": [
-    "werden",
-    "wirst",
-    "werde",
-    "wird"
-   ],
-   "a": 3,
-   "tr": "Herhalde unutmuştur.",
-   "why": "er ile **wird**."
-  },
-  {
-   "q": "Du ___ sicher davon gehört haben.",
-   "opts": [
-    "wirst",
-    "wird",
-    "werde",
-    "werdet"
-   ],
-   "a": 0,
-   "tr": "Bunu mutlaka duymuşsundur.",
-   "why": "du ile **wirst**."
-  },
-  {
-   "q": "In einem Jahr ___ wir das Haus gebaut haben.",
-   "opts": [
-    "werdet",
-    "wird",
-    "werde",
-    "werden"
-   ],
-   "a": 3,
-   "tr": "Bir yıl sonra evi yapmış olacağız.",
-   "why": "wir ile **werden**."
-  },
-  {
-   "q": "Ihr ___ den Film schon gesehen haben.",
-   "opts": [
-    "werden",
-    "wirst",
-    "wird",
-    "werdet"
-   ],
-   "a": 3,
-   "tr": "Filmi herhalde görmüşsünüzdür.",
-   "why": "ihr ile **werdet**."
-  },
-  {
-   "q": "Bis Montag werde ich das ___ haben. (erledigen)",
-   "opts": [
-    "erledigen",
-    "geerledigt",
-    "erledigte",
-    "erledigt"
-   ],
-   "a": 3,
-   "tr": "Pazartesiye kadar bunu halletmiş olacağım.",
-   "why": "Futur II **Partizip II** ister."
-  },
-  {
-   "q": "Sie wird schon angekommen ___.",
-   "opts": [
-    "haben",
-    "werden",
-    "sein",
-    "ist"
-   ],
-   "a": 2,
-   "tr": "Çoktan varmıştır.",
-   "why": "ankommen **sein** alır."
-  },
-  {
-   "q": "Bis morgen wird er abgereist ___.",
-   "opts": [
-    "haben",
-    "werden",
-    "sein",
-    "ist"
-   ],
-   "a": 2,
-   "tr": "Yarına kadar yola çıkmış olacak.",
-   "why": "abreisen **sein** alır."
-  },
-  {
-   "q": "Er wird den Schlüssel verloren ___.",
-   "opts": [
-    "sein",
-    "haben",
-    "hat",
-    "werden"
-   ],
-   "a": 1,
-   "tr": "Anahtarı kaybetmiş olmalı.",
-   "why": "verlieren **haben** alır."
-  },
-  {
-   "q": "Bis acht Uhr werden die Gäste ___ sein. (gehen)",
-   "opts": [
-    "gegangen",
-    "gehen",
-    "gingen",
-    "gehend"
-   ],
-   "a": 0,
-   "tr": "Saat sekize kadar misafirler gitmiş olacak.",
-   "why": "**Partizip II + sein**."
-  },
-  {
-   "q": "Sie wird den Brief inzwischen ___ haben. (lesen)",
-   "opts": [
-    "lesen",
-    "gelesen",
-    "las",
-    "liest"
-   ],
-   "a": 1,
-   "tr": "Mektubu bu arada okumuştur.",
-   "why": "Partizip II: **gelesen**."
-  },
-  {
-   "q": "Du wirst gut ___ haben. (schlafen)",
-   "opts": [
-    "schlafen",
-    "schlief",
-    "geschlafen",
-    "schläfst"
-   ],
-   "a": 2,
-   "tr": "İyi uyumuşsundur.",
-   "why": "**geschlafen + haben**."
-  },
-  {
-   "q": "Bis Juni ___ er die Prüfung bestanden haben.",
-   "opts": [
-    "wirst",
-    "wird",
-    "werden",
-    "werdet"
-   ],
-   "a": 1,
-   "tr": "Hazirana kadar sınavı geçmiş olacak.",
-   "why": "er ile **wird**."
-  },
-  {
-   "q": "Ich denke, dass er schon angekommen sein ___.",
-   "opts": [
-    "wird",
-    "werden",
-    "wirst",
-    "werde"
-   ],
-   "a": 0,
-   "tr": "Sanırım çoktan varmıştır.",
-   "why": "Yan cümlede **werden** en sonda."
-  },
-  {
-   "q": "Ich glaube, dass du alles verstanden haben ___.",
-   "opts": [
-    "wird",
-    "werde",
-    "wirst",
-    "werden"
-   ],
-   "a": 2,
-   "tr": "Sanırım her şeyi anlamışsındır.",
-   "why": "Sonda özneye göre çekim: **wirst**."
-  },
-  {
-   "q": "Die Kinder werden im Garten gespielt ___.",
-   "opts": [
-    "sein",
-    "hat",
-    "haben",
-    "habt"
-   ],
-   "a": 2,
-   "tr": "Çocuklar herhalde bahçede oynamıştır.",
-   "why": "spielen **haben** alır."
-  },
-  {
-   "q": "Er wird wohl mit dem Zug gefahren ___.",
-   "opts": [
-    "sein",
-    "haben",
-    "hat",
-    "bist"
-   ],
-   "a": 0,
-   "tr": "Herhalde trenle gitmiştir.",
-   "why": "fahren (bir yere) **sein** alır."
-  },
-  {
-   "q": "„Sie hat es wohl vergessen.“ = Sie ___ es vergessen haben.",
-   "opts": [
-    "würde gehabt",
-    "ist",
-    "werden",
-    "wird"
-   ],
-   "a": 3,
-   "tr": "Herhalde unutmuştur.",
-   "why": "Geçmiş tahmini: **wird + Partizip II + haben**."
-  },
-  {
-   "q": "Konuşma dilinde: Bis Freitag ___ ich den Bericht geschrieben.",
-   "opts": [
-    "bin",
-    "habe",
-    "werde",
-    "hat"
-   ],
-   "a": 1,
-   "tr": "Cumaya kadar raporu yazmış olurum.",
-   "why": "Gelecek için **Perfekt** yeter."
-  },
-  {
-   "q": "Wenn du zurückkommst, werde ich die Wohnung geputzt ___.",
-   "opts": [
-    "sein",
-    "haben",
-    "werden",
-    "habe"
-   ],
-   "a": 1,
-   "tr": "Sen döndüğünde evi temizlemiş olacağım.",
-   "why": "putzen **haben** alır."
-  }
- ]
+  "title": "Futur II",
+  "level": "B2",
+  "summary": "werden + Partizip II + haben/sein: gelecekte bitmiş olacak ya da geçmiş tahmini.",
+  "blocks": [
+    {
+      "t": "key",
+      "items": [
+        "Yapı: [[v|werden]] + … + [[e|Partizip II + haben / sein]]",
+        "Gelecekte bir ana kadar **bitmiş olacak**",
+        "En sık: geçmiş tahmini (\"-mıştır\")"
+      ]
+    },
+    {
+      "t": "formula",
+      "label": "Ana cümle",
+      "parts": [
+        [
+          "Özne",
+          "s"
+        ],
+        [
+          "werden",
+          "v"
+        ],
+        [
+          "…",
+          "x"
+        ],
+        [
+          "Partizip II + haben/sein",
+          "e"
+        ]
+      ],
+      "ex": [
+        "Bis Freitag [[v|werde]] [[s|ich]] den Bericht [[e|geschrieben haben]].",
+        "Cumaya kadar raporu yazmış olacağım."
+      ]
+    },
+    {
+      "t": "img",
+      "desc": "Bir zaman çizgisi: 'jetzt', sonra bitmiş iş işareti, sonra 'Freitag' bayrağı; üstte 'werde geschrieben haben'.",
+      "src": "lessons/img/b2-09.svg"
+    },
+    {
+      "t": "h",
+      "text": "Çekim"
+    },
+    {
+      "t": "table",
+      "head": [
+        "",
+        "werden",
+        "machen",
+        "ankommen"
+      ],
+      "rows": [
+        [
+          "ich",
+          "[[v|werde]]",
+          "gemacht haben",
+          "angekommen sein"
+        ],
+        [
+          "du",
+          "[[v|wirst]]",
+          "gemacht haben",
+          "angekommen sein"
+        ],
+        [
+          "er/sie/es",
+          "[[v|wird]]",
+          "gemacht haben",
+          "angekommen sein"
+        ],
+        [
+          "wir / sie",
+          "[[v|werden]]",
+          "gemacht haben",
+          "angekommen sein"
+        ],
+        [
+          "ihr",
+          "[[v|werdet]]",
+          "gemacht haben",
+          "angekommen sein"
+        ]
+      ],
+      "caption": "haben/sein seçimi Perfekt ile aynıdır."
+    },
+    {
+      "t": "h",
+      "text": "İki kullanım"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Anlam",
+        "İpucu",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "gelecekte bitmiş",
+          "bis, in …",
+          "Bis morgen [[v|wird]] er [[e|abgereist sein]]."
+        ],
+        [
+          "geçmiş tahmini",
+          "wohl, sicher",
+          "Er [[v|wird]] es wohl [[e|vergessen haben]]."
+        ]
+      ]
+    },
+    {
+      "t": "tip",
+      "text": "Konuşma dilinde gelecek için Perfekt yeter: Bis Freitag **habe** ich den Bericht **geschrieben**."
+    },
+    {
+      "t": "h",
+      "text": "Yan cümle"
+    },
+    {
+      "t": "formula",
+      "label": "werden en sonda",
+      "parts": [
+        [
+          "…, dass",
+          "x"
+        ],
+        [
+          "er",
+          "s"
+        ],
+        [
+          "angekommen sein",
+          "e"
+        ],
+        [
+          "wird",
+          "v"
+        ]
+      ],
+      "ex": [
+        "Ich denke, dass [[s|er]] schon [[e|angekommen sein]] [[v|wird]].",
+        "Sanırım çoktan varmıştır."
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Sık yapılan hata"
+    },
+    {
+      "t": "compare",
+      "bad": "Bis Montag werde ich das erledigen haben.",
+      "good": "Bis Montag [[v|werde]] ich das [[e|erledigt haben]].",
+      "why": "haben ile mastar değil, Partizip II kullanılır."
+    },
+    {
+      "t": "compare",
+      "bad": "Sie wird schon angekommen haben.",
+      "good": "Sie [[v|wird]] schon [[e|angekommen sein]].",
+      "why": "ankommen sein alır."
+    },
+    {
+      "t": "ex",
+      "items": [
+        [
+          "In einem Jahr [[v|werden]] wir das Haus [[e|gebaut haben]].",
+          "Bir yıl sonra evi yapmış olacağız."
+        ],
+        [
+          "Du [[v|wirst]] sicher davon [[e|gehört haben]].",
+          "Bunu mutlaka duymuşsundur."
+        ]
+      ]
+    }
+  ],
+  "id": "b2-09",
+  "exercises": [
+    {
+      "q": "Bis Freitag ___ ich den Bericht geschrieben haben.",
+      "opts": [
+        "werde",
+        "wirst",
+        "wird",
+        "werdet"
+      ],
+      "a": 0,
+      "tr": "Cumaya kadar raporu yazmış olacağım.",
+      "why": "ich ile **werde**."
+    },
+    {
+      "q": "Er ___ es wohl vergessen haben.",
+      "opts": [
+        "werden",
+        "wirst",
+        "werde",
+        "wird"
+      ],
+      "a": 3,
+      "tr": "Herhalde unutmuştur.",
+      "why": "er ile **wird**."
+    },
+    {
+      "q": "Du ___ sicher davon gehört haben.",
+      "opts": [
+        "wirst",
+        "wird",
+        "werde",
+        "werdet"
+      ],
+      "a": 0,
+      "tr": "Bunu mutlaka duymuşsundur.",
+      "why": "du ile **wirst**."
+    },
+    {
+      "q": "In einem Jahr ___ wir das Haus gebaut haben.",
+      "opts": [
+        "werdet",
+        "wird",
+        "werde",
+        "werden"
+      ],
+      "a": 3,
+      "tr": "Bir yıl sonra evi yapmış olacağız.",
+      "why": "wir ile **werden**."
+    },
+    {
+      "q": "Ihr ___ den Film schon gesehen haben.",
+      "opts": [
+        "werden",
+        "wirst",
+        "wird",
+        "werdet"
+      ],
+      "a": 3,
+      "tr": "Filmi herhalde görmüşsünüzdür.",
+      "why": "ihr ile **werdet**."
+    },
+    {
+      "q": "Bis Montag werde ich das ___ haben. (erledigen)",
+      "opts": [
+        "erledigen",
+        "geerledigt",
+        "erledigte",
+        "erledigt"
+      ],
+      "a": 3,
+      "tr": "Pazartesiye kadar bunu halletmiş olacağım.",
+      "why": "Futur II **Partizip II** ister."
+    },
+    {
+      "q": "Sie wird schon angekommen ___.",
+      "opts": [
+        "haben",
+        "werden",
+        "sein",
+        "ist"
+      ],
+      "a": 2,
+      "tr": "Çoktan varmıştır.",
+      "why": "ankommen **sein** alır."
+    },
+    {
+      "q": "Bis morgen wird er abgereist ___.",
+      "opts": [
+        "haben",
+        "werden",
+        "sein",
+        "ist"
+      ],
+      "a": 2,
+      "tr": "Yarına kadar yola çıkmış olacak.",
+      "why": "abreisen **sein** alır."
+    },
+    {
+      "q": "Er wird den Schlüssel verloren ___.",
+      "opts": [
+        "sein",
+        "haben",
+        "hat",
+        "werden"
+      ],
+      "a": 1,
+      "tr": "Anahtarı kaybetmiş olmalı.",
+      "why": "verlieren **haben** alır."
+    },
+    {
+      "q": "Bis acht Uhr werden die Gäste ___ sein. (gehen)",
+      "opts": [
+        "gegangen",
+        "gehen",
+        "gingen",
+        "gehend"
+      ],
+      "a": 0,
+      "tr": "Saat sekize kadar misafirler gitmiş olacak.",
+      "why": "**Partizip II + sein**."
+    },
+    {
+      "q": "Sie wird den Brief inzwischen ___ haben. (lesen)",
+      "opts": [
+        "lesen",
+        "gelesen",
+        "las",
+        "liest"
+      ],
+      "a": 1,
+      "tr": "Mektubu bu arada okumuştur.",
+      "why": "Partizip II: **gelesen**."
+    },
+    {
+      "q": "Du wirst gut ___ haben. (schlafen)",
+      "opts": [
+        "schlafen",
+        "schlief",
+        "geschlafen",
+        "schläfst"
+      ],
+      "a": 2,
+      "tr": "İyi uyumuşsundur.",
+      "why": "**geschlafen + haben**."
+    },
+    {
+      "q": "Bis Juni ___ er die Prüfung bestanden haben.",
+      "opts": [
+        "wirst",
+        "wird",
+        "werden",
+        "werdet"
+      ],
+      "a": 1,
+      "tr": "Hazirana kadar sınavı geçmiş olacak.",
+      "why": "er ile **wird**."
+    },
+    {
+      "q": "Ich denke, dass er schon angekommen sein ___.",
+      "opts": [
+        "wird",
+        "werden",
+        "wirst",
+        "werde"
+      ],
+      "a": 0,
+      "tr": "Sanırım çoktan varmıştır.",
+      "why": "Yan cümlede **werden** en sonda."
+    },
+    {
+      "q": "Ich glaube, dass du alles verstanden haben ___.",
+      "opts": [
+        "wird",
+        "werde",
+        "wirst",
+        "werden"
+      ],
+      "a": 2,
+      "tr": "Sanırım her şeyi anlamışsındır.",
+      "why": "Sonda özneye göre çekim: **wirst**."
+    },
+    {
+      "q": "Die Kinder werden im Garten gespielt ___.",
+      "opts": [
+        "sein",
+        "hat",
+        "haben",
+        "habt"
+      ],
+      "a": 2,
+      "tr": "Çocuklar herhalde bahçede oynamıştır.",
+      "why": "spielen **haben** alır."
+    },
+    {
+      "q": "Er wird wohl mit dem Zug gefahren ___.",
+      "opts": [
+        "sein",
+        "haben",
+        "hat",
+        "bist"
+      ],
+      "a": 0,
+      "tr": "Herhalde trenle gitmiştir.",
+      "why": "fahren (bir yere) **sein** alır."
+    },
+    {
+      "q": "„Sie hat es wohl vergessen.“ = Sie ___ es vergessen haben.",
+      "opts": [
+        "würde gehabt",
+        "ist",
+        "werden",
+        "wird"
+      ],
+      "a": 3,
+      "tr": "Herhalde unutmuştur.",
+      "why": "Geçmiş tahmini: **wird + Partizip II + haben**."
+    },
+    {
+      "q": "Konuşma dilinde: Bis Freitag ___ ich den Bericht geschrieben.",
+      "opts": [
+        "bin",
+        "habe",
+        "werde",
+        "hat"
+      ],
+      "a": 1,
+      "tr": "Cumaya kadar raporu yazmış olurum.",
+      "why": "Gelecek için **Perfekt** yeter."
+    },
+    {
+      "q": "Wenn du zurückkommst, werde ich die Wohnung geputzt ___.",
+      "opts": [
+        "sein",
+        "haben",
+        "werden",
+        "habe"
+      ],
+      "a": 1,
+      "tr": "Sen döndüğünde evi temizlemiş olacağım.",
+      "why": "putzen **haben** alır."
+    }
+  ]
 }

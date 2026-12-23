@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,system-ui,sans-serif">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#cbd5e1" opacity="0.5"/>
+    </pattern>
+    <filter id="sh" x="-8%" y="-8%" width="116%" height="124%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="400" rx="22" fill="#f8fafc"/>
+  <rect x="0" y="0" width="800" height="400" rx="22" fill="url(#dots)"/>
+  <rect x="0" y="0" width="800" height="7" rx="3" fill="#059669"/>
+  <rect x="28" y="20" width="60" height="24" rx="12" fill="#059669"/>
+  <text x="58" y="36" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff" letter-spacing="0.04em">A1</text>
+  <text x="100" y="37" font-size="16" font-weight="700" fill="#0f172a">Altın Kural: Fiil Her Zaman 2. Sırada (Position 2)</text>
+  <line x1="28" y1="54" x2="772" y2="54" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+    <line x1="30" y1="308" x2="770" y2="308" stroke="#cbd5e1" stroke-width="4" stroke-dasharray="10 8"/>
+    <text x="400" y="96" text-anchor="middle" font-size="15" font-weight="600" fill="#475569">Diğer vagonlar yer değiştirebilir, ama ortadaki FİİL vagonu hiç oynamaz!</text>
+    <!-- Locomotive -->
+    <g transform="translate(650,205)">
+      <rect x="0" y="0" width="96" height="72" rx="14" fill="#0f172a"/>
+      <rect x="14" y="-22" width="22" height="26" rx="4" fill="#64748b"/>
+      <rect x="52" y="12" width="32" height="24" rx="5" fill="#bae6fd"/>
+      <circle cx="26" cy="78" r="14" fill="#64748b" stroke="#0f172a" stroke-width="3"/>
+      <circle cx="70" cy="78" r="14" fill="#64748b" stroke="#0f172a" stroke-width="3"/>
+    </g>
+    <!-- Connectors -->
+    <rect x="218" y="248" width="24" height="10" rx="3" fill="#0f172a"/>
+    <rect x="418" y="248" width="24" height="10" rx="3" fill="#0f172a"/>
+    <rect x="618" y="248" width="36" height="10" rx="3" fill="#0f172a"/>
+    <!-- Wagon 1 -->
+    <rect x="40" y="178" width="180" height="98" rx="14" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8" filter="url(#sh)"/>
+    <text x="130" y="206" text-anchor="middle" font-size="13" font-weight="700" fill="#2563eb">1. Sıra (değişir)</text>
+    <text x="130" y="236" text-anchor="middle" font-size="20" font-weight="800" fill="#0f172a">Ich / Heute</text>
+    <text x="130" y="258" text-anchor="middle" font-size="13" font-weight="600" fill="#475569">Am Montag</text>
+    <circle cx="76" cy="283" r="14" fill="#64748b" stroke="#0f172a" stroke-width="3"/>
+    <circle cx="182" cy="283" r="14" fill="#64748b" stroke="#0f172a" stroke-width="3"/>
+    <!-- Wagon 2 (VERB locked) -->
+    <rect x="240" y="162" width="180" height="114" rx="14" fill="#dc2626" stroke="#991b1b" stroke-width="1.8" filter="url(#sh)"/>
+    <text x="330" y="192" text-anchor="middle" font-size="13" font-weight="700" fill="#fecaca">2. Sıra · SABİT</text>
+    <text x="330" y="228" text-anchor="middle" font-size="26" font-weight="800" fill="#fff">FİİL</text>
+    <text x="330" y="256" text-anchor="middle" font-size="15" font-weight="700" fill="#fee2e2">lerne / gehe</text>
+    <circle cx="276" cy="283" r="14" fill="#64748b" stroke="#0f172a" stroke-width="3"/>
+    <circle cx="382" cy="283" r="14" fill="#64748b" stroke="#0f172a" stroke-width="3"/>
+    <!-- Wagon 3 -->
+    <rect x="440" y="178" width="180" height="98" rx="14" fill="#d1fae5" stroke="#059669" stroke-width="1.8" filter="url(#sh)"/>
+    <text x="530" y="206" text-anchor="middle" font-size="13" font-weight="700" fill="#059669">3. Sıra (diğerleri)</text>
+    <text x="530" y="236" text-anchor="middle" font-size="19" font-weight="800" fill="#0f172a">heute Deutsch</text>
+    <text x="530" y="258" text-anchor="middle" font-size="13" font-weight="600" fill="#475569">ich Deutsch</text>
+    <circle cx="476" cy="283" r="14" fill="#64748b" stroke="#0f172a" stroke-width="3"/>
+    <circle cx="582" cy="283" r="14" fill="#64748b" stroke="#0f172a" stroke-width="3"/>
+    <!-- Swap arrow -->
+    <path d="M130,164 C130,118 530,118 530,164" fill="none" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="6 5" marker-start="url(#arrB)" marker-end="url(#arrB)"/>
+    <rect x="140" y="339" width="520" height="26" rx="13" fill="#f1f5f9"/>
+  <text x="400" y="357" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Ich lerne heute Deutsch.   ⇄   Heute lerne ich Deutsch.</text>
+  
+</svg>

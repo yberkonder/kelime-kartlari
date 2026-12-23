@@ -1,422 +1,423 @@
 {
- "title": "Plusquamperfekt",
- "level": "B1",
- "summary": "Geçmişteki bir olaydan daha önce olanı Plusquamperfekt anlatır.",
- "blocks": [
-  {
-   "t": "key",
-   "items": [
-    "**Geçmişin geçmişi:** önce olan iş",
-    "[[v|hatte / war]] + [[e|Partizip II]]",
-    "En çok **nachdem** ile kullanılır"
-   ]
-  },
-  {
-   "t": "formula",
-   "label": "Yapı",
-   "parts": [
-    [
-     "Özne",
-     "s"
-    ],
-    [
-     "hatte / war",
-     "v"
-    ],
-    [
-     "…",
-     "x"
-    ],
-    [
-     "Partizip II",
-     "e"
-    ]
-   ],
-   "ex": [
-    "[[s|Ich]] [[v|hatte]] schon [[e|gegessen]].",
-    "Ben çoktan yemek yemiştim."
-   ]
-  },
-  {
-   "t": "img",
-   "desc": "Zaman çizgisi: solda '1. Zug fährt ab' (Plusquamperfekt), ortada '2. Ich komme an' (Präteritum), sağda 'şimdi'."
-  },
-  {
-   "t": "h",
-   "text": "hatte mi, war mı?"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Kişi",
-    "haben",
-    "sein"
-   ],
-   "rows": [
-    [
-     "ich",
-     "[[v|hatte]] gemacht",
-     "[[v|war]] gegangen"
-    ],
-    [
-     "du",
-     "[[v|hattest]] gemacht",
-     "[[v|warst]] gegangen"
-    ],
-    [
-     "er/sie/es",
-     "[[v|hatte]] gemacht",
-     "[[v|war]] gegangen"
-    ],
-    [
-     "wir",
-     "[[v|hatten]] gemacht",
-     "[[v|waren]] gegangen"
-    ],
-    [
-     "ihr",
-     "[[v|hattet]] gemacht",
-     "[[v|wart]] gegangen"
-    ],
-    [
-     "sie/Sie",
-     "[[v|hatten]] gemacht",
-     "[[v|waren]] gegangen"
-    ]
-   ]
-  },
-  {
-   "t": "tip",
-   "text": "Seçim Perfekt ile aynı: hareket ve durum değişimi (**gehen, kommen, aufstehen**) ve **sein, bleiben** → **war**."
-  },
-  {
-   "t": "h",
-   "text": "nachdem cümlesi"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Cümle",
-    "Zaman"
-   ],
-   "rows": [
-    [
-     "nachdem … (önce olan)",
-     "**Plusquamperfekt**"
-    ],
-    [
-     "ana cümle (sonra olan)",
-     "**Präteritum**"
-    ]
-   ]
-  },
-  {
-   "t": "formula",
-   "label": "nachdem ile",
-   "parts": [
-    [
-     "Nachdem",
-     "x"
-    ],
-    [
-     "er",
-     "s"
-    ],
-    [
-     "gegessen",
-     "e"
-    ],
-    [
-     "hatte",
-     "v"
-    ],
-    [
-     "ging",
-     "v"
-    ],
-    [
-     "er",
-     "s"
-    ],
-    [
-     "ins Bett",
-     "x"
-    ]
-   ],
-   "ex": [
-    "Nachdem er [[e|gegessen]] [[v|hatte]], [[v|ging]] er ins Bett.",
-    "Yemek yedikten sonra yattı."
-   ]
-  },
-  {
-   "t": "h",
-   "text": "Sık yapılan hata"
-  },
-  {
-   "t": "compare",
-   "bad": "Nachdem ich aß, ging ich raus.",
-   "good": "Nachdem ich [[e|gegessen]] [[v|hatte]], ging ich raus.",
-   "why": "nachdem cümlesi ana cümleden bir zaman geride olur."
-  },
-  {
-   "t": "ex",
-   "items": [
-    [
-     "Als ich ankam, [[v|war]] der Zug schon [[e|abgefahren]].",
-     "Ben vardığımda tren çoktan kalkmıştı."
-    ],
-    [
-     "Sie [[v|hatte]] den Film schon [[e|gesehen]].",
-     "Filmi daha önce görmüştü."
-    ],
-    [
-     "Er war müde, weil er schlecht [[e|geschlafen]] [[v|hatte]].",
-     "Kötü uyuduğu için yorgundu."
-    ]
-   ]
-  }
- ],
- "id": "b1-02",
- "exercises": [
-  {
-   "q": "Ich ___ schon gegessen. (Plusquamperfekt)",
-   "opts": [
-    "war",
-    "habe",
-    "hatte",
-    "hattest"
-   ],
-   "a": 2,
-   "tr": "Ben çoktan yemek yemiştim.",
-   "why": "essen haben ile kurulur; ich için **hatte**."
-  },
-  {
-   "q": "Er ___ schon gegangen. (Plusquamperfekt)",
-   "opts": [
-    "hatte",
-    "war",
-    "ist",
-    "warst"
-   ],
-   "a": 1,
-   "tr": "O çoktan gitmişti.",
-   "why": "gehen sein ile kurulur: **war**."
-  },
-  {
-   "q": "Wir ___ den Film schon gesehen. (Plusquamperfekt)",
-   "opts": [
-    "hatten",
-    "waren",
-    "haben",
-    "hattet"
-   ],
-   "a": 0,
-   "tr": "Filmi daha önce görmüştük.",
-   "why": "sehen haben ile kurulur: **hatten**."
-  },
-  {
-   "q": "Du ___ sehr früh aufgestanden. (Plusquamperfekt)",
-   "opts": [
-    "hattest",
-    "bist",
-    "war",
-    "warst"
-   ],
-   "a": 3,
-   "tr": "Çok erken kalkmıştın.",
-   "why": "aufstehen durum değişimi bildirir: **warst**."
-  },
-  {
-   "q": "Sie hatte den Brief schon ___. (schreiben)",
-   "opts": [
-    "geschreibt",
-    "schrieb",
-    "geschrieben",
-    "schreiben"
-   ],
-   "a": 2,
-   "tr": "Mektubu çoktan yazmıştı.",
-   "why": "hatte ile **Partizip II** kullanılır."
-  },
-  {
-   "q": "Der Zug war schon ___. (abfahren)",
-   "opts": [
-    "gefahrenab",
-    "abgefahren",
-    "abfuhr",
-    "abfahren"
-   ],
-   "a": 1,
-   "tr": "Tren çoktan kalkmıştı.",
-   "why": "Ayrılabilen fiilde ge araya girer: **abgefahren**."
-  },
-  {
-   "q": "Ihr ___ zu Hause geblieben. (Plusquamperfekt)",
-   "opts": [
-    "wart",
-    "hattet",
-    "seid",
-    "waren"
-   ],
-   "a": 0,
-   "tr": "Evde kalmıştınız.",
-   "why": "bleiben sein ile kurulur; ihr için **wart**."
-  },
-  {
-   "q": "Die Kinder ___ spät gekommen. (Plusquamperfekt)",
-   "opts": [
-    "hatten",
-    "sind",
-    "war",
-    "waren"
-   ],
-   "a": 3,
-   "tr": "Çocuklar geç gelmişti.",
-   "why": "kommen sein ile kurulur; çoğulda **waren**."
-  },
-  {
-   "q": "Du ___ mir nichts gesagt. (Plusquamperfekt)",
-   "opts": [
-    "warst",
-    "hast",
-    "hattest",
-    "hatte"
-   ],
-   "a": 2,
-   "tr": "Bana hiçbir şey söylememiştin.",
-   "why": "sagen haben ile kurulur; du için **hattest**."
-  },
-  {
-   "q": "Er war müde, weil er schlecht geschlafen ___. (Plusquamperfekt)",
-   "opts": [
-    "war",
-    "hatte",
-    "hat",
-    "hatten"
-   ],
-   "a": 1,
-   "tr": "Kötü uyuduğu için yorgundu.",
-   "why": "Geçmişten önceki olay: geschlafen **hatte**."
-  },
-  {
-   "q": "Als ich ankam, ___ der Bus schon abgefahren. (Plusquamperfekt)",
-   "opts": [
-    "war",
-    "hatte",
-    "ist",
-    "wurde"
-   ],
-   "a": 0,
-   "tr": "Ben vardığımda otobüs çoktan kalkmıştı.",
-   "why": "abfahren sein ile Plusquamperfekt: **war**."
-  },
-  {
-   "q": "Nachdem er gegessen ___, ging er ins Bett. (Plusquamperfekt)",
-   "opts": [
-    "war",
-    "hat",
-    "hätte",
-    "hatte"
-   ],
-   "a": 3,
-   "tr": "Yemek yedikten sonra yattı.",
-   "why": "nachdem cümlesi **Plusquamperfekt** olur."
-  },
-  {
-   "q": "Nachdem wir angekommen ___, riefen wir Mama an. (Plusquamperfekt)",
-   "opts": [
-    "hatten",
-    "sind",
-    "waren",
-    "wurden"
-   ],
-   "a": 2,
-   "tr": "Vardıktan sonra annemi aradık.",
-   "why": "ankommen sein ile kurulur: **waren**."
-  },
-  {
-   "q": "Nachdem sie die Arbeit beendet ___, ging sie nach Hause. (Plusquamperfekt)",
-   "opts": [
-    "war",
-    "hatte",
-    "hat",
-    "wurde"
-   ],
-   "a": 1,
-   "tr": "İşi bitirdikten sonra eve gitti.",
-   "why": "beenden haben ile kurulur: **hatte**."
-  },
-  {
-   "q": "Nachdem ich ___ hatte, ging ich raus. (essen)",
-   "opts": [
-    "gegessen",
-    "aß",
-    "geesst",
-    "essen"
-   ],
-   "a": 0,
-   "tr": "Yemek yedikten sonra dışarı çıktım.",
-   "why": "Plusquamperfekt **Partizip II** ister."
-  },
-  {
-   "q": "Nachdem er aufgestanden war, ___ er Kaffee. (trinken)",
-   "opts": [
-    "trinkt",
-    "getrunken",
-    "trinken",
-    "trank"
-   ],
-   "a": 3,
-   "tr": "Kalktıktan sonra kahve içti.",
-   "why": "nachdem'den sonraki ana cümle **Präteritum** olur."
-  },
-  {
-   "q": "Ich konnte nicht bezahlen, weil ich mein Geld vergessen ___. (Plusquamperfekt)",
-   "opts": [
-    "war",
-    "habe",
-    "hatte",
-    "hatten"
-   ],
-   "a": 2,
-   "tr": "Paramı unutmuş olduğum için ödeyemedim.",
-   "why": "Önce olan olay: vergessen **hatte**."
-  },
-  {
-   "q": "Als wir kamen, ___ die Gäste schon gegangen. (Plusquamperfekt)",
-   "opts": [
-    "hatten",
-    "waren",
-    "sind",
-    "war"
-   ],
-   "a": 1,
-   "tr": "Biz geldiğimizde misafirler çoktan gitmişti.",
-   "why": "gehen sein ile; çoğul özne **waren**."
-  },
-  {
-   "q": "Nachdem der Regen aufgehört hatte, ___ wir spazieren. (gehen)",
-   "opts": [
-    "gingen",
-    "gegangen",
-    "ging",
-    "gehen"
-   ],
-   "a": 0,
-   "tr": "Yağmur dindikten sonra yürüyüşe çıktık.",
-   "why": "Ana cümle **Präteritum**: wir gingen."
-  },
-  {
-   "q": "Sie war nicht hungrig, denn sie ___ schon gegessen. (Plusquamperfekt)",
-   "opts": [
-    "war",
-    "hat",
-    "hatten",
-    "hatte"
-   ],
-   "a": 3,
-   "tr": "Aç değildi, çünkü çoktan yemişti.",
-   "why": "essen haben ile Plusquamperfekt: **hatte**."
-  }
- ]
+  "title": "Plusquamperfekt",
+  "level": "B1",
+  "summary": "Geçmişteki bir olaydan daha önce olanı Plusquamperfekt anlatır.",
+  "blocks": [
+    {
+      "t": "key",
+      "items": [
+        "**Geçmişin geçmişi:** önce olan iş",
+        "[[v|hatte / war]] + [[e|Partizip II]]",
+        "En çok **nachdem** ile kullanılır"
+      ]
+    },
+    {
+      "t": "formula",
+      "label": "Yapı",
+      "parts": [
+        [
+          "Özne",
+          "s"
+        ],
+        [
+          "hatte / war",
+          "v"
+        ],
+        [
+          "…",
+          "x"
+        ],
+        [
+          "Partizip II",
+          "e"
+        ]
+      ],
+      "ex": [
+        "[[s|Ich]] [[v|hatte]] schon [[e|gegessen]].",
+        "Ben çoktan yemek yemiştim."
+      ]
+    },
+    {
+      "t": "img",
+      "desc": "Zaman çizgisi: solda '1. Zug fährt ab' (Plusquamperfekt), ortada '2. Ich komme an' (Präteritum), sağda 'şimdi'.",
+      "src": "lessons/img/b1-02.svg"
+    },
+    {
+      "t": "h",
+      "text": "hatte mi, war mı?"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Kişi",
+        "haben",
+        "sein"
+      ],
+      "rows": [
+        [
+          "ich",
+          "[[v|hatte]] gemacht",
+          "[[v|war]] gegangen"
+        ],
+        [
+          "du",
+          "[[v|hattest]] gemacht",
+          "[[v|warst]] gegangen"
+        ],
+        [
+          "er/sie/es",
+          "[[v|hatte]] gemacht",
+          "[[v|war]] gegangen"
+        ],
+        [
+          "wir",
+          "[[v|hatten]] gemacht",
+          "[[v|waren]] gegangen"
+        ],
+        [
+          "ihr",
+          "[[v|hattet]] gemacht",
+          "[[v|wart]] gegangen"
+        ],
+        [
+          "sie/Sie",
+          "[[v|hatten]] gemacht",
+          "[[v|waren]] gegangen"
+        ]
+      ]
+    },
+    {
+      "t": "tip",
+      "text": "Seçim Perfekt ile aynı: hareket ve durum değişimi (**gehen, kommen, aufstehen**) ve **sein, bleiben** → **war**."
+    },
+    {
+      "t": "h",
+      "text": "nachdem cümlesi"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Cümle",
+        "Zaman"
+      ],
+      "rows": [
+        [
+          "nachdem … (önce olan)",
+          "**Plusquamperfekt**"
+        ],
+        [
+          "ana cümle (sonra olan)",
+          "**Präteritum**"
+        ]
+      ]
+    },
+    {
+      "t": "formula",
+      "label": "nachdem ile",
+      "parts": [
+        [
+          "Nachdem",
+          "x"
+        ],
+        [
+          "er",
+          "s"
+        ],
+        [
+          "gegessen",
+          "e"
+        ],
+        [
+          "hatte",
+          "v"
+        ],
+        [
+          "ging",
+          "v"
+        ],
+        [
+          "er",
+          "s"
+        ],
+        [
+          "ins Bett",
+          "x"
+        ]
+      ],
+      "ex": [
+        "Nachdem er [[e|gegessen]] [[v|hatte]], [[v|ging]] er ins Bett.",
+        "Yemek yedikten sonra yattı."
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Sık yapılan hata"
+    },
+    {
+      "t": "compare",
+      "bad": "Nachdem ich aß, ging ich raus.",
+      "good": "Nachdem ich [[e|gegessen]] [[v|hatte]], ging ich raus.",
+      "why": "nachdem cümlesi ana cümleden bir zaman geride olur."
+    },
+    {
+      "t": "ex",
+      "items": [
+        [
+          "Als ich ankam, [[v|war]] der Zug schon [[e|abgefahren]].",
+          "Ben vardığımda tren çoktan kalkmıştı."
+        ],
+        [
+          "Sie [[v|hatte]] den Film schon [[e|gesehen]].",
+          "Filmi daha önce görmüştü."
+        ],
+        [
+          "Er war müde, weil er schlecht [[e|geschlafen]] [[v|hatte]].",
+          "Kötü uyuduğu için yorgundu."
+        ]
+      ]
+    }
+  ],
+  "id": "b1-02",
+  "exercises": [
+    {
+      "q": "Ich ___ schon gegessen. (Plusquamperfekt)",
+      "opts": [
+        "war",
+        "habe",
+        "hatte",
+        "hattest"
+      ],
+      "a": 2,
+      "tr": "Ben çoktan yemek yemiştim.",
+      "why": "essen haben ile kurulur; ich için **hatte**."
+    },
+    {
+      "q": "Er ___ schon gegangen. (Plusquamperfekt)",
+      "opts": [
+        "hatte",
+        "war",
+        "ist",
+        "warst"
+      ],
+      "a": 1,
+      "tr": "O çoktan gitmişti.",
+      "why": "gehen sein ile kurulur: **war**."
+    },
+    {
+      "q": "Wir ___ den Film schon gesehen. (Plusquamperfekt)",
+      "opts": [
+        "hatten",
+        "waren",
+        "haben",
+        "hattet"
+      ],
+      "a": 0,
+      "tr": "Filmi daha önce görmüştük.",
+      "why": "sehen haben ile kurulur: **hatten**."
+    },
+    {
+      "q": "Du ___ sehr früh aufgestanden. (Plusquamperfekt)",
+      "opts": [
+        "hattest",
+        "bist",
+        "war",
+        "warst"
+      ],
+      "a": 3,
+      "tr": "Çok erken kalkmıştın.",
+      "why": "aufstehen durum değişimi bildirir: **warst**."
+    },
+    {
+      "q": "Sie hatte den Brief schon ___. (schreiben)",
+      "opts": [
+        "geschreibt",
+        "schrieb",
+        "geschrieben",
+        "schreiben"
+      ],
+      "a": 2,
+      "tr": "Mektubu çoktan yazmıştı.",
+      "why": "hatte ile **Partizip II** kullanılır."
+    },
+    {
+      "q": "Der Zug war schon ___. (abfahren)",
+      "opts": [
+        "gefahrenab",
+        "abgefahren",
+        "abfuhr",
+        "abfahren"
+      ],
+      "a": 1,
+      "tr": "Tren çoktan kalkmıştı.",
+      "why": "Ayrılabilen fiilde ge araya girer: **abgefahren**."
+    },
+    {
+      "q": "Ihr ___ zu Hause geblieben. (Plusquamperfekt)",
+      "opts": [
+        "wart",
+        "hattet",
+        "seid",
+        "waren"
+      ],
+      "a": 0,
+      "tr": "Evde kalmıştınız.",
+      "why": "bleiben sein ile kurulur; ihr için **wart**."
+    },
+    {
+      "q": "Die Kinder ___ spät gekommen. (Plusquamperfekt)",
+      "opts": [
+        "hatten",
+        "sind",
+        "war",
+        "waren"
+      ],
+      "a": 3,
+      "tr": "Çocuklar geç gelmişti.",
+      "why": "kommen sein ile kurulur; çoğulda **waren**."
+    },
+    {
+      "q": "Du ___ mir nichts gesagt. (Plusquamperfekt)",
+      "opts": [
+        "warst",
+        "hast",
+        "hattest",
+        "hatte"
+      ],
+      "a": 2,
+      "tr": "Bana hiçbir şey söylememiştin.",
+      "why": "sagen haben ile kurulur; du için **hattest**."
+    },
+    {
+      "q": "Er war müde, weil er schlecht geschlafen ___. (Plusquamperfekt)",
+      "opts": [
+        "war",
+        "hatte",
+        "hat",
+        "hatten"
+      ],
+      "a": 1,
+      "tr": "Kötü uyuduğu için yorgundu.",
+      "why": "Geçmişten önceki olay: geschlafen **hatte**."
+    },
+    {
+      "q": "Als ich ankam, ___ der Bus schon abgefahren. (Plusquamperfekt)",
+      "opts": [
+        "war",
+        "hatte",
+        "ist",
+        "wurde"
+      ],
+      "a": 0,
+      "tr": "Ben vardığımda otobüs çoktan kalkmıştı.",
+      "why": "abfahren sein ile Plusquamperfekt: **war**."
+    },
+    {
+      "q": "Nachdem er gegessen ___, ging er ins Bett. (Plusquamperfekt)",
+      "opts": [
+        "war",
+        "hat",
+        "hätte",
+        "hatte"
+      ],
+      "a": 3,
+      "tr": "Yemek yedikten sonra yattı.",
+      "why": "nachdem cümlesi **Plusquamperfekt** olur."
+    },
+    {
+      "q": "Nachdem wir angekommen ___, riefen wir Mama an. (Plusquamperfekt)",
+      "opts": [
+        "hatten",
+        "sind",
+        "waren",
+        "wurden"
+      ],
+      "a": 2,
+      "tr": "Vardıktan sonra annemi aradık.",
+      "why": "ankommen sein ile kurulur: **waren**."
+    },
+    {
+      "q": "Nachdem sie die Arbeit beendet ___, ging sie nach Hause. (Plusquamperfekt)",
+      "opts": [
+        "war",
+        "hatte",
+        "hat",
+        "wurde"
+      ],
+      "a": 1,
+      "tr": "İşi bitirdikten sonra eve gitti.",
+      "why": "beenden haben ile kurulur: **hatte**."
+    },
+    {
+      "q": "Nachdem ich ___ hatte, ging ich raus. (essen)",
+      "opts": [
+        "gegessen",
+        "aß",
+        "geesst",
+        "essen"
+      ],
+      "a": 0,
+      "tr": "Yemek yedikten sonra dışarı çıktım.",
+      "why": "Plusquamperfekt **Partizip II** ister."
+    },
+    {
+      "q": "Nachdem er aufgestanden war, ___ er Kaffee. (trinken)",
+      "opts": [
+        "trinkt",
+        "getrunken",
+        "trinken",
+        "trank"
+      ],
+      "a": 3,
+      "tr": "Kalktıktan sonra kahve içti.",
+      "why": "nachdem'den sonraki ana cümle **Präteritum** olur."
+    },
+    {
+      "q": "Ich konnte nicht bezahlen, weil ich mein Geld vergessen ___. (Plusquamperfekt)",
+      "opts": [
+        "war",
+        "habe",
+        "hatte",
+        "hatten"
+      ],
+      "a": 2,
+      "tr": "Paramı unutmuş olduğum için ödeyemedim.",
+      "why": "Önce olan olay: vergessen **hatte**."
+    },
+    {
+      "q": "Als wir kamen, ___ die Gäste schon gegangen. (Plusquamperfekt)",
+      "opts": [
+        "hatten",
+        "waren",
+        "sind",
+        "war"
+      ],
+      "a": 1,
+      "tr": "Biz geldiğimizde misafirler çoktan gitmişti.",
+      "why": "gehen sein ile; çoğul özne **waren**."
+    },
+    {
+      "q": "Nachdem der Regen aufgehört hatte, ___ wir spazieren. (gehen)",
+      "opts": [
+        "gingen",
+        "gegangen",
+        "ging",
+        "gehen"
+      ],
+      "a": 0,
+      "tr": "Yağmur dindikten sonra yürüyüşe çıktık.",
+      "why": "Ana cümle **Präteritum**: wir gingen."
+    },
+    {
+      "q": "Sie war nicht hungrig, denn sie ___ schon gegessen. (Plusquamperfekt)",
+      "opts": [
+        "war",
+        "hat",
+        "hatten",
+        "hatte"
+      ],
+      "a": 3,
+      "tr": "Aç değildi, çünkü çoktan yemişti.",
+      "why": "essen haben ile Plusquamperfekt: **hatte**."
+    }
+  ]
 }

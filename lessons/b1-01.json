@@ -1,431 +1,432 @@
 {
- "title": "Präteritum",
- "level": "B1",
- "summary": "Yazılı anlatımda (hikâye, haber) geçmiş zaman Präteritum ile kurulur.",
- "blocks": [
-  {
-   "t": "key",
-   "items": [
-    "**Yazı dili:** hikâye, haber, biyografi → **Präteritum**",
-    "**Konuşma:** çoğunlukla Perfekt; ama [[v|war, hatte, konnte]] hep Präteritum",
-    "**ich** ve **er/sie/es** aynı biçimdedir (kişi eki almaz: ich/er machte, ich/er ging)"
-   ]
-  },
-  {
-   "t": "formula",
-   "label": "Düzenli fiil",
-   "parts": [
-    [
-     "Özne",
-     "s"
-    ],
-    [
-     "Kök",
-     "v"
-    ],
-    [
-     "-te + kişi eki",
-     "e"
-    ]
-   ],
-   "ex": [
-    "[[s|Er]] [[v|lern]][[e|te]] Deutsch.",
-    "Almanca öğrendi."
-   ]
-  },
-  {
-   "t": "img",
-   "desc": "Eski bir masal kitabı açık duruyor; sayfada 'Es war einmal ...' yazıyor, yanında konuşan iki kişinin balonunda Perfekt cümlesi var."
-  },
-  {
-   "t": "h",
-   "text": "Çekim ekleri"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Kişi",
-    "Düzenli: machen",
-    "Düzensiz: gehen",
-    "Karışık: bringen"
-   ],
-   "rows": [
-    [
-     "ich",
-     "mach[[e|te]]",
-     "[[v|ging]]",
-     "brach[[e|te]]"
-    ],
-    [
-     "du",
-     "mach[[e|test]]",
-     "ging[[e|st]]",
-     "brach[[e|test]]"
-    ],
-    [
-     "er/sie/es",
-     "mach[[e|te]]",
-     "[[v|ging]]",
-     "brach[[e|te]]"
-    ],
-    [
-     "wir",
-     "mach[[e|ten]]",
-     "ging[[e|en]]",
-     "brach[[e|ten]]"
-    ],
-    [
-     "ihr",
-     "mach[[e|tet]]",
-     "ging[[e|t]]",
-     "brach[[e|tet]]"
-    ],
-    [
-     "sie/Sie",
-     "mach[[e|ten]]",
-     "ging[[e|en]]",
-     "brach[[e|ten]]"
-    ]
-   ]
-  },
-  {
-   "t": "tip",
-   "text": "Kök **-t / -d** ile bitiyorsa araya **e** girer: arbeit**ete**, red**ete**."
-  },
-  {
-   "t": "h",
-   "text": "Sık kullanılan düzensizler"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Mastar",
-    "Präteritum",
-    "Türkçe"
-   ],
-   "rows": [
-    [
-     "kommen",
-     "[[v|kam]]",
-     "geldi"
-    ],
-    [
-     "sehen",
-     "[[v|sah]]",
-     "gördü"
-    ],
-    [
-     "geben",
-     "[[v|gab]]",
-     "verdi"
-    ],
-    [
-     "finden",
-     "[[v|fand]]",
-     "buldu"
-    ],
-    [
-     "nehmen",
-     "[[v|nahm]]",
-     "aldı"
-    ],
-    [
-     "fahren",
-     "[[v|fuhr]]",
-     "(araçla) gitti"
-    ],
-    [
-     "werden",
-     "[[v|wurde]]",
-     "oldu"
-    ],
-    [
-     "denken",
-     "[[v|dachte]]",
-     "düşündü"
-    ]
-   ],
-   "caption": "er/sie/es biçimi"
-  },
-  {
-   "t": "h",
-   "text": "Sık yapılan hata"
-  },
-  {
-   "t": "compare",
-   "bad": "Er gingte nach Hause.",
-   "good": "Er [[v|ging]] nach Hause.",
-   "why": "Düzensiz fiil -te almaz; kök değişir."
-  },
-  {
-   "t": "compare",
-   "bad": "Ich kamte spät.",
-   "good": "Ich [[v|kam]] spät.",
-   "why": "ich ve er biçiminde düzensiz fiile ek gelmez."
-  },
-  {
-   "t": "h",
-   "text": "Örnekler"
-  },
-  {
-   "t": "ex",
-   "items": [
-    [
-     "Es [[v|war]] einmal ein König.",
-     "Bir zamanlar bir kral varmış."
-    ],
-    [
-     "Sie [[v|öffnete]] die Tür und [[v|sah]] den Hund.",
-     "Kapıyı açtı ve köpeği gördü."
-    ],
-    [
-     "Wir [[v|hatten]] keine Zeit.",
-     "Vaktimiz yoktu."
-    ]
-   ]
-  }
- ],
- "id": "b1-01",
- "exercises": [
-  {
-   "q": "Er ___ gestern Deutsch. (lernen, Präteritum)",
-   "opts": [
-    "lerntet",
-    "lernte",
-    "lernten",
-    "lerntest"
-   ],
-   "a": 1,
-   "tr": "Dün Almanca çalıştı.",
-   "why": "Düzenli fiil: kök + **-te**; er biçimine kişi eki gelmez."
-  },
-  {
-   "q": "Ich ___ gestern keine Zeit. (haben, Präteritum)",
-   "opts": [
-    "hatte",
-    "hattest",
-    "hatten",
-    "habte"
-   ],
-   "a": 0,
-   "tr": "Dün vaktim yoktu.",
-   "why": "haben'in Präteritum'u ich için **hatte**."
-  },
-  {
-   "q": "Es ___ einmal ein König. (sein, Präteritum)",
-   "opts": [
-    "warst",
-    "waren",
-    "wart",
-    "war"
-   ],
-   "a": 3,
-   "tr": "Bir zamanlar bir kral varmış.",
-   "why": "es ile sein **war** olur."
-  },
-  {
-   "q": "Wir ___ eine Pizza. (machen, Präteritum)",
-   "opts": [
-    "machte",
-    "machtet",
-    "machten",
-    "machtest"
-   ],
-   "a": 2,
-   "tr": "Pizza yaptık.",
-   "why": "wir için **-ten** eki gelir."
-  },
-  {
-   "q": "Er ___ um acht Uhr nach Hause. (gehen, Präteritum)",
-   "opts": [
-    "gingte",
-    "ging",
-    "gehte",
-    "gingst"
-   ],
-   "a": 1,
-   "tr": "Saat sekizde eve gitti.",
-   "why": "Düzensiz fiil -te almaz: **ging**."
-  },
-  {
-   "q": "Ich ___ sehr spät. (kommen, Präteritum)",
-   "opts": [
-    "kam",
-    "kamte",
-    "kommte",
-    "kamst"
-   ],
-   "a": 0,
-   "tr": "Çok geç geldim.",
-   "why": "ich biçiminde düzensiz fiile ek gelmez: **kam**."
-  },
-  {
-   "q": "Du ___ viele Fehler. (machen, Präteritum)",
-   "opts": [
-    "machte",
-    "machtet",
-    "machten",
-    "machtest"
-   ],
-   "a": 3,
-   "tr": "Çok hata yaptın.",
-   "why": "du için **-test** eki gelir."
-  },
-  {
-   "q": "Sie (tekil, kadın) ___ die Tür. (öffnen, Präteritum)",
-   "opts": [
-    "öffnte",
-    "öffneten",
-    "öffnete",
-    "öffnetest"
-   ],
-   "a": 2,
-   "tr": "Kapıyı açtı.",
-   "why": "Bu kökte araya **e** girer: öffn**e**te."
-  },
-  {
-   "q": "Er ___ bei einer Firma. (arbeiten, Präteritum)",
-   "opts": [
-    "arbeitte",
-    "arbeitete",
-    "arbeiteten",
-    "arbeitetet"
-   ],
-   "a": 1,
-   "tr": "Bir şirkette çalıştı.",
-   "why": "Kök -t ile bitince **-ete** gelir."
-  },
-  {
-   "q": "Sie (tekil, kadın) ___ den Hund. (sehen, Präteritum)",
-   "opts": [
-    "sah",
-    "sehte",
-    "sahte",
-    "sahen"
-   ],
-   "a": 0,
-   "tr": "Köpeği gördü.",
-   "why": "sehen düzensizdir: **sah**."
-  },
-  {
-   "q": "Mein Vater ___ mir Geld. (geben, Präteritum)",
-   "opts": [
-    "gebte",
-    "gabte",
-    "gaben",
-    "gab"
-   ],
-   "a": 3,
-   "tr": "Babam bana para verdi.",
-   "why": "geben düzensizdir: **gab**."
-  },
-  {
-   "q": "Die Kinder ___ den Ball. (finden, Präteritum)",
-   "opts": [
-    "fand",
-    "findeten",
-    "fanden",
-    "fandet"
-   ],
-   "a": 2,
-   "tr": "Çocuklar topu buldu.",
-   "why": "Çoğul özne: fand + **-en**."
-  },
-  {
-   "q": "Er ___ den Bus. (nehmen, Präteritum)",
-   "opts": [
-    "nehmte",
-    "nahm",
-    "nahmte",
-    "nahmen"
-   ],
-   "a": 1,
-   "tr": "Otobüse bindi.",
-   "why": "nehmen düzensizdir: **nahm**."
-  },
-  {
-   "q": "Wir ___ mit dem Zug nach Berlin. (fahren, Präteritum)",
-   "opts": [
-    "fuhren",
-    "fuhr",
-    "fahrten",
-    "fuhrt"
-   ],
-   "a": 0,
-   "tr": "Trenle Berlin'e gittik.",
-   "why": "wir için fuhr + **-en**."
-  },
-  {
-   "q": "Er ___ mir eine Blume. (bringen, Präteritum)",
-   "opts": [
-    "bringte",
-    "brang",
-    "brachtet",
-    "brachte"
-   ],
-   "a": 3,
-   "tr": "Bana bir çiçek getirdi.",
-   "why": "bringen karışık fiildir: **brachte**."
-  },
-  {
-   "q": "Ich ___ oft an dich. (denken, Präteritum)",
-   "opts": [
-    "denkte",
-    "dacht",
-    "dachte",
-    "dachtet"
-   ],
-   "a": 2,
-   "tr": "Seni sık sık düşündüm.",
-   "why": "denken karışık fiildir: **dachte**."
-  },
-  {
-   "q": "Ihr ___ sehr laut. (reden, Präteritum)",
-   "opts": [
-    "redtet",
-    "redetet",
-    "redete",
-    "redeten"
-   ],
-   "a": 1,
-   "tr": "Çok yüksek sesle konuştunuz.",
-   "why": "Kök -d ile bitince ihr biçimi **-etet** olur."
-  },
-  {
-   "q": "Sie (çoğul) ___ Ärzte. (werden, Präteritum)",
-   "opts": [
-    "wurden",
-    "wurde",
-    "werdeten",
-    "wurdet"
-   ],
-   "a": 0,
-   "tr": "Doktor oldular.",
-   "why": "Çoğulda **wurden** kullanılır."
-  },
-  {
-   "q": "Du ___ sofort nach Hause. (gehen, Präteritum)",
-   "opts": [
-    "gingtest",
-    "gehtest",
-    "ging",
-    "gingst"
-   ],
-   "a": 3,
-   "tr": "Hemen eve gittin.",
-   "why": "du için ging + **-st**."
-  },
-  {
-   "q": "Die Zeitung schrieb: Der Mann ___ das Haus und sah den Hund. (verlassen, Präteritum)",
-   "opts": [
-    "verlasste",
-    "verließte",
-    "verließ",
-    "verlässt"
-   ],
-   "a": 2,
-   "tr": "Gazete yazdı: Adam evden çıktı ve köpeği gördü.",
-   "why": "Düzensiz fiil -te almaz, kök değişir: **verließ**."
-  }
- ]
+  "title": "Präteritum",
+  "level": "B1",
+  "summary": "Yazılı anlatımda (hikâye, haber) geçmiş zaman Präteritum ile kurulur.",
+  "blocks": [
+    {
+      "t": "key",
+      "items": [
+        "**Yazı dili:** hikâye, haber, biyografi → **Präteritum**",
+        "**Konuşma:** çoğunlukla Perfekt; ama [[v|war, hatte, konnte]] hep Präteritum",
+        "**ich** ve **er/sie/es** aynı biçimdedir (kişi eki almaz: ich/er machte, ich/er ging)"
+      ]
+    },
+    {
+      "t": "formula",
+      "label": "Düzenli fiil",
+      "parts": [
+        [
+          "Özne",
+          "s"
+        ],
+        [
+          "Kök",
+          "v"
+        ],
+        [
+          "-te + kişi eki",
+          "e"
+        ]
+      ],
+      "ex": [
+        "[[s|Er]] [[v|lern]][[e|te]] Deutsch.",
+        "Almanca öğrendi."
+      ]
+    },
+    {
+      "t": "img",
+      "desc": "Eski bir masal kitabı açık duruyor; sayfada 'Es war einmal ...' yazıyor, yanında konuşan iki kişinin balonunda Perfekt cümlesi var.",
+      "src": "lessons/img/b1-01.svg"
+    },
+    {
+      "t": "h",
+      "text": "Çekim ekleri"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Kişi",
+        "Düzenli: machen",
+        "Düzensiz: gehen",
+        "Karışık: bringen"
+      ],
+      "rows": [
+        [
+          "ich",
+          "mach[[e|te]]",
+          "[[v|ging]]",
+          "brach[[e|te]]"
+        ],
+        [
+          "du",
+          "mach[[e|test]]",
+          "ging[[e|st]]",
+          "brach[[e|test]]"
+        ],
+        [
+          "er/sie/es",
+          "mach[[e|te]]",
+          "[[v|ging]]",
+          "brach[[e|te]]"
+        ],
+        [
+          "wir",
+          "mach[[e|ten]]",
+          "ging[[e|en]]",
+          "brach[[e|ten]]"
+        ],
+        [
+          "ihr",
+          "mach[[e|tet]]",
+          "ging[[e|t]]",
+          "brach[[e|tet]]"
+        ],
+        [
+          "sie/Sie",
+          "mach[[e|ten]]",
+          "ging[[e|en]]",
+          "brach[[e|ten]]"
+        ]
+      ]
+    },
+    {
+      "t": "tip",
+      "text": "Kök **-t / -d** ile bitiyorsa araya **e** girer: arbeit**ete**, red**ete**."
+    },
+    {
+      "t": "h",
+      "text": "Sık kullanılan düzensizler"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Mastar",
+        "Präteritum",
+        "Türkçe"
+      ],
+      "rows": [
+        [
+          "kommen",
+          "[[v|kam]]",
+          "geldi"
+        ],
+        [
+          "sehen",
+          "[[v|sah]]",
+          "gördü"
+        ],
+        [
+          "geben",
+          "[[v|gab]]",
+          "verdi"
+        ],
+        [
+          "finden",
+          "[[v|fand]]",
+          "buldu"
+        ],
+        [
+          "nehmen",
+          "[[v|nahm]]",
+          "aldı"
+        ],
+        [
+          "fahren",
+          "[[v|fuhr]]",
+          "(araçla) gitti"
+        ],
+        [
+          "werden",
+          "[[v|wurde]]",
+          "oldu"
+        ],
+        [
+          "denken",
+          "[[v|dachte]]",
+          "düşündü"
+        ]
+      ],
+      "caption": "er/sie/es biçimi"
+    },
+    {
+      "t": "h",
+      "text": "Sık yapılan hata"
+    },
+    {
+      "t": "compare",
+      "bad": "Er gingte nach Hause.",
+      "good": "Er [[v|ging]] nach Hause.",
+      "why": "Düzensiz fiil -te almaz; kök değişir."
+    },
+    {
+      "t": "compare",
+      "bad": "Ich kamte spät.",
+      "good": "Ich [[v|kam]] spät.",
+      "why": "ich ve er biçiminde düzensiz fiile ek gelmez."
+    },
+    {
+      "t": "h",
+      "text": "Örnekler"
+    },
+    {
+      "t": "ex",
+      "items": [
+        [
+          "Es [[v|war]] einmal ein König.",
+          "Bir zamanlar bir kral varmış."
+        ],
+        [
+          "Sie [[v|öffnete]] die Tür und [[v|sah]] den Hund.",
+          "Kapıyı açtı ve köpeği gördü."
+        ],
+        [
+          "Wir [[v|hatten]] keine Zeit.",
+          "Vaktimiz yoktu."
+        ]
+      ]
+    }
+  ],
+  "id": "b1-01",
+  "exercises": [
+    {
+      "q": "Er ___ gestern Deutsch. (lernen, Präteritum)",
+      "opts": [
+        "lerntet",
+        "lernte",
+        "lernten",
+        "lerntest"
+      ],
+      "a": 1,
+      "tr": "Dün Almanca çalıştı.",
+      "why": "Düzenli fiil: kök + **-te**; er biçimine kişi eki gelmez."
+    },
+    {
+      "q": "Ich ___ gestern keine Zeit. (haben, Präteritum)",
+      "opts": [
+        "hatte",
+        "hattest",
+        "hatten",
+        "habte"
+      ],
+      "a": 0,
+      "tr": "Dün vaktim yoktu.",
+      "why": "haben'in Präteritum'u ich için **hatte**."
+    },
+    {
+      "q": "Es ___ einmal ein König. (sein, Präteritum)",
+      "opts": [
+        "warst",
+        "waren",
+        "wart",
+        "war"
+      ],
+      "a": 3,
+      "tr": "Bir zamanlar bir kral varmış.",
+      "why": "es ile sein **war** olur."
+    },
+    {
+      "q": "Wir ___ eine Pizza. (machen, Präteritum)",
+      "opts": [
+        "machte",
+        "machtet",
+        "machten",
+        "machtest"
+      ],
+      "a": 2,
+      "tr": "Pizza yaptık.",
+      "why": "wir için **-ten** eki gelir."
+    },
+    {
+      "q": "Er ___ um acht Uhr nach Hause. (gehen, Präteritum)",
+      "opts": [
+        "gingte",
+        "ging",
+        "gehte",
+        "gingst"
+      ],
+      "a": 1,
+      "tr": "Saat sekizde eve gitti.",
+      "why": "Düzensiz fiil -te almaz: **ging**."
+    },
+    {
+      "q": "Ich ___ sehr spät. (kommen, Präteritum)",
+      "opts": [
+        "kam",
+        "kamte",
+        "kommte",
+        "kamst"
+      ],
+      "a": 0,
+      "tr": "Çok geç geldim.",
+      "why": "ich biçiminde düzensiz fiile ek gelmez: **kam**."
+    },
+    {
+      "q": "Du ___ viele Fehler. (machen, Präteritum)",
+      "opts": [
+        "machte",
+        "machtet",
+        "machten",
+        "machtest"
+      ],
+      "a": 3,
+      "tr": "Çok hata yaptın.",
+      "why": "du için **-test** eki gelir."
+    },
+    {
+      "q": "Sie (tekil, kadın) ___ die Tür. (öffnen, Präteritum)",
+      "opts": [
+        "öffnte",
+        "öffneten",
+        "öffnete",
+        "öffnetest"
+      ],
+      "a": 2,
+      "tr": "Kapıyı açtı.",
+      "why": "Bu kökte araya **e** girer: öffn**e**te."
+    },
+    {
+      "q": "Er ___ bei einer Firma. (arbeiten, Präteritum)",
+      "opts": [
+        "arbeitte",
+        "arbeitete",
+        "arbeiteten",
+        "arbeitetet"
+      ],
+      "a": 1,
+      "tr": "Bir şirkette çalıştı.",
+      "why": "Kök -t ile bitince **-ete** gelir."
+    },
+    {
+      "q": "Sie (tekil, kadın) ___ den Hund. (sehen, Präteritum)",
+      "opts": [
+        "sah",
+        "sehte",
+        "sahte",
+        "sahen"
+      ],
+      "a": 0,
+      "tr": "Köpeği gördü.",
+      "why": "sehen düzensizdir: **sah**."
+    },
+    {
+      "q": "Mein Vater ___ mir Geld. (geben, Präteritum)",
+      "opts": [
+        "gebte",
+        "gabte",
+        "gaben",
+        "gab"
+      ],
+      "a": 3,
+      "tr": "Babam bana para verdi.",
+      "why": "geben düzensizdir: **gab**."
+    },
+    {
+      "q": "Die Kinder ___ den Ball. (finden, Präteritum)",
+      "opts": [
+        "fand",
+        "findeten",
+        "fanden",
+        "fandet"
+      ],
+      "a": 2,
+      "tr": "Çocuklar topu buldu.",
+      "why": "Çoğul özne: fand + **-en**."
+    },
+    {
+      "q": "Er ___ den Bus. (nehmen, Präteritum)",
+      "opts": [
+        "nehmte",
+        "nahm",
+        "nahmte",
+        "nahmen"
+      ],
+      "a": 1,
+      "tr": "Otobüse bindi.",
+      "why": "nehmen düzensizdir: **nahm**."
+    },
+    {
+      "q": "Wir ___ mit dem Zug nach Berlin. (fahren, Präteritum)",
+      "opts": [
+        "fuhren",
+        "fuhr",
+        "fahrten",
+        "fuhrt"
+      ],
+      "a": 0,
+      "tr": "Trenle Berlin'e gittik.",
+      "why": "wir için fuhr + **-en**."
+    },
+    {
+      "q": "Er ___ mir eine Blume. (bringen, Präteritum)",
+      "opts": [
+        "bringte",
+        "brang",
+        "brachtet",
+        "brachte"
+      ],
+      "a": 3,
+      "tr": "Bana bir çiçek getirdi.",
+      "why": "bringen karışık fiildir: **brachte**."
+    },
+    {
+      "q": "Ich ___ oft an dich. (denken, Präteritum)",
+      "opts": [
+        "denkte",
+        "dacht",
+        "dachte",
+        "dachtet"
+      ],
+      "a": 2,
+      "tr": "Seni sık sık düşündüm.",
+      "why": "denken karışık fiildir: **dachte**."
+    },
+    {
+      "q": "Ihr ___ sehr laut. (reden, Präteritum)",
+      "opts": [
+        "redtet",
+        "redetet",
+        "redete",
+        "redeten"
+      ],
+      "a": 1,
+      "tr": "Çok yüksek sesle konuştunuz.",
+      "why": "Kök -d ile bitince ihr biçimi **-etet** olur."
+    },
+    {
+      "q": "Sie (çoğul) ___ Ärzte. (werden, Präteritum)",
+      "opts": [
+        "wurden",
+        "wurde",
+        "werdeten",
+        "wurdet"
+      ],
+      "a": 0,
+      "tr": "Doktor oldular.",
+      "why": "Çoğulda **wurden** kullanılır."
+    },
+    {
+      "q": "Du ___ sofort nach Hause. (gehen, Präteritum)",
+      "opts": [
+        "gingtest",
+        "gehtest",
+        "ging",
+        "gingst"
+      ],
+      "a": 3,
+      "tr": "Hemen eve gittin.",
+      "why": "du için ging + **-st**."
+    },
+    {
+      "q": "Die Zeitung schrieb: Der Mann ___ das Haus und sah den Hund. (verlassen, Präteritum)",
+      "opts": [
+        "verlasste",
+        "verließte",
+        "verließ",
+        "verlässt"
+      ],
+      "a": 2,
+      "tr": "Gazete yazdı: Adam evden çıktı ve köpeği gördü.",
+      "why": "Düzensiz fiil -te almaz, kök değişir: **verließ**."
+    }
+  ]
 }

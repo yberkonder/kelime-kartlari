@@ -1,420 +1,421 @@
 {
- "title": "Redewendungen und Idiome",
- "level": "C1–C2",
- "summary": "Deyimlerin anlamı sözcüklerden çıkmaz; kalıp olarak bütün halinde öğrenilir.",
- "blocks": [
-  {
-   "t": "key",
-   "items": [
-    "Deyimdeki **isim, edat ve artikel değişmez**",
-    "Yalnız [[v|fiil]] çekilir",
-    "Çoğu günlük dile aittir; resmî metinde az kullan"
-   ]
-  },
-  {
-   "t": "h",
-   "text": "Vücutla ilgili"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Deyim",
-    "Anlamı"
-   ],
-   "rows": [
-    [
-     "jemandem die Daumen drücken",
-     "birine şans dilemek"
-    ],
-    [
-     "die Nase voll haben",
-     "bıkmak, usanmak"
-    ],
-    [
-     "jemandem auf die Nerven gehen",
-     "sinirine dokunmak"
-    ],
-    [
-     "ein Auge zudrücken",
-     "göz yummak"
-    ],
-    [
-     "Hals- und Beinbruch!",
-     "bol şans!"
-    ]
-   ]
-  },
-  {
-   "t": "img",
-   "desc": "'Die Daumen drücken' deyimini gösteren bir el: baş parmak avucun içine alınmış, yanında 'bol şans' yazısı."
-  },
-  {
-   "t": "h",
-   "text": "Hayvan ve nesne"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Deyim",
-    "Anlamı"
-   ],
-   "rows": [
-    [
-     "Schwein haben",
-     "şansı yaver gitmek"
-    ],
-    [
-     "ins Fettnäpfchen treten",
-     "pot kırmak"
-    ],
-    [
-     "den Nagel auf den Kopf treffen",
-     "tam üstüne basmak"
-    ],
-    [
-     "um den heißen Brei herumreden",
-     "lafı dolandırmak"
-    ],
-    [
-     "aus einer Mücke einen Elefanten machen",
-     "pireyi deve yapmak"
-    ]
-   ]
-  },
-  {
-   "t": "h",
-   "text": "Diğer sık kalıplar"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Deyim",
-    "Anlamı"
-   ],
-   "rows": [
-    [
-     "Ich verstehe nur Bahnhof.",
-     "Hiçbir şey anlamıyorum."
-    ],
-    [
-     "Das ist mir Wurst.",
-     "Umurumda değil."
-    ],
-    [
-     "jemanden im Stich lassen",
-     "yarı yolda bırakmak"
-    ],
-    [
-     "unter vier Augen",
-     "baş başa, aramızda"
-    ],
-    [
-     "auf dem Schlauch stehen",
-     "jetonu geç düşmek"
-    ]
-   ]
-  },
-  {
-   "t": "formula",
-   "label": "Cümlede kullanım",
-   "parts": [
-    [
-     "Ich",
-     "s"
-    ],
-    [
-     "drücke",
-     "v"
-    ],
-    [
-     "dir",
-     "o"
-    ],
-    [
-     "die Daumen.",
-     "x"
-    ]
-   ],
-   "ex": [
-    "[[s|Ich]] [[v|drücke]] [[o|dir]] die Daumen.",
-    "Sana şans diliyorum."
-   ]
-  },
-  {
-   "t": "ex",
-   "items": [
-    [
-     "Er [[v|hat]] mich im Stich [[v|gelassen]].",
-     "Beni yarı yolda bıraktı."
-    ],
-    [
-     "Da [[v|hast]] du aber Schwein [[v|gehabt]]!",
-     "Amma da şanslıymışsın!"
-    ],
-    [
-     "Können wir das unter vier Augen besprechen?",
-     "Bunu baş başa konuşabilir miyiz?"
-    ]
-   ]
-  },
-  {
-   "t": "compare",
-   "bad": "Ich drücke dich die Daumen.",
-   "good": "Ich drücke [[o|dir]] die Daumen.",
-   "why": "Şans dilenen kişi Dativ olur."
-  },
-  {
-   "t": "compare",
-   "bad": "Ich habe die Nase voll mit dieser Arbeit.",
-   "good": "Ich habe die Nase voll [[e|von]] dieser Arbeit.",
-   "why": "Kalıp edatı von; Türkçeden çevirip mit kullanma."
-  },
-  {
-   "t": "tip",
-   "text": "Deyimi tek başına değil, **kişi + hal + örnek cümle** ile ezberle: jemandem (Dat.), jemanden (Akk.)."
-  }
- ],
- "id": "c-05",
- "exercises": [
-  {
-   "q": "Ich drücke ___ die Daumen. (du)",
-   "opts": [
-    "dir",
-    "dich",
-    "du",
-    "dein"
-   ],
-   "a": 0,
-   "tr": "Sana şans diliyorum.",
-   "why": "Şans dilenen kişi **Dativ**."
-  },
-  {
-   "q": "Ich habe die Nase voll ___ diesem Lärm.",
-   "opts": [
-    "mit",
-    "an",
-    "aus",
-    "von"
-   ],
-   "a": 3,
-   "tr": "Bu gürültüden bıktım.",
-   "why": "Kalıp: die Nase voll haben **von**."
-  },
-  {
-   "q": "Du gehst mir auf die ___!",
-   "opts": [
-    "Nerven",
-    "Nasen",
-    "Köpfe",
-    "Herzen"
-   ],
-   "a": 0,
-   "tr": "Sinirime dokunuyorsun!",
-   "why": "Kalıp: auf die **Nerven** gehen."
-  },
-  {
-   "q": "Der Lehrer drückt ein ___ zu.",
-   "opts": [
-    "Auge",
-    "Ohr",
-    "Kopf",
-    "Bein"
-   ],
-   "a": 0,
-   "tr": "Öğretmen göz yumuyor.",
-   "why": "Kalıp: ein **Auge** zudrücken."
-  },
-  {
-   "q": "Hals- und ___! (bol şans)",
-   "opts": [
-    "Beinbruch",
-    "Armbruch",
-    "Fußbruch",
-    "Nasenbruch"
-   ],
-   "a": 0,
-   "tr": "Bol şans!",
-   "why": "Kalıp: Hals- und **Beinbruch**."
-  },
-  {
-   "q": "Da hast du aber ___ gehabt! (şans)",
-   "opts": [
-    "Schwein",
-    "Pferd",
-    "Hund",
-    "Katze"
-   ],
-   "a": 0,
-   "tr": "Amma da şanslıymışsın!",
-   "why": "**Schwein haben** = şanslı olmak."
-  },
-  {
-   "q": "Er ist ins ___ getreten. (pot kırmak)",
-   "opts": [
-    "Salzfässchen",
-    "Honigglas",
-    "Milchkännchen",
-    "Fettnäpfchen"
-   ],
-   "a": 3,
-   "tr": "Pot kırdı.",
-   "why": "Kalıp: ins **Fettnäpfchen** treten."
-  },
-  {
-   "q": "Du triffst den ___ auf den Kopf.",
-   "opts": [
-    "Nagel",
-    "Stein",
-    "Hammer",
-    "Ball"
-   ],
-   "a": 0,
-   "tr": "Tam üstüne bastın.",
-   "why": "Kalıp: den **Nagel** auf den Kopf treffen."
-  },
-  {
-   "q": "Rede nicht um den heißen ___ herum!",
-   "opts": [
-    "Ofen",
-    "Brei",
-    "Topf",
-    "Tee"
-   ],
-   "a": 1,
-   "tr": "Lafı dolandırma!",
-   "why": "Kalıp: um den heißen **Brei** herumreden."
-  },
-  {
-   "q": "Mach aus einer Mücke keinen ___!",
-   "opts": [
-    "Kamel",
-    "Elefant",
-    "Elefants",
-    "Elefanten"
-   ],
-   "a": 3,
-   "tr": "Pireyi deve yapma!",
-   "why": "Kalıp: aus einer Mücke einen **Elefanten** machen (Akkusativ)."
-  },
-  {
-   "q": "Ich verstehe nur ___. (hiçbir şey)",
-   "opts": [
-    "Flughafen",
-    "Hafen",
-    "Rathaus",
-    "Bahnhof"
-   ],
-   "a": 3,
-   "tr": "Hiçbir şey anlamıyorum.",
-   "why": "Kalıp: nur **Bahnhof** verstehen."
-  },
-  {
-   "q": "Das ist mir ___. (umurumda değil)",
-   "opts": [
-    "Wurst",
-    "Brot",
-    "Suppe",
-    "Butter"
-   ],
-   "a": 0,
-   "tr": "Umurumda değil.",
-   "why": "Kalıp: Das ist mir **Wurst**."
-  },
-  {
-   "q": "Er hat mich im ___ gelassen.",
-   "opts": [
-    "Schnitt",
-    "Stoß",
-    "Stich",
-    "Schlag"
-   ],
-   "a": 2,
-   "tr": "Beni yarı yolda bıraktı.",
-   "why": "Kalıp: im **Stich** lassen."
-  },
-  {
-   "q": "Können wir unter ___ Augen sprechen?",
-   "opts": [
-    "beiden",
-    "zwei",
-    "drei",
-    "vier"
-   ],
-   "a": 3,
-   "tr": "Baş başa konuşabilir miyiz?",
-   "why": "Kalıp: unter **vier** Augen."
-  },
-  {
-   "q": "Heute stehe ich wirklich auf dem ___. (anlamakta gecikmek)",
-   "opts": [
-    "Schlauch",
-    "Rohr",
-    "Kabel",
-    "Seil"
-   ],
-   "a": 0,
-   "tr": "Bugün jetonum geç düşüyor.",
-   "why": "Kalıp: auf dem **Schlauch** stehen."
-  },
-  {
-   "q": "Er ___ mich im Stich gelassen.",
-   "opts": [
-    "war",
-    "hat",
-    "wird",
-    "ist"
-   ],
-   "a": 1,
-   "tr": "Beni yarı yolda bıraktı.",
-   "why": "lassen Perfekt'i **haben** ile kurar."
-  },
-  {
-   "q": "Ich habe die Nase ___. (bıktım)",
-   "opts": [
-    "dick",
-    "satt",
-    "voll",
-    "zu"
-   ],
-   "a": 2,
-   "tr": "Bıktım usandım.",
-   "why": "Kalıp: die Nase **voll** haben."
-  },
-  {
-   "q": "Sie ___ mir auf die Nerven.",
-   "opts": [
-    "macht",
-    "gibt",
-    "geht",
-    "tut"
-   ],
-   "a": 2,
-   "tr": "O sinirime dokunuyor.",
-   "why": "Kalıp: auf die Nerven **gehen**."
-  },
-  {
-   "q": "Morgen hast du Prüfung? Ich drücke dir die ___!",
-   "opts": [
-    "Hände",
-    "Finger",
-    "Daumen",
-    "Zehen"
-   ],
-   "a": 2,
-   "tr": "Yarın sınavın mı var? Sana şans diliyorum!",
-   "why": "Kalıp: die **Daumen** drücken."
-  },
-  {
-   "q": "Wir ___ dich nicht im Stich. (yarı yolda bırakmayız)",
-   "opts": [
-    "stellen",
-    "legen",
-    "setzen",
-    "lassen"
-   ],
-   "a": 3,
-   "tr": "Seni yarı yolda bırakmayız.",
-   "why": "Kalıp: im Stich **lassen**."
-  }
- ]
+  "title": "Redewendungen und Idiome",
+  "level": "C1–C2",
+  "summary": "Deyimlerin anlamı sözcüklerden çıkmaz; kalıp olarak bütün halinde öğrenilir.",
+  "blocks": [
+    {
+      "t": "key",
+      "items": [
+        "Deyimdeki **isim, edat ve artikel değişmez**",
+        "Yalnız [[v|fiil]] çekilir",
+        "Çoğu günlük dile aittir; resmî metinde az kullan"
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Vücutla ilgili"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Deyim",
+        "Anlamı"
+      ],
+      "rows": [
+        [
+          "jemandem die Daumen drücken",
+          "birine şans dilemek"
+        ],
+        [
+          "die Nase voll haben",
+          "bıkmak, usanmak"
+        ],
+        [
+          "jemandem auf die Nerven gehen",
+          "sinirine dokunmak"
+        ],
+        [
+          "ein Auge zudrücken",
+          "göz yummak"
+        ],
+        [
+          "Hals- und Beinbruch!",
+          "bol şans!"
+        ]
+      ]
+    },
+    {
+      "t": "img",
+      "desc": "'Die Daumen drücken' deyimini gösteren bir el: baş parmak avucun içine alınmış, yanında 'bol şans' yazısı.",
+      "src": "lessons/img/c-05.svg"
+    },
+    {
+      "t": "h",
+      "text": "Hayvan ve nesne"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Deyim",
+        "Anlamı"
+      ],
+      "rows": [
+        [
+          "Schwein haben",
+          "şansı yaver gitmek"
+        ],
+        [
+          "ins Fettnäpfchen treten",
+          "pot kırmak"
+        ],
+        [
+          "den Nagel auf den Kopf treffen",
+          "tam üstüne basmak"
+        ],
+        [
+          "um den heißen Brei herumreden",
+          "lafı dolandırmak"
+        ],
+        [
+          "aus einer Mücke einen Elefanten machen",
+          "pireyi deve yapmak"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Diğer sık kalıplar"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Deyim",
+        "Anlamı"
+      ],
+      "rows": [
+        [
+          "Ich verstehe nur Bahnhof.",
+          "Hiçbir şey anlamıyorum."
+        ],
+        [
+          "Das ist mir Wurst.",
+          "Umurumda değil."
+        ],
+        [
+          "jemanden im Stich lassen",
+          "yarı yolda bırakmak"
+        ],
+        [
+          "unter vier Augen",
+          "baş başa, aramızda"
+        ],
+        [
+          "auf dem Schlauch stehen",
+          "jetonu geç düşmek"
+        ]
+      ]
+    },
+    {
+      "t": "formula",
+      "label": "Cümlede kullanım",
+      "parts": [
+        [
+          "Ich",
+          "s"
+        ],
+        [
+          "drücke",
+          "v"
+        ],
+        [
+          "dir",
+          "o"
+        ],
+        [
+          "die Daumen.",
+          "x"
+        ]
+      ],
+      "ex": [
+        "[[s|Ich]] [[v|drücke]] [[o|dir]] die Daumen.",
+        "Sana şans diliyorum."
+      ]
+    },
+    {
+      "t": "ex",
+      "items": [
+        [
+          "Er [[v|hat]] mich im Stich [[v|gelassen]].",
+          "Beni yarı yolda bıraktı."
+        ],
+        [
+          "Da [[v|hast]] du aber Schwein [[v|gehabt]]!",
+          "Amma da şanslıymışsın!"
+        ],
+        [
+          "Können wir das unter vier Augen besprechen?",
+          "Bunu baş başa konuşabilir miyiz?"
+        ]
+      ]
+    },
+    {
+      "t": "compare",
+      "bad": "Ich drücke dich die Daumen.",
+      "good": "Ich drücke [[o|dir]] die Daumen.",
+      "why": "Şans dilenen kişi Dativ olur."
+    },
+    {
+      "t": "compare",
+      "bad": "Ich habe die Nase voll mit dieser Arbeit.",
+      "good": "Ich habe die Nase voll [[e|von]] dieser Arbeit.",
+      "why": "Kalıp edatı von; Türkçeden çevirip mit kullanma."
+    },
+    {
+      "t": "tip",
+      "text": "Deyimi tek başına değil, **kişi + hal + örnek cümle** ile ezberle: jemandem (Dat.), jemanden (Akk.)."
+    }
+  ],
+  "id": "c-05",
+  "exercises": [
+    {
+      "q": "Ich drücke ___ die Daumen. (du)",
+      "opts": [
+        "dir",
+        "dich",
+        "du",
+        "dein"
+      ],
+      "a": 0,
+      "tr": "Sana şans diliyorum.",
+      "why": "Şans dilenen kişi **Dativ**."
+    },
+    {
+      "q": "Ich habe die Nase voll ___ diesem Lärm.",
+      "opts": [
+        "mit",
+        "an",
+        "aus",
+        "von"
+      ],
+      "a": 3,
+      "tr": "Bu gürültüden bıktım.",
+      "why": "Kalıp: die Nase voll haben **von**."
+    },
+    {
+      "q": "Du gehst mir auf die ___!",
+      "opts": [
+        "Nerven",
+        "Nasen",
+        "Köpfe",
+        "Herzen"
+      ],
+      "a": 0,
+      "tr": "Sinirime dokunuyorsun!",
+      "why": "Kalıp: auf die **Nerven** gehen."
+    },
+    {
+      "q": "Der Lehrer drückt ein ___ zu.",
+      "opts": [
+        "Auge",
+        "Ohr",
+        "Kopf",
+        "Bein"
+      ],
+      "a": 0,
+      "tr": "Öğretmen göz yumuyor.",
+      "why": "Kalıp: ein **Auge** zudrücken."
+    },
+    {
+      "q": "Hals- und ___! (bol şans)",
+      "opts": [
+        "Beinbruch",
+        "Armbruch",
+        "Fußbruch",
+        "Nasenbruch"
+      ],
+      "a": 0,
+      "tr": "Bol şans!",
+      "why": "Kalıp: Hals- und **Beinbruch**."
+    },
+    {
+      "q": "Da hast du aber ___ gehabt! (şans)",
+      "opts": [
+        "Schwein",
+        "Pferd",
+        "Hund",
+        "Katze"
+      ],
+      "a": 0,
+      "tr": "Amma da şanslıymışsın!",
+      "why": "**Schwein haben** = şanslı olmak."
+    },
+    {
+      "q": "Er ist ins ___ getreten. (pot kırmak)",
+      "opts": [
+        "Salzfässchen",
+        "Honigglas",
+        "Milchkännchen",
+        "Fettnäpfchen"
+      ],
+      "a": 3,
+      "tr": "Pot kırdı.",
+      "why": "Kalıp: ins **Fettnäpfchen** treten."
+    },
+    {
+      "q": "Du triffst den ___ auf den Kopf.",
+      "opts": [
+        "Nagel",
+        "Stein",
+        "Hammer",
+        "Ball"
+      ],
+      "a": 0,
+      "tr": "Tam üstüne bastın.",
+      "why": "Kalıp: den **Nagel** auf den Kopf treffen."
+    },
+    {
+      "q": "Rede nicht um den heißen ___ herum!",
+      "opts": [
+        "Ofen",
+        "Brei",
+        "Topf",
+        "Tee"
+      ],
+      "a": 1,
+      "tr": "Lafı dolandırma!",
+      "why": "Kalıp: um den heißen **Brei** herumreden."
+    },
+    {
+      "q": "Mach aus einer Mücke keinen ___!",
+      "opts": [
+        "Kamel",
+        "Elefant",
+        "Elefants",
+        "Elefanten"
+      ],
+      "a": 3,
+      "tr": "Pireyi deve yapma!",
+      "why": "Kalıp: aus einer Mücke einen **Elefanten** machen (Akkusativ)."
+    },
+    {
+      "q": "Ich verstehe nur ___. (hiçbir şey)",
+      "opts": [
+        "Flughafen",
+        "Hafen",
+        "Rathaus",
+        "Bahnhof"
+      ],
+      "a": 3,
+      "tr": "Hiçbir şey anlamıyorum.",
+      "why": "Kalıp: nur **Bahnhof** verstehen."
+    },
+    {
+      "q": "Das ist mir ___. (umurumda değil)",
+      "opts": [
+        "Wurst",
+        "Brot",
+        "Suppe",
+        "Butter"
+      ],
+      "a": 0,
+      "tr": "Umurumda değil.",
+      "why": "Kalıp: Das ist mir **Wurst**."
+    },
+    {
+      "q": "Er hat mich im ___ gelassen.",
+      "opts": [
+        "Schnitt",
+        "Stoß",
+        "Stich",
+        "Schlag"
+      ],
+      "a": 2,
+      "tr": "Beni yarı yolda bıraktı.",
+      "why": "Kalıp: im **Stich** lassen."
+    },
+    {
+      "q": "Können wir unter ___ Augen sprechen?",
+      "opts": [
+        "beiden",
+        "zwei",
+        "drei",
+        "vier"
+      ],
+      "a": 3,
+      "tr": "Baş başa konuşabilir miyiz?",
+      "why": "Kalıp: unter **vier** Augen."
+    },
+    {
+      "q": "Heute stehe ich wirklich auf dem ___. (anlamakta gecikmek)",
+      "opts": [
+        "Schlauch",
+        "Rohr",
+        "Kabel",
+        "Seil"
+      ],
+      "a": 0,
+      "tr": "Bugün jetonum geç düşüyor.",
+      "why": "Kalıp: auf dem **Schlauch** stehen."
+    },
+    {
+      "q": "Er ___ mich im Stich gelassen.",
+      "opts": [
+        "war",
+        "hat",
+        "wird",
+        "ist"
+      ],
+      "a": 1,
+      "tr": "Beni yarı yolda bıraktı.",
+      "why": "lassen Perfekt'i **haben** ile kurar."
+    },
+    {
+      "q": "Ich habe die Nase ___. (bıktım)",
+      "opts": [
+        "dick",
+        "satt",
+        "voll",
+        "zu"
+      ],
+      "a": 2,
+      "tr": "Bıktım usandım.",
+      "why": "Kalıp: die Nase **voll** haben."
+    },
+    {
+      "q": "Sie ___ mir auf die Nerven.",
+      "opts": [
+        "macht",
+        "gibt",
+        "geht",
+        "tut"
+      ],
+      "a": 2,
+      "tr": "O sinirime dokunuyor.",
+      "why": "Kalıp: auf die Nerven **gehen**."
+    },
+    {
+      "q": "Morgen hast du Prüfung? Ich drücke dir die ___!",
+      "opts": [
+        "Hände",
+        "Finger",
+        "Daumen",
+        "Zehen"
+      ],
+      "a": 2,
+      "tr": "Yarın sınavın mı var? Sana şans diliyorum!",
+      "why": "Kalıp: die **Daumen** drücken."
+    },
+    {
+      "q": "Wir ___ dich nicht im Stich. (yarı yolda bırakmayız)",
+      "opts": [
+        "stellen",
+        "legen",
+        "setzen",
+        "lassen"
+      ],
+      "a": 3,
+      "tr": "Seni yarı yolda bırakmayız.",
+      "why": "Kalıp: im Stich **lassen**."
+    }
+  ]
 }

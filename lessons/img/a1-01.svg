@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,system-ui,sans-serif">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#cbd5e1" opacity="0.5"/>
+    </pattern>
+    <filter id="sh" x="-8%" y="-8%" width="116%" height="124%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="400" rx="22" fill="#f8fafc"/>
+  <rect x="0" y="0" width="800" height="400" rx="22" fill="url(#dots)"/>
+  <rect x="0" y="0" width="800" height="7" rx="3" fill="#059669"/>
+  <rect x="28" y="20" width="60" height="24" rx="12" fill="#059669"/>
+  <text x="58" y="36" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff" letter-spacing="0.04em">A1</text>
+  <text x="100" y="37" font-size="16" font-weight="700" fill="#0f172a">Präsens: Kişi Zamirleri ve Çekim (kommen)</text>
+  <line x1="28" y1="54" x2="772" y2="54" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="42" y="78" width="224" height="130" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.8" filter="url(#sh)"/><g transform="translate(154,130) scale(0.72)">
+    <circle cx="0" cy="-24" r="13" fill="#fde68a" stroke="#0f172a" stroke-width="1.8"/>
+    
+    <path d="M-19,20 C-19,-4 19,-4 19,20 Z" fill="#2563eb" stroke="#0f172a" stroke-width="1.6"/>
+  </g><text x="154" y="170" text-anchor="middle" font-size="13" font-weight="600" fill="#475569">ich (kendini gösterir)</text><text x="154" y="193" text-anchor="middle" font-size="18" font-weight="800" fill="#0f172a">komm<tspan fill="#dc2626">e</tspan></text><rect x="288" y="78" width="224" height="130" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.8" filter="url(#sh)"/><g transform="translate(400,130) scale(0.72)">
+    <circle cx="0" cy="-24" r="13" fill="#fde68a" stroke="#0f172a" stroke-width="1.8"/>
+    
+    <path d="M-19,20 C-19,-4 19,-4 19,20 Z" fill="#059669" stroke="#0f172a" stroke-width="1.6"/>
+  </g><text x="400" y="170" text-anchor="middle" font-size="13" font-weight="600" fill="#475569">du (sen)</text><text x="400" y="193" text-anchor="middle" font-size="18" font-weight="800" fill="#0f172a">komm<tspan fill="#dc2626">st</tspan></text><rect x="534" y="78" width="224" height="130" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.8" filter="url(#sh)"/><g transform="translate(646,130) scale(0.72)">
+    <circle cx="0" cy="-24" r="13" fill="#fde68a" stroke="#0f172a" stroke-width="1.8"/>
+    
+    <path d="M-19,20 C-19,-4 19,-4 19,20 Z" fill="#dc2626" stroke="#0f172a" stroke-width="1.6"/>
+  </g><text x="646" y="170" text-anchor="middle" font-size="13" font-weight="600" fill="#475569">er / sie (o)</text><text x="646" y="193" text-anchor="middle" font-size="18" font-weight="800" fill="#0f172a">komm<tspan fill="#dc2626">t</tspan></text><rect x="42" y="228" width="224" height="130" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.8" filter="url(#sh)"/><g transform="translate(137,280) scale(0.62)">
+    <circle cx="0" cy="-24" r="13" fill="#fde68a" stroke="#0f172a" stroke-width="1.8"/>
+    
+    <path d="M-19,20 C-19,-4 19,-4 19,20 Z" fill="#7c3aed" stroke="#0f172a" stroke-width="1.6"/>
+  </g><g transform="translate(171,280) scale(0.62)">
+    <circle cx="0" cy="-24" r="13" fill="#fde68a" stroke="#0f172a" stroke-width="1.8"/>
+    
+    <path d="M-19,20 C-19,-4 19,-4 19,20 Z" fill="#64748b" stroke="#0f172a" stroke-width="1.6"/>
+  </g><text x="154" y="320" text-anchor="middle" font-size="13" font-weight="600" fill="#475569">wir (biz)</text><text x="154" y="343" text-anchor="middle" font-size="18" font-weight="800" fill="#0f172a">komm<tspan fill="#dc2626">en</tspan></text><rect x="288" y="228" width="224" height="130" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.8" filter="url(#sh)"/><g transform="translate(383,280) scale(0.62)">
+    <circle cx="0" cy="-24" r="13" fill="#fde68a" stroke="#0f172a" stroke-width="1.8"/>
+    
+    <path d="M-19,20 C-19,-4 19,-4 19,20 Z" fill="#d97706" stroke="#0f172a" stroke-width="1.6"/>
+  </g><g transform="translate(417,280) scale(0.62)">
+    <circle cx="0" cy="-24" r="13" fill="#fde68a" stroke="#0f172a" stroke-width="1.8"/>
+    
+    <path d="M-19,20 C-19,-4 19,-4 19,20 Z" fill="#64748b" stroke="#0f172a" stroke-width="1.6"/>
+  </g><text x="400" y="320" text-anchor="middle" font-size="13" font-weight="600" fill="#475569">ihr (sizler)</text><text x="400" y="343" text-anchor="middle" font-size="18" font-weight="800" fill="#0f172a">komm<tspan fill="#dc2626">t</tspan></text><rect x="534" y="228" width="224" height="130" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.8" filter="url(#sh)"/><g transform="translate(629,280) scale(0.62)">
+    <circle cx="0" cy="-24" r="13" fill="#fde68a" stroke="#0f172a" stroke-width="1.8"/>
+    
+    <path d="M-19,20 C-19,-4 19,-4 19,20 Z" fill="#64748b" stroke="#0f172a" stroke-width="1.6"/>
+  </g><g transform="translate(663,280) scale(0.62)">
+    <circle cx="0" cy="-24" r="13" fill="#fde68a" stroke="#0f172a" stroke-width="1.8"/>
+    
+    <path d="M-19,20 C-19,-4 19,-4 19,20 Z" fill="#64748b" stroke="#0f172a" stroke-width="1.6"/>
+  </g><text x="646" y="320" text-anchor="middle" font-size="13" font-weight="600" fill="#475569">sie / Sie (onlar / Siz)</text><text x="646" y="343" text-anchor="middle" font-size="18" font-weight="800" fill="#0f172a">komm<tspan fill="#dc2626">en</tspan></text>
+</svg>

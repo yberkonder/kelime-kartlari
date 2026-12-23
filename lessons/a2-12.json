@@ -1,432 +1,433 @@
 {
- "title": "Modalpartikeln: doch, mal, ja",
- "level": "A2",
- "summary": "doch, mal, ja gibi küçük sözcükler cümlenin bilgisini değil tonunu değiştirir.",
- "blocks": [
-  {
-   "t": "key",
-   "items": [
-    "[[e|mal]] → ricayı yumuşatır (bir … bakayım)",
-    "[[e|doch]] → teşvik eder ya da 'ama' tonu katar",
-    "[[e|ja]] → 'biliyorsun ya' / şaşırma",
-    "Vurgusuz söylenir; genelde fiil ve zamirden sonra gelir"
-   ]
-  },
-  {
-   "t": "img",
-   "desc": "Aynı cümle iki konuşma balonunda: sert yüzle 'Komm her!', gülümseyen yüzle 'Komm doch mal her!'."
-  },
-  {
-   "t": "h",
-   "text": "Üç temel sözcük"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Sözcük",
-    "Ne katar?",
-    "Örnek"
-   ],
-   "rows": [
-    [
-     "mal",
-     "yumuşak rica",
-     "Schau [[e|mal]]!"
-    ],
-    [
-     "doch",
-     "teşvik, ısrar",
-     "Komm [[e|doch]] mit!"
-    ],
-    [
-     "doch",
-     "hatırlatma",
-     "Du weißt [[e|doch]], wo er wohnt."
-    ],
-    [
-     "ja",
-     "ortak bilgi",
-     "Er ist [[e|ja]] noch ein Kind."
-    ],
-    [
-     "ja",
-     "şaşırma",
-     "Das ist [[e|ja]] toll!"
-    ]
-   ]
-  },
-  {
-   "t": "h",
-   "text": "Cümledeki yeri"
-  },
-  {
-   "t": "formula",
-   "label": "Emir cümlesi",
-   "parts": [
-    [
-     "Fiil",
-     "v"
-    ],
-    [
-     "Zamir",
-     "o"
-    ],
-    [
-     "Partikel",
-     "e"
-    ],
-    [
-     "Diğer",
-     "x"
-    ]
-   ],
-   "ex": [
-    "[[v|Gib]] [[o|mir]] [[e|mal]] das Salz.",
-    "Tuzu bir uzatıver."
-   ]
-  },
-  {
-   "t": "formula",
-   "label": "Düz cümle",
-   "parts": [
-    [
-     "Özne",
-     "s"
-    ],
-    [
-     "Fiil",
-     "v"
-    ],
-    [
-     "Partikel",
-     "e"
-    ],
-    [
-     "Diğer",
-     "x"
-    ]
-   ],
-   "ex": [
-    "[[s|Das]] [[v|ist]] [[e|ja]] super!",
-    "Aa, bu harika!"
-   ]
-  },
-  {
-   "t": "h",
-   "text": "Diğer sık olanlar"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Sözcük",
-    "Ne katar?",
-    "Örnek"
-   ],
-   "rows": [
-    [
-     "denn",
-     "soruda merak",
-     "Wie heißt du [[e|denn]]?"
-    ],
-    [
-     "bitte",
-     "rica",
-     "Hilf mir [[e|bitte]] mal."
-    ],
-    [
-     "einfach",
-     "'gitsin, yapıver'",
-     "Ruf ihn [[e|einfach]] an."
-    ]
-   ]
-  },
-  {
-   "t": "ex",
-   "items": [
-    [
-     "Warte [[e|mal]]!",
-     "Bir dakika bekle!"
-    ],
-    [
-     "Setz dich [[e|doch]]!",
-     "Otursana!"
-    ],
-    [
-     "Was machst du [[e|denn]] hier?",
-     "Sen burada ne yapıyorsun bakayım?"
-    ],
-    [
-     "Kommst du nicht? – [[e|Doch]]!",
-     "Gelmiyor musun? – Geliyorum!"
-    ]
-   ]
-  },
-  {
-   "t": "warn",
-   "text": "Cevaptaki **Doch!** partikel değil: olumsuz soruya 'hayır, tam tersi' demektir. Burada vurgulu söylenir."
-  },
-  {
-   "t": "h",
-   "text": "Sık yapılan hata"
-  },
-  {
-   "t": "compare",
-   "bad": "Mal schau!",
-   "good": "Schau [[e|mal]]!",
-   "why": "Partikel cümlenin başına gelmez."
-  },
-  {
-   "t": "compare",
-   "bad": "Kommst du nicht? – Ja, ich komme.",
-   "good": "Kommst du nicht? – [[e|Doch]], ich komme.",
-   "why": "Olumsuz soruya olumlu cevap ja ile değil doch ile verilir."
-  },
-  {
-   "t": "tip",
-   "text": "Partikelleri kelime kelime çevirme; cümlenin **tonunu** Türkçeye aktar (-sana, bir, ya, ki)."
-  }
- ],
- "id": "a2-12",
- "exercises": [
-  {
-   "q": "Schau ___! (yumuşak rica)",
-   "opts": [
-    "kein",
-    "ob",
-    "mal",
-    "als"
-   ],
-   "a": 2,
-   "tr": "Bir bak!",
-   "why": "**mal** ricayı yumuşatır."
-  },
-  {
-   "q": "Kommst du nicht? – ___, ich komme!",
-   "opts": [
-    "Doch",
-    "Kein",
-    "Nein",
-    "Ja"
-   ],
-   "a": 0,
-   "tr": "Gelmiyor musun? – Geliyorum!",
-   "why": "Olumsuz soruya olumlu cevap **Doch**."
-  },
-  {
-   "q": "Warte ___! (bir dakika)",
-   "opts": [
-    "dass",
-    "ob",
-    "mal",
-    "als"
-   ],
-   "a": 2,
-   "tr": "Bir dakika bekle!",
-   "why": "Ricayı yumuşatan sözcük **mal**."
-  },
-  {
-   "q": "Wie heißt du ___? (soruda merak)",
-   "opts": [
-    "sehr",
-    "ob",
-    "als",
-    "denn"
-   ],
-   "a": 3,
-   "tr": "Adın ne bakayım?",
-   "why": "Soruda merak: **denn**."
-  },
-  {
-   "q": "Komm ___ mit! (teşvik)",
-   "opts": [
-    "doch",
-    "dass",
-    "ob",
-    "als"
-   ],
-   "a": 0,
-   "tr": "Hadi gelsene!",
-   "why": "Teşvik tonu **doch** ile verilir."
-  },
-  {
-   "q": "Gib mir ___ das Salz. (yumuşak rica)",
-   "opts": [
-    "wie",
-    "ob",
-    "mal",
-    "als"
-   ],
-   "a": 2,
-   "tr": "Tuzu bir uzatıver.",
-   "why": "Emirde yumuşatma: **mal**."
-  },
-  {
-   "q": "Das ist ___ toll! (şaşırma)",
-   "opts": [
-    "kein",
-    "als",
-    "ob",
-    "ja"
-   ],
-   "a": 3,
-   "tr": "Aa, bu harika!",
-   "why": "Şaşırma tonu: **ja**."
-  },
-  {
-   "q": "Was machst du ___ hier? (merak)",
-   "opts": [
-    "ob",
-    "denn",
-    "dass",
-    "als"
-   ],
-   "a": 1,
-   "tr": "Sen burada ne yapıyorsun bakayım?",
-   "why": "Soruya merak katan **denn**."
-  },
-  {
-   "q": "Du weißt ___, wo er wohnt. (hatırlatma)",
-   "opts": [
-    "doch",
-    "als",
-    "ob",
-    "wie"
-   ],
-   "a": 0,
-   "tr": "Nerede oturduğunu biliyorsun ya.",
-   "why": "Hatırlatma tonu: **doch**."
-  },
-  {
-   "q": "Er ist ___ noch ein Kind. (biliyorsun ya)",
-   "opts": [
-    "wie",
-    "ob",
-    "ja",
-    "als"
-   ],
-   "a": 2,
-   "tr": "O daha çocuk ya.",
-   "why": "Ortak bilgi: **ja**."
-  },
-  {
-   "q": "Ruf ihn ___ an! ('yapıver')",
-   "opts": [
-    "als",
-    "kein",
-    "ob",
-    "einfach"
-   ],
-   "a": 3,
-   "tr": "Onu arayıver!",
-   "why": "'yapıver' tonu: **einfach**."
-  },
-  {
-   "q": "Hilf mir ___ mal! (rica)",
-   "opts": [
-    "ob",
-    "als",
-    "bitte",
-    "kein"
-   ],
-   "a": 2,
-   "tr": "Bana bir yardım et lütfen.",
-   "why": "Rica sözcüğü **bitte**."
-  },
-  {
-   "q": "Setz dich ___! (teşvik)",
-   "opts": [
-    "dass",
-    "ob",
-    "als",
-    "doch"
-   ],
-   "a": 3,
-   "tr": "Otursana!",
-   "why": "Teşvik: **doch**."
-  },
-  {
-   "q": "Trinkst du keinen Tee? – ___, gern!",
-   "opts": [
-    "Nicht",
-    "Doch",
-    "Ja",
-    "Kein"
-   ],
-   "a": 1,
-   "tr": "Çay içmez misin? – İçerim, memnuniyetle!",
-   "why": "Olumsuz soruya 'evet' yerine **doch**."
-  },
-  {
-   "q": "Kommst du heute? – ___, ich komme.",
-   "opts": [
-    "Nicht",
-    "Ja",
-    "Doch",
-    "Kein"
-   ],
-   "a": 1,
-   "tr": "Bugün geliyor musun? – Evet, geliyorum.",
-   "why": "Olumlu soruya olumlu cevap **ja**."
-  },
-  {
-   "q": "Hast du kein Geld? – ___, ich habe Geld.",
-   "opts": [
-    "Doch",
-    "Kein",
-    "Ja",
-    "Nicht"
-   ],
-   "a": 0,
-   "tr": "Paran yok mu? – Var.",
-   "why": "kein içeren soruya tersini **doch** söyler."
-  },
-  {
-   "q": "Komm ___ mal her! (teşvik)",
-   "opts": [
-    "dass",
-    "ob",
-    "als",
-    "doch"
-   ],
-   "a": 3,
-   "tr": "Gelsene buraya!",
-   "why": "**doch** teşvik eder; mal ile birlikte kullanılır."
-  },
-  {
-   "q": "___ mal her! (du; kommen)",
-   "opts": [
-    "Kommst",
-    "Kommen",
-    "Kommt du",
-    "Komm"
-   ],
-   "a": 3,
-   "tr": "Gel bakayım buraya!",
-   "why": "Partikel emir fiilinden **sonra** gelir."
-  },
-  {
-   "q": "Schauen Sie ___ hier! (yumuşak rica)",
-   "opts": [
-    "als",
-    "dass",
-    "mal",
-    "ob"
-   ],
-   "a": 2,
-   "tr": "Buraya bir bakın.",
-   "why": "Ricayı **mal** yumuşatır."
-  },
-  {
-   "q": "Wo warst du ___? (merak)",
-   "opts": [
-    "denn",
-    "ob",
-    "dass",
-    "als"
-   ],
-   "a": 0,
-   "tr": "Neredeydin sen?",
-   "why": "Soruda merak: **denn**."
-  }
- ]
+  "title": "Modalpartikeln: doch, mal, ja",
+  "level": "A2",
+  "summary": "doch, mal, ja gibi küçük sözcükler cümlenin bilgisini değil tonunu değiştirir.",
+  "blocks": [
+    {
+      "t": "key",
+      "items": [
+        "[[e|mal]] → ricayı yumuşatır (bir … bakayım)",
+        "[[e|doch]] → teşvik eder ya da 'ama' tonu katar",
+        "[[e|ja]] → 'biliyorsun ya' / şaşırma",
+        "Vurgusuz söylenir; genelde fiil ve zamirden sonra gelir"
+      ]
+    },
+    {
+      "t": "img",
+      "desc": "Aynı cümle iki konuşma balonunda: sert yüzle 'Komm her!', gülümseyen yüzle 'Komm doch mal her!'.",
+      "src": "lessons/img/a2-12.svg"
+    },
+    {
+      "t": "h",
+      "text": "Üç temel sözcük"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Sözcük",
+        "Ne katar?",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "mal",
+          "yumuşak rica",
+          "Schau [[e|mal]]!"
+        ],
+        [
+          "doch",
+          "teşvik, ısrar",
+          "Komm [[e|doch]] mit!"
+        ],
+        [
+          "doch",
+          "hatırlatma",
+          "Du weißt [[e|doch]], wo er wohnt."
+        ],
+        [
+          "ja",
+          "ortak bilgi",
+          "Er ist [[e|ja]] noch ein Kind."
+        ],
+        [
+          "ja",
+          "şaşırma",
+          "Das ist [[e|ja]] toll!"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Cümledeki yeri"
+    },
+    {
+      "t": "formula",
+      "label": "Emir cümlesi",
+      "parts": [
+        [
+          "Fiil",
+          "v"
+        ],
+        [
+          "Zamir",
+          "o"
+        ],
+        [
+          "Partikel",
+          "e"
+        ],
+        [
+          "Diğer",
+          "x"
+        ]
+      ],
+      "ex": [
+        "[[v|Gib]] [[o|mir]] [[e|mal]] das Salz.",
+        "Tuzu bir uzatıver."
+      ]
+    },
+    {
+      "t": "formula",
+      "label": "Düz cümle",
+      "parts": [
+        [
+          "Özne",
+          "s"
+        ],
+        [
+          "Fiil",
+          "v"
+        ],
+        [
+          "Partikel",
+          "e"
+        ],
+        [
+          "Diğer",
+          "x"
+        ]
+      ],
+      "ex": [
+        "[[s|Das]] [[v|ist]] [[e|ja]] super!",
+        "Aa, bu harika!"
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Diğer sık olanlar"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Sözcük",
+        "Ne katar?",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "denn",
+          "soruda merak",
+          "Wie heißt du [[e|denn]]?"
+        ],
+        [
+          "bitte",
+          "rica",
+          "Hilf mir [[e|bitte]] mal."
+        ],
+        [
+          "einfach",
+          "'gitsin, yapıver'",
+          "Ruf ihn [[e|einfach]] an."
+        ]
+      ]
+    },
+    {
+      "t": "ex",
+      "items": [
+        [
+          "Warte [[e|mal]]!",
+          "Bir dakika bekle!"
+        ],
+        [
+          "Setz dich [[e|doch]]!",
+          "Otursana!"
+        ],
+        [
+          "Was machst du [[e|denn]] hier?",
+          "Sen burada ne yapıyorsun bakayım?"
+        ],
+        [
+          "Kommst du nicht? – [[e|Doch]]!",
+          "Gelmiyor musun? – Geliyorum!"
+        ]
+      ]
+    },
+    {
+      "t": "warn",
+      "text": "Cevaptaki **Doch!** partikel değil: olumsuz soruya 'hayır, tam tersi' demektir. Burada vurgulu söylenir."
+    },
+    {
+      "t": "h",
+      "text": "Sık yapılan hata"
+    },
+    {
+      "t": "compare",
+      "bad": "Mal schau!",
+      "good": "Schau [[e|mal]]!",
+      "why": "Partikel cümlenin başına gelmez."
+    },
+    {
+      "t": "compare",
+      "bad": "Kommst du nicht? – Ja, ich komme.",
+      "good": "Kommst du nicht? – [[e|Doch]], ich komme.",
+      "why": "Olumsuz soruya olumlu cevap ja ile değil doch ile verilir."
+    },
+    {
+      "t": "tip",
+      "text": "Partikelleri kelime kelime çevirme; cümlenin **tonunu** Türkçeye aktar (-sana, bir, ya, ki)."
+    }
+  ],
+  "id": "a2-12",
+  "exercises": [
+    {
+      "q": "Schau ___! (yumuşak rica)",
+      "opts": [
+        "kein",
+        "ob",
+        "mal",
+        "als"
+      ],
+      "a": 2,
+      "tr": "Bir bak!",
+      "why": "**mal** ricayı yumuşatır."
+    },
+    {
+      "q": "Kommst du nicht? – ___, ich komme!",
+      "opts": [
+        "Doch",
+        "Kein",
+        "Nein",
+        "Ja"
+      ],
+      "a": 0,
+      "tr": "Gelmiyor musun? – Geliyorum!",
+      "why": "Olumsuz soruya olumlu cevap **Doch**."
+    },
+    {
+      "q": "Warte ___! (bir dakika)",
+      "opts": [
+        "dass",
+        "ob",
+        "mal",
+        "als"
+      ],
+      "a": 2,
+      "tr": "Bir dakika bekle!",
+      "why": "Ricayı yumuşatan sözcük **mal**."
+    },
+    {
+      "q": "Wie heißt du ___? (soruda merak)",
+      "opts": [
+        "sehr",
+        "ob",
+        "als",
+        "denn"
+      ],
+      "a": 3,
+      "tr": "Adın ne bakayım?",
+      "why": "Soruda merak: **denn**."
+    },
+    {
+      "q": "Komm ___ mit! (teşvik)",
+      "opts": [
+        "doch",
+        "dass",
+        "ob",
+        "als"
+      ],
+      "a": 0,
+      "tr": "Hadi gelsene!",
+      "why": "Teşvik tonu **doch** ile verilir."
+    },
+    {
+      "q": "Gib mir ___ das Salz. (yumuşak rica)",
+      "opts": [
+        "wie",
+        "ob",
+        "mal",
+        "als"
+      ],
+      "a": 2,
+      "tr": "Tuzu bir uzatıver.",
+      "why": "Emirde yumuşatma: **mal**."
+    },
+    {
+      "q": "Das ist ___ toll! (şaşırma)",
+      "opts": [
+        "kein",
+        "als",
+        "ob",
+        "ja"
+      ],
+      "a": 3,
+      "tr": "Aa, bu harika!",
+      "why": "Şaşırma tonu: **ja**."
+    },
+    {
+      "q": "Was machst du ___ hier? (merak)",
+      "opts": [
+        "ob",
+        "denn",
+        "dass",
+        "als"
+      ],
+      "a": 1,
+      "tr": "Sen burada ne yapıyorsun bakayım?",
+      "why": "Soruya merak katan **denn**."
+    },
+    {
+      "q": "Du weißt ___, wo er wohnt. (hatırlatma)",
+      "opts": [
+        "doch",
+        "als",
+        "ob",
+        "wie"
+      ],
+      "a": 0,
+      "tr": "Nerede oturduğunu biliyorsun ya.",
+      "why": "Hatırlatma tonu: **doch**."
+    },
+    {
+      "q": "Er ist ___ noch ein Kind. (biliyorsun ya)",
+      "opts": [
+        "wie",
+        "ob",
+        "ja",
+        "als"
+      ],
+      "a": 2,
+      "tr": "O daha çocuk ya.",
+      "why": "Ortak bilgi: **ja**."
+    },
+    {
+      "q": "Ruf ihn ___ an! ('yapıver')",
+      "opts": [
+        "als",
+        "kein",
+        "ob",
+        "einfach"
+      ],
+      "a": 3,
+      "tr": "Onu arayıver!",
+      "why": "'yapıver' tonu: **einfach**."
+    },
+    {
+      "q": "Hilf mir ___ mal! (rica)",
+      "opts": [
+        "ob",
+        "als",
+        "bitte",
+        "kein"
+      ],
+      "a": 2,
+      "tr": "Bana bir yardım et lütfen.",
+      "why": "Rica sözcüğü **bitte**."
+    },
+    {
+      "q": "Setz dich ___! (teşvik)",
+      "opts": [
+        "dass",
+        "ob",
+        "als",
+        "doch"
+      ],
+      "a": 3,
+      "tr": "Otursana!",
+      "why": "Teşvik: **doch**."
+    },
+    {
+      "q": "Trinkst du keinen Tee? – ___, gern!",
+      "opts": [
+        "Nicht",
+        "Doch",
+        "Ja",
+        "Kein"
+      ],
+      "a": 1,
+      "tr": "Çay içmez misin? – İçerim, memnuniyetle!",
+      "why": "Olumsuz soruya 'evet' yerine **doch**."
+    },
+    {
+      "q": "Kommst du heute? – ___, ich komme.",
+      "opts": [
+        "Nicht",
+        "Ja",
+        "Doch",
+        "Kein"
+      ],
+      "a": 1,
+      "tr": "Bugün geliyor musun? – Evet, geliyorum.",
+      "why": "Olumlu soruya olumlu cevap **ja**."
+    },
+    {
+      "q": "Hast du kein Geld? – ___, ich habe Geld.",
+      "opts": [
+        "Doch",
+        "Kein",
+        "Ja",
+        "Nicht"
+      ],
+      "a": 0,
+      "tr": "Paran yok mu? – Var.",
+      "why": "kein içeren soruya tersini **doch** söyler."
+    },
+    {
+      "q": "Komm ___ mal her! (teşvik)",
+      "opts": [
+        "dass",
+        "ob",
+        "als",
+        "doch"
+      ],
+      "a": 3,
+      "tr": "Gelsene buraya!",
+      "why": "**doch** teşvik eder; mal ile birlikte kullanılır."
+    },
+    {
+      "q": "___ mal her! (du; kommen)",
+      "opts": [
+        "Kommst",
+        "Kommen",
+        "Kommt du",
+        "Komm"
+      ],
+      "a": 3,
+      "tr": "Gel bakayım buraya!",
+      "why": "Partikel emir fiilinden **sonra** gelir."
+    },
+    {
+      "q": "Schauen Sie ___ hier! (yumuşak rica)",
+      "opts": [
+        "als",
+        "dass",
+        "mal",
+        "ob"
+      ],
+      "a": 2,
+      "tr": "Buraya bir bakın.",
+      "why": "Ricayı **mal** yumuşatır."
+    },
+    {
+      "q": "Wo warst du ___? (merak)",
+      "opts": [
+        "denn",
+        "ob",
+        "dass",
+        "als"
+      ],
+      "a": 0,
+      "tr": "Neredeydin sen?",
+      "why": "Soruda merak: **denn**."
+    }
+  ]
 }

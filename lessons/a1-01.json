@@ -1,435 +1,436 @@
 {
- "title": "Präsens und Konjugation",
- "level": "A1",
- "summary": "Almancada fiil, özneye göre son ek alır: kök + ek.",
- "blocks": [
-  {
-   "t": "key",
-   "items": [
-    "Mastardan **-en** atılır, kök kalır: [[v|komm]][[e|en]] → [[v|komm]]",
-    "Köke özneye göre ek gelir: [[e|-e, -st, -t, -en, -t, -en]]",
-    "Özne **söylenmek zorunda**: [[s|Ich]] komme."
-   ]
-  },
-  {
-   "t": "formula",
-   "label": "Fiil çekimi",
-   "parts": [
-    [
-     "Özne",
-     "s"
-    ],
-    [
-     "Fiil kökü",
-     "v"
-    ],
-    [
-     "Ek",
-     "e"
-    ]
-   ],
-   "ex": [
-    "[[s|Du]] [[v|lern]][[e|st]] Deutsch.",
-    "Almanca öğreniyorsun."
-   ]
-  },
-  {
-   "t": "h",
-   "text": "Çekim tablosu"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Özne",
-    "Türkçe",
-    "kommen",
-    "wohnen"
-   ],
-   "rows": [
-    [
-     "[[s|ich]]",
-     "ben",
-     "komm[[e|e]]",
-     "wohn[[e|e]]"
-    ],
-    [
-     "[[s|du]]",
-     "sen",
-     "komm[[e|st]]",
-     "wohn[[e|st]]"
-    ],
-    [
-     "[[s|er / sie / es]]",
-     "o",
-     "komm[[e|t]]",
-     "wohn[[e|t]]"
-    ],
-    [
-     "[[s|wir]]",
-     "biz",
-     "komm[[e|en]]",
-     "wohn[[e|en]]"
-    ],
-    [
-     "[[s|ihr]]",
-     "siz",
-     "komm[[e|t]]",
-     "wohn[[e|t]]"
-    ],
-    [
-     "[[s|sie / Sie]]",
-     "onlar / Siz",
-     "komm[[e|en]]",
-     "wohn[[e|en]]"
-    ]
-   ]
-  },
-  {
-   "t": "tip",
-   "text": "**wir** ve **sie / Sie** biçimi mastarla aynıdır: kommen, wohnen."
-  },
-  {
-   "t": "img",
-   "desc": "Altı kişi zamiri için küçük çizimler: ich (kendini gösteren), du, er/sie, wir, ihr, sie; her birinin altında kommen fiilinin çekimi."
-  },
-  {
-   "t": "h",
-   "text": "Küçük yazım farkları"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Kök sonu",
-    "Kural",
-    "Örnek"
-   ],
-   "rows": [
-    [
-     "-t, -d",
-     "araya **e** girer",
-     "du arbeit[[e|est]], er find[[e|et]]"
-    ],
-    [
-     "-s, -ß, -z",
-     "du yalnız **-t** alır",
-     "du heiß[[e|t]], du tanz[[e|t]]"
-    ]
-   ]
-  },
-  {
-   "t": "h",
-   "text": "Kullanım"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Anlam",
-    "Örnek",
-    "Türkçe"
-   ],
-   "rows": [
-    [
-     "şu an",
-     "Ich [[v|koche]] gerade.",
-     "Şu an yemek yapıyorum."
-    ],
-    [
-     "alışkanlık",
-     "Er [[v|spielt]] oft Fußball.",
-     "O sık sık futbol oynar."
-    ],
-    [
-     "gelecek",
-     "Morgen [[v|komme]] ich.",
-     "Yarın geliyorum."
-    ]
-   ]
-  },
-  {
-   "t": "ex",
-   "items": [
-    [
-     "[[s|Ich]] [[v|heiße]] Deniz.",
-     "Adım Deniz."
-    ],
-    [
-     "Wo [[v|wohnst]] [[s|du]]?",
-     "Nerede oturuyorsun?"
-    ],
-    [
-     "[[s|Wir]] [[v|lernen]] Deutsch.",
-     "Almanca öğreniyoruz."
-    ],
-    [
-     "[[s|Sie]] [[v|arbeitet]] in Berlin.",
-     "O (kadın) Berlin'de çalışıyor."
-    ]
-   ]
-  },
-  {
-   "t": "h",
-   "text": "Sık yapılan hata"
-  },
-  {
-   "t": "compare",
-   "bad": "Komme aus der Türkei.",
-   "good": "[[s|Ich]] komme aus der Türkei.",
-   "why": "Türkçedeki gibi özne atlanmaz."
-  },
-  {
-   "t": "compare",
-   "bad": "Er kommst aus Izmir.",
-   "good": "Er komm[[e|t]] aus Izmir.",
-   "why": "er / sie / es için ek -t'dir."
-  },
-  {
-   "t": "compare",
-   "bad": "Ich bin wohnen in Ankara.",
-   "good": "Ich [[v|wohne]] in Ankara.",
-   "why": "Şimdiki zaman için sein eklenmez; fiil tek başına çekilir."
-  }
- ],
- "id": "a1-01",
- "exercises": [
-  {
-   "q": "Ich ___ aus der Türkei. (kommen)",
-   "opts": [
-    "kommst",
-    "kommt",
-    "kommen",
-    "komme"
-   ],
-   "a": 3,
-   "tr": "Türkiye'den geliyorum.",
-   "why": "ich için ek **-e**: komme."
-  },
-  {
-   "q": "Du ___ Deutsch. (lernen)",
-   "opts": [
-    "lernen",
-    "lernst",
-    "lerne",
-    "lernt"
-   ],
-   "a": 1,
-   "tr": "Almanca öğreniyorsun.",
-   "why": "du için ek **-st**."
-  },
-  {
-   "q": "Er ___ in Berlin. (wohnen)",
-   "opts": [
-    "wohne",
-    "wohnt",
-    "wohnst",
-    "wohnen"
-   ],
-   "a": 1,
-   "tr": "O Berlin'de oturuyor.",
-   "why": "er / sie / es için ek **-t**."
-  },
-  {
-   "q": "Wir ___ Deutsch. (lernen)",
-   "opts": [
-    "lernst",
-    "lernt",
-    "lerne",
-    "lernen"
-   ],
-   "a": 3,
-   "tr": "Almanca öğreniyoruz.",
-   "why": "wir biçimi mastarla aynıdır."
-  },
-  {
-   "q": "___ heiße Deniz.",
-   "opts": [
-    "Er",
-    "Ich",
-    "Wir",
-    "Du"
-   ],
-   "a": 1,
-   "tr": "Adım Deniz.",
-   "why": "heiße fiilindeki **-e** eki ich öznesine aittir."
-  },
-  {
-   "q": "Ihr ___ in Ankara. (wohnen)",
-   "opts": [
-    "wohnt",
-    "wohnst",
-    "wohnen",
-    "wohne"
-   ],
-   "a": 0,
-   "tr": "Ankara'da oturuyorsunuz.",
-   "why": "ihr için ek **-t**."
-  },
-  {
-   "q": "Anna ___ oft Tennis. (spielen)",
-   "opts": [
-    "spielt",
-    "spiele",
-    "spielen",
-    "spielst"
-   ],
-   "a": 0,
-   "tr": "Anna sık sık tenis oynar.",
-   "why": "Anna = sie, ek **-t**."
-  },
-  {
-   "q": "___ kommst aus Izmir.",
-   "opts": [
-    "Ihr",
-    "Du",
-    "Er",
-    "Ich"
-   ],
-   "a": 1,
-   "tr": "İzmir'den geliyorsun.",
-   "why": "**-st** eki du öznesini gösterir."
-  },
-  {
-   "q": "Ali und Ece ___ heute. (kochen)",
-   "opts": [
-    "koche",
-    "kocht",
-    "kochst",
-    "kochen"
-   ],
-   "a": 3,
-   "tr": "Ali ve Ece bugün yemek yapıyor.",
-   "why": "İki kişi = sie (çoğul), ek **-en**."
-  },
-  {
-   "q": "Wo ___ du? (wohnen)",
-   "opts": [
-    "wohnt",
-    "wohnen",
-    "wohnst",
-    "wohne"
-   ],
-   "a": 2,
-   "tr": "Nerede oturuyorsun?",
-   "why": "du için ek **-st**."
-  },
-  {
-   "q": "Morgen ___ ich. (kommen)",
-   "opts": [
-    "kommst",
-    "kommt",
-    "komme",
-    "kommen"
-   ],
-   "a": 2,
-   "tr": "Yarın geliyorum.",
-   "why": "Şimdiki zaman gelecek için de kullanılır; ich eki **-e**."
-  },
-  {
-   "q": "Du ___ in Berlin. (arbeiten)",
-   "opts": [
-    "arbeiten",
-    "arbeitest",
-    "arbeitst",
-    "arbeitet"
-   ],
-   "a": 1,
-   "tr": "Berlin'de çalışıyorsun.",
-   "why": "Kök -t ile bitince araya **e** girer: du arbeitest."
-  },
-  {
-   "q": "Er ___ in Izmir. (arbeiten)",
-   "opts": [
-    "arbeitest",
-    "arbeitt",
-    "arbeitet",
-    "arbeite"
-   ],
-   "a": 2,
-   "tr": "O İzmir'de çalışıyor.",
-   "why": "Kök -t ile bitince **-et** eklenir."
-  },
-  {
-   "q": "Du ___ Deniz, oder? (heißen)",
-   "opts": [
-    "heißt",
-    "heißst",
-    "heißen",
-    "heiße"
-   ],
-   "a": 0,
-   "tr": "Adın Deniz, değil mi?",
-   "why": "Kök -ß ile bitince du yalnız **-t** alır."
-  },
-  {
-   "q": "Du ___ gut. (tanzen)",
-   "opts": [
-    "tanzen",
-    "tanze",
-    "tanzst",
-    "tanzt"
-   ],
-   "a": 3,
-   "tr": "İyi dans ediyorsun.",
-   "why": "Kök -z ile bitince du yalnız **-t** alır."
-  },
-  {
-   "q": "Das Kind ___ das Buch. (finden)",
-   "opts": [
-    "findest",
-    "findt",
-    "finden",
-    "findet"
-   ],
-   "a": 3,
-   "tr": "Çocuk kitabı buluyor.",
-   "why": "Kök -d ile bitince araya **e** girer."
-  },
-  {
-   "q": "Meine Eltern ___ in Ankara. (wohnen)",
-   "opts": [
-    "wohnen",
-    "wohnst",
-    "wohne",
-    "wohnt"
-   ],
-   "a": 0,
-   "tr": "Annemle babam Ankara'da oturuyor.",
-   "why": "Çoğul özne (sie) için ek **-en**."
-  },
-  {
-   "q": "Herr Kaya, wo ___ Sie? (arbeiten)",
-   "opts": [
-    "arbeite",
-    "arbeitest",
-    "arbeiten",
-    "arbeitet"
-   ],
-   "a": 2,
-   "tr": "Kaya Bey, nerede çalışıyorsunuz?",
-   "why": "Sie (Siz) için ek **-en**."
-  },
-  {
-   "q": "Ich ___ in Ankara. (wohnen)",
-   "opts": [
-    "bin wohnen",
-    "bin wohne",
-    "wohne",
-    "wohnen"
-   ],
-   "a": 2,
-   "tr": "Ankara'da oturuyorum.",
-   "why": "Fiil tek başına çekilir, **sein** eklenmez."
-  },
-  {
-   "q": "Mein Bruder und ich ___ gerade. (kochen)",
-   "opts": [
-    "kochen",
-    "koche",
-    "kocht",
-    "kochst"
-   ],
-   "a": 0,
-   "tr": "Kardeşim ve ben şu an yemek yapıyoruz.",
-   "why": "Kardeşim ve ben = **wir**, ek **-en**."
-  }
- ]
+  "title": "Präsens und Konjugation",
+  "level": "A1",
+  "summary": "Almancada fiil, özneye göre son ek alır: kök + ek.",
+  "blocks": [
+    {
+      "t": "key",
+      "items": [
+        "Mastardan **-en** atılır, kök kalır: [[v|komm]][[e|en]] → [[v|komm]]",
+        "Köke özneye göre ek gelir: [[e|-e, -st, -t, -en, -t, -en]]",
+        "Özne **söylenmek zorunda**: [[s|Ich]] komme."
+      ]
+    },
+    {
+      "t": "formula",
+      "label": "Fiil çekimi",
+      "parts": [
+        [
+          "Özne",
+          "s"
+        ],
+        [
+          "Fiil kökü",
+          "v"
+        ],
+        [
+          "Ek",
+          "e"
+        ]
+      ],
+      "ex": [
+        "[[s|Du]] [[v|lern]][[e|st]] Deutsch.",
+        "Almanca öğreniyorsun."
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Çekim tablosu"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Özne",
+        "Türkçe",
+        "kommen",
+        "wohnen"
+      ],
+      "rows": [
+        [
+          "[[s|ich]]",
+          "ben",
+          "komm[[e|e]]",
+          "wohn[[e|e]]"
+        ],
+        [
+          "[[s|du]]",
+          "sen",
+          "komm[[e|st]]",
+          "wohn[[e|st]]"
+        ],
+        [
+          "[[s|er / sie / es]]",
+          "o",
+          "komm[[e|t]]",
+          "wohn[[e|t]]"
+        ],
+        [
+          "[[s|wir]]",
+          "biz",
+          "komm[[e|en]]",
+          "wohn[[e|en]]"
+        ],
+        [
+          "[[s|ihr]]",
+          "siz",
+          "komm[[e|t]]",
+          "wohn[[e|t]]"
+        ],
+        [
+          "[[s|sie / Sie]]",
+          "onlar / Siz",
+          "komm[[e|en]]",
+          "wohn[[e|en]]"
+        ]
+      ]
+    },
+    {
+      "t": "tip",
+      "text": "**wir** ve **sie / Sie** biçimi mastarla aynıdır: kommen, wohnen."
+    },
+    {
+      "t": "img",
+      "desc": "Altı kişi zamiri için küçük çizimler: ich (kendini gösteren), du, er/sie, wir, ihr, sie; her birinin altında kommen fiilinin çekimi.",
+      "src": "lessons/img/a1-01.svg"
+    },
+    {
+      "t": "h",
+      "text": "Küçük yazım farkları"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Kök sonu",
+        "Kural",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "-t, -d",
+          "araya **e** girer",
+          "du arbeit[[e|est]], er find[[e|et]]"
+        ],
+        [
+          "-s, -ß, -z",
+          "du yalnız **-t** alır",
+          "du heiß[[e|t]], du tanz[[e|t]]"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Kullanım"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Anlam",
+        "Örnek",
+        "Türkçe"
+      ],
+      "rows": [
+        [
+          "şu an",
+          "Ich [[v|koche]] gerade.",
+          "Şu an yemek yapıyorum."
+        ],
+        [
+          "alışkanlık",
+          "Er [[v|spielt]] oft Fußball.",
+          "O sık sık futbol oynar."
+        ],
+        [
+          "gelecek",
+          "Morgen [[v|komme]] ich.",
+          "Yarın geliyorum."
+        ]
+      ]
+    },
+    {
+      "t": "ex",
+      "items": [
+        [
+          "[[s|Ich]] [[v|heiße]] Deniz.",
+          "Adım Deniz."
+        ],
+        [
+          "Wo [[v|wohnst]] [[s|du]]?",
+          "Nerede oturuyorsun?"
+        ],
+        [
+          "[[s|Wir]] [[v|lernen]] Deutsch.",
+          "Almanca öğreniyoruz."
+        ],
+        [
+          "[[s|Sie]] [[v|arbeitet]] in Berlin.",
+          "O (kadın) Berlin'de çalışıyor."
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Sık yapılan hata"
+    },
+    {
+      "t": "compare",
+      "bad": "Komme aus der Türkei.",
+      "good": "[[s|Ich]] komme aus der Türkei.",
+      "why": "Türkçedeki gibi özne atlanmaz."
+    },
+    {
+      "t": "compare",
+      "bad": "Er kommst aus Izmir.",
+      "good": "Er komm[[e|t]] aus Izmir.",
+      "why": "er / sie / es için ek -t'dir."
+    },
+    {
+      "t": "compare",
+      "bad": "Ich bin wohnen in Ankara.",
+      "good": "Ich [[v|wohne]] in Ankara.",
+      "why": "Şimdiki zaman için sein eklenmez; fiil tek başına çekilir."
+    }
+  ],
+  "id": "a1-01",
+  "exercises": [
+    {
+      "q": "Ich ___ aus der Türkei. (kommen)",
+      "opts": [
+        "kommst",
+        "kommt",
+        "kommen",
+        "komme"
+      ],
+      "a": 3,
+      "tr": "Türkiye'den geliyorum.",
+      "why": "ich için ek **-e**: komme."
+    },
+    {
+      "q": "Du ___ Deutsch. (lernen)",
+      "opts": [
+        "lernen",
+        "lernst",
+        "lerne",
+        "lernt"
+      ],
+      "a": 1,
+      "tr": "Almanca öğreniyorsun.",
+      "why": "du için ek **-st**."
+    },
+    {
+      "q": "Er ___ in Berlin. (wohnen)",
+      "opts": [
+        "wohne",
+        "wohnt",
+        "wohnst",
+        "wohnen"
+      ],
+      "a": 1,
+      "tr": "O Berlin'de oturuyor.",
+      "why": "er / sie / es için ek **-t**."
+    },
+    {
+      "q": "Wir ___ Deutsch. (lernen)",
+      "opts": [
+        "lernst",
+        "lernt",
+        "lerne",
+        "lernen"
+      ],
+      "a": 3,
+      "tr": "Almanca öğreniyoruz.",
+      "why": "wir biçimi mastarla aynıdır."
+    },
+    {
+      "q": "___ heiße Deniz.",
+      "opts": [
+        "Er",
+        "Ich",
+        "Wir",
+        "Du"
+      ],
+      "a": 1,
+      "tr": "Adım Deniz.",
+      "why": "heiße fiilindeki **-e** eki ich öznesine aittir."
+    },
+    {
+      "q": "Ihr ___ in Ankara. (wohnen)",
+      "opts": [
+        "wohnt",
+        "wohnst",
+        "wohnen",
+        "wohne"
+      ],
+      "a": 0,
+      "tr": "Ankara'da oturuyorsunuz.",
+      "why": "ihr için ek **-t**."
+    },
+    {
+      "q": "Anna ___ oft Tennis. (spielen)",
+      "opts": [
+        "spielt",
+        "spiele",
+        "spielen",
+        "spielst"
+      ],
+      "a": 0,
+      "tr": "Anna sık sık tenis oynar.",
+      "why": "Anna = sie, ek **-t**."
+    },
+    {
+      "q": "___ kommst aus Izmir.",
+      "opts": [
+        "Ihr",
+        "Du",
+        "Er",
+        "Ich"
+      ],
+      "a": 1,
+      "tr": "İzmir'den geliyorsun.",
+      "why": "**-st** eki du öznesini gösterir."
+    },
+    {
+      "q": "Ali und Ece ___ heute. (kochen)",
+      "opts": [
+        "koche",
+        "kocht",
+        "kochst",
+        "kochen"
+      ],
+      "a": 3,
+      "tr": "Ali ve Ece bugün yemek yapıyor.",
+      "why": "İki kişi = sie (çoğul), ek **-en**."
+    },
+    {
+      "q": "Wo ___ du? (wohnen)",
+      "opts": [
+        "wohnt",
+        "wohnen",
+        "wohnst",
+        "wohne"
+      ],
+      "a": 2,
+      "tr": "Nerede oturuyorsun?",
+      "why": "du için ek **-st**."
+    },
+    {
+      "q": "Morgen ___ ich. (kommen)",
+      "opts": [
+        "kommst",
+        "kommt",
+        "komme",
+        "kommen"
+      ],
+      "a": 2,
+      "tr": "Yarın geliyorum.",
+      "why": "Şimdiki zaman gelecek için de kullanılır; ich eki **-e**."
+    },
+    {
+      "q": "Du ___ in Berlin. (arbeiten)",
+      "opts": [
+        "arbeiten",
+        "arbeitest",
+        "arbeitst",
+        "arbeitet"
+      ],
+      "a": 1,
+      "tr": "Berlin'de çalışıyorsun.",
+      "why": "Kök -t ile bitince araya **e** girer: du arbeitest."
+    },
+    {
+      "q": "Er ___ in Izmir. (arbeiten)",
+      "opts": [
+        "arbeitest",
+        "arbeitt",
+        "arbeitet",
+        "arbeite"
+      ],
+      "a": 2,
+      "tr": "O İzmir'de çalışıyor.",
+      "why": "Kök -t ile bitince **-et** eklenir."
+    },
+    {
+      "q": "Du ___ Deniz, oder? (heißen)",
+      "opts": [
+        "heißt",
+        "heißst",
+        "heißen",
+        "heiße"
+      ],
+      "a": 0,
+      "tr": "Adın Deniz, değil mi?",
+      "why": "Kök -ß ile bitince du yalnız **-t** alır."
+    },
+    {
+      "q": "Du ___ gut. (tanzen)",
+      "opts": [
+        "tanzen",
+        "tanze",
+        "tanzst",
+        "tanzt"
+      ],
+      "a": 3,
+      "tr": "İyi dans ediyorsun.",
+      "why": "Kök -z ile bitince du yalnız **-t** alır."
+    },
+    {
+      "q": "Das Kind ___ das Buch. (finden)",
+      "opts": [
+        "findest",
+        "findt",
+        "finden",
+        "findet"
+      ],
+      "a": 3,
+      "tr": "Çocuk kitabı buluyor.",
+      "why": "Kök -d ile bitince araya **e** girer."
+    },
+    {
+      "q": "Meine Eltern ___ in Ankara. (wohnen)",
+      "opts": [
+        "wohnen",
+        "wohnst",
+        "wohne",
+        "wohnt"
+      ],
+      "a": 0,
+      "tr": "Annemle babam Ankara'da oturuyor.",
+      "why": "Çoğul özne (sie) için ek **-en**."
+    },
+    {
+      "q": "Herr Kaya, wo ___ Sie? (arbeiten)",
+      "opts": [
+        "arbeite",
+        "arbeitest",
+        "arbeiten",
+        "arbeitet"
+      ],
+      "a": 2,
+      "tr": "Kaya Bey, nerede çalışıyorsunuz?",
+      "why": "Sie (Siz) için ek **-en**."
+    },
+    {
+      "q": "Ich ___ in Ankara. (wohnen)",
+      "opts": [
+        "bin wohnen",
+        "bin wohne",
+        "wohne",
+        "wohnen"
+      ],
+      "a": 2,
+      "tr": "Ankara'da oturuyorum.",
+      "why": "Fiil tek başına çekilir, **sein** eklenmez."
+    },
+    {
+      "q": "Mein Bruder und ich ___ gerade. (kochen)",
+      "opts": [
+        "kochen",
+        "koche",
+        "kocht",
+        "kochst"
+      ],
+      "a": 0,
+      "tr": "Kardeşim ve ben şu an yemek yapıyoruz.",
+      "why": "Kardeşim ve ben = **wir**, ek **-en**."
+    }
+  ]
 }

@@ -1,375 +1,376 @@
 {
- "title": "Nominativ und Akkusativ",
- "level": "A1",
- "summary": "Cümlede işi yapan Nominativ, işten etkilenen Akkusativ olur.",
- "blocks": [
-  {
-   "t": "key",
-   "items": [
-    "[[s|Kim yapıyor?]] → **Nominativ** (yalın hal)",
-    "[[o|Neyi / kimi?]] → **Akkusativ** (-i hali)",
-    "Sadece [[der|eril]] artikel değişir: [[der|der → den]], [[der|ein → einen]]"
-   ]
-  },
-  {
-   "t": "formula",
-   "label": "Temel cümle",
-   "parts": [
-    [
-     "Özne (Nom.)",
-     "s"
-    ],
-    [
-     "Fiil",
-     "v"
-    ],
-    [
-     "Nesne (Akk.)",
-     "o"
-    ]
-   ],
-   "ex": [
-    "[[s|Der Mann]] [[v|kauft]] [[o|den Apfel]].",
-    "Adam elmayı satın alıyor."
-   ]
-  },
-  {
-   "t": "img",
-   "desc": "Bir adam elma satın alıyor: adamın üstünde 'Nominativ', elmanın üstünde 'Akkusativ' yazsın."
-  },
-  {
-   "t": "h",
-   "text": "Artikel tablosu"
-  },
-  {
-   "t": "table",
-   "head": [
-    "",
-    "[[der|eril]]",
-    "[[die|dişil]]",
-    "[[das|nötr]]",
-    "çoğul"
-   ],
-   "rows": [
-    [
-     "Nom.",
-     "der / ein",
-     "die / eine",
-     "das / ein",
-     "die / —"
-    ],
-    [
-     "Akk.",
-     "[[e|den / einen]]",
-     "die / eine",
-     "das / ein",
-     "die / —"
-    ]
-   ]
-  },
-  {
-   "t": "tip",
-   "text": "Akılda tut: Akkusativ'de sadece **der** değişir, sonuna **-n** gelir."
-  },
-  {
-   "t": "h",
-   "text": "Sık yapılan hata"
-  },
-  {
-   "t": "compare",
-   "bad": "Ich habe ein Bruder.",
-   "good": "Ich habe [[e|einen]] Bruder.",
-   "why": "haben fiili Akkusativ ister; Bruder erildir."
-  },
-  {
-   "t": "h",
-   "text": "Akkusativ isteyen fiiller"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Fiil",
-    "Türkçe",
-    "Örnek"
-   ],
-   "rows": [
-    [
-     "haben",
-     "sahip olmak",
-     "Ich habe [[o|einen Hund]]."
-    ],
-    [
-     "brauchen",
-     "ihtiyacı olmak",
-     "Er braucht [[o|den Schlüssel]]."
-    ],
-    [
-     "kaufen",
-     "satın almak",
-     "Wir kaufen [[o|das Brot]]."
-    ],
-    [
-     "sehen",
-     "görmek",
-     "Siehst du [[o|den Bus]]?"
-    ]
-   ]
-  },
-  {
-   "t": "ex",
-   "items": [
-    [
-     "Ich suche [[o|meinen]] Pass.",
-     "Pasaportumu arıyorum."
-    ],
-    [
-     "[[s|Der Kaffee]] ist heiß.",
-     "Kahve sıcak."
-    ]
-   ]
-  }
- ],
- "id": "a1-06",
- "exercises": [
-  {
-   "q": "Ich habe ___ Bruder.",
-   "opts": [
-    "einen",
-    "einem",
-    "eine",
-    "ein"
-   ],
-   "a": 0,
-   "tr": "Bir erkek kardeşim var.",
-   "why": "haben Akkusativ ister; Bruder eril: **einen**."
-  },
-  {
-   "q": "Ich habe ___ Schwester.",
-   "opts": [
-    "eine",
-    "einen",
-    "ein",
-    "einem"
-   ],
-   "a": 0,
-   "tr": "Bir kız kardeşim var.",
-   "why": "Dişil artikel Akkusativ'de değişmez: **eine**."
-  },
-  {
-   "q": "Wir kaufen ___ Brot.",
-   "opts": [
-    "den",
-    "dem",
-    "das",
-    "der"
-   ],
-   "a": 2,
-   "tr": "Ekmeği satın alıyoruz.",
-   "why": "Nötr artikel Akkusativ'de **das** kalır."
-  },
-  {
-   "q": "___ Mann kauft Äpfel.",
-   "opts": [
-    "Der",
-    "Das",
-    "Dem",
-    "Den"
-   ],
-   "a": 0,
-   "tr": "Adam elma satın alıyor.",
-   "why": "İşi yapan özne Nominativ'dir: **der**."
-  },
-  {
-   "q": "Er braucht ___ Schlüssel. (belirli, tekil)",
-   "opts": [
-    "der",
-    "den",
-    "dem",
-    "das"
-   ],
-   "a": 1,
-   "tr": "Onun anahtara ihtiyacı var.",
-   "why": "brauchen Akkusativ ister: **den**."
-  },
-  {
-   "q": "Der Mann kauft ___ Apfel. (belirli)",
-   "opts": [
-    "dem",
-    "der",
-    "das",
-    "den"
-   ],
-   "a": 3,
-   "tr": "Adam elmayı satın alıyor.",
-   "why": "Eril nesne: **der → den**."
-  },
-  {
-   "q": "Siehst du ___ Bus?",
-   "opts": [
-    "die",
-    "den",
-    "das",
-    "der"
-   ],
-   "a": 1,
-   "tr": "Otobüsü görüyor musun?",
-   "why": "sehen Akkusativ ister; Bus eril: **den**."
-  },
-  {
-   "q": "___ Kaffee ist heiß.",
-   "opts": [
-    "Dem",
-    "Das",
-    "Der",
-    "Den"
-   ],
-   "a": 2,
-   "tr": "Kahve sıcak.",
-   "why": "Kaffee burada özne: **der**."
-  },
-  {
-   "q": "Ich habe ___ Hund.",
-   "opts": [
-    "eine",
-    "ein",
-    "einem",
-    "einen"
-   ],
-   "a": 3,
-   "tr": "Bir köpeğim var.",
-   "why": "Hund eril, nesne: **einen**."
-  },
-  {
-   "q": "Ich habe ___ Buch.",
-   "opts": [
-    "einen",
-    "ein",
-    "eine",
-    "einem"
-   ],
-   "a": 1,
-   "tr": "Bir kitabım var.",
-   "why": "Buch nötr: **ein**."
-  },
-  {
-   "q": "Er kauft ___ Lampe. (belirli)",
-   "opts": [
-    "das",
-    "der",
-    "den",
-    "die"
-   ],
-   "a": 3,
-   "tr": "O lambayı satın alıyor.",
-   "why": "Dişil artikel **die** kalır."
-  },
-  {
-   "q": "Das ist ___ Apfel. (belirsiz)",
-   "opts": [
-    "eine",
-    "ein",
-    "einen",
-    "einem"
-   ],
-   "a": 1,
-   "tr": "Bu bir elma.",
-   "why": "sein ile yalın hal kullanılır: **ein**."
-  },
-  {
-   "q": "Ich suche ___ Pass. (benim, Pass eril)",
-   "opts": [
-    "mein",
-    "meine",
-    "meinen",
-    "meinem"
-   ],
-   "a": 2,
-   "tr": "Pasaportumu arıyorum.",
-   "why": "Eril nesne **-en** alır."
-  },
-  {
-   "q": "___ Hund ist klein. (belirli)",
-   "opts": [
-    "Das",
-    "Dem",
-    "Den",
-    "Der"
-   ],
-   "a": 3,
-   "tr": "Köpek küçük.",
-   "why": "Özne Nominativ'dir: **der**."
-  },
-  {
-   "q": "Wir sehen ___ Kinder. (belirli, çoğul)",
-   "opts": [
-    "die",
-    "den",
-    "das",
-    "der"
-   ],
-   "a": 0,
-   "tr": "Çocukları görüyoruz.",
-   "why": "Çoğulda Akkusativ de **die**."
-  },
-  {
-   "q": "___ kauft das Brot? – Anna.",
-   "opts": [
-    "Wem",
-    "Wer",
-    "Wen",
-    "Wessen"
-   ],
-   "a": 1,
-   "tr": "Ekmeği kim alıyor? – Anna.",
-   "why": "İşi yapan **wer** (Nominativ) ile sorulur."
-  },
-  {
-   "q": "Er braucht ___ Auto. (belirsiz)",
-   "opts": [
-    "ein",
-    "eine",
-    "einem",
-    "einen"
-   ],
-   "a": 0,
-   "tr": "Onun bir arabaya ihtiyacı var.",
-   "why": "Auto nötr: **ein**."
-  },
-  {
-   "q": "Den Schlüssel sucht ___ Vater. (belirli)",
-   "opts": [
-    "das",
-    "dem",
-    "den",
-    "der"
-   ],
-   "a": 3,
-   "tr": "Anahtarı baba arıyor.",
-   "why": "Nesne başta olsa da özne **der** alır."
-  },
-  {
-   "q": "___ Apfel isst der Junge. (belirli)",
-   "opts": [
-    "Das",
-    "Der",
-    "Den",
-    "Dem"
-   ],
-   "a": 2,
-   "tr": "Elmayı oğlan yiyor.",
-   "why": "Apfel nesne olduğu için **den**."
-  },
-  {
-   "q": "Ich kaufe ___ Tisch und eine Lampe.",
-   "opts": [
-    "ein",
-    "einem",
-    "einen",
-    "eine"
-   ],
-   "a": 2,
-   "tr": "Bir masa ve bir lamba alıyorum.",
-   "why": "Tisch eril nesne: **einen**."
-  }
- ]
+  "title": "Nominativ und Akkusativ",
+  "level": "A1",
+  "summary": "Cümlede işi yapan Nominativ, işten etkilenen Akkusativ olur.",
+  "blocks": [
+    {
+      "t": "key",
+      "items": [
+        "[[s|Kim yapıyor?]] → **Nominativ** (yalın hal)",
+        "[[o|Neyi / kimi?]] → **Akkusativ** (-i hali)",
+        "Sadece [[der|eril]] artikel değişir: [[der|der → den]], [[der|ein → einen]]"
+      ]
+    },
+    {
+      "t": "formula",
+      "label": "Temel cümle",
+      "parts": [
+        [
+          "Özne (Nom.)",
+          "s"
+        ],
+        [
+          "Fiil",
+          "v"
+        ],
+        [
+          "Nesne (Akk.)",
+          "o"
+        ]
+      ],
+      "ex": [
+        "[[s|Der Mann]] [[v|kauft]] [[o|den Apfel]].",
+        "Adam elmayı satın alıyor."
+      ]
+    },
+    {
+      "t": "img",
+      "desc": "Bir adam elma satın alıyor: adamın üstünde 'Nominativ', elmanın üstünde 'Akkusativ' yazsın.",
+      "src": "lessons/img/a1-06.svg"
+    },
+    {
+      "t": "h",
+      "text": "Artikel tablosu"
+    },
+    {
+      "t": "table",
+      "head": [
+        "",
+        "[[der|eril]]",
+        "[[die|dişil]]",
+        "[[das|nötr]]",
+        "çoğul"
+      ],
+      "rows": [
+        [
+          "Nom.",
+          "der / ein",
+          "die / eine",
+          "das / ein",
+          "die / —"
+        ],
+        [
+          "Akk.",
+          "[[e|den / einen]]",
+          "die / eine",
+          "das / ein",
+          "die / —"
+        ]
+      ]
+    },
+    {
+      "t": "tip",
+      "text": "Akılda tut: Akkusativ'de sadece **der** değişir, sonuna **-n** gelir."
+    },
+    {
+      "t": "h",
+      "text": "Sık yapılan hata"
+    },
+    {
+      "t": "compare",
+      "bad": "Ich habe ein Bruder.",
+      "good": "Ich habe [[e|einen]] Bruder.",
+      "why": "haben fiili Akkusativ ister; Bruder erildir."
+    },
+    {
+      "t": "h",
+      "text": "Akkusativ isteyen fiiller"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Fiil",
+        "Türkçe",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "haben",
+          "sahip olmak",
+          "Ich habe [[o|einen Hund]]."
+        ],
+        [
+          "brauchen",
+          "ihtiyacı olmak",
+          "Er braucht [[o|den Schlüssel]]."
+        ],
+        [
+          "kaufen",
+          "satın almak",
+          "Wir kaufen [[o|das Brot]]."
+        ],
+        [
+          "sehen",
+          "görmek",
+          "Siehst du [[o|den Bus]]?"
+        ]
+      ]
+    },
+    {
+      "t": "ex",
+      "items": [
+        [
+          "Ich suche [[o|meinen]] Pass.",
+          "Pasaportumu arıyorum."
+        ],
+        [
+          "[[s|Der Kaffee]] ist heiß.",
+          "Kahve sıcak."
+        ]
+      ]
+    }
+  ],
+  "id": "a1-06",
+  "exercises": [
+    {
+      "q": "Ich habe ___ Bruder.",
+      "opts": [
+        "einen",
+        "einem",
+        "eine",
+        "ein"
+      ],
+      "a": 0,
+      "tr": "Bir erkek kardeşim var.",
+      "why": "haben Akkusativ ister; Bruder eril: **einen**."
+    },
+    {
+      "q": "Ich habe ___ Schwester.",
+      "opts": [
+        "eine",
+        "einen",
+        "ein",
+        "einem"
+      ],
+      "a": 0,
+      "tr": "Bir kız kardeşim var.",
+      "why": "Dişil artikel Akkusativ'de değişmez: **eine**."
+    },
+    {
+      "q": "Wir kaufen ___ Brot.",
+      "opts": [
+        "den",
+        "dem",
+        "das",
+        "der"
+      ],
+      "a": 2,
+      "tr": "Ekmeği satın alıyoruz.",
+      "why": "Nötr artikel Akkusativ'de **das** kalır."
+    },
+    {
+      "q": "___ Mann kauft Äpfel.",
+      "opts": [
+        "Der",
+        "Das",
+        "Dem",
+        "Den"
+      ],
+      "a": 0,
+      "tr": "Adam elma satın alıyor.",
+      "why": "İşi yapan özne Nominativ'dir: **der**."
+    },
+    {
+      "q": "Er braucht ___ Schlüssel. (belirli, tekil)",
+      "opts": [
+        "der",
+        "den",
+        "dem",
+        "das"
+      ],
+      "a": 1,
+      "tr": "Onun anahtara ihtiyacı var.",
+      "why": "brauchen Akkusativ ister: **den**."
+    },
+    {
+      "q": "Der Mann kauft ___ Apfel. (belirli)",
+      "opts": [
+        "dem",
+        "der",
+        "das",
+        "den"
+      ],
+      "a": 3,
+      "tr": "Adam elmayı satın alıyor.",
+      "why": "Eril nesne: **der → den**."
+    },
+    {
+      "q": "Siehst du ___ Bus?",
+      "opts": [
+        "die",
+        "den",
+        "das",
+        "der"
+      ],
+      "a": 1,
+      "tr": "Otobüsü görüyor musun?",
+      "why": "sehen Akkusativ ister; Bus eril: **den**."
+    },
+    {
+      "q": "___ Kaffee ist heiß.",
+      "opts": [
+        "Dem",
+        "Das",
+        "Der",
+        "Den"
+      ],
+      "a": 2,
+      "tr": "Kahve sıcak.",
+      "why": "Kaffee burada özne: **der**."
+    },
+    {
+      "q": "Ich habe ___ Hund.",
+      "opts": [
+        "eine",
+        "ein",
+        "einem",
+        "einen"
+      ],
+      "a": 3,
+      "tr": "Bir köpeğim var.",
+      "why": "Hund eril, nesne: **einen**."
+    },
+    {
+      "q": "Ich habe ___ Buch.",
+      "opts": [
+        "einen",
+        "ein",
+        "eine",
+        "einem"
+      ],
+      "a": 1,
+      "tr": "Bir kitabım var.",
+      "why": "Buch nötr: **ein**."
+    },
+    {
+      "q": "Er kauft ___ Lampe. (belirli)",
+      "opts": [
+        "das",
+        "der",
+        "den",
+        "die"
+      ],
+      "a": 3,
+      "tr": "O lambayı satın alıyor.",
+      "why": "Dişil artikel **die** kalır."
+    },
+    {
+      "q": "Das ist ___ Apfel. (belirsiz)",
+      "opts": [
+        "eine",
+        "ein",
+        "einen",
+        "einem"
+      ],
+      "a": 1,
+      "tr": "Bu bir elma.",
+      "why": "sein ile yalın hal kullanılır: **ein**."
+    },
+    {
+      "q": "Ich suche ___ Pass. (benim, Pass eril)",
+      "opts": [
+        "mein",
+        "meine",
+        "meinen",
+        "meinem"
+      ],
+      "a": 2,
+      "tr": "Pasaportumu arıyorum.",
+      "why": "Eril nesne **-en** alır."
+    },
+    {
+      "q": "___ Hund ist klein. (belirli)",
+      "opts": [
+        "Das",
+        "Dem",
+        "Den",
+        "Der"
+      ],
+      "a": 3,
+      "tr": "Köpek küçük.",
+      "why": "Özne Nominativ'dir: **der**."
+    },
+    {
+      "q": "Wir sehen ___ Kinder. (belirli, çoğul)",
+      "opts": [
+        "die",
+        "den",
+        "das",
+        "der"
+      ],
+      "a": 0,
+      "tr": "Çocukları görüyoruz.",
+      "why": "Çoğulda Akkusativ de **die**."
+    },
+    {
+      "q": "___ kauft das Brot? – Anna.",
+      "opts": [
+        "Wem",
+        "Wer",
+        "Wen",
+        "Wessen"
+      ],
+      "a": 1,
+      "tr": "Ekmeği kim alıyor? – Anna.",
+      "why": "İşi yapan **wer** (Nominativ) ile sorulur."
+    },
+    {
+      "q": "Er braucht ___ Auto. (belirsiz)",
+      "opts": [
+        "ein",
+        "eine",
+        "einem",
+        "einen"
+      ],
+      "a": 0,
+      "tr": "Onun bir arabaya ihtiyacı var.",
+      "why": "Auto nötr: **ein**."
+    },
+    {
+      "q": "Den Schlüssel sucht ___ Vater. (belirli)",
+      "opts": [
+        "das",
+        "dem",
+        "den",
+        "der"
+      ],
+      "a": 3,
+      "tr": "Anahtarı baba arıyor.",
+      "why": "Nesne başta olsa da özne **der** alır."
+    },
+    {
+      "q": "___ Apfel isst der Junge. (belirli)",
+      "opts": [
+        "Das",
+        "Der",
+        "Den",
+        "Dem"
+      ],
+      "a": 2,
+      "tr": "Elmayı oğlan yiyor.",
+      "why": "Apfel nesne olduğu için **den**."
+    },
+    {
+      "q": "Ich kaufe ___ Tisch und eine Lampe.",
+      "opts": [
+        "ein",
+        "einem",
+        "einen",
+        "eine"
+      ],
+      "a": 2,
+      "tr": "Bir masa ve bir lamba alıyorum.",
+      "why": "Tisch eril nesne: **einen**."
+    }
+  ]
 }

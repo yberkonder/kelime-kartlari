@@ -1,434 +1,435 @@
 {
- "title": "Präteritum von sein, haben und Modalverben",
- "level": "A2",
- "summary": "sein, haben ve modal fiillerde geçmişi konuşurken de genellikle Präteritum kullanılır.",
- "blocks": [
-  {
-   "t": "key",
-   "items": [
-    "[[v|war]] = idim, [[v|hatte]] = vardı",
-    "Modallar: [[e|-te]] eki, **umlaut yok** (können → konnte)",
-    "ich ve er / sie / es biçimi **aynı**"
-   ]
-  },
-  {
-   "t": "img",
-   "desc": "Eski bir çocukluk fotoğrafı ile bugünkü hali yan yana: solda 'Früher war ich klein', sağda 'Heute bin ich groß'."
-  },
-  {
-   "t": "h",
-   "text": "sein ve haben"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Kişi",
-    "sein",
-    "haben"
-   ],
-   "rows": [
-    [
-     "ich",
-     "[[v|war]]",
-     "[[v|hatte]]"
-    ],
-    [
-     "du",
-     "[[v|warst]]",
-     "[[v|hattest]]"
-    ],
-    [
-     "er / sie / es",
-     "[[v|war]]",
-     "[[v|hatte]]"
-    ],
-    [
-     "wir",
-     "[[v|waren]]",
-     "[[v|hatten]]"
-    ],
-    [
-     "ihr",
-     "[[v|wart]]",
-     "[[v|hattet]]"
-    ],
-    [
-     "sie / Sie",
-     "[[v|waren]]",
-     "[[v|hatten]]"
-    ]
-   ]
-  },
-  {
-   "t": "ex",
-   "items": [
-    [
-     "[[s|Ich]] [[v|war]] gestern krank.",
-     "Dün hastaydım."
-    ],
-    [
-     "[[v|Hattet]] [[s|ihr]] Zeit?",
-     "Vaktiniz var mıydı?"
-    ]
-   ]
-  },
-  {
-   "t": "h",
-   "text": "Modal fiiller"
-  },
-  {
-   "t": "table",
-   "head": [
-    "Mastar",
-    "ich / er",
-    "du",
-    "wir / sie"
-   ],
-   "rows": [
-    [
-     "können",
-     "konnte",
-     "konntest",
-     "konnten"
-    ],
-    [
-     "müssen",
-     "musste",
-     "musstest",
-     "mussten"
-    ],
-    [
-     "dürfen",
-     "durfte",
-     "durftest",
-     "durften"
-    ],
-    [
-     "wollen",
-     "wollte",
-     "wolltest",
-     "wollten"
-    ],
-    [
-     "sollen",
-     "sollte",
-     "solltest",
-     "sollten"
-    ],
-    [
-     "mögen",
-     "mochte",
-     "mochtest",
-     "mochten"
-    ]
-   ],
-   "caption": "ihr biçimi: konntet, musstet, durftet, wolltet, solltet, mochtet"
-  },
-  {
-   "t": "formula",
-   "label": "Modal + mastar",
-   "parts": [
-    [
-     "Özne",
-     "s"
-    ],
-    [
-     "Modal",
-     "v"
-    ],
-    [
-     "Diğer",
-     "x"
-    ],
-    [
-     "Mastar",
-     "e"
-    ]
-   ],
-   "ex": [
-    "[[s|Er]] [[v|musste]] gestern [[e|arbeiten]].",
-    "Dün çalışmak zorundaydı."
-   ]
-  },
-  {
-   "t": "ex",
-   "items": [
-    [
-     "Als Kind [[v|wollte]] ich Pilot [[e|werden]].",
-     "Çocukken pilot olmak istiyordum."
-    ],
-    [
-     "Wir [[v|durften]] nicht [[e|fernsehen]].",
-     "Televizyon izlememize izin yoktu."
-    ],
-    [
-     "Ich [[v|konnte]] nicht [[e|kommen]].",
-     "Gelemedim."
-    ]
-   ]
-  },
-  {
-   "t": "h",
-   "text": "Sık yapılan hata"
-  },
-  {
-   "t": "compare",
-   "bad": "Ich könnte gestern nicht kommen.",
-   "good": "Ich [[v|konnte]] gestern nicht kommen.",
-   "why": "Geçmişte umlaut yok; könnte 'yapabilirdim / -ebilir misin' anlamındadır."
-  },
-  {
-   "t": "compare",
-   "bad": "Er musstet arbeiten.",
-   "good": "Er [[v|musste]] arbeiten.",
-   "why": "er / sie / es biçimi ich ile aynıdır, -t almaz."
-  },
-  {
-   "t": "tip",
-   "text": "**möchte** fiilinin geçmişi yoktur; yerine **wollte** kullan: Ich wollte einen Kaffee."
-  }
- ],
- "id": "a2-05",
- "exercises": [
-  {
-   "q": "Ich ___ gestern krank. (sein, geçmiş)",
-   "opts": [
-    "war",
-    "warst",
-    "waren",
-    "wart"
-   ],
-   "a": 0,
-   "tr": "Dün hastaydım.",
-   "why": "ich için **war** kullanılır."
-  },
-  {
-   "q": "Er ___ keine Zeit. (haben, geçmiş)",
-   "opts": [
-    "hattest",
-    "hattet",
-    "hatten",
-    "hatte"
-   ],
-   "a": 3,
-   "tr": "Vakti yoktu.",
-   "why": "er için **hatte** kullanılır."
-  },
-  {
-   "q": "Wo ___ du gestern? (sein, geçmiş)",
-   "opts": [
-    "war",
-    "warst",
-    "wart",
-    "waren"
-   ],
-   "a": 1,
-   "tr": "Dün neredeydin?",
-   "why": "du için **warst**."
-  },
-  {
-   "q": "Wir ___ im Urlaub. (sein, geçmiş)",
-   "opts": [
-    "wart",
-    "war",
-    "waren",
-    "warst"
-   ],
-   "a": 2,
-   "tr": "Tatildeydik.",
-   "why": "wir için **waren**."
-  },
-  {
-   "q": "___ ihr gestern Zeit? (haben, geçmiş)",
-   "opts": [
-    "Hattest",
-    "Hatte",
-    "Hattet",
-    "Hatten"
-   ],
-   "a": 2,
-   "tr": "Dün vaktiniz var mıydı?",
-   "why": "ihr için **hattet**."
-  },
-  {
-   "q": "Die Kinder ___ Hunger. (haben, geçmiş)",
-   "opts": [
-    "hattet",
-    "hatten",
-    "hatte",
-    "hattest"
-   ],
-   "a": 1,
-   "tr": "Çocuklar açtı.",
-   "why": "Çoğul özne **hatten** alır."
-  },
-  {
-   "q": "Er ___ gestern arbeiten. (müssen, geçmiş)",
-   "opts": [
-    "musstest",
-    "musstet",
-    "musste",
-    "müsste"
-   ],
-   "a": 2,
-   "tr": "Dün çalışmak zorundaydı.",
-   "why": "Geçmişte umlaut yok: er **musste**."
-  },
-  {
-   "q": "Ich ___ nicht kommen. (können, geçmiş)",
-   "opts": [
-    "konntest",
-    "konnten",
-    "gekonnt",
-    "konnte"
-   ],
-   "a": 3,
-   "tr": "Gelemedim.",
-   "why": "ich için **konnte**."
-  },
-  {
-   "q": "Als Kind ___ ich Pilot werden. (wollen)",
-   "opts": [
-    "wollte",
-    "wollten",
-    "wolltet",
-    "wolltest"
-   ],
-   "a": 0,
-   "tr": "Çocukken pilot olmak istiyordum.",
-   "why": "ich için **wollte**."
-  },
-  {
-   "q": "Wir ___ nicht fernsehen. (dürfen, geçmiş)",
-   "opts": [
-    "durfte",
-    "durftest",
-    "durften",
-    "durftet"
-   ],
-   "a": 2,
-   "tr": "Televizyon izlememize izin yoktu.",
-   "why": "wir için **durften**."
-  },
-  {
-   "q": "Du ___ doch früher aufstehen. (sollen, geçmiş)",
-   "opts": [
-    "sollte",
-    "solltet",
-    "sollten",
-    "solltest"
-   ],
-   "a": 3,
-   "tr": "Daha erken kalkman gerekiyordu.",
-   "why": "du için **solltest**."
-  },
-  {
-   "q": "___ ihr den Text verstehen? (können, geçmiş)",
-   "opts": [
-    "Konntest",
-    "Konntet",
-    "Konnten",
-    "Konnte"
-   ],
-   "a": 1,
-   "tr": "Metni anlayabildiniz mi?",
-   "why": "ihr için **konntet**."
-  },
-  {
-   "q": "Als Kind ___ er keinen Fisch. (mögen)",
-   "opts": [
-    "mochten",
-    "mochtet",
-    "mochte",
-    "mochtest"
-   ],
-   "a": 2,
-   "tr": "Çocukken balık sevmezdi.",
-   "why": "mögen geçmişte **mochte** olur."
-  },
-  {
-   "q": "Ich ___ gestern einen Kaffee trinken, aber er war zu heiß. (möchte fiilinin geçmişi)",
-   "opts": [
-    "wolltest",
-    "wollte",
-    "wollten",
-    "möchtete"
-   ],
-   "a": 1,
-   "tr": "Dün bir kahve içmek istedim ama çok sıcaktı.",
-   "why": "möchte geçmişte yerini **wollte** fiiline bırakır."
-  },
-  {
-   "q": "Er konnte gestern nicht ___.",
-   "opts": [
-    "kommen",
-    "kommt",
-    "kam",
-    "gekommen"
-   ],
-   "a": 0,
-   "tr": "Dün gelemedi.",
-   "why": "Modal fiille sonda **mastar** kullanılır."
-  },
-  {
-   "q": "Meine Schwester ___ früher lange Haare. (haben)",
-   "opts": [
-    "hattet",
-    "hattest",
-    "hatte",
-    "hatten"
-   ],
-   "a": 2,
-   "tr": "Kız kardeşimin eskiden uzun saçları vardı.",
-   "why": "Tekil 3. kişi: **hatte**."
-  },
-  {
-   "q": "Das Wetter ___ letzte Woche schön. (sein)",
-   "opts": [
-    "war",
-    "waren",
-    "warst",
-    "wart"
-   ],
-   "a": 0,
-   "tr": "Geçen hafta hava güzeldi.",
-   "why": "das Wetter tekil: **war**."
-  },
-  {
-   "q": "Du ___ als Kind sehr klein. (sein)",
-   "opts": [
-    "waren",
-    "warst",
-    "wart",
-    "war"
-   ],
-   "a": 1,
-   "tr": "Çocukken çok küçüktün.",
-   "why": "du için **warst**."
-  },
-  {
-   "q": "Sie mussten früh ___. (aufstehen)",
-   "opts": [
-    "standen auf",
-    "steht auf",
-    "aufgestanden",
-    "aufstehen"
-   ],
-   "a": 3,
-   "tr": "Erken kalkmak zorundaydılar.",
-   "why": "Modaldan sonra mastar sonda: **aufstehen**."
-  },
-  {
-   "q": "Die Schüler ___ das Handy nicht benutzen. (dürfen, geçmiş)",
-   "opts": [
-    "durfte",
-    "durftet",
-    "durftest",
-    "durften"
-   ],
-   "a": 3,
-   "tr": "Öğrencilerin telefon kullanması yasaktı.",
-   "why": "Çoğul özne: **durften**."
-  }
- ]
+  "title": "Präteritum von sein, haben und Modalverben",
+  "level": "A2",
+  "summary": "sein, haben ve modal fiillerde geçmişi konuşurken de genellikle Präteritum kullanılır.",
+  "blocks": [
+    {
+      "t": "key",
+      "items": [
+        "[[v|war]] = idim, [[v|hatte]] = vardı",
+        "Modallar: [[e|-te]] eki, **umlaut yok** (können → konnte)",
+        "ich ve er / sie / es biçimi **aynı**"
+      ]
+    },
+    {
+      "t": "img",
+      "desc": "Eski bir çocukluk fotoğrafı ile bugünkü hali yan yana: solda 'Früher war ich klein', sağda 'Heute bin ich groß'.",
+      "src": "lessons/img/a2-05.svg"
+    },
+    {
+      "t": "h",
+      "text": "sein ve haben"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Kişi",
+        "sein",
+        "haben"
+      ],
+      "rows": [
+        [
+          "ich",
+          "[[v|war]]",
+          "[[v|hatte]]"
+        ],
+        [
+          "du",
+          "[[v|warst]]",
+          "[[v|hattest]]"
+        ],
+        [
+          "er / sie / es",
+          "[[v|war]]",
+          "[[v|hatte]]"
+        ],
+        [
+          "wir",
+          "[[v|waren]]",
+          "[[v|hatten]]"
+        ],
+        [
+          "ihr",
+          "[[v|wart]]",
+          "[[v|hattet]]"
+        ],
+        [
+          "sie / Sie",
+          "[[v|waren]]",
+          "[[v|hatten]]"
+        ]
+      ]
+    },
+    {
+      "t": "ex",
+      "items": [
+        [
+          "[[s|Ich]] [[v|war]] gestern krank.",
+          "Dün hastaydım."
+        ],
+        [
+          "[[v|Hattet]] [[s|ihr]] Zeit?",
+          "Vaktiniz var mıydı?"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Modal fiiller"
+    },
+    {
+      "t": "table",
+      "head": [
+        "Mastar",
+        "ich / er",
+        "du",
+        "wir / sie"
+      ],
+      "rows": [
+        [
+          "können",
+          "konnte",
+          "konntest",
+          "konnten"
+        ],
+        [
+          "müssen",
+          "musste",
+          "musstest",
+          "mussten"
+        ],
+        [
+          "dürfen",
+          "durfte",
+          "durftest",
+          "durften"
+        ],
+        [
+          "wollen",
+          "wollte",
+          "wolltest",
+          "wollten"
+        ],
+        [
+          "sollen",
+          "sollte",
+          "solltest",
+          "sollten"
+        ],
+        [
+          "mögen",
+          "mochte",
+          "mochtest",
+          "mochten"
+        ]
+      ],
+      "caption": "ihr biçimi: konntet, musstet, durftet, wolltet, solltet, mochtet"
+    },
+    {
+      "t": "formula",
+      "label": "Modal + mastar",
+      "parts": [
+        [
+          "Özne",
+          "s"
+        ],
+        [
+          "Modal",
+          "v"
+        ],
+        [
+          "Diğer",
+          "x"
+        ],
+        [
+          "Mastar",
+          "e"
+        ]
+      ],
+      "ex": [
+        "[[s|Er]] [[v|musste]] gestern [[e|arbeiten]].",
+        "Dün çalışmak zorundaydı."
+      ]
+    },
+    {
+      "t": "ex",
+      "items": [
+        [
+          "Als Kind [[v|wollte]] ich Pilot [[e|werden]].",
+          "Çocukken pilot olmak istiyordum."
+        ],
+        [
+          "Wir [[v|durften]] nicht [[e|fernsehen]].",
+          "Televizyon izlememize izin yoktu."
+        ],
+        [
+          "Ich [[v|konnte]] nicht [[e|kommen]].",
+          "Gelemedim."
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "text": "Sık yapılan hata"
+    },
+    {
+      "t": "compare",
+      "bad": "Ich könnte gestern nicht kommen.",
+      "good": "Ich [[v|konnte]] gestern nicht kommen.",
+      "why": "Geçmişte umlaut yok; könnte 'yapabilirdim / -ebilir misin' anlamındadır."
+    },
+    {
+      "t": "compare",
+      "bad": "Er musstet arbeiten.",
+      "good": "Er [[v|musste]] arbeiten.",
+      "why": "er / sie / es biçimi ich ile aynıdır, -t almaz."
+    },
+    {
+      "t": "tip",
+      "text": "**möchte** fiilinin geçmişi yoktur; yerine **wollte** kullan: Ich wollte einen Kaffee."
+    }
+  ],
+  "id": "a2-05",
+  "exercises": [
+    {
+      "q": "Ich ___ gestern krank. (sein, geçmiş)",
+      "opts": [
+        "war",
+        "warst",
+        "waren",
+        "wart"
+      ],
+      "a": 0,
+      "tr": "Dün hastaydım.",
+      "why": "ich için **war** kullanılır."
+    },
+    {
+      "q": "Er ___ keine Zeit. (haben, geçmiş)",
+      "opts": [
+        "hattest",
+        "hattet",
+        "hatten",
+        "hatte"
+      ],
+      "a": 3,
+      "tr": "Vakti yoktu.",
+      "why": "er için **hatte** kullanılır."
+    },
+    {
+      "q": "Wo ___ du gestern? (sein, geçmiş)",
+      "opts": [
+        "war",
+        "warst",
+        "wart",
+        "waren"
+      ],
+      "a": 1,
+      "tr": "Dün neredeydin?",
+      "why": "du için **warst**."
+    },
+    {
+      "q": "Wir ___ im Urlaub. (sein, geçmiş)",
+      "opts": [
+        "wart",
+        "war",
+        "waren",
+        "warst"
+      ],
+      "a": 2,
+      "tr": "Tatildeydik.",
+      "why": "wir için **waren**."
+    },
+    {
+      "q": "___ ihr gestern Zeit? (haben, geçmiş)",
+      "opts": [
+        "Hattest",
+        "Hatte",
+        "Hattet",
+        "Hatten"
+      ],
+      "a": 2,
+      "tr": "Dün vaktiniz var mıydı?",
+      "why": "ihr için **hattet**."
+    },
+    {
+      "q": "Die Kinder ___ Hunger. (haben, geçmiş)",
+      "opts": [
+        "hattet",
+        "hatten",
+        "hatte",
+        "hattest"
+      ],
+      "a": 1,
+      "tr": "Çocuklar açtı.",
+      "why": "Çoğul özne **hatten** alır."
+    },
+    {
+      "q": "Er ___ gestern arbeiten. (müssen, geçmiş)",
+      "opts": [
+        "musstest",
+        "musstet",
+        "musste",
+        "müsste"
+      ],
+      "a": 2,
+      "tr": "Dün çalışmak zorundaydı.",
+      "why": "Geçmişte umlaut yok: er **musste**."
+    },
+    {
+      "q": "Ich ___ nicht kommen. (können, geçmiş)",
+      "opts": [
+        "konntest",
+        "konnten",
+        "gekonnt",
+        "konnte"
+      ],
+      "a": 3,
+      "tr": "Gelemedim.",
+      "why": "ich için **konnte**."
+    },
+    {
+      "q": "Als Kind ___ ich Pilot werden. (wollen)",
+      "opts": [
+        "wollte",
+        "wollten",
+        "wolltet",
+        "wolltest"
+      ],
+      "a": 0,
+      "tr": "Çocukken pilot olmak istiyordum.",
+      "why": "ich için **wollte**."
+    },
+    {
+      "q": "Wir ___ nicht fernsehen. (dürfen, geçmiş)",
+      "opts": [
+        "durfte",
+        "durftest",
+        "durften",
+        "durftet"
+      ],
+      "a": 2,
+      "tr": "Televizyon izlememize izin yoktu.",
+      "why": "wir için **durften**."
+    },
+    {
+      "q": "Du ___ doch früher aufstehen. (sollen, geçmiş)",
+      "opts": [
+        "sollte",
+        "solltet",
+        "sollten",
+        "solltest"
+      ],
+      "a": 3,
+      "tr": "Daha erken kalkman gerekiyordu.",
+      "why": "du için **solltest**."
+    },
+    {
+      "q": "___ ihr den Text verstehen? (können, geçmiş)",
+      "opts": [
+        "Konntest",
+        "Konntet",
+        "Konnten",
+        "Konnte"
+      ],
+      "a": 1,
+      "tr": "Metni anlayabildiniz mi?",
+      "why": "ihr için **konntet**."
+    },
+    {
+      "q": "Als Kind ___ er keinen Fisch. (mögen)",
+      "opts": [
+        "mochten",
+        "mochtet",
+        "mochte",
+        "mochtest"
+      ],
+      "a": 2,
+      "tr": "Çocukken balık sevmezdi.",
+      "why": "mögen geçmişte **mochte** olur."
+    },
+    {
+      "q": "Ich ___ gestern einen Kaffee trinken, aber er war zu heiß. (möchte fiilinin geçmişi)",
+      "opts": [
+        "wolltest",
+        "wollte",
+        "wollten",
+        "möchtete"
+      ],
+      "a": 1,
+      "tr": "Dün bir kahve içmek istedim ama çok sıcaktı.",
+      "why": "möchte geçmişte yerini **wollte** fiiline bırakır."
+    },
+    {
+      "q": "Er konnte gestern nicht ___.",
+      "opts": [
+        "kommen",
+        "kommt",
+        "kam",
+        "gekommen"
+      ],
+      "a": 0,
+      "tr": "Dün gelemedi.",
+      "why": "Modal fiille sonda **mastar** kullanılır."
+    },
+    {
+      "q": "Meine Schwester ___ früher lange Haare. (haben)",
+      "opts": [
+        "hattet",
+        "hattest",
+        "hatte",
+        "hatten"
+      ],
+      "a": 2,
+      "tr": "Kız kardeşimin eskiden uzun saçları vardı.",
+      "why": "Tekil 3. kişi: **hatte**."
+    },
+    {
+      "q": "Das Wetter ___ letzte Woche schön. (sein)",
+      "opts": [
+        "war",
+        "waren",
+        "warst",
+        "wart"
+      ],
+      "a": 0,
+      "tr": "Geçen hafta hava güzeldi.",
+      "why": "das Wetter tekil: **war**."
+    },
+    {
+      "q": "Du ___ als Kind sehr klein. (sein)",
+      "opts": [
+        "waren",
+        "warst",
+        "wart",
+        "war"
+      ],
+      "a": 1,
+      "tr": "Çocukken çok küçüktün.",
+      "why": "du için **warst**."
+    },
+    {
+      "q": "Sie mussten früh ___. (aufstehen)",
+      "opts": [
+        "standen auf",
+        "steht auf",
+        "aufgestanden",
+        "aufstehen"
+      ],
+      "a": 3,
+      "tr": "Erken kalkmak zorundaydılar.",
+      "why": "Modaldan sonra mastar sonda: **aufstehen**."
+    },
+    {
+      "q": "Die Schüler ___ das Handy nicht benutzen. (dürfen, geçmiş)",
+      "opts": [
+        "durfte",
+        "durftet",
+        "durftest",
+        "durften"
+      ],
+      "a": 3,
+      "tr": "Öğrencilerin telefon kullanması yasaktı.",
+      "why": "Çoğul özne: **durften**."
+    }
+  ]
 }
