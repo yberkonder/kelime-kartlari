@@ -131,7 +131,7 @@ function overview(){
   const posPick=types.length?`<div class="pick"><p class="muted">Hangi türler gelsin?</p><div class="row">${chk('data-posall',types.every(p=>!off.has(p)),'Tümü')}${types.map(p=>chk(`data-pos="${esc(p)}"`,!off.has(p),`${esc(p[0].toLocaleUpperCase('tr')+p.slice(1))} <span class="muted">${nPos[p]}</span>`)).join('')}</div></div>`:'';
   app.innerHTML=`<div class="bar"><button data-go="home">‹ Desteler</button><button data-go="opts">Ayarlar</button></div>
   <h2>${esc(deckName(id))}</h2>${mix}${posPick}
-  <div class="seg">${[['de','Almanca → Türkçe'],['tr','Türkçe → Almanca (yaz)']].map(([k,n])=>`<button data-dir="${k}" class="${(conf().dir==='tr'?'tr':'de')===k?'on':''}">${n}</button>`).join('')}</div>
+  <div class="seg">${[['de','Almanca → Türkçe'],['tr','Türkçe → Almanca']].map(([k,n])=>`<button data-dir="${k}" class="${(conf().dir==='tr'?'tr':'de')===k?'on':''}">${n}</button>`).join('')}</div>
   <div class="ov"><div><b class="n">${c.neu}</b><span>Yeni</span></div><div><b class="l">${c.learn}</b><span>Öğreniliyor</span></div><div><b class="r">${c.rev}</b><span>Tekrar</span></div></div>
   <div class="ov">
     <button class="ovbtn r0" data-filter="0"><b>${rc[0]}</b><span>Yeniden</span></button>
@@ -144,14 +144,12 @@ function overview(){
 }
 function studyBody(top,w,now,C,open){
   cardBody(top,w,now,C,open);
-  if(w.rev&&!open)document.getElementById('ans').focus();
 }
 function cardBody(top,w,now,C,open){
   const p=prog(w.id),labs=label(p,now,C);
   if(w.rev&&!open){
-    app.innerHTML=top+`<div class="card"><div class="mean">${esc(w.tr)}</div>${w.pos?`<div class="muted pos">${esc(w.pos)}</div>`:''}
-    <form id="typeform" class="type">${typeInput(w.art?'Artikeliyle yaz':'Almancasını yaz')}<button class="main">Kontrol et</button></form></div>
-    <div class="rate one"><button id="show">Bilmiyorum, cevabı göster</button></div>`;
+    app.innerHTML=top+`<div class="card"><div class="word">${esc(w.tr)}</div>${w.pos?`<div class="muted pos">${esc(w.pos)}</div>`:''}</div>
+    <div class="rate one"><button class="main" id="show">Cevabı göster</button></div>`;
     return;
   }
   app.innerHTML=top+`<div class="card ${p?.leech?'leech':''} ${open?'swipeable':''}">
